@@ -83,6 +83,8 @@ La pronunciación de ed depende del sonido final, no solo de la letra. No añada
 
 ## 100 verbos irregulares con pronunciación
 
+Repasa las tres formas con las [flashcards](/flashcards), seleccionando el mazo de verbos irregulares.
+
 Lista de consulta de 100 verbos distintos. V1 es la forma base; V2 se usa en afirmaciones de pasado simple; V3 acompaña a have en los perfectos y a be en construcciones pasivas. Cada forma incluye una lectura aproximada. Las variantes separadas por / son alternativas de uso reconocido, no formas que debas pronunciar juntas.
 
 | N.º | Base V1 | Pasado V2 | Participio V3 | Español |
