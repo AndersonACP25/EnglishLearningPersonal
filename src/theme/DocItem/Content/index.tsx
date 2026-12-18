@@ -1,0 +1,10 @@
+import React, {type ComponentProps} from 'react';
+import Content from '@theme-original/DocItem/Content';
+import {useDoc} from '@docusaurus/plugin-content-docs/client';
+import FavoriteButton from '@site/src/components/Favorites/FavoriteButton';
+import {lessonFavorite} from '@site/src/components/Favorites/store';
+
+export default function ContentWrapper(props: ComponentProps<typeof Content>) {
+  const {metadata} = useDoc();
+  return <><FavoriteButton item={lessonFavorite(metadata.title, metadata.permalink)}/><Content {...props}/></>;
+}
