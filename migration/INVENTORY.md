@@ -23,7 +23,16 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 | 15 Adjetivos, comparativos y superlativos | 33–34 | docs/fundamentals/15-adjetivos.md | Incorporado |
 | 16 Preguntar y describir objetos | 35 | docs/fundamentals/16-describir-objetos.md | Incorporado |
 | 17 Información personal, países y profesiones | 36–38 | docs/fundamentals/17-informacion-personal.md | Incorporado |
-| 18–27 | 39–58 | Pendiente | Pendiente |
+| 18 Have y has | 39–40 | docs/present-communication/18-have-has.md | Incorporado |
+| 19 Verbos comunes y tercera persona | 41–43 | docs/present-communication/19-verbos-comunes.md | Incorporado |
+| 20 El imperativo | 44–45 | docs/present-communication/20-imperativo.md | Incorporado |
+| 21 Do y does como auxiliar y como verbo | 46 | docs/present-communication/21-do-does.md | Incorporado |
+| 22 Make frente a do | 47 | docs/present-communication/22-make-do.md | Incorporado |
+| 23 Presente simple | 48 | docs/present-communication/23-presente-simple.md | Incorporado |
+| 24 Rutinas, actividades y frecuencia | 49–51 | docs/present-communication/24-rutinas.md | Incorporado |
+| 25 Get y phrasal verbs de uso frecuente | 52–54 | docs/present-communication/25-get-phrasal-verbs.md | Incorporado |
+| 26 Presente continuo | 55 | docs/present-communication/26-presente-continuo.md | Incorporado |
+| 27 Adverbios y percepción | 56–58 | docs/present-communication/27-adverbios-percepcion.md | Incorporado |
 | 28–29 | 59–63 | Pendiente | Pendiente |
 | 30–32 | 64–77 | Pendiente | Pendiente |
 | 33–39 | 78–99 | Pendiente | Pendiente |
