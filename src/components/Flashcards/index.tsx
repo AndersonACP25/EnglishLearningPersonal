@@ -4,6 +4,8 @@ import Link from '@docusaurus/Link';
 import {useSpeech} from '../Pronunciation/useSpeech';
 import {type Card, type Decks, type Rating, type Ratings, plainEnglish, readRatings, saveRatings, shuffle} from './session';
 import styles from './styles.module.css';
+import FavoriteButton from '../Favorites/FavoriteButton';
+import {useFavorites} from '../Favorites/useFavorites';
 
 export default function Flashcards({decks}: {decks: Decks}) {
   const [deck, setDeck] = useState<keyof Decks>('words');
@@ -19,11 +21,13 @@ export default function Flashcards({decks}: {decks: Decks}) {
   const [revealed, setRevealed] = useState(false);
   const [sessionKnown, setSessionKnown] = useState(0);
   const speech = useSpeech();
+  const favorites = useFavorites();
+  const [onlyFavorites, setOnlyFavorites] = useState(false);
 
   useEffect(() => setRatings(readRatings()), []);
 
   const categories = [...new Set(decks[deck].map(card => card.category))];
-  const pool = decks[deck].filter(card => (!category || card.category === category) && (!onlyReview || ratings[card.id] === 'review'));
+  const pool = decks[deck].filter(card => (!category || card.category === category) && (!onlyReview || ratings[card.id] === 'review') && (!onlyFavorites || favorites.items.some(item => item.id === 'card:' + card.id)));
   const current = session[position];
   const finished = session.length > 0 && position >= session.length;
   const total = decks.words.length + decks.verbs.length;
@@ -77,6 +81,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
             </div>
             <label className={styles.check}><input type="checkbox" checked={random} onChange={e => setRandom(e.target.checked)} /> Orden aleatorio</label>
             <label className={styles.check}><input type="checkbox" checked={onlyReview} onChange={e => setOnlyReview(e.target.checked)} /> Solo tarjetas marcadas para repasar</label>
+            <label className={styles.check}><input type="checkbox" checked={onlyFavorites} onChange={e => setOnlyFavorites(e.target.checked)} /> Solo favoritos</label>
             <p>{pool.length} tarjetas disponibles</p>
             <button type="button" className="button button--primary" disabled={!pool.length} onClick={start}>Comenzar sesión</button>
           </section>
@@ -98,6 +103,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
               {!revealed ? <button type="button" className="button button--primary" onClick={() => setRevealed(true)}>Mostrar respuesta</button> : (
                 <div className={styles.answer}>
                   <small>{direction === 'en-es' ? 'Español' : 'Inglés'}</small>
+                  <FavoriteButton item={{id: 'card:' + current.id, kind: 'word', title: current.english, detail: current.spanish, route: current.forms ? '/verb-tenses/31-pasado' : '/vocabulary/46-100-palabras'}}/>
                   <h3 lang={direction === 'en-es' ? 'es' : 'en'}>{direction === 'en-es' ? current.spanish : current.english}</h3>
                   {current.pronunciation && <p>Pronunciación aproximada: {current.pronunciation}</p>}
                   {current.example && <p lang="en">{current.example}</p>}
