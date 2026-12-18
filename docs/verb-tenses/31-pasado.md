@@ -1,6 +1,7 @@
 ---
 title: "31 · El pasado en inglés"
 sidebar_position: 3
+slug: /verb-tenses/31-pasado
 ---
 
 Para contar hechos terminados usa Past Simple; para describir qué estaba ocurriendo, Past Continuous; para mirar más atrás desde un momento pasado, Past Perfect; para destacar cuánto llevaba ocurriendo una actividad antes de ese momento, Past Perfect Continuous.
