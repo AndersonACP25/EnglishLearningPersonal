@@ -1,0 +1,15 @@
+---
+name: release-security
+description: Gestionar CI/CD, dependencias, seguridad y despliegues de ELP sin romper compilación.
+---
+
+# release-security
+
+1. Leer AGENTS.md y .agents/WORKFLOW.md; identificar SHA, rama y ejecución afectada.
+2. Revisar los logs completos de la etapa fallida y distinguir avisos de errores bloqueantes.
+3. Para dependencias, ejecutar npm audit --json, identificar advisories raíz y efectos transitivos. Preferir actualización compatible; usar overrides solo con justificación. No ejecutar npm audit fix --force a ciegas.
+4. Generar lockfile con npm, comprobar npm ci, typecheck, build y auditoría posterior. Un informe de cero vulnerabilidades no garantiza seguridad total; verificar regresiones de cambios de versión mayor.
+5. Mantener Node.js 22 y Actions compatibles salvo migración justificada. No agregar controles obligatorios sin autorización; mantener onBrokenLinks activo.
+6. Para PWA, revisar manifest, service worker, versiones de caché, instalación, recarga y offline de páginas previamente visitadas. No cachear datos privados o de terceros.
+7. Agrupar cambios antes de publicar. Consultar CI y estado de Vercel del último SHA; si el preview falla, revisar logs cuando estén accesibles. No asumir configuración privada.
+8. Documentar resultados reales, riesgos pendientes y cambios de configuración. No fusionar ni desplegar manualmente a producción sin autorización.

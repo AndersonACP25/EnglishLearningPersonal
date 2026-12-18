@@ -24,3 +24,7 @@ La migración adapta tablas y navegación al medio web, y sustituye ejemplos per
 7. Registrar errores encontrados; no declarar el build aprobado sin resultado real.
 
 No se fusiona el PR desde esta revisión.
+
+## Seguimiento posterior — estabilización de fase 7
+
+La revisión anterior es histórica. El sitio ya dispone de URL de producción https://english-learning-personal.vercel.app/ y el commit 1d72faf de la rama fix/estabilizacion-fase-7 superó CI y preview de Vercel. Esto acredita la compilación y las comprobaciones configuradas para ese commit, no un cotejo literal del PDF ni pruebas funcionales exhaustivas. Se mantienen pendientes la revisión lingüística, cotejo integral y smoke de las herramientas. Usar npm ci cuando exista lockfile sincronizado.

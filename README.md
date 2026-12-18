@@ -1,71 +1,216 @@
-# EnglishLearningPersonal
+# EnglishLearningPersonal (ELP)
 
-Biblioteca personal de aprendizaje de inglés con Docusaurus 3 y TypeScript.
+Biblioteca personal de inglés y plataforma web de práctica activa. Reúne apuntes estructurados, audio, vocabulario, ejercicios y herramientas de consulta en una aplicación instalable desde el navegador.
 
-**Sitio:** https://english-learning-personal.vercel.app/
+**Sitio publicado:** [english-learning-personal.vercel.app](https://english-learning-personal.vercel.app/)
 
-## Inicio local
-Node.js 20+ (recomendado 22) y npm.
+## Objetivo
+
+Transformar un manual de inglés de 125 páginas en una experiencia digital organizada, mantenible y accesible desde computadora y celular. El proyecto prioriza el aprendizaje personal sobre una arquitectura empresarial innecesaria.
+
+El contenido original consta de 49 lecciones en siete bloques. La plataforma incorpora 200 flashcards y un banco inicial de 28 ejercicios. Estas cantidades son referencias iniciales, no restricciones de crecimiento.
+
+## Ruta de aprendizaje
+
+| Bloque | Contenido | Lecciones originales |
+| --- | --- | ---: |
+| 01 Fundamentos | Abecedario, números, fechas, pronombres, to be y descripción | 17 |
+| 02 Presente y comunicación | Verbos, rutinas, auxiliares y acciones | 10 |
+| 03 Pronunciación | Fonética, linking y vocales | 2 |
+| 04 Tiempos verbales | Mapa verbal, pasado y futuro | 3 |
+| 05 Gramática y estructuras | Preposiciones, preguntas, conectores y patrones | 7 |
+| 06 Vocabulario cotidiano | Situaciones reales y palabras de uso frecuente | 7 |
+| 07 Inglés profesional | QA Automation, comunicación y práctica integrada | 3 |
+
+Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENTORY.md) y [auditoría de migración](migration/AUDIT.md). El PDF original no se publica en el repositorio; el cotejo literal integral sigue pendiente.
+
+## Funcionalidades
+
+| Herramienta | Ruta | Propósito |
+| --- | --- | --- |
+| Biblioteca | / | Inicio, bloques de aprendizaje y accesos directos. |
+| Buscador | /buscar | Índice local de títulos y contenido; coincidencias parciales, relevancia y acceso a lecciones. |
+| Traductor | /traductor | Español ↔ inglés, copia, IPA disponible y audio. |
+| Pronunciación | /pronunciacion-audio | Texto libre, voces disponibles, acento y velocidad. |
+| Flashcards | /flashcards | 100 palabras y 100 verbos; categorías, sesiones, audio y autoevaluación. |
+| Ejercicios | /ejercicios | Selección múltiple, completar y traducción; explicaciones y repaso de errores. |
+| Favoritos | /favoritos | Guardar lecciones, palabras y verbos; buscar y filtrar. |
+| Modo de estudio | Dentro de las lecciones | Ocultar y revelar celdas de tablas compatibles. |
+| PWA | Navegador compatible | Instalación y consulta offline limitada. |
+
+Las funcionalidades del PR de estabilización se documentan según el código de esa rama; su disponibilidad en producción depende de la fusión y despliegue.
+
+## Fundamentos de aprendizaje
+
+- **Recuperación activa (active recall):** intentar recordar una respuesta antes de verla. Se aplica mediante flashcards, ejercicios y modo de estudio.
+- **Práctica distribuida:** repartir el repaso en sesiones cortas durante varios días. ELP permite sesiones y repaso manual; todavía no implementa un algoritmo automático de repetición espaciada.
+- **Retroalimentación:** mostrar una respuesta modelo y su explicación para identificar errores. Los ejercicios comparan variantes predefinidas; no evalúan semánticamente todas las traducciones posibles.
+- **Comprensión y producción:** combinar lectura, escucha, escritura y conversación; el audio sintético apoya la práctica, pero no mide la pronunciación del estudiante.
+- **IPA y aproximaciones:** el Alfabeto Fonético Internacional representa sonidos; las lecturas aproximadas en español son ayudas didácticas, no equivalentes exactos.
+
+## Stack tecnológico
+
+| Tecnología | Responsabilidad |
+| --- | --- |
+| Docusaurus 3.10.2 | Generación estática, rutas, navegación, documentación y tema. |
+| React 19 | Componentes e interacción en el navegador. |
+| TypeScript 5.9 | Tipos y comprobación estática. |
+| Markdown / MDX | Contenido editable y componentes interactivos cuando se necesiten. |
+| CSS Modules / Infima | Estilos por componente, tokens, responsive y modo oscuro. |
+| Node.js 22 / npm | Entorno recomendado de desarrollo, compilación e instalación reproducible. |
+| Web Speech API | Síntesis de voz mediante speechSynthesis. |
+| localStorage | Favoritos, preferencias y progreso de flashcards por navegador. |
+| Service Worker / Cache Storage | PWA y caché de recursos públicos. |
+| GitHub Actions / Vercel | Integración continua y alojamiento. |
+
+## Arquitectura
+
+ELP utiliza **generación de sitios estáticos (SSG)**: Docusaurus procesa Markdown/MDX y plugins durante el build, genera HTML y recursos JavaScript/CSS, y React incorpora interactividad en el cliente. Esto evita un servidor de aplicación propio para el contenido.
+
+```mermaid
+flowchart TD
+    D[Documentos Markdown y MDX] --> B[Build Docusaurus]
+    P[Plugins de búsqueda y flashcards] --> B
+    B --> S[Sitio estático en Vercel]
+    S --> U[Navegador o PWA]
+    U --> L[localStorage]
+    U --> C[Service Worker y Cache Storage]
+    U --> A[Web Speech API]
+    U --> T[MyMemory y Free Dictionary API]
+```
+
+La aplicación no tiene backend propio, base de datos, autenticación ni IA generativa integrada. Las APIs externas del traductor son una excepción al procesamiento local. La separación por funcionalidad evita que la interfaz, la lógica de evaluación y los datos dependan de un único archivo.
+
+## Estructura del repositorio
+
+```text
+EnglishLearningPersonal/
+├── .agents/
+│   ├── README.md             # Catálogo de instrucciones
+│   ├── WORKFLOW.md           # Orquestación ligera
+│   └── skills/               # Skills versionadas
+├── .github/workflows/ci.yml  # Integración continua
+├── docs/                     # Lecciones, guía y práctica
+├── migration/                # Inventario y auditoría del manual
+├── plugins/
+│   ├── local-search/         # Índice de búsqueda
+│   └── flashcards/           # Extracción de tablas
+├── src/
+│   ├── client/               # Registro del service worker
+│   ├── components/           # Herramientas y lógica reutilizable
+│   ├── css/                  # Tokens y estilos globales
+│   ├── pages/                # Entradas de páginas interactivas
+│   └── theme/                # Extensiones de Docusaurus
+├── static/                   # Logo, iconos, manifest, SW y offline
+├── templates/lesson.md       # Plantilla de contenido
+├── AGENTS.md                 # Reglas de colaboración
+├── docusaurus.config.ts
+├── sidebars.ts
+├── package.json
+└── package-lock.json
+```
+
+## Instalación local
+
+Requisitos: Git, Node.js 22 recomendado y npm. No necesita Docker, credenciales ni servicios locales.
 
 ```bash
-npm install
+git clone https://github.com/AndersonACP25/EnglishLearningPersonal.git
+cd EnglishLearningPersonal
+npm ci
 npm run start
 ```
 
-Abrir http://localhost:3000. Versionar package-lock.json para instalaciones reproducibles.
+Abrir http://localhost:3000.
 
-## Validación
-```bash
-npm run typecheck
-npm run build
-npm run serve
+| Comando | Uso |
+| --- | --- |
+| npm ci | Instalar las versiones del lockfile. |
+| npm run start | Servidor de desarrollo con recarga. |
+| npm run typecheck | Revisar tipos sin emitir archivos. |
+| npm run build | Generar sitio estático y validar enlaces. |
+| npm run serve | Servir el build de producción localmente. |
+| npm run clear | Limpiar caché de Docusaurus. |
+| npm audit | Consultar avisos de seguridad. |
+
+En VS Code, usar la versión TypeScript del workspace.
+
+## Funcionamiento de las herramientas
+
+### Búsqueda y flashcards
+
+Los plugins locales generan índices durante la compilación. El buscador normaliza tildes y mayúsculas y devuelve coincidencias por título y contenido. Docusaurus puede eliminar prefijos numéricos de nombres de archivos; las rutas deben seguir los permalinks reales y los slugs explícitos.
+
+Los mazos se extraen de las tablas numeradas de las lecciones 31 y 46. No se mantienen copias independientes de las palabras. El estado aprendido/repasar, las categorías, el sentido de traducción y los favoritos permiten personalizar la práctica.
+
+### Pronunciación y traductor
+
+El laboratorio usa Web Speech API, texto libre de hasta 500 caracteres, cuatro velocidades y voces de inglés estadounidense o británico cuando el sistema las ofrece.
+
+El traductor usa [MyMemory](https://mymemory.translated.net/doc/spec.php) (hasta 500 bytes por consulta) y [Free Dictionary API](https://dictionaryapi.dev/) para IPA de palabras inglesas cuando esté disponible. Requiere Internet; puede estar sujeto a cuotas, errores y disponibilidad externa. El texto consultado se envía al proveedor: no introducir datos privados. No requiere API keys propias.
+
+### Ejercicios, favoritos y modo de estudio
+
+Los 28 ejercicios iniciales incluyen 12 de gramática, 8 de vocabulario y 8 de traducción. Las sesiones permiten filtros, aleatorización, respuestas modelo, puntuación y repaso de errores; los resultados no se guardan históricamente.
+
+Favoritos guarda lecciones y tarjetas por identificador. El modo de estudio permite revelar celdas de tablas simples cuyos encabezados reconoce; no oculta automáticamente párrafos libres, tablas complejas ni todas las respuestas fuera de tablas. Las preferencias son locales.
+
+## PWA y almacenamiento
+
+Una **Progressive Web App** es un sitio que puede instalarse desde navegadores compatibles y ofrecer capacidades adicionales, como caché offline.
+
+- Android/Chrome: menú → Instalar aplicación o Agregar a pantalla de inicio.
+- iOS/Safari: Compartir → Agregar a pantalla de inicio.
+- El service worker se registra en producción. Para probar: npm run build, npm run serve, abrir y recargar tras tomar control el worker, visitar una lección y probar una recarga sin Internet.
+- El offline es parcial: depende de páginas y recursos previamente almacenados. No garantiza todas las rutas, navegación interna ni traducción. Algunas voces necesitan Internet.
+
+localStorage conserva favoritos, estado de flashcards y preferencias de estudio por navegador y origen. No sincroniza PC y celular ni previews con producción; puede perderse al borrar datos del navegador. No almacena cuentas ni ofrece copia de seguridad todavía.
+
+## CI/CD, seguridad y publicación
+
+GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, typecheck y build. Se mantiene la detección de enlaces rotos. No se imponen suites E2E, cobertura mínima ni commitlint.
+
+Vercel: proyecto estático, preset Docusaurus, raíz del repositorio, instalación npm ci, build npm run build, salida build, Node.js 22 recomendado. Los previews pueden ejecutarse en paralelo al CI y por cada actualización de rama.
+
+Para reducir previews parciales:
+
+1. Preparar y revisar un lote completo de cambios.
+2. Validar localmente cuando haya terminal disponible.
+3. Agrupar commits antes de un push; con API, preferir commit atómico por lote.
+4. Abrir o actualizar PR y verificar CI y Vercel del último SHA.
+5. Hacer smoke funcional pertinente y fusionar solo con autorización del propietario.
+
+La auditoría de dependencias es informativa. Durante la estabilización del PR #6, npm reportó 36 → 0 vulnerabilidades al fijar cinco dependencias transitivas (css-what, serialize-javascript, tinypool, uuid y websocket-driver). El resultado corresponde a esa auditoría, no garantiza seguridad futura. Mantener lockfile sincronizado y validar compatibilidad al modificar overrides. Evitar npm audit fix --force indiscriminado.
+
+## Desarrollo asistido por IA
+
+[AGENTS.md](AGENTS.md) define reglas compartidas. [.agents/README.md](.agents/README.md) describe skills y [.agents/WORKFLOW.md](.agents/WORKFLOW.md) define la orquestación ligera: análisis, implementación, revisión, validación, publicación y aprobación.
+
+Las skills son instrucciones versionadas, no plugins instalados ni agentes ejecutándose en segundo plano. No se requieren MCP, claves de modelos ni un framework de orquestación.
+
+Utilizar Conventional Commits en español, por ejemplo:
+
+```text
+docs(grammar): agregar lección sobre presente simple
+fix(search): corregir rutas de resultados
+chore(ai): actualizar instrucciones de agentes
 ```
 
-En VS Code seleccionar TypeScript: Select TypeScript Version → Use Workspace Version.
+## Estado y roadmap
 
-## Instalar como aplicación (PWA)
-Abrir el sitio publicado en un navegador compatible. En Android/Chrome, usar el menú y elegir Instalar aplicación o Agregar a pantalla de inicio. En iOS/Safari, compartir y agregar a pantalla de inicio. La disponibilidad depende del navegador.
+| Fase | Estado |
+| --- | --- |
+| 1 Arquitectura | Implementada |
+| 2 UX/UI | Implementada |
+| 3 Agentes y skills | Implementada, con actualización de reglas |
+| 4 Migración | 49 lecciones incorporadas; cotejo integral pendiente |
+| 5 CI/CD | Implementada |
+| 6 PWA | Implementada; instalación comprobada por el propietario, offline limitado |
+| 7 Herramientas de aprendizaje | Implementada; estabilización y smoke funcional pendientes |
+| 8 Seguimiento e IA | Pendiente de definición e implementación |
 
-El service worker se registra en producción. Para probarlo localmente, ejecutar npm run build y npm run serve, abrir el sitio, recargar después de que el service worker tome control y visitar una lección. Probar una recarga de esa URL sin conexión; la caché no garantiza todas las lecciones ni toda navegación interna de Docusaurus. No se usa caché offline en npm run start. La primera carga requiere conexión.
+Posibles próximos pasos: dashboard personal, historial de sesiones, metas, repetición espaciada, exportación/importación del progreso e IA. No se presentan como funcionalidades existentes.
 
-## Buscador local
-La opción Buscar abre /buscar. El índice se genera desde docs/ durante el arranque y la compilación de Docusaurus; no requiere API, backend ni claves. Busca en títulos y contenido, ignora tildes y mayúsculas y muestra fragmentos de coincidencias. Los nuevos apuntes se incluyen al reconstruir el sitio. El funcionamiento offline del buscador depende de que sus recursos estén almacenados en caché.
+## Privacidad y limitaciones
 
-## Pronunciación mediante audio
-El laboratorio /pronunciacion-audio usa Web Speech API (speechSynthesis) sin dependencias, API keys ni backend propio. Permite texto de hasta 500 caracteres, acentos estadounidense y británico, selección de voces disponibles, cuatro velocidades, reproducción y detención. Las voces dependen del sistema y algunas necesitan Internet. No graba ni evalúa la pronunciación del usuario. Validar audio en un navegador real de PC y Android.
-
-## Flashcards
-La ruta /flashcards genera dos mazos a partir de las tablas Markdown de las lecciones 31 y 46. Permite filtrar categorías, elegir dirección de traducción, tamaño de sesión, orden aleatorio y tarjetas pendientes de repaso. Las respuestas incluyen ejemplos o las tres formas verbales y audio sintético. El estado aprendido/repasar se guarda en localStorage por navegador; no se sincroniza ni usa un algoritmo de repetición espaciada. No se duplican las tablas del manual.
-
-## Ejercicios interactivos
-La ruta /ejercicios contiene un banco inicial de 28 preguntas (12 de gramática, 8 de vocabulario y 8 de traducción), con selección múltiple, completar y traducción escrita. Permite elegir tema, tipo y tamaño de sesión; el orden de preguntas es aleatorio. Incluye retroalimentación, enlaces de repaso, audio de respuestas modelo de traducción, puntuación y repetición de errores. La evaluación compara respuestas predefinidas ignorando mayúsculas, espacios repetidos y puntuación básica; no es una evaluación semántica de IA. El resultado no se conserva al cerrar la página.
-
-## Favoritos
-La ruta /favoritos permite consultar, filtrar, buscar y quitar lecciones, palabras y verbos guardados. Los botones se encuentran en las lecciones, los resultados de búsqueda y las respuestas de flashcards. Las flashcards permiten una sesión solo con favoritos. El almacenamiento local por navegador evita duplicados por ruta o identificador y actualiza las vistas abiertas; no hay sincronización entre dispositivos. Si el almacenamiento falla, los cambios pueden perderse al recargar.
-
-## Modo de estudio
-En las lecciones, activar Modo de estudio para ocultar traducciones, pronunciaciones, ejemplos o respuestas en tablas Markdown con encabezados reconocibles y estructura simple. Cada celda oculta tiene un botón Ver; Ocultar de nuevo reinicia las revelaciones. Volver a lectura restaura el contenido original. Las preferencias se guardan localmente. Las explicaciones en texto libre, tablas complejas y respuestas fuera de tablas no se ocultan automáticamente; los detalles desplegables del manual conservan su comportamiento. No se duplican ni modifican las lecciones.
-
-## Traductor
-La ruta /traductor consulta MyMemory para traducciones ES–EN y EN–ES (hasta 500 bytes por petición) y Free Dictionary API para IPA de palabras inglesas cuando esté disponible. Reutiliza la síntesis de voz del navegador. Requiere conexión para traducir y tiene límites externos. No enviar información privada; las consultas se transmiten a los proveedores. No requiere claves ni backend propio.
-
-## Seguridad de dependencias
-Se fijan mediante overrides cinco dependencias transitivas con versiones corregidas según la auditoría de npm. El candidato se generó con npm en GitHub Actions; npm audit reportó 0 vulnerabilidades. Mantener el lockfile y comprobar npm ci, typecheck y build antes de actualizar los overrides.
-
-## Integración continua
-GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. La auditoría npm audit --json es informativa y no bloquea el CI. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
-
-## Estructura
-- docs/: contenido modular.
-- src/css/: estilos globales.
-- templates/: plantillas educativas.
-- AGENTS.md: reglas obligatorias de trabajo.
-- .agents/skills/: instrucciones locales de agentes.
-
-## Contribuciones
-Usar Conventional Commits con descripciones en español, por ejemplo:
-`docs(grammar): agregar lección sobre presente simple`.
-Abrir PR hacia main y verificar typecheck y build antes de fusionar.
-
-## Estado
-Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Validación local realizada según confirmación del propietario. CI ligero configurado; sitio publicado en Vercel según confirmación del propietario. Identidad visual basada en el escudo aprobado, adaptado a SVG; PWA inicial implementada; validaciones de compilación, instalación y consulta offline pendientes. Cotejo integral pendiente. El repositorio es público: no publicar datos personales ni documentos privados.
+Repositorio público: no publicar secretos, documentos privados ni información personal. El material fonético aproximado y las traducciones automáticas requieren criterio pedagógico. No se ofrece certificación de nivel MCER. Revisar en PC y móvil las herramientas modificadas antes de considerar una fase validada.

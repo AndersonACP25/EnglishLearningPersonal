@@ -1,13 +1,15 @@
 ---
 name: project-quality
-description: Revisar cambios, calidad del proyecto y preparación de PR.
+description: Revisar calidad proporcional, rutas, integración y preparación de PR sin generar previews parciales.
 ---
 
 # project-quality
 
-1. Revisar AGENTS.md y el alcance de la tarea.
-2. Inspeccionar git diff y comprobar que no hay secretos, datos personales, archivos generados ni cambios ajenos.
-3. Ejecutar npm run typecheck y npm run build. No introducir pruebas E2E, cobertura mínima ni validaciones rígidas para cambios de apuntes. Reservar pruebas específicas para funcionalidades CORE cuando se justifiquen.
-4. Comprobar navegación, tablas móviles y modo oscuro si cambia la interfaz.
-5. Usar Conventional Commits con descripción en español.
-6. Crear PR hacia main con resumen, pruebas realizadas y pendientes; no fusionar sin autorización.
+1. Leer AGENTS.md y .agents/WORKFLOW.md; confirmar rama y estado del PR.
+2. Revisar diff completo: alcance, secretos, datos privados, archivos generados, dependencias y referencias entre módulos.
+3. Comprobar rutas reales de Docusaurus (los prefijos numéricos pueden desaparecer), enlaces dinámicos, estados vacíos y errores.
+4. Ejecutar npm ci si procede, npm run typecheck y npm run build si hay terminal. Ejecutar pruebas CORE existentes cuando apliquen. No desactivar enlaces rotos ni añadir suites E2E o cobertura obligatoria.
+5. Para UI, revisar PC/móvil, teclado, modo oscuro y persistencia tras recarga. Para APIs, probar éxito, error y falta de conexión. Distinguir revisión estática de prueba real.
+6. Preparar lote completo antes de actualizar la rama; preferir una publicación agrupada. Conventional Commits en español.
+7. Crear o actualizar PR hacia main con resumen, riesgos y validaciones reales. Consultar CI y Vercel del último SHA; leer logs de fallos y corregir causa.
+8. No fusionar sin autorización. Si no se pudo ejecutar un comando o acceder a un preview, indicarlo claramente.

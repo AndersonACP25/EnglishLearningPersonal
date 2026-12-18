@@ -4,7 +4,7 @@ sidebar_position: 1
 description: Resumen breve de la lección.
 ---
 
-<!-- Reemplazar metadatos y eliminar comentarios. Conservar los subtemas del original. -->
+<!-- Ajustar metadatos y eliminar comentarios. Conservar numeración pedagógica y slug existente si se edita una lección. -->
 
 ## Definición
 
@@ -14,7 +14,7 @@ Explicación en español.
 
 ## Ejemplos
 
-| Inglés | Español | Pronunciación aproximada (si aplica) |
+| Inglés | Español | Pronunciación aproximada |
 | --- | --- | --- |
 | Example | Ejemplo | |
 
@@ -28,6 +28,8 @@ Explicar el error y su corrección si corresponde.
 
 ## Práctica
 
+<!-- Preferir respuestas desplegables para texto libre; usar encabezados claros en tablas compatibles con el modo de estudio. No inventar IPA. -->
+
 ## Temas relacionados
 
-<!-- Añadir únicamente enlaces a archivos existentes. Omitir apartados que no apliquen. -->
+<!-- Añadir enlaces Markdown relativos a archivos existentes. Omitir apartados no aplicables. -->
