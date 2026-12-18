@@ -4,4 +4,8 @@ title: Ejercicios
 ---
 # Práctica
 
-Consulta la [práctica integrada y rutina de estudio](../professional-english/49-practica-integrada.md), que reúne los ejercicios del manual. Este espacio queda reservado para futuras herramientas interactivas.
+Consulta la [práctica integrada y rutina de estudio](../professional-english/49-practica-integrada.md), que reúne los ejercicios del manual. 
+
+## Herramientas interactivas
+
+- [Laboratorio de pronunciación](./pronunciacion.mdx): escucha y repite palabras o frases con velocidad ajustable.
