@@ -80,6 +80,8 @@ Los deslizamientos /j/ y /w/ son transiciones suaves, no sílabas nuevas ni cons
 
 ## Práctica de lectura y escucha
 
+Usa el [laboratorio de pronunciación](../practice/pronunciacion.mdx) para escuchar y repetir los ejemplos. La voz sintética puede variar según el dispositivo.
+
 1. Lee despacio: Can you check it? → ¿Puedes revisarlo? → [kən yu chek‿it].
 2. Une solo check‿it.
 3. Destaca CHECK sin borrar las otras palabras.
