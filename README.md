@@ -37,6 +37,9 @@ El laboratorio /pronunciacion-audio usa Web Speech API (speechSynthesis) sin dep
 ## Flashcards
 La ruta /flashcards genera dos mazos a partir de las tablas Markdown de las lecciones 31 y 46. Permite filtrar categorías, elegir dirección de traducción, tamaño de sesión, orden aleatorio y tarjetas pendientes de repaso. Las respuestas incluyen ejemplos o las tres formas verbales y audio sintético. El estado aprendido/repasar se guarda en localStorage por navegador; no se sincroniza ni usa un algoritmo de repetición espaciada. No se duplican las tablas del manual.
 
+## Ejercicios interactivos
+La ruta /ejercicios contiene un banco inicial de 28 preguntas (12 de gramática, 8 de vocabulario y 8 de traducción), con selección múltiple, completar y traducción escrita. Permite elegir tema, tipo y tamaño de sesión; el orden de preguntas es aleatorio. Incluye retroalimentación, enlaces de repaso, audio de respuestas modelo de traducción, puntuación y repetición de errores. La evaluación compara respuestas predefinidas ignorando mayúsculas, espacios repetidos y puntuación básica; no es una evaluación semántica de IA. El resultado no se conserva al cerrar la página.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
