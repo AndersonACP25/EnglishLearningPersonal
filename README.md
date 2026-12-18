@@ -49,6 +49,9 @@ En las lecciones, activar Modo de estudio para ocultar traducciones, pronunciaci
 ## Traductor
 La ruta /traductor consulta MyMemory para traducciones ES–EN y EN–ES (hasta 500 bytes por petición) y Free Dictionary API para IPA de palabras inglesas cuando esté disponible. Reutiliza la síntesis de voz del navegador. Requiere conexión para traducir y tiene límites externos. No enviar información privada; las consultas se transmiten a los proveedores. No requiere claves ni backend propio.
 
+## Seguridad de dependencias
+Se fijan mediante overrides cinco dependencias transitivas con versiones corregidas según la auditoría de npm. El candidato se generó con npm en GitHub Actions; npm audit reportó 0 vulnerabilidades. Mantener el lockfile y comprobar npm ci, typecheck y build antes de actualizar los overrides.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. La auditoría npm audit --json es informativa y no bloquea el CI. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
