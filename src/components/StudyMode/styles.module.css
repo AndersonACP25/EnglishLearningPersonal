@@ -1,0 +1,7 @@
+.toolbar { border: 1px solid var(--ifm-toc-border-color); border-radius: .75rem; background: var(--learning-surface); padding: .85rem 1rem; margin-block: .8rem 1.25rem; }
+.heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
+.toolbar p { font-size: .9rem; margin: .8rem 0; }
+.options { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,180px),1fr)); gap: .65rem; margin-bottom: .8rem; }
+.options label { display: flex; gap: .45rem; align-items: center; font-size: .9rem; }
+.reveal { border: 1px solid var(--ifm-toc-border-color); background: var(--ifm-background-surface-color); color: var(--ifm-color-primary); border-radius: .4rem; padding: .3rem .65rem; font: inherit; font-size: .85rem; cursor: pointer; }
+.reveal:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
