@@ -16,7 +16,7 @@ const basics = '/fundamentals/to-be';
 const present = '/present-communication/presente-simple';
 const past = '/verb-tenses/31-pasado';
 const future = '/verb-tenses/futuro';
-const vocab = '/vocabulary/100-palabras';
+const vocab = '/vocabulary/46-100-palabras';
 const integrated = '/professional-english/practica-integrada';
 export const questions: Question[] = [
   q('g01','Gramática','choice','She ___ a student.',['is'],'Con she se utiliza is.',basics,['am','is','are']),

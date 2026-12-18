@@ -1,6 +1,7 @@
 ---
 title: "46 · 100 palabras de uso cotidiano y profesional"
 sidebar_position: 8
+slug: /vocabulary/46-100-palabras
 ---
 
 Esta selección reúne exactamente 100 palabras distintas. Cada registro presenta significado, pronunciación aproximada y una oración modelo. Algunas palabras tienen otros sentidos; aquí se muestra el sentido del ejemplo. No es un ranking de frecuencia.

@@ -103,7 +103,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
               {!revealed ? <button type="button" className="button button--primary" onClick={() => setRevealed(true)}>Mostrar respuesta</button> : (
                 <div className={styles.answer}>
                   <small>{direction === 'en-es' ? 'Español' : 'Inglés'}</small>
-                  <FavoriteButton item={{id: 'card:' + current.id, kind: 'word', title: current.english, detail: current.spanish, route: current.forms ? '/verb-tenses/31-pasado' : '/vocabulary/100-palabras'}}/>
+                  <FavoriteButton item={{id: 'card:' + current.id, kind: 'word', title: current.english, detail: current.spanish, route: current.forms ? '/verb-tenses/31-pasado' : '/vocabulary/46-100-palabras'}}/>
                   <h3 lang={direction === 'en-es' ? 'es' : 'en'}>{direction === 'en-es' ? current.spanish : current.english}</h3>
                   {current.pronunciation && <p>Pronunciación aproximada: {current.pronunciation}</p>}
                   {current.example && <p lang="en">{current.example}</p>}
@@ -122,7 +122,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
         )}
         {storageError && <p role="status">No se pudo guardar el progreso de forma permanente en este navegador.</p>}
         <p className={styles.note}>El progreso se guarda en este navegador, no se sincroniza entre dispositivos. El audio utiliza la voz del sistema; algunas voces requieren Internet.</p>
-        <p><Link to="/vocabulary/100-palabras">Lección de vocabulario</Link> · <Link to="/verb-tenses/31-pasado">Lección de verbos irregulares</Link></p>
+        <p><Link to="/vocabulary/46-100-palabras">Lección de vocabulario</Link> · <Link to="/verb-tenses/31-pasado">Lección de verbos irregulares</Link></p>
       </main>
     </Layout>
   );
