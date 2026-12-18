@@ -40,6 +40,9 @@ La ruta /flashcards genera dos mazos a partir de las tablas Markdown de las lecc
 ## Ejercicios interactivos
 La ruta /ejercicios contiene un banco inicial de 28 preguntas (12 de gramática, 8 de vocabulario y 8 de traducción), con selección múltiple, completar y traducción escrita. Permite elegir tema, tipo y tamaño de sesión; el orden de preguntas es aleatorio. Incluye retroalimentación, enlaces de repaso, audio de respuestas modelo de traducción, puntuación y repetición de errores. La evaluación compara respuestas predefinidas ignorando mayúsculas, espacios repetidos y puntuación básica; no es una evaluación semántica de IA. El resultado no se conserva al cerrar la página.
 
+## Favoritos
+La ruta /favoritos permite consultar, filtrar, buscar y quitar lecciones, palabras y verbos guardados. Los botones se encuentran en las lecciones, los resultados de búsqueda y las respuestas de flashcards. Las flashcards permiten una sesión solo con favoritos. El almacenamiento local por navegador evita duplicados por ruta o identificador y actualiza las vistas abiertas; no hay sincronización entre dispositivos. Si el almacenamiento falla, los cambios pueden perderse al recargar.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
