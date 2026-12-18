@@ -7,7 +7,7 @@ description: Crear o actualizar lecciones de inglés con formato consistente y c
 
 1. Revisar AGENTS.md, templates/lesson.md y la categoría correspondiente.
 2. Conservar numeración pedagógica, rutas públicas y slugs existentes. Usar enlaces Markdown relativos y comprobar permalinks generados cuando se enlaza desde React.
-3. Escribir explicaciones claras en español y ejemplos en inglés con traducción; distinguir contenido nuevo del original.
+3. Para ampliación, incorporar objetivos, definición bilingüe (inglés sencillo y español), teoría progresiva, ejemplos traducidos, casos cotidianos/profesionales, errores frecuentes, práctica con soluciones y resumen según el tema. Distinguir contenido nuevo del original y conservar lo existente. Reutilizar etiquetas y tarjetas de definición de templates/lesson.md.
 4. Usar encabezados, tablas simples y admonitions; encabezados como Inglés, Español, Pronunciación, Ejemplo y Respuesta facilitan el modo de estudio. No asumir que este oculta texto libre.
 5. Distinguir aproximaciones para hispanohablantes de IPA; no inventar transcripciones ni niveles MCER.
 6. Si se modifican las tablas de las lecciones 31 o 46, preservar identificadores y comprobar el extractor de flashcards, audio y favoritos. No duplicar datos.

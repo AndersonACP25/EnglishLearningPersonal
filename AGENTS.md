@@ -23,7 +23,8 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 - Mantener responsive, modo claro/oscuro, navegación por teclado, etiquetas accesibles y mensajes de error comprensibles.
 
 ## Contenido educativo
-- Explicaciones en español; ejemplos en inglés y traducción cuando corresponda.
+- En lecciones ampliadas incluir definición en inglés sencillo y español, objetivos, teoría, ejemplos, errores frecuentes, práctica con soluciones y resumen según corresponda. Explicaciones en español; ejemplos en inglés y traducción cuando corresponda.
+- Usar etiquetas editoriales informativas y clases compartidas elp-lesson-tags y elp-definition-pair; evitar badges decorativos excesivos o niveles MCER sin fundamento.
 - Preservar temas, subtemas, tablas, ejemplos, notas, ejercicios y pronunciaciones del original. Distinguir material nuevo; no inventar atribuciones.
 - Conservar orden pedagógico y numeración original 01–49; fonética formal después del bloque básico.
 - Usar templates/lesson.md, encabezados jerárquicos y admonitions. Omitir apartados no aplicables.

@@ -81,3 +81,11 @@
 .elp-lesson-list li a::before {content:counter(lesson,decimal-leading-zero);background:var(--learning-surface);color:var(--ifm-color-primary);border-radius:.5rem;padding:.35rem .6rem;}
 .elp-lesson-list li a::after {content:'→';margin-inline-start:auto;color:var(--ifm-color-primary);}
 .elp-lesson-list li a:hover {text-decoration:none;border-color:var(--ifm-color-primary);}
+
+/* Sistema editorial de lecciones ampliadas */
+.elp-lesson-tags {display:flex;flex-wrap:wrap;gap:.45rem;margin:.6rem 0 1.25rem;}
+.elp-lesson-tags span {background:var(--learning-surface);color:var(--ifm-color-primary);border:1px solid var(--ifm-toc-border-color);border-radius:999px;padding:.22rem .7rem;font-size:.8rem;font-weight:650;}
+.elp-definition-pair {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:.8rem;margin-block:1rem;}
+.elp-definition-pair > div {padding:1rem;border:1px solid var(--ifm-toc-border-color);border-inline-start:3px solid var(--ifm-color-primary);border-radius:.65rem;background:var(--learning-surface);}
+.elp-definition-pair strong {display:block;color:var(--ifm-color-primary);margin-bottom:.4rem;font-size:.85rem;}
+.elp-definition-pair p {margin:0;}
