@@ -1,0 +1,31 @@
+name: Security candidate
+on:
+  pull_request:
+    branches: [main]
+permissions:
+  contents: read
+concurrency:
+  group: security-candidate-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  candidate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Generar candidato sin modificar repositorio
+        run: |
+          cp package-lock.json /tmp/elp-lock-before.json
+          npm pkg set 'overrides.css-what=8.1.0' 'overrides.serialize-javascript=7.1.3' 'overrides.tinypool=2.1.2' 'overrides.uuid=11.1.1' 'overrides.websocket-driver=0.8.3'
+          npm install --package-lock-only --ignore-scripts --no-audit
+          node -e 'const a=require("/tmp/elp-lock-before.json"),b=require("./package-lock.json");const changed=Object.fromEntries(Object.entries(b.packages).filter(([k,v])=>JSON.stringify(a.packages[k])!==JSON.stringify(v))); const deleted=Object.keys(a.packages).filter(k=>!Object.hasOwn(b.packages,k)); console.log("ELP_LOCK_DELTA="+JSON.stringify({changed,deleted}))'
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - name: Auditoría del candidato
+        if: always()
+        run: npm audit --json || true
