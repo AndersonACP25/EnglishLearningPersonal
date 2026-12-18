@@ -1,0 +1,18 @@
+.page { width: 100%; max-width: 900px; padding: clamp(1rem,4vw,3rem); margin: auto; }
+.hero,.empty { background: var(--learning-surface); padding: clamp(1rem,3vw,1.75rem); border: 1px solid var(--ifm-toc-border-color); border-radius: 1rem; margin-bottom: 1.5rem; }
+.hero { border-top: 3px solid var(--elp-accent); }
+.filters { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,220px),1fr)); gap: 1rem; margin-bottom: 1rem; }
+.filters label { font-weight: 600; }
+.filters input,.filters select { display: block; width: 100%; min-width: 0; padding: .7rem; margin-top: .4rem; font: inherit; color: var(--ifm-font-color-base); background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-toc-border-color); border-radius: .55rem; }
+.results { display: grid; gap: .8rem; }
+.item { display: flex; align-items: flex-start; justify-content: space-between; flex-wrap: wrap; gap: 1rem; border: 1px solid var(--ifm-toc-border-color); padding: 1rem; border-radius: .8rem; }
+.item > div:first-child { flex: 1 1 180px; min-width: 0; overflow-wrap: anywhere; }
+.item h2 { font-size: 1.15rem; margin: .35rem 0; }
+.item p { margin-bottom: 0; }
+.bookmark { display: inline-flex; align-items: center; gap: .4rem; padding: .5rem .7rem; border-radius: .55rem; background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-toc-border-color); color: var(--ifm-color-primary); cursor: pointer; font: inherit; font-size: .9rem; }
+.bookmark[aria-pressed="true"] { color: var(--elp-accent); border-color: var(--elp-accent); }
+.bookmark:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+.bookmark:disabled { opacity: .5; cursor: default; }
+.control small { display: block; font-size: .8rem; }
+.note { margin-top: 1.5rem; font-size: .9rem; }
+.empty a { margin-bottom: .5rem; }
