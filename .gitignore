@@ -1,0 +1,87 @@
+# ==========================================
+# Dependencias
+# ==========================================
+node_modules/
+
+# ==========================================
+# Docusaurus
+# ==========================================
+/build/
+/.docusaurus/
+/.cache/
+/dist/
+
+# ==========================================
+# Variables de entorno y credenciales
+# ==========================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ==========================================
+# Logs
+# ==========================================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ==========================================
+# TypeScript
+# ==========================================
+*.tsbuildinfo
+
+# ==========================================
+# Testing - Playwright
+# ==========================================
+/coverage/
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/playwright/.auth/
+/blob-report/
+
+# ==========================================
+# Hosting y despliegue
+# ==========================================
+.vercel/
+.netlify/
+
+# ==========================================
+# Editores e IDE
+# ==========================================
+.vscode/
+.idea/
+.history/
+*.swp
+*.swo
+
+# ==========================================
+# Configuraciones locales de agentes IA
+# ==========================================
+.claude/settings.local.json
+.cursor/mcp.json
+.windsurf/
+.codex/
+.gemini/
+.opencode/
+.mcp.json
+
+# ==========================================
+# Sistema operativo
+# ==========================================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ==========================================
+# Archivos temporales y respaldos
+# ==========================================
+*.tmp
+*.temp
+*.bak
+~$*
