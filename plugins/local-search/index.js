@@ -18,7 +18,9 @@ function parseDocument(source, relativePath) {
   const id = relativePath.replace(/\.mdx?$/, '');
   const title = read('title') || body.match(/^# (.+)$/m)?.[1] || id;
   const slug = read('slug');
-  const defaultRoute = '/' + id.replace(/(?:^|\/)index$/, '').replace(/\/$/, '');
+  const basename = path.posix.basename(id);
+  const dirname = path.posix.dirname(id);
+  const defaultRoute = '/' + (basename === 'index' ? (dirname === '.' ? '' : dirname) : id);
   const route = slug ? (slug.startsWith('/') ? slug : '/' + [path.posix.dirname(id) === '.' ? '' : path.posix.dirname(id), slug].filter(Boolean).join('/')) : defaultRoute;
   const text = body.replace(/<[^>]+>/g, ' ').replace(/!?(\[([^\]]+)\])\([^)]+\)/g, '$2').replace(/^\s*:::\w*\s*/gm, '').replace(/\|/g, ' · ').replace(/^[\s#*-]+$/gm, '').replace(/\s+/g, ' ').trim();
   return {id, title, route, text};
