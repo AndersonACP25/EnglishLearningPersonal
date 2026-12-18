@@ -34,9 +34,12 @@ module.exports = function localSearchPlugin(context) {
       const files = await walk(root);
       return Promise.all(files.map(async file => parseDocument(await fs.readFile(file, 'utf8'), path.relative(root, file).split(path.sep).join('/'))));
     },
+    async postBuild({outDir, content}) {
+      await fs.writeFile(path.join(outDir, 'elp-search-index.json'), JSON.stringify(content));
+    },
     async contentLoaded({content, actions}) {
-      const index = await actions.createData('search-index.json', JSON.stringify(content));
-      actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {documents: index}, exact: true});
+      const index = await actions.createData('search-index.json', JSON.stringify({documents: content}));
+      actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
     }
   };
 };
