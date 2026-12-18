@@ -12,9 +12,10 @@ const config: Config = {
     {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}},
     {tagName: 'meta', attributes: {name: 'theme-color', content: '#073b70'}},
   ],
+  plugins: ['./plugins/local-search'],
   onBrokenLinks: 'throw',
   i18n: {defaultLocale: 'es', locales: ['es']},
   presets: [['classic', {docs: {routeBasePath: '/', sidebarPath: './sidebars.ts'}, blog: false, theme: {customCss: './src/css/custom.css'}} satisfies Options]],
-  themeConfig: {image: 'img/elp-social.svg', navbar: {title: 'EnglishLearning', logo: {alt: 'Escudo de EnglishLearningPersonal', src: 'img/elp-logo.svg'}, items: [{type: 'docSidebar', sidebarId: 'learningSidebar', position: 'left', label: 'Lecciones'}]}, colorMode: {respectPrefersColorScheme: true}, footer: {style: 'dark', copyright: 'EnglishLearningPersonal · Aprendizaje personal'}} satisfies ThemeConfig,
+  themeConfig: {image: 'img/elp-social.svg', navbar: {title: 'EnglishLearning', logo: {alt: 'Escudo de EnglishLearningPersonal', src: 'img/elp-logo.svg'}, items: [{type: 'docSidebar', sidebarId: 'learningSidebar', position: 'left', label: 'Lecciones'}, {to: '/buscar', label: 'Buscar', position: 'right'}]}, colorMode: {respectPrefersColorScheme: true}, footer: {style: 'dark', copyright: 'EnglishLearningPersonal · Aprendizaje personal'}} satisfies ThemeConfig,
 };
 export default config;
