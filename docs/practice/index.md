@@ -13,3 +13,5 @@ Consulta la [práctica integrada y rutina de estudio](../professional-english/49
 - [Flashcards](/flashcards): repasa vocabulario y verbos irregulares en sesiones cortas.
 
 - [Ejercicios interactivos](/ejercicios): practica gramática, vocabulario y traducción con corrección inmediata.
+
+- [Favoritos](/favoritos): consulta las lecciones, palabras y verbos que hayas guardado.
