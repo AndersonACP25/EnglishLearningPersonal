@@ -46,8 +46,11 @@ La ruta /favoritos permite consultar, filtrar, buscar y quitar lecciones, palabr
 ## Modo de estudio
 En las lecciones, activar Modo de estudio para ocultar traducciones, pronunciaciones, ejemplos o respuestas en tablas Markdown con encabezados reconocibles y estructura simple. Cada celda oculta tiene un botón Ver; Ocultar de nuevo reinicia las revelaciones. Volver a lectura restaura el contenido original. Las preferencias se guardan localmente. Las explicaciones en texto libre, tablas complejas y respuestas fuera de tablas no se ocultan automáticamente; los detalles desplegables del manual conservan su comportamiento. No se duplican ni modifican las lecciones.
 
+## Traductor
+La ruta /traductor consulta MyMemory para traducciones ES–EN y EN–ES (hasta 500 bytes por petición) y Free Dictionary API para IPA de palabras inglesas cuando esté disponible. Reutiliza la síntesis de voz del navegador. Requiere conexión para traducir y tiene límites externos. No enviar información privada; las consultas se transmiten a los proveedores. No requiere claves ni backend propio.
+
 ## Integración continua
-GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
+GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. La auditoría npm audit --json es informativa y no bloquea el CI. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
 ## Estructura
 - docs/: contenido modular.
