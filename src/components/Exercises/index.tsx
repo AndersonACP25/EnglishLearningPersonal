@@ -17,7 +17,10 @@ export default function Exercises() {
   const [answer, setAnswer] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const speech = useSpeech();
-  const pool = questions.filter(q => (!category || q.category === category) && (!kind || q.type === kind));
+  const categories = [...new Set(questions.map(q => q.category))];
+  const byCategory = questions.filter(q => !category || q.category.normalize('NFC') === category.normalize('NFC'));
+  const types = new Set(byCategory.map(q => q.type));
+  const pool = byCategory.filter(q => !kind || q.type === kind);
   const current = session[index];
   const finished = session.length > 0 && index >= session.length;
   const stats = summarize(attempts);
@@ -52,11 +55,11 @@ export default function Exercises() {
           <section className={styles.panel}>
             <h2>Configura la práctica</h2>
             <div className={styles.settings}>
-              <label>Tema<select value={category} onChange={e => setCategory(e.target.value)}><option value="">Todos</option>{[...new Set(questions.map(q => q.category))].map(c => <option key={c}>{c}</option>)}</select></label>
-              <label>Tipo<select value={kind} onChange={e => setKind(e.target.value)}><option value="">Todos</option><option value="choice">Selección múltiple</option><option value="fill">Completar</option><option value="translation">Traducción</option></select></label>
+              <label>Tema<select value={category} onChange={e => {setCategory(e.currentTarget.value); setKind('');}}><option value="">Todos</option>{categories.map(c => <option key={c} value={c}>{c}</option>)}</select></label>
+              <label>Tipo<select value={kind} onChange={e => setKind(e.target.value)}><option value="">Todos</option><option value="choice" disabled={!types.has("choice")}>Selección múltiple</option><option value="fill" disabled={!types.has("fill")}>Completar</option><option value="translation" disabled={!types.has("translation")}>Traducción</option></select></label>
               <label>Preguntas<select value={size} onChange={e => setSize(Number(e.target.value))}><option value={5}>5</option><option value={10}>10</option><option value={20}>20</option><option value={1000}>Todas</option></select></label>
             </div>
-            <p>{pool.length} preguntas disponibles</p>
+            <p>{pool.length} preguntas disponibles · {Math.min(size, pool.length)} en esta sesión</p>
             <button type="button" className="button button--primary" disabled={!pool.length} onClick={() => start(pool)}>Comenzar práctica</button>
           </section>
         ) : finished ? (
