@@ -23,6 +23,11 @@ npm run serve
 
 En VS Code seleccionar TypeScript: Select TypeScript Version → Use Workspace Version.
 
+## Instalar como aplicación (PWA)
+Abrir el sitio publicado en un navegador compatible. En Android/Chrome, usar el menú y elegir Instalar aplicación o Agregar a pantalla de inicio. En iOS/Safari, compartir y agregar a pantalla de inicio. La disponibilidad depende del navegador.
+
+El service worker se registra en producción. Para probarlo localmente, ejecutar npm run build y npm run serve, abrir el sitio, recargar después de que el service worker tome control y visitar una lección. Probar una recarga de esa URL sin conexión; la caché no garantiza todas las lecciones ni toda navegación interna de Docusaurus. No se usa caché offline en npm run start. La primera carga requiere conexión.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
@@ -39,4 +44,4 @@ Usar Conventional Commits con descripciones en español, por ejemplo:
 Abrir PR hacia main y verificar typecheck y build antes de fusionar.
 
 ## Estado
-Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Validación local realizada según confirmación del propietario. CI ligero configurado; sitio publicado en Vercel según confirmación del propietario. Identidad visual basada en el escudo aprobado, adaptado a SVG; validación visual y PWA pendientes. Cotejo integral pendiente. El repositorio es público: no publicar datos personales ni documentos privados.
+Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Validación local realizada según confirmación del propietario. CI ligero configurado; sitio publicado en Vercel según confirmación del propietario. Identidad visual basada en el escudo aprobado, adaptado a SVG; PWA inicial implementada; validaciones de compilación, instalación y consulta offline pendientes. Cotejo integral pendiente. El repositorio es público: no publicar datos personales ni documentos privados.
