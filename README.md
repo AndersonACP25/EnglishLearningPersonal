@@ -34,6 +34,9 @@ La opción Buscar abre /buscar. El índice se genera desde docs/ durante el arra
 ## Pronunciación mediante audio
 El laboratorio /pronunciacion-audio usa Web Speech API (speechSynthesis) sin dependencias, API keys ni backend propio. Permite texto de hasta 500 caracteres, acentos estadounidense y británico, selección de voces disponibles, cuatro velocidades, reproducción y detención. Las voces dependen del sistema y algunas necesitan Internet. No graba ni evalúa la pronunciación del usuario. Validar audio en un navegador real de PC y Android.
 
+## Flashcards
+La ruta /flashcards genera dos mazos a partir de las tablas Markdown de las lecciones 31 y 46. Permite filtrar categorías, elegir dirección de traducción, tamaño de sesión, orden aleatorio y tarjetas pendientes de repaso. Las respuestas incluyen ejemplos o las tres formas verbales y audio sintético. El estado aprendido/repasar se guarda en localStorage por navegador; no se sincroniza ni usa un algoritmo de repetición espaciada. No se duplican las tablas del manual.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
