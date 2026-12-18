@@ -38,7 +38,13 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 | 30 Mapa de tiempos y aspectos verbales | 64–66 | docs/verb-tenses/30-mapa-tiempos.md | Incorporado |
 | 31 El pasado en inglés | 67–74 | docs/verb-tenses/31-pasado.md | Incorporado |
 | 32 El futuro en inglés | 75–77 | docs/verb-tenses/32-futuro.md | Incorporado |
-| 33–39 | 78–99 | Pendiente | Pendiente |
+| 33 Preposiciones de lugar, tiempo y movimiento | 78–79 | docs/grammar/33-preposiciones.md | Incorporado |
+| 34 English connectors y linking words | 80–83 | docs/grammar/34-connectors.md | Incorporado |
+| 35 Sentence patterns y orden de la oración | 84–86 | docs/grammar/35-sentence-patterns.md | Incorporado |
+| 36 WH questions y contracciones | 87–89 | docs/grammar/36-wh-questions.md | Incorporado |
+| 37 Modal verbs y can frente a may | 90–94 | docs/grammar/37-modal-verbs.md | Incorporado |
+| 38 Patrones de vocabulario e intensidad | 95–96 | docs/grammar/38-patrones-vocabulario.md | Incorporado |
+| 39 Terminaciones y patrones de vocabulario entre español e inglés | 97–99 | docs/grammar/39-terminaciones.md | Incorporado |
 | 40–46 | 100–117 | Pendiente | Pendiente |
 | 47–49 | 118–125 | Pendiente | Pendiente |
 
