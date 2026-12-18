@@ -28,6 +28,9 @@ Abrir el sitio publicado en un navegador compatible. En Android/Chrome, usar el 
 
 El service worker se registra en producción. Para probarlo localmente, ejecutar npm run build y npm run serve, abrir el sitio, recargar después de que el service worker tome control y visitar una lección. Probar una recarga de esa URL sin conexión; la caché no garantiza todas las lecciones ni toda navegación interna de Docusaurus. No se usa caché offline en npm run start. La primera carga requiere conexión.
 
+## Buscador local
+La opción Buscar abre /buscar. El índice se genera desde docs/ durante el arranque y la compilación de Docusaurus; no requiere API, backend ni claves. Busca en títulos y contenido, ignora tildes y mayúsculas y muestra fragmentos de coincidencias. Los nuevos apuntes se incluyen al reconstruir el sitio. El funcionamiento offline del buscador depende de que sus recursos estén almacenados en caché.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
