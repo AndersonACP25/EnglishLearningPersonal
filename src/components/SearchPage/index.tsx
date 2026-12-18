@@ -3,6 +3,8 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import {searchDocuments, type SearchDocument} from './search';
 import styles from './styles.module.css';
+import FavoriteButton from '../Favorites/FavoriteButton';
+import {lessonFavorite} from '../Favorites/store';
 
 const suggestions = ['Present Simple', 'went', 'pronunciación', 'QA Automation'];
 
@@ -45,11 +47,12 @@ export default function SearchPage({documents}: {documents: SearchDocument[]}) {
             {results.length === 0 && <p>No encontramos coincidencias. Prueba otra palabra o una frase más corta.</p>}
             <div className={styles.results}>
               {results.slice(0, limit).map(({doc, excerpt}) => (
-                <Link key={doc.id} to={doc.route} className={styles.result}>
-                  <h2>{doc.title}</h2>
+                <article key={doc.id} className={styles.result}>
+                  <Link to={doc.route}><h2>{doc.title}</h2></Link>
                   <p>{excerpt}</p>
-                  <span>Ver lección →</span>
-                </Link>
+                  <Link to={doc.route}>Ver lección →</Link>
+                  <FavoriteButton item={lessonFavorite(doc.title, doc.route)}/>
+                </article>
               ))}
             </div>
             {results.length > limit && <button type="button" className="button button--primary" onClick={() => setLimit(value => value + 15)}>Mostrar más resultados</button>}
