@@ -9,8 +9,8 @@ import {lessonFavorite} from '../Favorites/store';
 const suggestions = ['Present Simple', 'went', 'pronunciación', 'QA Automation'];
 
 export default function SearchPage({indexData}: {indexData: {documents: SearchDocument[]} | {default: {documents: SearchDocument[]}}}) {
-  const data = indexData && 'default' in indexData ? indexData.default : indexData;
-  const documents = Array.isArray(data?.documents) ? data.documents : [];
+  const data = indexData && 'documents' in indexData ? indexData : indexData && 'default' in indexData ? indexData.default : undefined;
+  const documents: SearchDocument[] = Array.isArray(data?.documents) ? data.documents : [];
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(15);
   const results = useMemo(() => query.trim() ? searchDocuments(documents, query) : documents.map(doc => ({doc, score: 0, excerpt: doc.text.slice(0, 150)})), [documents, query]);
