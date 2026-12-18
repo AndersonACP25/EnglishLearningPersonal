@@ -31,6 +31,9 @@ El service worker se registra en producción. Para probarlo localmente, ejecutar
 ## Buscador local
 La opción Buscar abre /buscar. El índice se genera desde docs/ durante el arranque y la compilación de Docusaurus; no requiere API, backend ni claves. Busca en títulos y contenido, ignora tildes y mayúsculas y muestra fragmentos de coincidencias. Los nuevos apuntes se incluyen al reconstruir el sitio. El funcionamiento offline del buscador depende de que sus recursos estén almacenados en caché.
 
+## Pronunciación mediante audio
+El laboratorio /pronunciacion-audio usa Web Speech API (speechSynthesis) sin dependencias, API keys ni backend propio. Permite texto de hasta 500 caracteres, acentos estadounidense y británico, selección de voces disponibles, cuatro velocidades, reproducción y detención. Las voces dependen del sistema y algunas necesitan Internet. No graba ni evalúa la pronunciación del usuario. Validar audio en un navegador real de PC y Android.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
