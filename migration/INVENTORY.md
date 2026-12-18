@@ -2,7 +2,7 @@
 
 Fuente: Manual integral de inglés, 125 páginas. El PDF no se publica en el repositorio.
 
-Estado: transcripción inicial; compilación y auditoría final pendientes.
+Estado: 49 lecciones incorporadas; validación técnica y cotejo integral pendientes.
 
 | Tema | Páginas | Destino | Estado |
 | --- | --- | --- | --- |
@@ -52,13 +52,18 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 | 44 El aula y los materiales de estudio | 110–111 | docs/vocabulary/44-aula.md | Incorporado |
 | 45 Lugares y direcciones | 112 | docs/vocabulary/45-lugares.md | Incorporado |
 | 46 100 palabras de uso cotidiano y profesional | 113–117 | docs/vocabulary/46-100-palabras.md | Incorporado |
-| 47–49 | 118–125 | Pendiente | Pendiente |
+| 47 Vocabulario de QA Automation | 118–119 | docs/professional-english/47-qa-automation.md | Incorporado |
+| 48 Survival phrases para comunicarse | 120–121 | docs/professional-english/48-survival-phrases.md | Incorporado |
+| 49 Práctica integrada y rutina de estudio | 122–124 | docs/professional-english/49-practica-integrada.md | Incorporado |
 
 ## Decisiones
 - Tema 03: tabla de seis columnas dividida en tres para facilitar lectura móvil.
 - Tema 06: ejemplo de correo personal sustituido por una dirección ficticia.
 - Las pronunciaciones aproximadas conservan su contenido; se adapta su presentación a tablas web.
-- Guía introductoria y explicación de niveles de las páginas 2–3: pendientes de incorporar.
+- Guía introductoria y niveles (páginas 2–3): docs/study-guide.md.
+- Fuentes (página 125): docs/resources/index.md.
+- Portada e índice impresos (páginas 1, 4–5): sustituidos por inicio y navegación web.
+- Tema 49: respuestas desplegables y referencia al menú lateral en lugar de Word.
 
 - Temas 11 y 17: nombres y ejemplos de datos personales sustituidos por ejemplos ficticios; se conserva el objetivo didáctico.
 - Tema 15: tablas paralelas reorganizadas en dos columnas para lectura móvil.
