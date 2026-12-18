@@ -33,8 +33,11 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 | 25 Get y phrasal verbs de uso frecuente | 52–54 | docs/present-communication/25-get-phrasal-verbs.md | Incorporado |
 | 26 Presente continuo | 55 | docs/present-communication/26-presente-continuo.md | Incorporado |
 | 27 Adverbios y percepción | 56–58 | docs/present-communication/27-adverbios-percepcion.md | Incorporado |
-| 28–29 | 59–63 | Pendiente | Pendiente |
-| 30–32 | 64–77 | Pendiente | Pendiente |
+| 28 Pronunciación y linking | 59–61 | docs/pronunciation/28-pronunciacion-linking.md | Incorporado |
+| 29 Vocales juntas dentro de una palabra y entre palabras | 62–63 | docs/pronunciation/29-vocales-juntas.md | Incorporado |
+| 30 Mapa de tiempos y aspectos verbales | 64–66 | docs/verb-tenses/30-mapa-tiempos.md | Incorporado |
+| 31 El pasado en inglés | 67–74 | docs/verb-tenses/31-pasado.md | Incorporado |
+| 32 El futuro en inglés | 75–77 | docs/verb-tenses/32-futuro.md | Incorporado |
 | 33–39 | 78–99 | Pendiente | Pendiente |
 | 40–46 | 100–117 | Pendiente | Pendiente |
 | 47–49 | 118–125 | Pendiente | Pendiente |
@@ -47,3 +50,6 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 
 - Temas 11 y 17: nombres y ejemplos de datos personales sustituidos por ejemplos ficticios; se conserva el objetivo didáctico.
 - Tema 15: tablas paralelas reorganizadas en dos columnas para lectura móvil.
+
+- Tema 28: separadores verticales de palabras sustituidos por barras diagonales en una tabla para evitar conflictos con Markdown.
+- Tema 31: se verificó que la lista contiene 100 filas y 100 formas base únicas; se conservaron las aproximaciones originales, incluso las que requieren contraste con audio.
