@@ -28,6 +28,12 @@ Mantener una biblioteca personal de inglés con Docusaurus, accesible desde PC y
 5. Informar resultados reales y validaciones pendientes. No afirmar que se ejecutaron pruebas que no se pudieron ejecutar.
 6. Abrir PR hacia main salvo indicación distinta. No fusionar sin autorización.
 
+## Calidad proporcional al proyecto
+- CI ligero: npm ci, npm run typecheck y npm run build.
+- No agregar suites E2E, cobertura mínima, commitlint, hooks obligatorios ni validaciones rígidas de contenido sin una necesidad concreta y aprobación del usuario.
+- Para cambios de apuntes, priorizar revisión del contenido y compilación; reservar pruebas automatizadas específicas para funcionalidades CORE interactivas cuando se justifiquen.
+- Los 49 temas originales son una referencia de migración, no un límite de crecimiento.
+
 ## Conventional Commits (obligatorio)
 Formato: tipo(alcance opcional): descripción breve en español. Para cambios incompatibles utilizar ! o un pie BREAKING CHANGE.
 Tipos: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert.

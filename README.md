@@ -21,6 +21,9 @@ npm run serve
 
 En VS Code seleccionar TypeScript: Select TypeScript Version → Use Workspace Version.
 
+## Integración continua
+GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
+
 ## Estructura
 - docs/: contenido modular.
 - src/css/: estilos globales.
@@ -34,4 +37,4 @@ Usar Conventional Commits con descripciones en español, por ejemplo:
 Abrir PR hacia main y verificar typecheck y build antes de fusionar.
 
 ## Estado
-Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Compilación, revisión visual, cotejo integral, CI/CD y publicación pendientes. La URL example.com es provisional. El repositorio es público: no publicar datos personales ni documentos privados.
+Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Validación local realizada según confirmación del propietario. CI ligero configurado; primera ejecución remota, cotejo integral y publicación pendientes. La URL example.com es provisional. El repositorio es público: no publicar datos personales ni documentos privados.
