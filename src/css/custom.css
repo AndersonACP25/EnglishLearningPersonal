@@ -1,2 +1,42 @@
-:root { --ifm-color-primary: #2459a8; --ifm-color-primary-dark: #205097; --ifm-color-primary-darker: #1e4c8f; --ifm-color-primary-darkest: #193e75; --ifm-color-primary-light: #2862b9; --ifm-color-primary-lighter: #2a66c1; --ifm-color-primary-lightest: #3676d4; --ifm-line-height-base: 1.7; }
-[data-theme='dark'] { --ifm-color-primary: #91baff; --ifm-color-primary-dark: #6ea4ff; --ifm-color-primary-darker: #5c99ff; --ifm-color-primary-darkest: #2877ff; --ifm-color-primary-light: #b4d0ff; --ifm-color-primary-lighter: #c6dbff; --ifm-color-primary-lightest: #f9fbff; }
+:root {
+  --ifm-color-primary: #2459a8;
+  --ifm-color-primary-dark: #205097;
+  --ifm-color-primary-darker: #1e4c8f;
+  --ifm-color-primary-darkest: #193e75;
+  --ifm-color-primary-light: #2862b9;
+  --ifm-color-primary-lighter: #2a66c1;
+  --ifm-color-primary-lightest: #3676d4;
+  --ifm-line-height-base: 1.7;
+  --ifm-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ifm-heading-font-weight: 700;
+  --ifm-navbar-shadow: 0 1px 0 var(--ifm-toc-border-color);
+  --ifm-menu-color-active: var(--ifm-color-primary);
+  --learning-surface: #f3f6fb;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #91baff;
+  --ifm-color-primary-dark: #6ea4ff;
+  --ifm-color-primary-darker: #5c99ff;
+  --ifm-color-primary-darkest: #2877ff;
+  --ifm-color-primary-light: #b4d0ff;
+  --ifm-color-primary-lighter: #c6dbff;
+  --ifm-color-primary-lightest: #f9fbff;
+  --learning-surface: #222b3b;
+}
+.markdown h2 { margin-top: 2.25rem; border-bottom: 1px solid var(--ifm-toc-border-color); padding-bottom: .5rem; }
+.markdown table { display: block; max-width: 100%; overflow-x: auto; border-radius: .5rem; }
+.markdown table th { background: var(--learning-surface); text-align: left; }
+.markdown table td, .markdown table th { padding: .7rem .85rem; }
+.markdown .alert { border-radius: .7rem; box-shadow: none; }
+.learning-hero { padding: clamp(1.25rem, 4vw, 3rem); background: var(--learning-surface); border: 1px solid var(--ifm-toc-border-color); border-radius: 1rem; margin-bottom: 2rem; }
+.learning-hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+.learning-kicker { color: var(--ifm-color-primary); font-weight: 700; letter-spacing: .08em; font-size: .8rem; text-transform: uppercase; }
+.learning-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.learning-card { border: 1px solid var(--ifm-toc-border-color); border-radius: .8rem; padding: 1rem 1.2rem; background: var(--ifm-background-surface-color); }
+.learning-card h3 { font-size: 1.1rem; margin-bottom: .5rem; }
+.learning-card p { margin-bottom: 0; }
+.learning-example { border-inline-start: 3px solid var(--ifm-color-primary); background: var(--learning-surface); padding: 1rem; border-radius: .5rem; margin-block: 1rem; }
+@media (max-width: 996px) {
+  .markdown table td, .markdown table th { padding: .55rem .65rem; }
+  .markdown h2 { margin-top: 1.75rem; }
+}
