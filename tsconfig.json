@@ -1,3 +1,16 @@
 {
-  "extends": "@docusaurus/tsconfig/tsconfig.json"
+  "extends": "@docusaurus/tsconfig/tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": null,
+    "paths": {
+      "@site/*": [
+        "./*"
+      ]
+    }
+  },
+  "exclude": [
+    ".docusaurus",
+    "build",
+    "node_modules"
+  ]
 }

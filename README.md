@@ -1,31 +1,37 @@
-# EnglishLearning
+# EnglishLearningPersonal
 
-Base inicial de documentación educativa con Docusaurus 3 y TypeScript.
+Biblioteca personal de aprendizaje de inglés con Docusaurus 3 y TypeScript.
 
 ## Inicio local
-Requiere Node.js 20+ (recomendado 22) y npm.
+Node.js 20+ (recomendado 22) y npm.
 
 ```bash
 npm install
 npm run start
 ```
 
-Abrir http://localhost:3000. Conservar y versionar package-lock.json generado por npm install para que CI funcione.
+Abrir http://localhost:3000. Versionar package-lock.json para instalaciones reproducibles.
 
 ## Validación
-
 ```bash
 npm run typecheck
 npm run build
 npm run serve
 ```
 
+En VS Code seleccionar TypeScript: Select TypeScript Version → Use Workspace Version.
+
 ## Estructura
 - docs/: contenido modular.
 - src/css/: estilos globales.
-- templates/: plantilla de lecciones.
-- AGENTS.md: reglas de trabajo para agentes.
-- .github/workflows/ci.yml: validación automática (requiere lockfile).
+- templates/: plantillas educativas.
+- AGENTS.md: reglas obligatorias de trabajo.
+- .agents/skills/: instrucciones locales de agentes.
+
+## Contribuciones
+Usar Conventional Commits con descripciones en español, por ejemplo:
+`docs(grammar): agregar lección sobre presente simple`.
+Abrir PR hacia main y verificar typecheck y build antes de fusionar.
 
 ## Estado
-Fase 1: scaffold preparado manualmente; instalación y compilación pendientes por falta de acceso al registro npm en el entorno de creación. No se ha migrado el Word ni publicado el sitio. La URL example.com es provisional. Antes de desplegar, decidir si el sitio será público o protegido.
+Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Compilación, revisión visual, cotejo integral, CI/CD y publicación pendientes. La URL example.com es provisional. El repositorio es público: no publicar datos personales ni documentos privados.

@@ -1,7 +1,7 @@
 ---
 sidebar_position: 1
-title: Introducción
+title: Ejercicios
 ---
 # Práctica
 
-Contenido pendiente de migración del manual original.
+Consulta la [práctica integrada y rutina de estudio](../professional-english/49-practica-integrada.md), que reúne los ejercicios del manual. Este espacio queda reservado para futuras herramientas interactivas.

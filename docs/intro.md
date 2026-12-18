@@ -9,7 +9,7 @@ hide_title: true
   <p className="learning-kicker">Mi espacio de aprendizaje</p>
   <h1>EnglishLearning</h1>
   <p>Aprende inglés paso a paso, desde las bases hasta la comunicación cotidiana y profesional.</p>
-  <strong>49 temas previstos · 7 bloques de estudio</strong>
+  <strong>49 lecciones · 7 bloques de estudio</strong>
 </div>
 
 ## Ruta de aprendizaje
@@ -24,10 +24,22 @@ hide_title: true
   <div className="learning-card"><h3>07 · Inglés profesional y práctica</h3><p>Temas 47–49: QA Automation, frases útiles y práctica integrada.</p></div>
 </div>
 
+## Acceso directo a los bloques
+
+- [Fundamentos](./fundamentals/index.md)
+- [Presente y comunicación](./present-communication/index.md)
+- [Fonética y pronunciación](./pronunciation/index.md)
+- [Tiempos verbales](./verb-tenses/index.md)
+- [Gramática y estructuras](./grammar/index.md)
+- [Vocabulario cotidiano](./vocabulary/index.md)
+- [Inglés profesional y práctica](./professional-english/index.md)
+
+[Guía de estudio y niveles](./study-guide.md) · [Fuentes de consulta](./resources/index.md)
+
 ## Cómo estudiar
 
 Lee una lección, revisa sus ejemplos, escribe tres frases propias y practica en voz alta. Combina lectura, escucha, escritura y conversación.
 
 :::note Estado de la biblioteca
-La ruta refleja el índice del manual original. Los contenidos completos se incorporarán durante la fase de migración.
+Las 49 lecciones del manual están incorporadas. Consulta la guía de estudio para conocer la ruta y las convenciones de pronunciación.
 :::
