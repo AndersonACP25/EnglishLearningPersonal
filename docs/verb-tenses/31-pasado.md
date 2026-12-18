@@ -1,6 +1,7 @@
 ---
 title: "31 · El pasado en inglés"
 sidebar_position: 3
+slug: /verb-tenses/31-pasado
 ---
 
 Para contar hechos terminados usa Past Simple; para describir qué estaba ocurriendo, Past Continuous; para mirar más atrás desde un momento pasado, Past Perfect; para destacar cuánto llevaba ocurriendo una actividad antes de ese momento, Past Perfect Continuous.
@@ -82,6 +83,8 @@ Resultado frente a duración: I had written three reports destaca tres reportes;
 La pronunciación de ed depende del sonido final, no solo de la letra. No añadas una sílaba a todos los verbos: worked tiene una sílaba; wanted tiene dos. Practica listened [lísənd], opened [óupənd] y needed [níidid].
 
 ## 100 verbos irregulares con pronunciación
+
+Repasa las tres formas con las [flashcards](/flashcards), seleccionando el mazo de verbos irregulares.
 
 Lista de consulta de 100 verbos distintos. V1 es la forma base; V2 se usa en afirmaciones de pasado simple; V3 acompaña a have en los perfectos y a be en construcciones pasivas. Cada forma incluye una lectura aproximada. Las variantes separadas por / son alternativas de uso reconocido, no formas que debas pronunciar juntas.
 

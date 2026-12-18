@@ -7,6 +7,8 @@ Esta selección reúne exactamente 100 palabras distintas. Cada registro present
 
 Estudia diez palabras por sesión. Lee el ejemplo, escribe una frase propia y repasa al día siguiente, a los tres días y a la semana. Sustituye personas, tiempos y cantidades para reutilizar la gramática del manual.
 
+Practica estas palabras con las [flashcards](/flashcards), seleccionando el mazo de vocabulario.
+
 ## Personas y relaciones
 
 | N.º | Palabra | Español | Pronunciación | Ejemplo en inglés |

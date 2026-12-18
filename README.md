@@ -28,6 +28,24 @@ Abrir el sitio publicado en un navegador compatible. En Android/Chrome, usar el 
 
 El service worker se registra en producción. Para probarlo localmente, ejecutar npm run build y npm run serve, abrir el sitio, recargar después de que el service worker tome control y visitar una lección. Probar una recarga de esa URL sin conexión; la caché no garantiza todas las lecciones ni toda navegación interna de Docusaurus. No se usa caché offline en npm run start. La primera carga requiere conexión.
 
+## Buscador local
+La opción Buscar abre /buscar. El índice se genera desde docs/ durante el arranque y la compilación de Docusaurus; no requiere API, backend ni claves. Busca en títulos y contenido, ignora tildes y mayúsculas y muestra fragmentos de coincidencias. Los nuevos apuntes se incluyen al reconstruir el sitio. El funcionamiento offline del buscador depende de que sus recursos estén almacenados en caché.
+
+## Pronunciación mediante audio
+El laboratorio /pronunciacion-audio usa Web Speech API (speechSynthesis) sin dependencias, API keys ni backend propio. Permite texto de hasta 500 caracteres, acentos estadounidense y británico, selección de voces disponibles, cuatro velocidades, reproducción y detención. Las voces dependen del sistema y algunas necesitan Internet. No graba ni evalúa la pronunciación del usuario. Validar audio en un navegador real de PC y Android.
+
+## Flashcards
+La ruta /flashcards genera dos mazos a partir de las tablas Markdown de las lecciones 31 y 46. Permite filtrar categorías, elegir dirección de traducción, tamaño de sesión, orden aleatorio y tarjetas pendientes de repaso. Las respuestas incluyen ejemplos o las tres formas verbales y audio sintético. El estado aprendido/repasar se guarda en localStorage por navegador; no se sincroniza ni usa un algoritmo de repetición espaciada. No se duplican las tablas del manual.
+
+## Ejercicios interactivos
+La ruta /ejercicios contiene un banco inicial de 28 preguntas (12 de gramática, 8 de vocabulario y 8 de traducción), con selección múltiple, completar y traducción escrita. Permite elegir tema, tipo y tamaño de sesión; el orden de preguntas es aleatorio. Incluye retroalimentación, enlaces de repaso, audio de respuestas modelo de traducción, puntuación y repetición de errores. La evaluación compara respuestas predefinidas ignorando mayúsculas, espacios repetidos y puntuación básica; no es una evaluación semántica de IA. El resultado no se conserva al cerrar la página.
+
+## Favoritos
+La ruta /favoritos permite consultar, filtrar, buscar y quitar lecciones, palabras y verbos guardados. Los botones se encuentran en las lecciones, los resultados de búsqueda y las respuestas de flashcards. Las flashcards permiten una sesión solo con favoritos. El almacenamiento local por navegador evita duplicados por ruta o identificador y actualiza las vistas abiertas; no hay sincronización entre dispositivos. Si el almacenamiento falla, los cambios pueden perderse al recargar.
+
+## Modo de estudio
+En las lecciones, activar Modo de estudio para ocultar traducciones, pronunciaciones, ejemplos o respuestas en tablas Markdown con encabezados reconocibles y estructura simple. Cada celda oculta tiene un botón Ver; Ocultar de nuevo reinicia las revelaciones. Volver a lectura restaura el contenido original. Las preferencias se guardan localmente. Las explicaciones en texto libre, tablas complejas y respuestas fuera de tablas no se ocultan automáticamente; los detalles desplegables del manual conservan su comportamiento. No se duplican ni modifican las lecciones.
+
 ## Integración continua
 GitHub Actions ejecuta npm ci, typecheck y build en PR hacia main y pushes a main. No hay suite E2E ni umbrales de cobertura obligatorios. Conventional Commits se mantiene como convención de trabajo, sin un bloqueo automático.
 
