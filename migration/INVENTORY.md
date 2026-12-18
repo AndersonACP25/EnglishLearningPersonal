@@ -45,7 +45,13 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 | 37 Modal verbs y can frente a may | 90–94 | docs/grammar/37-modal-verbs.md | Incorporado |
 | 38 Patrones de vocabulario e intensidad | 95–96 | docs/grammar/38-patrones-vocabulario.md | Incorporado |
 | 39 Terminaciones y patrones de vocabulario entre español e inglés | 97–99 | docs/grammar/39-terminaciones.md | Incorporado |
-| 40–46 | 100–117 | Pendiente | Pendiente |
+| 40 Comida, alimentos y cantidades | 100–102 | docs/vocabulary/40-comida.md | Incorporado |
+| 41 Pedir comida, precios y pagos | 103–105 | docs/vocabulary/41-pedir-comida.md | Incorporado |
+| 42 Colores, ropa y accesorios | 106–108 | docs/vocabulary/42-colores-ropa.md | Incorporado |
+| 43 La casa | 109 | docs/vocabulary/43-casa.md | Incorporado |
+| 44 El aula y los materiales de estudio | 110–111 | docs/vocabulary/44-aula.md | Incorporado |
+| 45 Lugares y direcciones | 112 | docs/vocabulary/45-lugares.md | Incorporado |
+| 46 100 palabras de uso cotidiano y profesional | 113–117 | docs/vocabulary/46-100-palabras.md | Incorporado |
 | 47–49 | 118–125 | Pendiente | Pendiente |
 
 ## Decisiones
@@ -59,3 +65,5 @@ Estado: transcripción inicial; compilación y auditoría final pendientes.
 
 - Tema 28: separadores verticales de palabras sustituidos por barras diagonales en una tabla para evitar conflictos con Markdown.
 - Tema 31: se verificó que la lista contiene 100 filas y 100 formas base únicas; se conservaron las aproximaciones originales, incluso las que requieren contraste con audio.
+
+- Tema 46: comprobados 100 registros únicos, distribuidos en 10 grupos de 10, antes de subir el archivo.
