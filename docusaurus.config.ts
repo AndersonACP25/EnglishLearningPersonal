@@ -1,13 +1,20 @@
 import type {Config} from '@docusaurus/types';
 import type {Options, ThemeConfig} from '@docusaurus/preset-classic';
 const config: Config = {
-  title: 'EnglishLearning',
+  title: 'EnglishLearningPersonal',
   tagline: 'Tu espacio personal para aprender inglés',
-  url: 'https://example.com', // Sustituir por la URL real antes del despliegue.
+  url: 'https://english-learning-personal.vercel.app',
+  favicon: 'img/elp-logo.svg',
   baseUrl: '/',
+  clientModules: ['./src/client/pwa.ts'],
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'manifest', href: '/manifest.webmanifest'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}},
+    {tagName: 'meta', attributes: {name: 'theme-color', content: '#073b70'}},
+  ],
   onBrokenLinks: 'throw',
   i18n: {defaultLocale: 'es', locales: ['es']},
   presets: [['classic', {docs: {routeBasePath: '/', sidebarPath: './sidebars.ts'}, blog: false, theme: {customCss: './src/css/custom.css'}} satisfies Options]],
-  themeConfig: {navbar: {title: 'EnglishLearning', items: [{type: 'docSidebar', sidebarId: 'learningSidebar', position: 'left', label: 'Lecciones'}]}, colorMode: {respectPrefersColorScheme: true}, footer: {style: 'dark', copyright: 'EnglishLearning · Aprendizaje personal'}} satisfies ThemeConfig,
+  themeConfig: {image: 'img/elp-social.svg', navbar: {title: 'EnglishLearning', logo: {alt: 'Escudo de EnglishLearningPersonal', src: 'img/elp-logo.svg'}, items: [{type: 'docSidebar', sidebarId: 'learningSidebar', position: 'left', label: 'Lecciones'}]}, colorMode: {respectPrefersColorScheme: true}, footer: {style: 'dark', copyright: 'EnglishLearningPersonal · Aprendizaje personal'}} satisfies ThemeConfig,
 };
 export default config;

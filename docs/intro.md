@@ -7,7 +7,10 @@ hide_title: true
 
 <div className="learning-hero">
   <p className="learning-kicker">Mi espacio de aprendizaje</p>
-  <h1>EnglishLearning</h1>
+  <div className="learning-brand">
+    <img src="/img/elp-logo.svg" alt="Escudo de ELP" width="108" height="108" />
+    <h1>EnglishLearning<span>Personal</span></h1>
+  </div>
   <p>Aprende inglés paso a paso, desde las bases hasta la comunicación cotidiana y profesional.</p>
   <strong>49 lecciones · 7 bloques de estudio</strong>
 </div>
