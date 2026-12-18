@@ -1,50 +1,72 @@
-# Instrucciones para agentes — EnglishLearningPersonal
+# Instrucciones para agentes — EnglishLearningPersonal (ELP)
 
-## Objetivo
-Mantener una biblioteca personal de inglés con Docusaurus, accesible desde PC y móvil. Priorizar aprendizaje, fidelidad al material original y mantenibilidad.
+## Objetivo y prioridades
+Mantener una biblioteca personal de inglés que combina apuntes, práctica activa y herramientas web accesibles desde PC y móvil. Priorizar: corrección educativa, funcionamiento, privacidad, mantenibilidad y experiencia de estudio. No confundir una funcionalidad implementada con una funcionalidad probada.
 
-## Arquitectura
-- Un archivo Markdown por tema; MDX solo cuando sea necesaria interactividad.
-- Mantener contenido en docs/, estilos globales en src/css/custom.css y componentes reutilizables en src/components/.
-- Evitar estilos inline, dependencias innecesarias, backend y servicios no justificados.
-- Mantener diseño responsive, modo claro/oscuro, navegación y accesibilidad.
-- No modificar archivos ajenos al alcance del cambio ni secretos.
+## Contexto y alcance
+- Docusaurus 3, React, TypeScript, Markdown/MDX, Node.js 22 y npm; GitHub Actions y Vercel.
+- Aplicación estática con interactividad en el navegador, PWA y almacenamiento local. No hay backend propio, autenticación, base de datos ni integración de IA generativa en la aplicación.
+- Traductor: MyMemory y Free Dictionary API; audio: Web Speech API. Las consultas externas requieren conexión y no deben contener datos privados.
+- Las 49 lecciones originales, 200 flashcards y 28 ejercicios iniciales son una referencia histórica, no límites de crecimiento.
+- Consultar README.md, .agents/WORKFLOW.md y la skill correspondiente antes de trabajar.
+
+## Arquitectura y mantenibilidad
+- docs/: contenido fuente; un archivo Markdown por tema. MDX solo cuando se necesite interactividad o composición.
+- plugins/: lógica de compilación e índices (buscador, flashcards); no duplicar las tablas de vocabulario o verbos.
+- src/components/: componentes, hooks y lógica de dominio por funcionalidad; separar datos, evaluación, almacenamiento y presentación.
+- src/pages/: entradas de rutas; src/theme/: extensiones de Docusaurus; preferir wrappers sobre reemplazar temas completos.
+- src/css/custom.css: tokens y estilos globales; *.module.css: estilos específicos. Evitar CSS inline y reglas globales innecesarias.
+- static/ y src/client/: recursos públicos, manifest y service worker. No cachear datos privados ni consultas de terceros.
+- Respetar SSR: no acceder a window, localStorage, navigator o speechSynthesis durante renderizado del servidor. Manejar ausencia de API, errores, carga y estados vacíos.
+- Preservar rutas públicas, slugs explícitos e identificadores de tarjetas. Docusaurus puede quitar prefijos numéricos de los nombres de archivos: comprobar permalink real, no deducirlo únicamente del nombre. Preferir enlaces Markdown relativos entre documentos.
+- Reutilizar funciones existentes y evitar nuevas dependencias, frameworks, backend o servicios sin justificación y autorización cuando amplíen el alcance.
+- Mantener responsive, modo claro/oscuro, navegación por teclado, etiquetas accesibles y mensajes de error comprensibles.
 
 ## Contenido educativo
-- Usar español para explicaciones e inglés para ejemplos, con traducción cuando corresponda.
-- Preservar temas, subtemas, ejemplos, tablas, notas, ejercicios y pronunciaciones al migrar.
+- Explicaciones en español; ejemplos en inglés y traducción cuando corresponda.
+- Preservar temas, subtemas, tablas, ejemplos, notas, ejercicios y pronunciaciones del original. Distinguir material nuevo; no inventar atribuciones.
 - Conservar orden pedagógico y numeración original 01–49; fonética formal después del bloque básico.
-- Distinguir material nuevo de contenido original; no inventar atribuciones.
-- Usar encabezados jerárquicos, tablas Markdown y admonitions de Docusaurus.
-- Usar templates/lesson.md como punto de partida; omitir apartados no aplicables.
-- No publicar datos personales ni documentos privados o de terceros sin autorización; sustituir datos identificables por ejemplos ficticios y registrar esa decisión.
-- No presentar la pronunciación aproximada como IPA ni asignar niveles MCER sin fundamento.
+- Usar templates/lesson.md, encabezados jerárquicos y admonitions. Omitir apartados no aplicables.
+- Preferir tablas simples con encabezados claros (Inglés, Español, Pronunciación, Ejemplo, Respuesta) para compatibilidad con modo de estudio.
+- En las lecciones 31 y 46, conservar estructura e identificadores de las tablas numeradas; revisar el extractor si cambia el formato.
+- No presentar pronunciación aproximada como IPA ni asignar niveles MCER sin fundamento. Las traducciones válidas no siempre coinciden con respuestas predefinidas.
+- No publicar datos personales, secretos ni documentos privados; sustituir ejemplos identificables por ficticios y registrar la decisión.
 
-## Flujo de trabajo
-1. Revisar archivos existentes, índice fuente y alcance antes de editar.
-2. Aplicar cambios pequeños y coherentes en una rama de trabajo.
-3. Revisar diferencias, enlaces, tablas y navegación móvil.
-4. Ejecutar npm run typecheck y npm run build; ejecutar pruebas CORE existentes cuando correspondan.
-5. Informar resultados reales y validaciones pendientes. No afirmar que se ejecutaron pruebas que no se pudieron ejecutar.
-6. Abrir PR hacia main salvo indicación distinta. No fusionar sin autorización.
+## Flujo de trabajo y publicación
+1. Inspeccionar rama base, estado del PR, instrucciones y archivos afectados; identificar dependencias y criterios de aceptación.
+2. Preparar cambios coherentes completos, revisar el diff, referencias cruzadas, rutas, tipos, estados vacíos y comportamiento móvil.
+3. Cuando haya entorno de ejecución, ejecutar npm ci si corresponde, npm run typecheck y npm run build antes de publicar; ejecutar pruebas CORE existentes si aplican. No afirmar que se ejecutaron comandos no disponibles.
+4. Agrupar cambios relacionados antes de actualizar la rama. Evitar un push por archivo o por cambio parcial. Con Git local, pueden existir varios commits locales y un solo push; con API, preferir un árbol y commit atómicos para un lote. No reescribir historial ni usar force push sin autorización.
+5. Usar la misma rama/PR abierto para cambios del lote; si ya se fusionó, crear rama desde main y PR nuevo. No escribir directamente en main ni fusionar sin autorización.
+6. Revisar CI y Vercel del SHA más reciente; no confundir ejecuciones anteriores con la revisión actual. Si fallan, leer logs, corregir causa y agrupar el fix; no desactivar validaciones para aprobar.
+7. Informar qué se implementó, qué se verificó realmente y qué falta. Recomendar merge solo cuando CI y preview estén correctos y se haya realizado la validación funcional pertinente. Si no hay acceso a logs de Vercel, declarar el límite.
+8. Actualizar README, skills, reglas y documentación afectada cuando cambien arquitectura, funciones, seguridad o flujo de trabajo.
 
-## Calidad proporcional al proyecto
-- CI ligero: npm ci, npm run typecheck y npm run build.
-- No agregar suites E2E, cobertura mínima, commitlint, hooks obligatorios ni validaciones rígidas de contenido sin una necesidad concreta y aprobación del usuario.
-- Para cambios de apuntes, priorizar revisión del contenido y compilación; reservar pruebas automatizadas específicas para funcionalidades CORE interactivas cuando se justifiquen.
-- Los 49 temas originales son una referencia de migración, no un límite de crecimiento.
+## Calidad proporcional
+- CI: npm ci, auditoría npm audit --json informativa, npm run typecheck y npm run build con detección de enlaces rotos activa.
+- No agregar suites E2E extensas, umbrales de cobertura, commitlint, hooks obligatorios ni controles rígidos de contenido sin necesidad y aprobación.
+- Priorizar pruebas específicas de lógica CORE (búsqueda, evaluación, filtros, persistencia y parsing) y smoke manual en PC/móvil.
+- Comprobar compatibilidad de datos existentes en localStorage; versionar claves si cambia el esquema y definir migración o degradación segura.
+- Nunca deshabilitar onBrokenLinks ni sustituir correcciones por silenciamiento de errores.
 
-## Conventional Commits (obligatorio)
-Formato: tipo(alcance opcional): descripción breve en español. Para cambios incompatibles utilizar ! o un pie BREAKING CHANGE.
+## Seguridad y dependencias
+- Versionar package-lock.json; regenerarlo con npm, mantenerlo sincronizado y validar instalación reproducible.
+- Revisar npm audit y distinguir avisos directos de efectos transitivos; no interpretar cero alertas como ausencia absoluta de riesgos.
+- No ejecutar npm audit fix --force indiscriminadamente. Evaluar versiones corregidas, compatibilidad de overrides, build y regresión funcional. Revisar también las GitHub Actions obsoletas.
+- Evitar credenciales en código cliente, logs, archivos de agentes, PR o ejemplos. El repositorio es público.
+- Tratar respuestas de APIs como datos no confiables; validar estructura, evitar HTML sin sanear, gestionar límites, errores y cancelación.
+
+## Conventional Commits
+Formato: tipo(alcance opcional): descripción breve en español.
 Tipos: feat, fix, docs, style, refactor, perf, test, build, ci, chore, revert.
-- Usar docs para agregar o modificar lecciones, feat para funcionalidad, fix para errores.
-- Usar style solo para formato sin cambios funcionales; cambios visuales funcionales pueden ser feat o fix.
-- Evitar mensajes genéricos; separar cambios independientes.
-- Mantener prefijos y scopes en minúsculas. No reescribir commits históricos.
+- docs para lecciones y documentación; feat para funcionalidad; fix para errores; style para presentación sin cambios funcionales.
+- Mantener prefijos y scopes en minúsculas. Usar ! o BREAKING CHANGE si hay incompatibilidades.
+- Agrupar por intención, no por archivo. No reescribir commits históricos.
+
 Ejemplos:
 - docs(grammar): agregar lección sobre presente simple
-- fix(typescript): eliminar configuración obsoleta
+- fix(search): resolver rutas de resultados
 - chore(ai): actualizar instrucciones de agentes
 
-## Skills locales
-Consultar .agents/skills/lesson-authoring/SKILL.md, .agents/skills/manual-migration/SKILL.md y .agents/skills/project-quality/SKILL.md según el trabajo. Son instrucciones versionadas; no implican instalación de plugins externos.
+## Skills y orquestación
+Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para el flujo compartido. Son instrucciones versionadas, no agentes autónomos ni herramientas ejecutables. No instalar servicios o conectores por defecto.

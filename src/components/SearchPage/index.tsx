@@ -8,11 +8,13 @@ import {lessonFavorite} from '../Favorites/store';
 
 const suggestions = ['Present Simple', 'went', 'pronunciación', 'QA Automation'];
 
-export default function SearchPage({documents}: {documents: SearchDocument[]}) {
+export default function SearchPage({indexData}: {indexData: {documents: SearchDocument[]} | {default: {documents: SearchDocument[]}}}) {
+  const data = indexData && 'documents' in indexData ? indexData : indexData && 'default' in indexData ? indexData.default : undefined;
+  const documents: SearchDocument[] = Array.isArray(data?.documents) ? data.documents : [];
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(15);
-  const results = useMemo(() => searchDocuments(documents, query), [documents, query]);
-  const active = query.trim().length >= 2;
+  const results = useMemo(() => query.trim() ? searchDocuments(documents, query) : documents.map(doc => ({doc, score: 0, excerpt: doc.text.slice(0, 150)})), [documents, query]);
+  const active = query.trim().length >= 1;
 
   function change(value: string) {
     setQuery(value);
@@ -34,14 +36,14 @@ export default function SearchPage({documents}: {documents: SearchDocument[]}) {
             {query && <button type="button" className="button button--secondary" onClick={() => change('')}>Limpiar</button>}
           </div>
         </div>
-        {!active ? (
+        {!active && (
           <section>
-            <p>Escribe al menos dos caracteres o prueba una búsqueda:</p>
+            <p>Explora las lecciones o prueba una búsqueda:</p>
             <div className={styles.suggestions}>
               {suggestions.map(item => <button type="button" key={item} className="button button--outline button--primary" onClick={() => change(item)}>{item}</button>)}
             </div>
           </section>
-        ) : (
+        )}
           <section aria-label="Resultados">
             <p role="status" aria-live="polite">{results.length} {results.length === 1 ? 'resultado' : 'resultados'}</p>
             {results.length === 0 && <p>No encontramos coincidencias. Prueba otra palabra o una frase más corta.</p>}
@@ -57,7 +59,6 @@ export default function SearchPage({documents}: {documents: SearchDocument[]}) {
             </div>
             {results.length > limit && <button type="button" className="button button--primary" onClick={() => setLimit(value => value + 15)}>Mostrar más resultados</button>}
           </section>
-        )}
       </main>
     </Layout>
   );

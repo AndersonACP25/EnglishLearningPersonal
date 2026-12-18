@@ -5,44 +5,33 @@ title: Inicio
 hide_title: true
 ---
 
-<div className="learning-hero">
-  <p className="learning-kicker">Mi espacio de aprendizaje</p>
-  <div className="learning-brand">
-    <img src="/img/elp-logo.svg" alt="Escudo de ELP" width="108" height="108" />
-    <h1>EnglishLearning<span>Personal</span></h1>
-  </div>
-  <p>Aprende inglés paso a paso, desde las bases hasta la comunicación cotidiana y profesional.</p>
-  <strong>49 lecciones · 7 bloques de estudio</strong>
+import Link from '@docusaurus/Link';
+
+<div className="elp-home">
+  <section className="elp-home-hero">
+    <div><p className="learning-kicker">Tu espacio personal de aprendizaje</p><h1>Aprende inglés.<br />A tu ritmo.</h1><p>EnglishLearningPersonal combina apuntes, audio y práctica activa en una sola biblioteca.</p><div className="elp-home-actions"><Link className="button button--primary" to="/fundamentals">Comenzar a estudiar</Link><Link className="button button--outline button--secondary" to="/ejercicios">Practicar ahora</Link></div></div>
+    <img src="/img/elp-logo.svg" alt="Escudo EnglishLearningPersonal" width="160" height="160" />
+  </section>
+  <div className="elp-stats"><div><strong>49</strong><span>Lecciones</span></div><div><strong>7</strong><span>Bloques</span></div><div><strong>200</strong><span>Flashcards</span></div><div><strong>28</strong><span>Ejercicios</span></div></div>
+  <h2>Herramientas de aprendizaje</h2>
+  <div className="elp-tool-grid"><Link className="elp-nav-card" to="/traductor"><span className="elp-card-tag">ES → EN</span><h3>Traductor</h3><p>Traduce y escucha palabras.</p><span className="elp-card-action">Abrir →</span></Link>
+<Link className="elp-nav-card" to="/pronunciacion-audio"><span className="elp-card-tag">Audio</span><h3>Pronunciación</h3><p>Escucha y repite.</p><span className="elp-card-action">Abrir →</span></Link>
+<Link className="elp-nav-card" to="/flashcards"><span className="elp-card-tag">200</span><h3>Flashcards</h3><p>Memoriza palabras y verbos.</p><span className="elp-card-action">Abrir →</span></Link>
+<Link className="elp-nav-card" to="/ejercicios"><span className="elp-card-tag">28</span><h3>Ejercicios</h3><p>Comprueba lo aprendido.</p><span className="elp-card-action">Abrir →</span></Link>
+<Link className="elp-nav-card" to="/favoritos"><span className="elp-card-tag">Mi lista</span><h3>Favoritos</h3><p>Vuelve a tus apuntes guardados.</p><span className="elp-card-action">Abrir →</span></Link>
+<Link className="elp-nav-card" to="/buscar"><span className="elp-card-tag">Explorar</span><h3>Buscador</h3><p>Encuentra cualquier tema.</p><span className="elp-card-action">Abrir →</span></Link></div>
+  <h2>Ruta de aprendizaje</h2>
+  <div className="elp-route-grid"><Link className="elp-nav-card" to="/fundamentals"><span className="elp-card-tag">01 · 17 lecciones</span><h3>Fundamentos</h3><p>Abecedario, números, pronombres, identidad y descripción.</p><span className="elp-card-action">Explorar bloque →</span></Link>
+<Link className="elp-nav-card" to="/present-communication"><span className="elp-card-tag">02 · 10 lecciones</span><h3>Presente y comunicación</h3><p>Verbos, rutinas y acciones.</p><span className="elp-card-action">Explorar bloque →</span></Link>
+<Link className="elp-nav-card" to="/pronunciation"><span className="elp-card-tag">03 · 2 lecciones</span><h3>Pronunciación</h3><p>Fonética, linking y vocales juntas.</p><span className="elp-card-action">Explorar bloque →</span></Link>
+<Link className="elp-nav-card" to="/verb-tenses"><span className="elp-card-tag">04 · 3 lecciones</span><h3>Tiempos verbales</h3><p>Mapa verbal, pasado y futuro.</p><span className="elp-card-action">Explorar bloque →</span></Link>
+<Link className="elp-nav-card" to="/grammar"><span className="elp-card-tag">05 · 7 lecciones</span><h3>Gramática y estructuras</h3><p>Preposiciones, conectores, preguntas y patrones.</p><span className="elp-card-action">Explorar bloque →</span></Link>
+<Link className="elp-nav-card" to="/vocabulary"><span className="elp-card-tag">06 · 7 lecciones</span><h3>Vocabulario cotidiano</h3><p>Situaciones reales y palabras frecuentes.</p><span className="elp-card-action">Explorar bloque →</span></Link>
+<Link className="elp-nav-card" to="/professional-english"><span className="elp-card-tag">07 · 3 lecciones</span><h3>Inglés profesional</h3><p>QA Automation, frases útiles y práctica integrada.</p><span className="elp-card-action">Explorar bloque →</span></Link></div>
 </div>
-
-## Ruta de aprendizaje
-
-<div className="learning-grid">
-  <div className="learning-card"><h3>01 · Fundamentos</h3><p>Temas 01–17: abecedario, números, pronombres, identidad y descripción.</p></div>
-  <div className="learning-card"><h3>02 · Presente y comunicación</h3><p>Temas 18–27: verbos, rutinas y acciones.</p></div>
-  <div className="learning-card"><h3>03 · Pronunciación</h3><p>Temas 28–29: fonética, linking y vocales juntas.</p></div>
-  <div className="learning-card"><h3>04 · Tiempos verbales</h3><p>Temas 30–32: mapa verbal, pasado y futuro.</p></div>
-  <div className="learning-card"><h3>05 · Gramática y estructuras</h3><p>Temas 33–39: preposiciones, conectores, preguntas y patrones.</p></div>
-  <div className="learning-card"><h3>06 · Vocabulario cotidiano</h3><p>Temas 40–46: situaciones reales y palabras frecuentes.</p></div>
-  <div className="learning-card"><h3>07 · Inglés profesional y práctica</h3><p>Temas 47–49: QA Automation, frases útiles y práctica integrada.</p></div>
-</div>
-
-## Acceso directo a los bloques
-
-- [Fundamentos](./fundamentals/index.md)
-- [Presente y comunicación](./present-communication/index.md)
-- [Fonética y pronunciación](./pronunciation/index.md)
-- [Tiempos verbales](./verb-tenses/index.md)
-- [Gramática y estructuras](./grammar/index.md)
-- [Vocabulario cotidiano](./vocabulary/index.md)
-- [Inglés profesional y práctica](./professional-english/index.md)
-
-[Guía de estudio y niveles](./study-guide.md) · [Fuentes de consulta](./resources/index.md)
 
 ## Cómo estudiar
 
 Lee una lección, revisa sus ejemplos, escribe tres frases propias y practica en voz alta. Combina lectura, escucha, escritura y conversación.
 
-:::note Estado de la biblioteca
-Las 49 lecciones del manual están incorporadas. Consulta la guía de estudio para conocer la ruta y las convenciones de pronunciación.
-:::
+[Guía de estudio y niveles](./study-guide.md) · [Fuentes de consulta](./resources/index.md)

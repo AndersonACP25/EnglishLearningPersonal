@@ -9,6 +9,9 @@ Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica e
 
 ## Lecciones disponibles
 
+<div className="elp-lesson-list">
+
+
 1. [Abecedario y sonidos de las letras](./01-abecedario.md)
 2. [Números, cantidades, decimales y porcentajes](./02-numeros.md)
 3. [Números ordinales](./03-ordinales.md)
@@ -27,6 +30,9 @@ Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica e
 15. [Adjetivos, comparativos y superlativos](./15-adjetivos.md)
 16. [Preguntar y describir objetos](./16-describir-objetos.md)
 17. [Información personal, países y profesiones](./17-informacion-personal.md)
+
+
+</div>
 
 :::note
 Las pronunciaciones escritas son aproximaciones para hispanohablantes; no sustituyen el audio ni una transcripción IPA.

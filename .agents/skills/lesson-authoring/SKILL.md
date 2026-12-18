@@ -1,14 +1,15 @@
 ---
 name: lesson-authoring
-description: Crear o actualizar lecciones de inglés con formato consistente.
+description: Crear o actualizar lecciones de inglés con formato consistente y compatible con las herramientas de estudio.
 ---
 
 # lesson-authoring
 
-1. Revisar AGENTS.md y templates/lesson.md.
-2. Localizar la categoría y numeración correctas; conservar rutas existentes.
-3. Escribir explicaciones claras en español y ejemplos en inglés con traducción.
-4. Usar tablas Markdown, encabezados y admonitions; evitar CSS inline.
-5. Identificar pronunciaciones aproximadas y distinguirlas de IPA.
-6. Añadir enlaces solo a temas existentes; comprobar lectura móvil.
-7. Ejecutar typecheck y build; informar cualquier limitación.
+1. Revisar AGENTS.md, templates/lesson.md y la categoría correspondiente.
+2. Conservar numeración pedagógica, rutas públicas y slugs existentes. Usar enlaces Markdown relativos y comprobar permalinks generados cuando se enlaza desde React.
+3. Escribir explicaciones claras en español y ejemplos en inglés con traducción; distinguir contenido nuevo del original.
+4. Usar encabezados, tablas simples y admonitions; encabezados como Inglés, Español, Pronunciación, Ejemplo y Respuesta facilitan el modo de estudio. No asumir que este oculta texto libre.
+5. Distinguir aproximaciones para hispanohablantes de IPA; no inventar transcripciones ni niveles MCER.
+6. Si se modifican las tablas de las lecciones 31 o 46, preservar identificadores y comprobar el extractor de flashcards, audio y favoritos. No duplicar datos.
+7. Revisar lectura móvil, modo oscuro, búsqueda y enlaces. Actualizar inventario si cambia la trazabilidad.
+8. Aplicar project-quality antes de publicar; agrupar cambios y declarar comprobaciones no ejecutadas.

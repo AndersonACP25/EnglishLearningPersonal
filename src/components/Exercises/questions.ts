@@ -12,12 +12,12 @@ export type Question = {
 const q = (id: string, category: string, type: Question['type'], prompt: string, answers: string[], explanation: string, lesson: string, options?: string[]): Question =>
   ({id, category, type, prompt, answers, explanation, lesson, options});
 
-const basics = '/fundamentals/08-to-be';
-const present = '/present-communication/23-presente-simple';
+const basics = '/fundamentals/to-be';
+const present = '/present-communication/presente-simple';
 const past = '/verb-tenses/31-pasado';
-const future = '/verb-tenses/32-futuro';
+const future = '/verb-tenses/futuro';
 const vocab = '/vocabulary/46-100-palabras';
-const integrated = '/professional-english/49-practica-integrada';
+const integrated = '/professional-english/practica-integrada';
 export const questions: Question[] = [
   q('g01','Gramática','choice','She ___ a student.',['is'],'Con she se utiliza is.',basics,['am','is','are']),
   q('g02','Gramática','fill','They ___ ready. (to be)',['are'],'They concuerda con are.',basics),

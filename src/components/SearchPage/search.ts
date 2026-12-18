@@ -11,12 +11,12 @@ export function normalize(value: string): string {
 
 export function searchDocuments(documents: SearchDocument[], query: string) {
   const phrase = normalize(query);
-  if (phrase.length < 2) return [];
+  if (phrase.length < 1) return [];
   const tokens = [...new Set(phrase.split(/\s+/))];
   return documents.flatMap(doc => {
     const title = normalize(doc.title);
     const body = normalize(doc.text);
-    if (!tokens.every(token => title.includes(token) || body.includes(token))) return [];
+    if (!tokens.some(token => title.includes(token) || body.includes(token))) return [];
     let score = title.includes(phrase) ? 30 : 0;
     if (body.includes(phrase)) score += 10;
     for (const token of tokens) {
