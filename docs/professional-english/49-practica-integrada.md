@@ -31,6 +31,8 @@ Práctica: al terminar una lección, cierra el documento y escribe tres oracione
 
 ## Ejercicio final
 
+También puedes realizar una sesión de [ejercicios interactivos](/ejercicios) y consultar las respuestas modelo y explicaciones.
+
 Traduce:
 
 1. Ayer ejecuté las pruebas.
