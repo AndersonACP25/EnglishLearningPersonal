@@ -74,3 +74,10 @@
 .footer__title {letter-spacing:.03em;}.footer__copyright {border-top:1px solid #ffffff30;padding-top:1rem;font-size:.9rem;}.footer__logo {border-radius:.5rem;background:white;padding:.25rem;}
 @media(max-width:600px){.elp-home-hero {grid-template-columns:1fr;}.elp-home-hero img {grid-row:1;}.elp-stats {grid-template-columns:repeat(2,1fr);}.elp-home-actions a{flex:1 1 150px;}}
 @media(prefers-reduced-motion:reduce){.elp-nav-card{transition:none;}.elp-nav-card:hover{transform:none;}}
+
+.elp-lesson-list ol {list-style:none;counter-reset:lesson;padding:0;margin:0;display:grid;gap:.65rem;}
+.elp-lesson-list li {counter-increment:lesson;margin:0!important;}
+.elp-lesson-list li a {display:flex;align-items:center;gap:.8rem;border:1px solid var(--ifm-toc-border-color);border-radius:.75rem;padding:.8rem 1rem;color:var(--ifm-font-color-base);font-weight:600;}
+.elp-lesson-list li a::before {content:counter(lesson,decimal-leading-zero);background:var(--learning-surface);color:var(--ifm-color-primary);border-radius:.5rem;padding:.35rem .6rem;}
+.elp-lesson-list li a::after {content:'→';margin-inline-start:auto;color:var(--ifm-color-primary);}
+.elp-lesson-list li a:hover {text-decoration:none;border-color:var(--ifm-color-primary);}
