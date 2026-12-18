@@ -16,6 +16,18 @@ Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica e
 5. [La hora, duración y agenda](./05-hora.md)
 6. [Correo electrónico y caracteres](./06-correo.md)
 
+7. [Pronombres personales e indefinidos](./07-pronombres.md)
+8. [To be: identidad, estados y existencia](./08-to-be.md)
+9. [Complementos de to be](./09-complementos-to-be.md)
+10. [La familia](./10-familia.md)
+11. [Sustantivos y plurales](./11-sustantivos-plurales.md)
+12. [Artículos a, an y the](./12-articulos.md)
+13. [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
+14. [Pronombres objeto](./14-pronombres-objeto.md)
+15. [Adjetivos, comparativos y superlativos](./15-adjetivos.md)
+16. [Preguntar y describir objetos](./16-describir-objetos.md)
+17. [Información personal, países y profesiones](./17-informacion-personal.md)
+
 :::note
-Los temas 07–17 se incorporarán en los siguientes lotes. Las pronunciaciones escritas son aproximaciones para hispanohablantes; no sustituyen el audio ni una transcripción IPA.
+Las pronunciaciones escritas son aproximaciones para hispanohablantes; no sustituyen el audio ni una transcripción IPA.
 :::
