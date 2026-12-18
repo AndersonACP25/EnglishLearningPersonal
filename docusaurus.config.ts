@@ -6,6 +6,12 @@ const config: Config = {
   url: 'https://english-learning-personal.vercel.app',
   favicon: 'img/elp-logo.svg',
   baseUrl: '/',
+  clientModules: ['./src/client/pwa.ts'],
+  headTags: [
+    {tagName: 'link', attributes: {rel: 'manifest', href: '/manifest.webmanifest'}},
+    {tagName: 'link', attributes: {rel: 'apple-touch-icon', href: '/img/apple-touch-icon.png'}},
+    {tagName: 'meta', attributes: {name: 'theme-color', content: '#073b70'}},
+  ],
   onBrokenLinks: 'throw',
   i18n: {defaultLocale: 'es', locales: ['es']},
   presets: [['classic', {docs: {routeBasePath: '/', sidebarPath: './sidebars.ts'}, blog: false, theme: {customCss: './src/css/custom.css'}} satisfies Options]],
