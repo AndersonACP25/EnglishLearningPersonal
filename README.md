@@ -2,6 +2,8 @@
 
 Biblioteca personal de aprendizaje de inglés con Docusaurus 3 y TypeScript.
 
+**Sitio:** https://english-learning-personal.vercel.app/
+
 ## Inicio local
 Node.js 20+ (recomendado 22) y npm.
 
@@ -37,4 +39,4 @@ Usar Conventional Commits con descripciones en español, por ejemplo:
 Abrir PR hacia main y verificar typecheck y build antes de fusionar.
 
 ## Estado
-Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Validación local realizada según confirmación del propietario. CI ligero configurado; primera ejecución remota, cotejo integral y publicación pendientes. La URL example.com es provisional. El repositorio es público: no publicar datos personales ni documentos privados.
+Inicio y estilos base implementados. Las 49 lecciones están incorporadas en siete bloques, junto con la guía de estudio y las fuentes del manual. Consultar migration/INVENTORY.md para trazabilidad. Validación local realizada según confirmación del propietario. CI ligero configurado; sitio publicado en Vercel según confirmación del propietario. Identidad visual basada en el escudo aprobado, adaptado a SVG; validación visual y PWA pendientes. Cotejo integral pendiente. El repositorio es público: no publicar datos personales ni documentos privados.
