@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 3 |
+| Presente y comunicación | 10 | 4 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -58,4 +58,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 19 — Verbos comunes y tercera persona: definición bilingüe, categorías, forma base, 24 verbos adicionales, concordancia, ortografía y pronunciación de -s/-es, contrastes léxicos, patrones de complemento, preposiciones, ejemplos QA, 30 ejercicios y resumen. Se conservan todas las tablas originales y se matizan sus reglas. CI confirmado en 8392d07; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 20 — Imperativo: definición bilingüe, afirmación y negación, pronombres, cortesía, pronunciación, let's/let, señales, instrucciones secuenciales, condiciones, vocabulario técnico, casos de prueba ficticios, conversaciones, 30 ejercicios y resumen. Se conservan los ejemplos y apartados originales, con matices de puntuación y registro. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 20 — Imperativo: definición bilingüe, afirmación y negación, pronombres, cortesía, pronunciación, let's/let, señales, instrucciones secuenciales, condiciones, vocabulario técnico, casos de prueba ficticios, conversaciones, 30 ejercicios y resumen. Se conservan los ejemplos y apartados originales, con matices de puntuación y registro. CI confirmado en a97030b; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 21 — Do y does: definición bilingüe, pronunciación, auxiliar/principal/enfático, preguntas cerradas y WH, sujeto/objeto, preguntas indirectas, negaciones, respuestas cortas, contraste be/modales/have, introducción a did/done, sustitución verbal, ejemplos QA, 30 ejercicios y resumen. Tabla original conservada y reglas matizadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
