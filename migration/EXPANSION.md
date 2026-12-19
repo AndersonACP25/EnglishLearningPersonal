@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 10 |
+| Fundamentos | 17 | 11 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -32,4 +32,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 09 — Complementos de to be: definición bilingüe, grupos nominales y determinantes, adjetivos, intensidad, -ed/-ing, adverbios y frases preposicionales, contraste adjetivo/adverbio, preguntas, tiempos, be como enlace o auxiliar, ejemplos QA, 24 ejercicios y resumen. Se conserva la tabla original y se precisan la clasificación de complementos y las reglas de artículos y adjetivos. CI y preview confirmados en d3fb5f2; lectura visual pendiente.
 
-- 10 — Familia: definición bilingüe, tipos de familia, árbol genealógico ficticio, parentescos directos y extendidos, in-laws, step/half, plurales, be/have/has, posesivos, genitivo sajón, descripción, conversaciones, QA, 20 ejercicios y resumen. Se conserva la tabla original y sus ejemplos. Pendiente CI, preview y lectura visual.
+- 10 — Familia: definición bilingüe, tipos de familia, árbol genealógico ficticio, parentescos directos y extendidos, in-laws, step/half, plurales, be/have/has, posesivos, genitivo sajón, descripción, conversaciones, QA, 20 ejercicios y resumen. Se conserva la tabla original y sus ejemplos. CI confirmado en 5bdc65a; preview limitado por cuota Vercel y lectura visual pendiente.
+
+- 11 — Sustantivos y plurales: definición bilingüe, funciones nominales, clasificación, contabilidad contextual, unidades, cuantificadores, concordancia, plurales regulares/irregulares/compuestos, pronunciación, QA, 22 ejercicios y soluciones del ejercicio original. Tablas originales conservadas. Pendiente CI, preview y lectura visual.
