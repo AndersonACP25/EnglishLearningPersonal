@@ -8,7 +8,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
-| Gramática y estructuras | 7 | 3 |
+| Gramática y estructuras | 7 | 4 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
 
@@ -106,4 +106,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 34 — Connectors: definición bilingüe, coherencia/cohesión, clasificación, adición, contraste y concesión, causa/resultado, propósito, condición, tiempo, secuencia, ejemplificación, opinión, puntuación, paralelismo, registro, IPA, párrafos, conversaciones, QA y criterios de aceptación, 40 ejercicios adicionales y reto oral/escrito. Tablas y ejemplos originales conservados. CI confirmado en bc71134; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 35 — Sentence patterns: definición bilingüe, siete patrones, funciones sintácticas, objetos y complementos, sujetos it/there, orden y ampliación por capas, complementación verbal, frases reutilizables, tipos de oración y cláusula, transformaciones, activa/pasiva, conversaciones, QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas; se precisa C y A. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 35 — Sentence patterns: definición bilingüe, siete patrones, funciones sintácticas, objetos y complementos, sujetos it/there, orden y ampliación por capas, complementación verbal, frases reutilizables, tipos de oración y cláusula, transformaciones, activa/pasiva, conversaciones, QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas; se precisa C y A. CI confirmado en 21fa9ac; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 36 — WH questions: definición bilingüe, preguntas cerradas e informativas, IPA, selección interrogativa, auxiliares y tiempos, sujeto/objeto, negativas, How y What, indirectas, cortesía, contracciones, entonación, seguimiento, conversaciones, QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
