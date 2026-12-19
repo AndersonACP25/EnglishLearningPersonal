@@ -17,13 +17,13 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 
 <div className="elp-lesson-list">
 
-- [33 · Preposiciones de lugar, tiempo y movimiento](./33-preposiciones.md)
-- [34 · English connectors y linking words](./34-connectors.md)
-- [35 · Sentence patterns y orden de la oración](./35-sentence-patterns.md)
-- [36 · WH questions y contracciones](./36-wh-questions.md)
-- [37 · Modal verbs y can frente a may](./37-modal-verbs.md)
-- [38 · Patrones de vocabulario e intensidad](./38-patrones-vocabulario.md)
-- [39 · Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)
-- [68 · Word Formation and Spelling — Terminaciones y patrones ortográficos](./68-terminaciones-patrones.md)
+- [Preposiciones de lugar, tiempo y movimiento](./33-preposiciones.md)
+- [English connectors y linking words](./34-connectors.md)
+- [Sentence patterns y orden de la oración](./35-sentence-patterns.md)
+- [WH questions y contracciones](./36-wh-questions.md)
+- [Modal verbs y can frente a may](./37-modal-verbs.md)
+- [Patrones de vocabulario e intensidad](./38-patrones-vocabulario.md)
+- [Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)
+- [Word Formation and Spelling — Terminaciones y patrones ortográficos](./68-terminaciones-patrones.md)
 
 </div>

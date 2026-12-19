@@ -34,3 +34,7 @@ CI #150 aprobado. Nuevo escenario de integración con servidor HTTP de pruebas a
 ### Fase 6 — cierre técnico
 
 Evidencia independiente del SHA 8d7e0bed900f2decc10954938f98737336b9d4b1: CI #151 (run 50546653885), ambos jobs success; 30 CORE, 36 Cypress, 7 specs, inventario da0b6e7171e06de1e741d5c7 de 666 recursos / 37.463.151 bytes. El spec offline-pack pasó con interrupción del servidor aislado. Vercel reporta build-rate-limit; no se verificó preview. El nuevo commit de documentación requiere su propio CI. No se crea tag ni release antes de aprobación del propietario. Pendientes: modo avión y reinicio PWA en móvil, cancelación/rollback, actualización entre despliegues, descarga bilingüe offline, almacenamiento y audio local. No confundir implementación con validación.
+
+### Pulido previo a release
+
+CI #152 aprobado en el cierre documental. Se ocultan los prefijos en los siete índices de lecciones (sin modificar enlaces ni orden), se modernizan las etiquetas nativas del pie de documento y se normalizan contadores variables mediante claves `.one`/`.other` ES/EN, conservando los contadores ya correctos de búsqueda, favoritos y sidebar. Regla permanente en AGENTS.md; regresión Cypress de resaltados y navegación. Nuevo CI pendiente.

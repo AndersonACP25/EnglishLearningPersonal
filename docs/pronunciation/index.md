@@ -17,7 +17,7 @@ Comienza con los contrastes de sonidos, el acento y el habla continua. Después 
 
 <div className="elp-lesson-list">
 
-- [28 · Pronunciación y linking](./28-pronunciacion-linking.md)
-- [29 · Vocales juntas dentro de una palabra y entre palabras](./29-vocales-juntas.md)
+- [Pronunciación y linking](./28-pronunciacion-linking.md)
+- [Vocales juntas dentro de una palabra y entre palabras](./29-vocales-juntas.md)
 
 </div>

@@ -138,3 +138,14 @@
 .footer__logo {border-radius:.7rem;background:#fff;padding:.35rem;margin:0 0 .8rem}
 .footer__copyright {border-top:1px solid #ffffff30;padding-top:1rem;font-size:.85rem;color:#d0e1f4}
 @media(max-width:996px){.footer--dark{padding:2rem 0 1.25rem}.footer__links{row-gap:1.25rem}}
+
+/* Native document tags: scope to the lesson footer, not the tag catalogue. */
+.theme-doc-footer-tags-row {margin-top:1.25rem;align-items:center;row-gap:.65rem}
+.theme-doc-footer-tags-row b {font-size:.8rem;letter-spacing:.04em;color:var(--ifm-color-emphasis-700)}
+.theme-doc-footer-tags-row ul {display:flex;flex-wrap:wrap;gap:.5rem;margin:0;padding:0;list-style:none}
+.theme-doc-footer-tags-row li {margin:0!important;max-width:100%}
+.theme-doc-footer-tags-row a {display:inline-flex;align-items:center;gap:.4rem;max-width:100%;padding:.35rem .75rem;border:1px solid var(--ifm-toc-border-color);border-radius:999px;background:var(--learning-surface);color:var(--ifm-color-primary);font-size:.82rem;font-weight:600;line-height:1.5;overflow-wrap:anywhere;text-decoration:none;transition:background .15s,border-color .15s}
+.theme-doc-footer-tags-row a::before {content:'#';font-weight:500;opacity:.7;flex-shrink:0}
+.theme-doc-footer-tags-row a:hover,.theme-doc-footer-tags-row a:focus-visible {border-color:var(--ifm-color-primary);background:var(--ifm-background-surface-color);text-decoration:none}
+.theme-doc-footer-tags-row a:focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:2px}
+@media(prefers-reduced-motion:reduce){.theme-doc-footer-tags-row a{transition:none}}

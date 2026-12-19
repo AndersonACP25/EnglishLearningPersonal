@@ -101,4 +101,11 @@ describe('Biblioteca y búsqueda', () => {
     cy.contains('[role="tab"]', 'Afirmativa').click().should('have.attr', 'aria-selected', 'true');
     cy.get('[role="tabpanel"]:visible').should('contain.text', 'She works every day.');
   });
+  it('mantiene el orden de las lecciones sin prefijos y muestra etiquetas navegables',()=>{
+    cy.visit('/fundamentals');
+    cy.get('.elp-lesson-list a').should('have.length',19).each($a=>expect($a.text().trim()).not.to.match(/^\d{2}\s*·/));
+    cy.get('.elp-lesson-list a').eq(2).should('contain.text','Matemáticas básicas');
+    cy.visit('/verb-tenses/present-simple');
+    cy.get('.theme-doc-footer-tags-row a').should('have.length.greaterThan',0).first().should('have.attr','href').and('include','/tags/');
+  });
 });

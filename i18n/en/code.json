@@ -59,9 +59,6 @@
   "search.more": {
     "message": "Show more results"
   },
-  "search.suggestions": {
-    "message": "Explore {count} documents or try a search:"
-  },
   "search.count.one": {
     "message": "1 result"
   },
@@ -569,9 +566,6 @@
   "conjugation.tense": {
     "message": "Tense"
   },
-  "conjugation.count": {
-    "message": "{count} verbs available · Change the options to compare structures."
-  },
   "conjugation.variants": {
     "message": "Catalog variants: {variants}. The first form is used for examples."
   },
@@ -707,20 +701,11 @@
   "flashcards.participle": {
     "message": "Participle (V3)"
   },
-  "flashcards.total": {
-    "message": "{count} cards"
-  },
-  "flashcards.learnedCount": {
-    "message": "{count} marked as learned on this device"
-  },
   "flashcards.words": {
     "message": "Vocabulary ({count})"
   },
   "flashcards.verbs": {
     "message": "Irregular verbs ({count})"
-  },
-  "flashcards.available": {
-    "message": "{count} cards available"
   },
   "flashcards.score": {
     "message": "{known} of {total}"
@@ -730,9 +715,6 @@
   },
   "flashcards.approx": {
     "message": "Approximate pronunciation: {value}"
-  },
-  "flashcards.remembered": {
-    "message": "cards remembered."
   },
   "flashcards.listenExample": {
     "message": "Listen to example"
@@ -875,15 +857,6 @@
   "exercises.next": {
     "message": "Next question"
   },
-  "exercises.count": {
-    "message": "{count} exercises available"
-  },
-  "exercises.available": {
-    "message": "{count} questions available · {size} in this session"
-  },
-  "exercises.score": {
-    "message": "{correct} of {total} answers match the solutions."
-  },
   "exercises.reviewAnswer": {
     "message": "Your answer: {answer}"
   },
@@ -1000,9 +973,6 @@
   },
   "highlight.missing": {
     "message": "Text not found in this version."
-  },
-  "highlight.count": {
-    "message": "{count} highlights"
   },
   "elp.lastUpdated": {
     "message": "Last updated"
@@ -1186,5 +1156,65 @@
   },
   "offline.updating": {
     "message": "Update download"
+  },
+  "highlight.count.one": {
+    "message": "{count} highlight"
+  },
+  "highlight.count.other": {
+    "message": "{count} highlights"
+  },
+  "flashcards.total.one": {
+    "message": "{count} card"
+  },
+  "flashcards.total.other": {
+    "message": "{count} cards"
+  },
+  "flashcards.learnedCount.one": {
+    "message": "{count} marked as learned on this device"
+  },
+  "flashcards.learnedCount.other": {
+    "message": "{count} marked as learned on this device"
+  },
+  "flashcards.available.one": {
+    "message": "{count} card available"
+  },
+  "flashcards.available.other": {
+    "message": "{count} cards available"
+  },
+  "flashcards.remembered.one": {
+    "message": "card remembered."
+  },
+  "flashcards.remembered.other": {
+    "message": "cards remembered."
+  },
+  "exercises.count.one": {
+    "message": "{count} exercise available"
+  },
+  "exercises.count.other": {
+    "message": "{count} exercises available"
+  },
+  "exercises.available.one": {
+    "message": "{count} question available · {size} in this session"
+  },
+  "exercises.available.other": {
+    "message": "{count} questions available · {size} in this session"
+  },
+  "exercises.score.one": {
+    "message": "{correct} of {total} answer matches the solution."
+  },
+  "exercises.score.other": {
+    "message": "{correct} of {total} answers match the solutions."
+  },
+  "conjugation.count.one": {
+    "message": "{count} verb available · Change the options to compare structures."
+  },
+  "conjugation.count.other": {
+    "message": "{count} verbs available · Change the options to compare structures."
+  },
+  "search.suggestions.one": {
+    "message": "Explore {count} document or try a search:"
+  },
+  "search.suggestions.other": {
+    "message": "Explore {count} documents or try a search:"
   }
 }
