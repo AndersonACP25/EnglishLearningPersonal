@@ -1,6 +1,6 @@
 /* Shared pure policy: loaded by the classic service worker and Node CORE tests. */
 (function(root){
-  const groups=['fundamentals','present-communication','pronunciation','verb-tenses','grammar','vocabulary','professional','tools','common','assets'];
+  const groups=['fundamentals','present-communication','pronunciation','verb-tenses','grammar','vocabulary','professional-english','tools','common','assets'];
   function validEntry(e){
     return !!e && ['es','en'].includes(e.lang) && groups.includes(e.group) &&
       typeof e.url==='string' && /^\/(?!\/)[^?#\\]+$|^\/$/.test(e.url) &&

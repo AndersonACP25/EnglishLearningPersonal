@@ -18,3 +18,9 @@ test('offline selection includes requested pages and all required locale assets'
   assert.throws(()=>policy.validate({...manifest,entries:[entry('//evil.test/x','es','assets')]}));
   assert.throws(()=>policy.validate({...manifest,entries:[entry('/api/private','es','assets')]}));
 });
+
+test('professional English uses the actual public route',()=>{
+  assert.deepEqual(classify('professional-english/index.html'),{lang:'es',group:'professional-english',url:'/professional-english/'});
+  const m={...manifest,entries:[...manifest.entries,entry('/professional-english/','es','professional-english')]};
+  assert.ok(policy.select(m,{languages:['es'],groups:['professional-english']}).some(e=>e.url==='/professional-english/'));
+});
