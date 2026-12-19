@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 0 |
+| Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -46,8 +46,34 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 16 — Preguntar y describir objetos: definición bilingüe, identificación y confirmación, vocabulario cotidiano y tecnológico, colores, dimensiones, formas, materiales, estados, ubicación, pertenencia, finalidad, precio, comparaciones, conversaciones, componentes UI y descripción de bugs, 28 ejercicios y resumen. Tablas y ejemplos originales conservados; se precisan las reglas de concordancia. CI confirmado en 49ec1c1; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 17 — Información personal: definición bilingüe, formularios, saludos, origen, nacionalidades e idiomas, profesiones, work con preposiciones, estudios, habilidades, presentaciones, entrevista QA, 28 ejercicios, repaso de 17 lecciones y proyecto oral. Tablas originales conservadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 17 — Información personal: definición bilingüe, formularios, saludos, origen, nacionalidades e idiomas, profesiones, work con preposiciones, estudios, habilidades, presentaciones, entrevista QA, 28 ejercicios, repaso de 17 lecciones y proyecto oral. Tablas originales conservadas. CI confirmado en 68e2942; lectura visual pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Fundamentos
 
 17 de 17 lecciones ampliadas. Se incorporó un repaso integrador y un proyecto oral en la lección 17. La ampliación no sustituye la revisión visual/lingüística ni el cotejo literal pendiente del manual fuente. No equivale a certificación MCER. El bloque siguiente es Presente y comunicación (10 lecciones).
+
+## Fase 2 — Presente y comunicación
+
+- 18 — Have y has: definición bilingüe, pronunciación, concordancia, posesión y actividades, contraste be, negación y preguntas, have got, have to, introducción a had y have auxiliar, conversaciones, ejemplos QA, 28 ejercicios y resumen. Tablas originales conservadas; se matiza el uso de do/does. CI confirmado en 48914c9; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 19 — Verbos comunes y tercera persona: definición bilingüe, categorías, forma base, 24 verbos adicionales, concordancia, ortografía y pronunciación de -s/-es, contrastes léxicos, patrones de complemento, preposiciones, ejemplos QA, 30 ejercicios y resumen. Se conservan todas las tablas originales y se matizan sus reglas. CI confirmado en 8392d07; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 20 — Imperativo: definición bilingüe, afirmación y negación, pronombres, cortesía, pronunciación, let's/let, señales, instrucciones secuenciales, condiciones, vocabulario técnico, casos de prueba ficticios, conversaciones, 30 ejercicios y resumen. Se conservan los ejemplos y apartados originales, con matices de puntuación y registro. CI confirmado en a97030b; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 21 — Do y does: definición bilingüe, pronunciación, auxiliar/principal/enfático, preguntas cerradas y WH, sujeto/objeto, preguntas indirectas, negaciones, respuestas cortas, contraste be/modales/have, introducción a did/done, sustitución verbal, ejemplos QA, 30 ejercicios y resumen. Tabla original conservada y reglas matizadas. CI confirmado en d21951f; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 22 — Make frente a do: definición bilingüe, colocaciones por contexto, pronunciación y conjugación, causativo, make sure, traducciones alternativas, conversaciones, QA, 30 ejercicios y resumen. Tabla y ejemplos originales conservados. CI confirmado en 93a2eca; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 23 — Presente simple: definición bilingüe, usos, afirmación/negación/pregunta, concordancia, be, adverbios y expresiones de frecuencia, verbos de estado, contraste con continuo, conversaciones, QA y resultados esperado/real, 32 ejercicios y resumen. Apuntes y ejemplos originales conservados. CI confirmado en 73506f0; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 24 — Rutinas: definición bilingüe, actividades diarias, posesivos, horarios, duración, transporte, frecuencia, conectores, pasatiempos, play/go/do, contraste simple/continuo, jornada ficticia y conversaciones, rutina QA, 32 ejercicios y resumen. Tablas y ejemplos originales conservados. CI confirmado en 4ebd096; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 25 — Get y phrasal verbs: definición bilingüe, conjugación y variantes, significados por estructura, get causativo/pasivo, partículas, separación y pronombres, clasificación gramatical, 29 expresiones adicionales en tablas, formas verbales y nominales técnicas, conversaciones, QA, 34 ejercicios y resumen. Tablas y ejemplos originales conservados. CI confirmado en e4f7903; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 26 — Presente continuo: definición bilingüe, usos, afirmaciones, negaciones, preguntas, concordancia, reglas -ing y variantes, pronunciación, expresiones temporales, verbos de estado, contraste simple/continuo, acuerdos futuros, funciones de -ing, conversaciones, QA y 34 ejercicios. Tabla y ejemplos originales conservados; terminología y reglas matizadas. CI confirmado en 3bac02a; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 27 — Adverbios y percepción: definición bilingüe, clasificación, ortografía, pronunciación, posición y alcance, grado, comparativos, excepciones, verbos de percepción, conversaciones, QA, 34 ejercicios, repaso de las diez lecciones y proyecto final. Tablas originales conservadas; se matizan las reglas y los porcentajes orientativos. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+
+## Cierre editorial de Presente y comunicación
+
+10 de 10 lecciones ampliadas; 27 de 49 en total. Repaso integrador, proyecto oral y escrito y autoevaluación en la lección 27. Se mantiene pendiente la revisión visual y lingüística y el cotejo literal del manual fuente. El siguiente bloque es Pronunciación (2 lecciones).
