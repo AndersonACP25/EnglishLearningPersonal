@@ -630,3 +630,4 @@ La sesión puede sustituir la hora de pasado ya prevista en el [cronograma compl
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [56 · Past Continuous](./56-past-continuous.md)
+- [57 · Past Perfect](./57-past-perfect.md)
