@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, futuro, simple, conjugacion]
 title: "59 · Future Simple — Futuro simple a profundidad"
 sidebar_position: 4.1
 description: Aprende will, won't, shall, be going to, predicciones, decisiones, promesas, acuerdos, cláusulas temporales y condiciones.

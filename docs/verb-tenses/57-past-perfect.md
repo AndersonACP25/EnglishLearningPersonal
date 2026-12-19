@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, pasado, perfecto, conjugacion]
 title: "57 · Past Perfect — Pasado perfecto a profundidad"
 sidebar_position: 3.3
 description: Domina had y el participio pasado, secuencias cronológicas, before, after, by the time, estados anteriores y contrastes con otros tiempos.

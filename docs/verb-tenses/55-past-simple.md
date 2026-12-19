@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, pasado, simple, conjugacion]
 title: "55 · Past Simple — Pasado simple a profundidad"
 sidebar_position: 3.1
 description: Aprende el pasado simple con verbos regulares e irregulares, did, was y were, pronunciación de -ed, hábitos pasados y narración.

@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, pasado, perfecto, continuo, conjugacion]
 title: "58 · Past Perfect Continuous — Pasado perfecto continuo a profundidad"
 sidebar_position: 3.4
 description: Aprende had been y -ing, duración anterior, actividades recientes respecto al pasado, marcadores, contrastes y repaso de los cuatro tiempos del pasado.

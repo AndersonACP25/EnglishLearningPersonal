@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, futuro, continuo, conjugacion]
 title: "60 · Future Continuous — Futuro continuo a profundidad"
 sidebar_position: 4.2
 description: Aprende will be y -ing, actividades futuras en desarrollo, simultaneidad, preguntas sobre planes, pronunciación y contrastes temporales.

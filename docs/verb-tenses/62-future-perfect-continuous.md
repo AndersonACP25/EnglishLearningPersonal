@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, futuro, perfecto, continuo, conjugacion]
 title: "62 · Future Perfect Continuous — Futuro perfecto continuo a profundidad"
 sidebar_position: 4.4
 description: Domina will have been y -ing, duración hasta una referencia futura, contrastes, planificación de QA y repaso de las doce formas verbales.

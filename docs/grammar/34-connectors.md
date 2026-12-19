@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, conectores, escritura]
 title: "34 · English connectors y linking words"
 sidebar_position: 3
 description: Aprende conectores ingleses por función, coordinación, subordinación, puntuación, contraste, causa, condición y comunicación profesional.
