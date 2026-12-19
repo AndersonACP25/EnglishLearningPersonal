@@ -32,6 +32,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
   const [size, setSize] = useState(10);
   const [random, setRandom] = useState(false);
   const [onlyReview, setOnlyReview] = useState(false);
+  const [ready, setReady] = useState(false);
   const [ratings, setRatings] = useState<Ratings>({});
   const [storageError, setStorageError] = useState(false);
   const [session, setSession] = useState<Card[]>([]);
@@ -45,7 +46,10 @@ export default function Flashcards({decks}: {decks: Decks}) {
   const favorites = useFavorites();
   const [onlyFavorites, setOnlyFavorites] = useState(false);
 
-  useEffect(() => setRatings(readRatings()), []);
+  useEffect(() => {
+    setRatings(readRatings());
+    setReady(true);
+  }, []);
 
   const categories = [...new Set(decks[deck].map(card => card.category))];
   const pool = decks[deck].filter(card => (!category || card.category === category) && (!onlyReview || ratings[card.id] === 'review') && (!onlyFavorites || favorites.items.some(item => item.id === 'card:' + card.id)));
@@ -110,7 +114,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
             <label className={styles.check}><input type="checkbox" checked={onlyReview} onChange={e => setOnlyReview(e.target.checked)} /> {translate({id:"flashcards.onlyReview",message:"Solo tarjetas marcadas para repasar"})}</label>
             <label className={styles.check}><input type="checkbox" checked={onlyFavorites} onChange={e => setOnlyFavorites(e.target.checked)} /> {translate({id:"flashcards.onlyFavorites",message:"Solo favoritos"})}</label>
             <p>{translate({id:"flashcards.available",message:"{count} tarjetas disponibles"}, {count:pool.length})}</p>
-            <button type="button" className="button button--primary" disabled={!pool.length} onClick={() => start()}>{translate({id:"flashcards.start",message:"Comenzar sesión"})}</button>
+            <button type="button" className="button button--primary" data-testid="flashcard-start" disabled={!ready || !pool.length} onClick={() => start()}>{translate({id:"flashcards.start",message:"Comenzar sesión"})}</button>
           </section>
         ) : finished ? (
           <section className={styles.panel}>
@@ -127,8 +131,8 @@ export default function Flashcards({decks}: {decks: Decks}) {
               <small>{direction === 'en-es' ? translate({id:"flashcards.english",message:"Inglés"}) : translate({id:"flashcards.spanish",message:"Español"})}</small>
               <h2 ref={cardRef} tabIndex={-1} lang={direction === 'en-es' ? 'en' : 'es'}>{direction === 'en-es' ? current.english : current.spanish}</h2>
               {direction === 'en-es' && <button type="button" className="button button--outline button--primary" disabled={!speech.supported} onClick={() => listen(current.english)}>{translate({id:"flashcards.listen",message:"Escuchar"})}</button>}
-              {!revealed ? <button type="button" className="button button--primary" onClick={() => setRevealed(true)}>{translate({id:"flashcards.reveal",message:"Mostrar respuesta"})}</button> : (
-                <div className={styles.answer}>
+              {!revealed ? <button type="button" className="button button--primary" data-testid="flashcard-reveal" onClick={() => setRevealed(true)}>{translate({id:"flashcards.reveal",message:"Mostrar respuesta"})}</button> : (
+                <div className={styles.answer} data-testid="flashcard-answer">
                   <small>{direction === 'en-es' ? translate({id:"flashcards.spanish",message:"Español"}) : translate({id:"flashcards.english",message:"Inglés"})}</small>
                   <FavoriteButton item={{id: 'card:' + current.id, kind: 'word', title: current.english, detail: current.spanish, route: current.forms ? '/verb-tenses/31-pasado' : '/vocabulary/46-100-palabras'}}/>
                   <h3 ref={answerRef} tabIndex={-1} lang={direction === 'en-es' ? 'es' : 'en'}>{direction === 'en-es' ? current.spanish : current.english}</h3>
@@ -141,7 +145,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
             </div>
             {revealed && <div className={styles.actions}>
               <button type="button" className="button button--secondary" onClick={() => rate('review')}>{translate({id:"flashcards.review",message:"Necesito repasar"})}</button>
-              <button type="button" className="button button--success" onClick={() => rate('known')}>{translate({id:"flashcards.known",message:"Lo recordé"})}</button>
+              <button type="button" className="button button--success" data-testid="flashcard-known" onClick={() => rate('known')}>{translate({id:"flashcards.known",message:"Lo recordé"})}</button>
             </div>}
             <button type="button" className="button button--outline button--secondary" onClick={reset}>{translate({id:"flashcards.end",message:"Terminar sesión"})}</button>
             {speech.error && <p role="status">{speech.error}</p>}
