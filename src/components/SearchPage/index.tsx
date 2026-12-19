@@ -42,7 +42,7 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
         <div className={styles.searchBar} role="search">
           <label htmlFor="elp-search">Buscar en las lecciones</label>
           <div className={styles.inputRow}>
-            <input id="elp-search" type="search" disabled={!ready || !documents.length} value={query} onChange={event => change(event.currentTarget.value)} placeholder="Ej. went, pasado, linking…" autoComplete="off" />
+            <input id="elp-search" type="search" disabled={!ready || !documents.length} value={query} onInput={event => change(event.currentTarget.value)} onChange={event => change(event.currentTarget.value)} placeholder="Ej. went, pasado, linking…" autoComplete="off" />
             {query && <button type="button" className="button button--secondary" onClick={() => change('')}>Limpiar</button>}
           </div>
         </div>

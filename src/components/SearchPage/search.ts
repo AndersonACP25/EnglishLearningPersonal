@@ -6,7 +6,7 @@ export interface SearchDocument {
 }
 
 export function normalize(value: string): string {
-  return value.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase().trim();
+  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
 }
 
 export function searchDocuments(documents: SearchDocument[], query: string) {

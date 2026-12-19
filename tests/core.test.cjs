@@ -164,3 +164,11 @@ test('search plugin supplies a synchronous generated JSON module and indexes rea
   assert.ok(searchDocuments(docs,'Present Simple').length>0);
   assert.ok(docs.some(d=>d.route==='/conjugaciones'));
 });
+
+test('normalization preserves letters and strips only combining accents',()=>{
+  const {normalize}=load('src/components/SearchPage/search.ts');
+  assert.equal(normalize('Present Simple'),'present simple');
+  assert.equal(normalize('PRONUNCIACIÓN'),'pronunciacion');
+  assert.equal(normalize('went'),'went');
+  assert.equal(normalize('  QA Automation  '),'qa automation');
+});

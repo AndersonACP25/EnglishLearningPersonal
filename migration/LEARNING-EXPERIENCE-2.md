@@ -26,3 +26,7 @@ Cypress 16.5.1 en paquete aislado e2e (Node 22), ocho escenarios CORE y job E2E 
 ### Estabilización CI #119
 
 4/8 E2E aprobados. Capturas: búsqueda mostraba texto escrito pero cero coincidencias; ejercicios iniciaba selección múltiple pese al filtro fill. Hipótesis común: interacción antes de hidratar React en SSG. Se bloquean controles hasta que el componente esté montado y el índice disponible; pruebas esperan habilitación, comprueban valores y usan selectores estables. No se aumentan timeouts, reintentos ni se omiten pruebas. Lockfile generado por CI, pendiente de versionado. Nueva ejecución pendiente.
+
+### Estabilización CI #120
+
+5/8 E2E aprobados; ejercicios corregidos. Tres fallos persistentes de búsqueda con coincidencias. Se sustituye la clase Unicode de marcas por rango explícito de acentos combinantes para evitar discrepancias de transpilación y se atiende input nativo además de change. Se añade prueba unitaria de normalización y diagnóstico del texto de resultados en Cypress. La causa definitiva requiere nueva ejecución real; no se suprimen casos ni se aumentan timeouts.
