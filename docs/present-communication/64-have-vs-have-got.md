@@ -314,7 +314,7 @@ Have to y have got to expresan necesidad u obligación. Have got to suele aparec
 
 I don't have to leave significa que no es necesario salir, no que esté prohibido. I haven't got to leave también puede expresar ausencia de necesidad, especialmente en ciertos usos británicos, aunque don't have to es un modelo más general. Mustn't leave indica prohibición.
 
-Gotta representa una reducción coloquial de (have) got to en expresiones como I've gotta go. No se recomienda en documentación formal. La lección siguiente desarrollará have to y want to.
+Gotta representa una reducción coloquial de (have) got to en expresiones como I've gotta go. No se recomienda en documentación formal. Profundiza en [65 · To, Have To y Want To](./65-to-have-to-want-to.md).
 
 ## Spanish interference — No todo tener se traduce con have
 
@@ -603,3 +603,4 @@ Es una propuesta opcional; no modifica el cronograma obligatorio.
 - [53 · Present Perfect](../verb-tenses/53-present-perfect.md)
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
+- [65 · To, Have To y Want To](./65-to-have-to-want-to.md)
