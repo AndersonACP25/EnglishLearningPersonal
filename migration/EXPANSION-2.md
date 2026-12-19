@@ -1,0 +1,24 @@
+# Segunda ampliación editorial
+
+La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade lecciones independientes sin renumerar las anteriores. El orden del menú seguirá el recorrido pedagógico; los nuevos identificadores comenzarán en 50.
+
+| Fase | IDs previstos | Tema | Estado |
+| --- | --- | --- | --- |
+| 1 | 50 | Possessive Nouns | Publicado en rama; CI pendiente |
+| 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 5 | 63 | Conjugación y formas verbales | Pendiente |
+| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | Pendiente |
+| 7 | 66 | Matemáticas básicas en inglés | Pendiente |
+| 8 | 67 | Dinero, monedas, compras y devuelta | Pendiente |
+| 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
+| 10 | 69 | Trabajos y ocupaciones | Pendiente |
+
+Objetivo inicial: 20 nuevas lecciones, 69 en total. El desglose sigue el modelo pedagógico de doce formas verbales; no implica que todas tengan la misma estructura morfológica ni frecuencia. Las lecciones 23, 26 y 30–32 se conservan como introducción y consulta; las páginas especializadas profundizarán con enlaces cruzados, evitando duplicación innecesaria.
+
+Cada lección incluirá teoría bilingüe, reglas, excepciones cuando corresponda, ejemplos, práctica con respuestas y contexto profesional cuando sea pertinente. Mantener el estilo de tarjetas, sidebar y rutas existentes. No cambiar los parsers de flashcards ni añadir dependencias para contenido editorial. Publicar por fases con CI proporcional y aprobación del propietario.
+
+## Registro
+
+- 50 — Genitivo sajón: singular, plural regular e irregular, nombres terminados en s, apellidos, grupos, posesión conjunta e individual, relaciones temporales, of, sustantivos modificadores, posesivos frente a contracciones, pronunciación, QA y 40 ejercicios con soluciones. Índice de Fundamentos y lección 13 enlazados. CI y revisión visual/lingüística pendientes.

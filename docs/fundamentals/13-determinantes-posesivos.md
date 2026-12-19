@@ -484,3 +484,7 @@ Señala objetos cercanos y lejanos utilizando this, that, these y those. Despué
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
+
+:::tip Lección complementaria
+Consulta [50 · Possessive Nouns](./50-possessive-nouns.md) para estudiar en profundidad los apóstrofos posesivos, nombres terminados en s, plurales irregulares, posesión conjunta y pronunciación.
+:::
