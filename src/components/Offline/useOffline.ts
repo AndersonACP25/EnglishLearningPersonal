@@ -1,5 +1,6 @@
 import {useCallback,useEffect,useState} from 'react';
 import {request,supported} from './client';
+import {useConnection} from './useConnection';
 import {completeSelection,validSelection,type Language,type Selection,type Estimate,type Pack,type Progress} from './model';
 
 export function useOffline(locale:Language){
@@ -7,7 +8,7 @@ export function useOffline(locale:Language){
   const [pack,setPack]=useState<Pack|null>(null);
   const [estimate,setEstimate]=useState<Estimate|null>(null);
   const [progress,setProgress]=useState<Progress|null>(null);
-  const [online,setOnline]=useState(true);
+  const online=useConnection();
   const [available,setAvailable]=useState(false);
   const [loading,setLoading]=useState(true);
   const [estimating,setEstimating]=useState(false);
@@ -22,10 +23,7 @@ export function useOffline(locale:Language){
     finally{setLoading(false);}
   },[]);
   useEffect(()=>{
-    const change=()=>setOnline(navigator.onLine);
-    change();window.addEventListener('online',change);window.addEventListener('offline',change);
     void refresh();
-    return ()=>{window.removeEventListener('online',change);window.removeEventListener('offline',change);};
   },[refresh]);
   useEffect(()=>{
     let active=true;

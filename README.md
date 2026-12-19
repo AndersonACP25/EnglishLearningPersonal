@@ -259,3 +259,7 @@ El build genera `build/offline-manifest.json` con rutas reales, recursos estáti
 ### Gestor de descargas (fase 2)
 
 Abrir Herramientas → Contenido offline (`/offline`, `/en/offline`) desde la versión compilada. Elegir idiomas y bloques, consultar la estimación del mismo motor que descarga, y descargar o reemplazar el paquete. La eliminación solo afecta el paquete explícito; conserva caché runtime y preferencias de estudio. La estimación suma bytes del inventario, no el coste de alias ni sobrecarga de almacenamiento. Mantener la pantalla abierta; no se promete descarga en segundo plano. Cancelación y actualización automática pendientes de fase 4. Pruebas reales sin red pendientes de fase 5.
+
+### Experiencia sin conexión (fase 3)
+
+Indicador global debajo de navbar cuando navigator.onLine es false; enlace al gestor localizado, fallback ES/EN para navegación sin recursos, traductor deshabilitado sin conexión conservando texto, aviso de voces locales. navigator.onLine es una señal de conectividad, no garantía de acceso al servidor; errores de red siguen gestionados. No se restringe la navegación cliente por grupos: los chunks compartidos pueden permitir abrir rutas adicionales. El paquete garantiza únicamente los recursos seleccionados y verificados. Pendiente editorial independiente: traducción de títulos individuales y explicaciones de las 69 lecciones.

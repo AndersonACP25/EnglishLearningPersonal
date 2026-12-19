@@ -5,10 +5,11 @@ const META='elp-pack-meta-v1';
 const PACK='elp-pack-v1-';
 const POINTER='/__elp_pack_active__';
 const OFFLINE='/offline.html';
+const OFFLINE_EN='/offline-en.html';
 const policy=self.ELPOffline;
 let busy=false;
 const cacheable=r=>r.ok&&r.type==='basic'&&!/\b(?:no-store|private)\b/i.test(r.headers.get('cache-control')||'');
-self.addEventListener('install',event=>event.waitUntil(caches.open(RUNTIME).then(c=>c.addAll([OFFLINE,'/img/elp-logo.svg','/img/icon-192.png','/manifest.webmanifest']))));
+self.addEventListener('install',event=>event.waitUntil(caches.open(RUNTIME).then(c=>c.addAll([OFFLINE,OFFLINE_EN,'/img/elp-logo.svg','/img/icon-192.png','/manifest.webmanifest']))));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 
 async function active(){
@@ -111,7 +112,13 @@ self.addEventListener('fetch',event=>{
   if(req.mode==='navigate'){
     event.respondWith((async()=>{
       try{return await remember(req,await fetch(req));}
-      catch{return await saved(req)||await (await caches.open(RUNTIME)).match(OFFLINE)||Response.error();}
+      catch{
+        const exact=await saved(req);
+        if(exact)return exact;
+        const fallback=url.pathname==='/en'||url.pathname.startsWith('/en/')?OFFLINE_EN:OFFLINE;
+        const runtime=await caches.open(RUNTIME);
+        return await runtime.match(fallback)||await runtime.match(OFFLINE)||Response.error();
+      }
     })());return;
   }
   if(!['script','style','image','font'].includes(req.destination))return;

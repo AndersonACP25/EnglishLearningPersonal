@@ -1,5 +1,6 @@
 import {translate as t} from '@docusaurus/Translate';
 import React, {useId, useState} from 'react';
+import {useConnection} from '../Offline/useConnection';
 import {useSpeech} from './useSpeech';
 import styles from './styles.module.css';
 
@@ -9,6 +10,7 @@ type Props = {
 };
 
 export default function Pronunciation({initialText = '', examples = []}: Props) {
+  const online=useConnection();
   const id = useId();
   const [text, setText] = useState(initialText);
   const [lang, setLang] = useState('en-US');
@@ -25,6 +27,7 @@ export default function Pronunciation({initialText = '', examples = []}: Props) 
     <section className={styles.player} aria-labelledby={id + '-title'}>
       <h2 id={id + '-title'}>{t({id:"pronunciation.title",message:"Escucha y repite"})}</h2>
       <p>{t({id:"pronunciation.intro",message:"Escribe una palabra o frase en inglés. Escúchala, repítela y compara tu pronunciación."})}</p>
+      {!online&&<p className="alert alert--warning" role="status">{t({id:'connection.audio',message:'Sin Internet, el audio depende de las voces locales instaladas. Algunas voces no estarán disponibles.'})}</p>}
       <label htmlFor={id + '-text'}>{t({id:"pronunciation.text",message:"Texto en inglés"})}</label>
       <textarea id={id + '-text'} rows={3} lang="en" maxLength={500} value={text} placeholder="Example: How are you today?" onChange={event => setText(event.target.value)} />
       <div className={styles.settings}>

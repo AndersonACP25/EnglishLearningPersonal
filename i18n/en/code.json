@@ -1123,5 +1123,20 @@
   },
   "offline.english": {
     "message": "English"
+  },
+  "connection.title": {
+    "message": "Connection status"
+  },
+  "connection.offline": {
+    "message": "Offline. You can view content available on this device."
+  },
+  "connection.manage": {
+    "message": "View downloads"
+  },
+  "connection.translator": {
+    "message": "Translation requires Internet. You can keep your text and try again when connected."
+  },
+  "connection.audio": {
+    "message": "Without Internet, audio depends on installed local voices. Some voices may be unavailable."
   }
 }

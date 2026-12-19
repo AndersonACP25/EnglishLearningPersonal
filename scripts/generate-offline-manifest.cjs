@@ -3,7 +3,7 @@ const path = require('node:path');
 const {createHash} = require('node:crypto');
 const groups = ['fundamentals','present-communication','pronunciation','verb-tenses','grammar','vocabulary','professional-english'];
 const tools = ['buscar','flashcards','conjugaciones','ejercicios','favoritos','traductor','pronunciacion-audio'];
-const excluded = new Set(['sw.js','offline-manifest.json']);
+const excluded = new Set(['sw.js','offline-manifest.json','offline-policy.js','offline.html','offline-en.html']);
 const assetPattern = /\.(?:js|css|json|svg|png|jpe?g|webp|avif|gif|ico|woff2?|ttf|otf|webmanifest)$/i;
 
 async function walk(root, dir = root) {

@@ -10,4 +10,20 @@ describe('Gestor offline',()=>{
     cy.contains('h1','Offline content').should('be.visible');
     cy.get('[data-testid="offline-estimate"]').should('contain.text','MB');
   });
+  it('avisa de la desconexión y protege la traducción sin perder el texto',()=>{
+    cy.visit('/traductor',{onBeforeLoad(win){
+      Object.defineProperty(win.navigator,'onLine',{configurable:true,get:()=>false});
+    }});
+    cy.get('[data-testid="connection-banner"]').should('be.visible');
+    cy.get('[data-testid="translator-offline"]').should('be.visible');
+    cy.get('#translation-input').type('Hola');
+    cy.contains('button',/^Traducir$/).should('be.disabled');
+    cy.window().then(win=>{
+      Object.defineProperty(win.navigator,'onLine',{configurable:true,get:()=>true});
+      win.dispatchEvent(new win.Event('online'));
+    });
+    cy.get('[data-testid="connection-banner"]').should('not.exist');
+    cy.get('#translation-input').should('have.value','Hola');
+    cy.contains('button',/^Traducir$/).should('be.enabled');
+  });
 });
