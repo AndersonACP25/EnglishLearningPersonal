@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 3 |
+| Fundamentos | 17 | 4 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -18,4 +18,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 02 — Números: definición bilingüe, objetivos, contraste -teen/-ty, construcción de cantidades, escalas, variantes US/UK, fracciones, porcentajes, operaciones, precios, códigos, métricas, errores frecuentes, 12 ejercicios y resumen. Se conservaron las tablas y ejemplos originales. CI y preview confirmados en b0f76cf; lectura visual pendiente.
 
-- 03 — Ordinales: definición bilingüe, comparación con cardinales, sufijos y excepciones 11–13, cambios ortográficos, ordinales grandes, gramática, fechas US/UK, pisos, fracciones, ejemplos QA, errores frecuentes, 12 ejercicios y resumen. Tabla original de 30 ordinales conservada. Pendiente CI, preview y lectura visual.
+- 03 — Ordinales: definición bilingüe, comparación con cardinales, sufijos y excepciones 11–13, cambios ortográficos, ordinales grandes, gramática, fechas US/UK, pisos, fracciones, ejemplos QA, errores frecuentes, 12 ejercicios y resumen. Tabla original de 30 ordinales conservada. CI y preview confirmados en 78899ab; lectura visual pendiente.
+
+- 04 — Fechas: definición bilingüe, días y meses, abreviaturas, estaciones y contexto tropical, años bisiestos, períodos, lectura de años, formatos US/UK/ISO, preposiciones, expresiones relativas, plazos, conversaciones, escenarios QA, errores frecuentes, 15 ejercicios y resumen. Se conservan las tablas originales y se matiza la regla de lectura de años. Pendiente CI, preview y lectura visual.
