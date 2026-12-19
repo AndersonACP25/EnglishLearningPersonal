@@ -7,6 +7,12 @@ title: Introducción
 
 Practica verbos de acción, preguntas, rutinas y acciones en curso después del bloque de fundamentos.
 
+<div className="elp-lesson-tags">
+  <span>10 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
+</div>
+
+Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el proyecto de comunicación de la [lección 27](./27-adverbios-percepcion.md) para identificar las habilidades que necesitas reforzar.
+
 ## Lecciones disponibles
 
 18. [Have y has](./18-have-has.md)

@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 9 |
+| Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -70,4 +70,10 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 25 — Get y phrasal verbs: definición bilingüe, conjugación y variantes, significados por estructura, get causativo/pasivo, partículas, separación y pronombres, clasificación gramatical, 29 expresiones adicionales en tablas, formas verbales y nominales técnicas, conversaciones, QA, 34 ejercicios y resumen. Tablas y ejemplos originales conservados. CI confirmado en e4f7903; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 26 — Presente continuo: definición bilingüe, usos, afirmaciones, negaciones, preguntas, concordancia, reglas -ing y variantes, pronunciación, expresiones temporales, verbos de estado, contraste simple/continuo, acuerdos futuros, funciones de -ing, conversaciones, QA y 34 ejercicios. Tabla y ejemplos originales conservados; terminología y reglas matizadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 26 — Presente continuo: definición bilingüe, usos, afirmaciones, negaciones, preguntas, concordancia, reglas -ing y variantes, pronunciación, expresiones temporales, verbos de estado, contraste simple/continuo, acuerdos futuros, funciones de -ing, conversaciones, QA y 34 ejercicios. Tabla y ejemplos originales conservados; terminología y reglas matizadas. CI confirmado en 3bac02a; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 27 — Adverbios y percepción: definición bilingüe, clasificación, ortografía, pronunciación, posición y alcance, grado, comparativos, excepciones, verbos de percepción, conversaciones, QA, 34 ejercicios, repaso de las diez lecciones y proyecto final. Tablas originales conservadas; se matizan las reglas y los porcentajes orientativos. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+
+## Cierre editorial de Presente y comunicación
+
+10 de 10 lecciones ampliadas; 27 de 49 en total. Repaso integrador, proyecto oral y escrito y autoevaluación en la lección 27. Se mantiene pendiente la revisión visual y lingüística y el cotejo literal del manual fuente. El siguiente bloque es Pronunciación (2 lecciones).
