@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 9 |
+| Fundamentos | 17 | 10 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -30,4 +30,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 08 — To be: definición bilingüe, identidad, estados, am/is/are, afirmación/negación/pregunta, respuestas cortas, WH, contracciones, was/were, will be, formas auxiliares introductorias, it/there, existencia, expresiones cotidianas, ejemplos QA, 27 ejercicios y resumen. Conservadas las tablas originales. CI y preview confirmados en 70dd3d2; lectura visual pendiente.
 
-- 09 — Complementos de to be: definición bilingüe, grupos nominales y determinantes, adjetivos, intensidad, -ed/-ing, adverbios y frases preposicionales, contraste adjetivo/adverbio, preguntas, tiempos, be como enlace o auxiliar, ejemplos QA, 24 ejercicios y resumen. Se conserva la tabla original y se precisan la clasificación de complementos y las reglas de artículos y adjetivos. Pendiente CI, preview y lectura visual.
+- 09 — Complementos de to be: definición bilingüe, grupos nominales y determinantes, adjetivos, intensidad, -ed/-ing, adverbios y frases preposicionales, contraste adjetivo/adverbio, preguntas, tiempos, be como enlace o auxiliar, ejemplos QA, 24 ejercicios y resumen. Se conserva la tabla original y se precisan la clasificación de complementos y las reglas de artículos y adjetivos. CI y preview confirmados en d3fb5f2; lectura visual pendiente.
+
+- 10 — Familia: definición bilingüe, tipos de familia, árbol genealógico ficticio, parentescos directos y extendidos, in-laws, step/half, plurales, be/have/has, posesivos, genitivo sajón, descripción, conversaciones, QA, 20 ejercicios y resumen. Se conserva la tabla original y sus ejemplos. Pendiente CI, preview y lectura visual.
