@@ -10,10 +10,10 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 78c9b63; fusionadas |
 | 5 | 63 | Conjugación y formas verbales | Publicada; CI confirmado en 2195f40 (#104) |
 | 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI confirmado en c1d8b95 (#106); fusionadas |
-| 7 | 66 | Matemáticas básicas en inglés | Publicada; CI pendiente |
-| 8 | 67 | Dinero, monedas, compras y devuelta | Publicada en rama; CI pendiente |
-| 9 | 68 | Terminaciones y patrones ortográficos | Publicada en rama; CI pendiente |
-| 10 | 69 | Trabajos y ocupaciones | Publicada en rama; CI pendiente |
+| 7 | 66 | Matemáticas básicas en inglés | Publicada en rama; CI exitoso en a166557 |
+| 8 | 67 | Dinero, monedas, compras y devuelta | Publicada en rama; CI exitoso en a166557 |
+| 9 | 68 | Terminaciones y patrones ortográficos | Publicada en rama; CI exitoso en a166557 |
+| 10 | 69 | Trabajos y ocupaciones | Publicada en rama; CI exitoso en a166557 |
 
 Objetivo inicial: 20 nuevas lecciones, 69 en total. El desglose sigue el modelo pedagógico de doce formas verbales; no implica que todas tengan la misma estructura morfológica ni frecuencia. Las lecciones 23, 26 y 30–32 se conservan como introducción y consulta; las páginas especializadas profundizarán con enlaces cruzados, evitando duplicación innecesaria.
 
@@ -96,3 +96,17 @@ Lecciones 64–65 completas editorialmente: 95 ejercicios con soluciones. Siguie
 ## Cierre editorial de la segunda ampliación
 
 Se completó el contenido previsto de las lecciones 50–69 en sus ramas correspondientes: 20 lecciones nuevas y 69 en total. Las fases 7–10 permanecen en el PR #18, pendientes de validación final y fusión por el propietario. No se modifica el cronograma obligatorio, los parsers de flashcards, las herramientas ni las dependencias. La finalización editorial no equivale a validación funcional, despliegue en producción ni certificación de nivel.
+
+## Consolidación previa a la fusión — PR #18
+
+El CI del SHA a166557 terminó correctamente (ejecución 50519121026) y Vercel informó Ready para su preview. Estas comprobaciones corresponden a ese SHA, no a los cambios posteriores.
+
+| Fase de consolidación | Estado |
+| --- | --- |
+| 1. Editorial y navegación | Cambios aplicados; CI del nuevo SHA pendiente |
+| 2. Pruebas CORE | Pendiente |
+| 3. Revisión pedagógica | Pendiente |
+| 4. UX/UI y mantenibilidad | Pendiente |
+| 5. Validación y cierre | Pendiente |
+
+Fase 1: portada y contadores por bloque actualizados, acceso al comparador desde portada, navbar y footer, guía con las 20 ampliaciones y herramientas, distinción entre práctica escrita e interactiva, README actualizado. No se modifica la numeración ni las rutas existentes, el cronograma obligatorio, los datos de flashcards o favoritos ni el banco interactivo. Pendientes comprobaciones de compilación y navegador del nuevo SHA.

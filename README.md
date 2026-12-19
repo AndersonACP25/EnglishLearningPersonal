@@ -12,15 +12,16 @@ El contenido original consta de 49 lecciones en siete bloques. La plataforma inc
 
 ## Ruta de aprendizaje
 
-| Bloque | Contenido | Lecciones originales |
-| --- | --- | ---: |
-| 01 Fundamentos | Abecedario, números, fechas, pronombres, to be y descripción | 17 |
-| 02 Presente y comunicación | Verbos, rutinas, auxiliares y acciones | 10 |
-| 03 Pronunciación | Fonética, linking y vocales | 2 |
-| 04 Tiempos verbales | Mapa verbal, pasado y futuro | 3 |
-| 05 Gramática y estructuras | Preposiciones, preguntas, conectores y patrones | 7 |
-| 06 Vocabulario cotidiano | Situaciones reales y palabras de uso frecuente | 7 |
-| 07 Inglés profesional | QA Automation, comunicación y práctica integrada | 3 |
+| Bloque | Contenido | Originales | Total editorial |
+| --- | --- | ---: | ---: |
+| 01 Fundamentos | Abecedario, números, matemáticas, fechas, pronombres, posesivos y descripción | 17 | 19 |
+| 02 Presente y comunicación | Verbos, rutinas, auxiliares, Have Got y To | 10 | 12 |
+| 03 Pronunciación | Fonética, linking y vocales | 2 | 2 |
+| 04 Tiempos verbales | Mapa verbal, doce tiempos especializados y conjugaciones | 3 | 16 |
+| 05 Gramática y estructuras | Preposiciones, preguntas, conectores, formación de palabras y ortografía | 7 | 8 |
+| 06 Vocabulario cotidiano | Situaciones reales, compras, ocupaciones y vocabulario frecuente | 7 | 9 |
+| 07 Inglés profesional | QA Automation, comunicación y práctica integrada | 3 | 3 |
+| **Total** | | **49** | **69** |
 
 Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENTORY.md) y [auditoría de migración](migration/AUDIT.md). El PDF original no se publica en el repositorio; el cotejo literal integral sigue pendiente.
 
@@ -39,13 +40,13 @@ Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENT
 | Modo de estudio | Dentro de las lecciones | Ocultar y revelar celdas de tablas compatibles. |
 | PWA | Navegador compatible | Instalación y consulta offline limitada. |
 
-Las funcionalidades del PR de estabilización se documentan según el código de esa rama; su disponibilidad en producción depende de la fusión y despliegue.
+Las funcionalidades se describen según el código de esta revisión; su disponibilidad en producción depende de la fusión y el despliegue. Las 28 preguntas interactivas no incluyen automáticamente los ejercicios escritos de las lecciones.
 
 ## Ampliación editorial de lecciones
 
-Se inicia una segunda pasada pedagógica de las 49 lecciones, bloque por bloque. Cada tema ampliado incorpora objetivos, definición bilingüe, teoría, ejemplos, errores frecuentes, práctica y resumen según corresponda, sin perder los apuntes originales. La plantilla y estilos compartidos mantienen consistencia visual. Consultar [seguimiento editorial](migration/EXPANSION.md).
+La primera ampliación desarrolló las 49 lecciones originales, bloque por bloque. Cada tema ampliado incorpora objetivos, definición bilingüe, teoría, ejemplos, errores frecuentes, práctica y resumen según corresponda, sin perder los apuntes originales. La plantilla y estilos compartidos mantienen consistencia visual. Consultar [seguimiento editorial](migration/EXPANSION.md).
 
-La segunda ampliación añade las lecciones 50–69: posesivos, doce tiempos verbales, conjugaciones, Have y To, matemáticas, dinero y compras, patrones ortográficos y ocupaciones. El contenido previsto suma 69 lecciones (49 originales y 20 nuevas); consultar [segunda ampliación editorial](migration/EXPANSION-2.md) para conocer el estado de CI, revisión y fusión.
+La segunda ampliación añade las lecciones 50–69: posesivos, doce tiempos verbales, conjugaciones, Have y To, matemáticas, dinero y compras, patrones ortográficos y ocupaciones. El contenido elaborado suma 69 lecciones (49 originales y 20 nuevas); consultar [segunda ampliación editorial](migration/EXPANSION-2.md) para conocer el estado de CI, revisión y fusión.
 
 ## Fundamentos de aprendizaje
 

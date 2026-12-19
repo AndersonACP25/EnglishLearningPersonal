@@ -9,11 +9,34 @@ Este manual reúne gramática, vocabulario y comunicación para estudiar de form
 
 | Etapa | Qué estudiar | Qué producir |
 |---|---|---|
-| Bases | Abecedario, números, fechas, pronombres, be y vocabulario inicial. | Presentarte y describir personas, objetos y cantidades. |
-| Presente y comunicación | Verbos de acción, preguntas, rutinas y presente continuo. | Explicar lo que haces y lo que ocurre ahora. |
-| Puente de pronunciación | Fonética y linking en el tema 28; vocales juntas en el tema 29. | Reconocer contrastes y enlazar frases ya conocidas. |
-| Ampliación | Tiempos verbales, conectores, modales y patrones de vocabulario. | Narrar hechos, expresar planes y explicar razones. |
-| Aplicación | Vocabulario cotidiano y técnico, frases de supervivencia y práctica. | Participar en conversaciones y escribir textos breves. |
+| Bases | [Fundamentos](./fundamentals/index.md): abecedario, números, fechas, pronombres, be y vocabulario inicial. | Presentarte y describir personas, objetos y cantidades. |
+| Presente y comunicación | [Presente y comunicación](./present-communication/index.md): verbos de acción, preguntas, rutinas y presente continuo. | Explicar lo que haces y lo que ocurre ahora. |
+| Puente de pronunciación | [Pronunciación](./pronunciation/index.md): fonética, linking y vocales juntas. | Reconocer contrastes y enlazar frases ya conocidas. |
+| Ampliación | [Tiempos verbales](./verb-tenses/index.md) y [Gramática](./grammar/index.md): tiempos, conectores, modales y patrones. | Narrar hechos, expresar planes y explicar razones. |
+| Aplicación | [Vocabulario cotidiano](./vocabulary/index.md) e [Inglés profesional](./professional-english/index.md): situaciones reales, QA y práctica. | Participar en conversaciones y escribir textos breves. |
+
+## Ruta de profundización — Lecciones 50–69
+
+La biblioteca contiene 69 lecciones: 49 originales y 20 adicionales. Los números identifican temas, no el orden obligatorio de estudio. Sigue los bloques e incorpora las ampliaciones junto al tema de referencia; no es necesario terminar todas las formas avanzadas antes de empezar a conversar.
+
+| Tema | Base o referencia | Profundización |
+| --- | --- | --- |
+| Números y cálculos | [02 · Números](./fundamentals/02-numeros.md) | [66 · Matemáticas básicas](./fundamentals/66-matematicas-basicas.md) |
+| Posesión | [13 · Determinantes y posesivos](./fundamentals/13-determinantes-posesivos.md) | [50 · Possessive Nouns](./fundamentals/50-possessive-nouns.md) |
+| Have y obligación | [18 · Have y has](./present-communication/18-have-has.md) | [64 · Have vs. Have Got](./present-communication/64-have-vs-have-got.md), [65 · To, Have To y Want To](./present-communication/65-to-have-to-want-to.md) |
+| Presente | [23 · Presente simple](./present-communication/23-presente-simple.md), [26 · Presente continuo](./present-communication/26-presente-continuo.md) | [51 · Simple](./verb-tenses/51-present-simple.md), [52 · Continuous](./verb-tenses/52-present-continuous.md), [53 · Perfect](./verb-tenses/53-present-perfect.md), [54 · Perfect Continuous](./verb-tenses/54-present-perfect-continuous.md) |
+| Pasado | [31 · Pasado](./verb-tenses/31-pasado.md) | [55 · Simple](./verb-tenses/55-past-simple.md), [56 · Continuous](./verb-tenses/56-past-continuous.md), [57 · Perfect](./verb-tenses/57-past-perfect.md), [58 · Perfect Continuous](./verb-tenses/58-past-perfect-continuous.md) |
+| Futuro | [32 · Futuro](./verb-tenses/32-futuro.md) | [59 · Simple](./verb-tenses/59-future-simple.md), [60 · Continuous](./verb-tenses/60-future-continuous.md), [61 · Perfect](./verb-tenses/61-future-perfect.md), [62 · Perfect Continuous](./verb-tenses/62-future-perfect-continuous.md) |
+| Conjugaciones | [30 · Mapa de tiempos](./verb-tenses/30-mapa-tiempos.md) | [63 · Conjugaciones y comparador](./verb-tenses/63-conjugaciones.mdx) |
+| Formación de palabras | [38 · Patrones](./grammar/38-patrones-vocabulario.md), [39 · Terminaciones](./grammar/39-terminaciones.md) | [68 · Terminaciones y ortografía](./grammar/68-terminaciones-patrones.md) |
+| Compras | [41 · Pedir comida y pagar](./vocabulary/41-pedir-comida.md) | [67 · Dinero y compras](./vocabulary/67-dinero-compras.md) |
+| Trabajo | [17 · Información personal](./fundamentals/17-informacion-personal.md), [47 · QA Automation](./professional-english/47-qa-automation.md) | [69 · Jobs and Occupations](./vocabulary/69-jobs-occupations.md) |
+
+### Prioridades para estudiar
+
+- Primera pasada: estructuras básicas, presente simple y continuo, pasado simple, futuro habitual y vocabulario cotidiano.
+- Segunda pasada: formas perfectas, contrastes de tiempos, formación de palabras y conversaciones más extensas.
+- Consulta: utiliza el comparador cuando necesites revisar una estructura. Practica las formas poco frecuentes en contextos naturales, sin memorizar ejemplos artificiales como modelos de conversación.
 
 ## Cómo usar las ayudas de pronunciación
 
@@ -31,7 +54,7 @@ En esta versión web, cada tema tiene una página propia. Usa el menú lateral y
 
 ## Cronograma complementario — Tiempos verbales
 
-Después de estudiar el mapa de tiempos y las lecciones de pasado y futuro, reserva cuatro sesiones de una hora. Esta propuesta flexible complementa la ruta principal; no exige fechas fijas ni certifica un nivel.
+Después de estudiar el mapa de tiempos y las lecciones de pasado y futuro, reserva cuatro sesiones de una hora. Puedes utilizar las lecciones especializadas de la tabla anterior para profundizar según tus necesidades. Esta propuesta flexible complementa la ruta principal; no exige fechas fijas ni certifica un nivel.
 
 | Sesión | Duración | Enfoque prioritario | Producción |
 | --- | --- | --- | --- |
@@ -52,6 +75,20 @@ Después de estudiar el mapa de tiempos y las lecciones de pasado y futuro, rese
 
 Prioriza formas frecuentes y reserva las formas perfectas más complejas para sesiones posteriores si lo necesitas. En Mixed Tenses, practica primero pasado simple, presente simple/continuo y futuro con will o going to; después incorpora perfectos según tu progreso. Puedes distribuir las cuatro horas en días diferentes y repetir una sesión cuando sea necesario. No hay una obligación de aprender las doce formas de memoria en cuatro horas.
 
+## Herramientas y modalidades de práctica
+
+| Herramienta | Cuándo utilizarla |
+| --- | --- |
+| [Buscador](/buscar) | Encontrar una palabra, regla o tema de consulta. |
+| [Traductor](/traductor) | Comprobar una traducción y escuchar un modelo; verificar el contexto y evitar información confidencial. |
+| [Pronunciación](/pronunciacion-audio) | Escuchar, repetir y practicar frases completas. |
+| [Comparador](/conjugaciones) | Contrastar las doce formas con distintos sujetos y tipos de oración. |
+| [Flashcards](/flashcards) | Repasar las 200 tarjetas del catálogo original. |
+| [Ejercicios interactivos](/ejercicios) | Practicar con las 28 preguntas del banco actual y corrección predefinida. |
+| [Favoritos](/favoritos) | Guardar temas y tarjetas para volver a ellos. |
+
+Las prácticas escritas de cada lección se revisan con las soluciones desplegables. No forman parte automáticamente del banco interactivo. Los favoritos y las valoraciones de flashcards se guardan localmente por navegador; las sesiones de ejercicios no conservan un historial acumulado.
+
 ## Cronogramas complementarios y cierre
 
 Los siguientes planes ya están desarrollados en las lecciones. Puedes sustituir una sesión normal por una complementaria y distribuirlas en varias semanas.
@@ -65,7 +102,7 @@ Los siguientes planes ya están desarrollados en las lecciones. Puedes sustituir
 | Diagnóstico y proyecto global | Distribución flexible | [Práctica integrada](./professional-english/49-practica-integrada.md) |
 | Continuidad | 4 semanas flexibles | [Plan de seguimiento](./professional-english/49-practica-integrada.md#four-week-follow-up--continuidad-de-cuatro-semanas) |
 
-Los cuatro primeros planes suman once horas sugeridas de práctica principal, además de los repasos breves. No representan la duración total del manual ni deben realizarse consecutivamente. El proyecto global y las cuatro semanas de continuidad son flexibles.
+Los cuatro primeros planes suman once horas sugeridas de práctica principal, además de los repasos breves. No representan la duración total del manual ni deben realizarse consecutivamente. El proyecto global y las cuatro semanas de continuidad son flexibles. Las sesiones sugeridas de las nuevas lecciones pueden sustituir sesiones de consulta o añadirse según disponibilidad; no cambian las once horas del cronograma anterior. Como cierre de la segunda ampliación, realiza el reto integrador de la [lección 69](./vocabulary/69-jobs-occupations.md).
 
 ## Niveles del inglés y alcance del estudio
 
