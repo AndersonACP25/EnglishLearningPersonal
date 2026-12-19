@@ -106,8 +106,8 @@ El CI del SHA a166557 terminó correctamente (ejecución 50519121026) y Vercel i
 | 1. Editorial y navegación | CI exitoso en 64a84d1 (50519842378) |
 | 2. Pruebas CORE | CI exitoso en 0cbd4a5 (#113) |
 | 3. Revisión pedagógica | Primera revisión focalizada aplicada; cotejo integral pendiente |
-| 4. UX/UI y mantenibilidad | Mejoras estáticas aplicadas; smoke visual pendiente |
-| 5. Validación y cierre | Pendiente |
+| 4. UX/UI y mantenibilidad | CI #115 exitoso; smoke visual pendiente |
+| 5. Validación y cierre | Revisión técnica completada; aceptación manual pendiente |
 
 Fase 1: portada y contadores por bloque actualizados, acceso al comparador desde portada, navbar y footer, guía con las 20 ampliaciones y herramientas, distinción entre práctica escrita e interactiva, README actualizado. No se modifica la numeración ni las rutas existentes, el cronograma obligatorio, los datos de flashcards o favoritos ni el banco interactivo. Pendientes comprobaciones de compilación y navegador del nuevo SHA.
 
@@ -116,3 +116,5 @@ Fase 2: 16 pruebas CORE mediante node:test y TypeScript existente, sin dependenc
 Fase 3: revisión focalizada de estructura de las 20 ampliaciones, numeración de prácticas en los bloques consultados, correcciones lingüísticas y terminológicas en 66–69 y guía para evitar duplicación pedagógica. No se elimina contenido ni se alteran ejercicios de los mazos originales. El cotejo lingüístico línea por línea de las 69 lecciones, IPA y respuestas abiertas permanece pendiente; no se declara auditoría exhaustiva. CI del nuevo SHA pendiente.
 
 Fase 4: CI #114 exitoso en d44d212. Consolidación de CSS de portada y listas, foco visible y reducción de movimiento, controles móviles del comparador/traductor, foco programático al avanzar/revelar en ejercicios y flashcards. Repetir sesión de flashcards reutiliza las tarjetas de la sesión finalizada en vez de recalcular un filtro que puede quedar vacío tras valorar. PWA v3: recursos sin huella usan red primero y caché offline; recursos con huella conservan caché primero. Sin dependencias nuevas ni cambios en datos locales. Verificación de navegador, contraste, teclado, offline y CI del nuevo SHA pendientes.
+
+Fase 5: CI #115 en 2db6293: 16/16 pruebas CORE, typecheck y build exitosos; npm audit informó 0 vulnerabilidades; Vercel success para ese SHA. Los siete índices contienen los 69 IDs únicos, sin omisiones. Informe y matriz de aceptación en [RELEASE-READINESS.md](./RELEASE-READINESS.md). Recomendación GO condicionado a smoke manual y aprobación del propietario, y a CI/preview del commit documental final. No se ejecutaron pruebas de navegador ni cotejo lingüístico integral.
