@@ -79,4 +79,13 @@ describe('Biblioteca y búsqueda', () => {
     cy.location('pathname').should('match', /^\/tags\/?$/);
     cy.contains('a', 'Fonética').should('be.visible');
   });
+  it('filtra tiempos verbales de presente en todo el catálogo', () => {
+    cy.visit('/buscar');
+    cy.get('#elp-category').should('be.enabled').select('verb-tenses');
+    cy.get('#elp-tag').select('presente');
+    cy.get('section[aria-label="Resultados"] article').should('have.length', 4);
+    cy.contains('h2', '51 · Present Simple').should('be.visible');
+    cy.get('#elp-search').type('perfect');
+    cy.contains('h2', '53 · Present Perfect').should('be.visible');
+  });
 });

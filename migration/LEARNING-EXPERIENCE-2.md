@@ -6,7 +6,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | --- | --- | --- |
 | 1 | Buscador y acciones Guardar/Ver lección | CI #122: smoke E2E exitoso |
 | 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | CI #122: 9/9 E2E; lockfile pendiente de versionado |
-| 3 | Tags nativos, categorías y filtros combinados | 3.1 implementada; clasificación nativa restante pendiente |
+| 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Pendiente |
 | 5 | Acerca del proyecto, autor y novedades | Pendiente |
 | 6 | Internacionalización: interfaz y estrategia de traducción gradual | Pendiente |
@@ -38,3 +38,7 @@ El CI #121 mantiene 5/8 E2E aprobados. Confirmado cero coincidencias con consult
 ### Fase 3.1 — categorías y etiquetas piloto
 
 CI #122: 19/19 CORE y 9/9 Cypress. Se agrega taxonomía con claves estables, categorías de todos los documentos, etiquetas nativas en las dos lecciones de pronunciación, catálogo /tags y filtros combinados con consulta. Dos escenarios Cypress y una prueba CORE adicionales. No se asignan niveles MCER ni se cambian rutas de lecciones. El resto de las 69 lecciones se etiquetará en el siguiente lote. Lockfile de Cypress aún pendiente de versionar. Validación del nuevo SHA pendiente.
+
+### Fase 3.2 — clasificación completa
+
+CI #123: 20/20 CORE, 11/11 E2E. Se añaden etiquetas nativas a las otras 67 lecciones; las dos de pronunciación conservan sus etiquetas. Taxonomía de 53 claves temáticas, sin niveles MCER arbitrarios. No se cambia el cuerpo de las lecciones ni sus rutas. Se incorpora prueba de inventario de las 69 lecciones y E2E de filtro presente. CI del nuevo SHA y lockfile de Cypress pendientes.

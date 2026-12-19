@@ -199,3 +199,19 @@ test('category and native tag filters combine with query without mutating corpus
   assert.deepEqual(filterDocuments(corpus,'grammar','fonetica'),[]);
   assert.equal(filterDocuments(corpus,'','').length,total);
 });
+
+test('all 69 numbered lessons have native taxonomy tags',async()=>{
+  const corpus=await require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')}).loadContent();
+  const lessons=corpus.filter(d=>/(?:^|\/)\d{2}-[^/]+$/.test(d.id));
+  assert.equal(lessons.length,69);
+  const {tags}=require('../plugins/local-search/taxonomy');
+  const native=require('node:fs').readFileSync(path.resolve(__dirname,'../docs/tags.yml'),'utf8');
+  for(const d of lessons){
+    assert.ok(d.tags.length>=2,d.id);
+    for(const t of d.tags){assert.equal(t.label,tags[t.key]);assert.ok(native.includes(t.key+':\n'),t.key);}
+  }
+  const {filterDocuments}=load('src/components/SearchPage/search.ts');
+  const present=filterDocuments(corpus,'verb-tenses','presente');
+  assert.equal(present.length,4);
+  assert.ok(searchDocuments(present,'perfect').length>=2);
+});

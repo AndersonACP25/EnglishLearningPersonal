@@ -1,4 +1,5 @@
 ---
+tags: [ingles-profesional, qa, practica]
 title: "49 · Práctica integrada y rutina de estudio"
 sidebar_position: 4
 description: Cierre de las 49 lecciones con práctica acumulativa, diagnóstico, proyecto final, planificación flexible y evaluación de cuatro habilidades.
