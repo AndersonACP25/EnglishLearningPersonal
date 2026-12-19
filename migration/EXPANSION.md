@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 1 |
+| Presente y comunicación | 10 | 2 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -54,4 +54,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 ## Fase 2 — Presente y comunicación
 
-- 18 — Have y has: definición bilingüe, pronunciación, concordancia, posesión y actividades, contraste be, negación y preguntas, have got, have to, introducción a had y have auxiliar, conversaciones, ejemplos QA, 28 ejercicios y resumen. Tablas originales conservadas; se matiza el uso de do/does. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 18 — Have y has: definición bilingüe, pronunciación, concordancia, posesión y actividades, contraste be, negación y preguntas, have got, have to, introducción a had y have auxiliar, conversaciones, ejemplos QA, 28 ejercicios y resumen. Tablas originales conservadas; se matiza el uso de do/does. CI confirmado en 48914c9; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 19 — Verbos comunes y tercera persona: definición bilingüe, categorías, forma base, 24 verbos adicionales, concordancia, ortografía y pronunciación de -s/-es, contrastes léxicos, patrones de complemento, preposiciones, ejemplos QA, 30 ejercicios y resumen. Se conservan todas las tablas originales y se matizan sus reglas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
