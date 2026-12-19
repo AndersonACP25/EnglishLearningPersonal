@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 4 |
+| Presente y comunicación | 10 | 5 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -60,4 +60,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 20 — Imperativo: definición bilingüe, afirmación y negación, pronombres, cortesía, pronunciación, let's/let, señales, instrucciones secuenciales, condiciones, vocabulario técnico, casos de prueba ficticios, conversaciones, 30 ejercicios y resumen. Se conservan los ejemplos y apartados originales, con matices de puntuación y registro. CI confirmado en a97030b; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 21 — Do y does: definición bilingüe, pronunciación, auxiliar/principal/enfático, preguntas cerradas y WH, sujeto/objeto, preguntas indirectas, negaciones, respuestas cortas, contraste be/modales/have, introducción a did/done, sustitución verbal, ejemplos QA, 30 ejercicios y resumen. Tabla original conservada y reglas matizadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 21 — Do y does: definición bilingüe, pronunciación, auxiliar/principal/enfático, preguntas cerradas y WH, sujeto/objeto, preguntas indirectas, negaciones, respuestas cortas, contraste be/modales/have, introducción a did/done, sustitución verbal, ejemplos QA, 30 ejercicios y resumen. Tabla original conservada y reglas matizadas. CI confirmado en d21951f; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 22 — Make frente a do: definición bilingüe, colocaciones por contexto, pronunciación y conjugación, causativo, make sure, traducciones alternativas, conversaciones, QA, 30 ejercicios y resumen. Tabla y ejemplos originales conservados. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
