@@ -8,7 +8,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
-| Gramática y estructuras | 7 | 0 |
+| Gramática y estructuras | 7 | 7 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
 
@@ -94,8 +94,28 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 31 — Pasado: definición bilingüe, cuatro formas, did/was/were, preguntas de sujeto, marcadores, narración, used to/would, contraste con perfecto, ortografía y pronunciación de -ed, grupos de irregulares, QA, sesión de 60 minutos, 40 ejercicios adicionales y reto oral. Las 100 filas fuente de flashcards conservan exactamente sus celdas y orden. Guía de estudio e índice actualizados con cuatro sesiones de una hora (presente, pasado, futuro y repaso mixto). CI confirmado en 8d63b8b; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 32 — Futuro: definición bilingüe, will/going to, acuerdos y horarios, cuatro formas con will, pronunciación, plazos, cláusulas temporales/condicionales, modales, QA, 40 ejercicios adicionales, sesión de futuro, 15 actividades integradoras y proyecto oral/escrito con sesión mixta de 60 minutos. Tablas originales conservadas. Índice y guía de estudio vinculados al proyecto. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 32 — Futuro: definición bilingüe, will/going to, acuerdos y horarios, cuatro formas con will, pronunciación, plazos, cláusulas temporales/condicionales, modales, QA, 40 ejercicios adicionales, sesión de futuro, 15 actividades integradoras y proyecto oral/escrito con sesión mixta de 60 minutos. Tablas originales conservadas. Índice y guía de estudio vinculados al proyecto. CI confirmado en c68b938; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Tiempos verbales
 
 3 de 3 lecciones ampliadas; 32 de 49 en total. Se conserva la fuente de las 100 flashcards de irregulares. Cronograma flexible de cuatro sesiones de 60 minutos y proyecto integrador de pasado, presente y futuro. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Gramática y estructuras (7 lecciones).
+
+## Fase 5 — Gramática y estructuras
+
+- 33 — Preposiciones: definición bilingüe, complementos, lugar/tiempo/movimiento/relación, in/on/at, duración y plazos, transporte, trayectoria, combinaciones dependientes, preguntas, conversaciones, QA, 40 ejercicios y reto oral. Tablas originales conservadas y reglas contextualizadas. CI confirmado en 015ab87; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 34 — Connectors: definición bilingüe, coherencia/cohesión, clasificación, adición, contraste y concesión, causa/resultado, propósito, condición, tiempo, secuencia, ejemplificación, opinión, puntuación, paralelismo, registro, IPA, párrafos, conversaciones, QA y criterios de aceptación, 40 ejercicios adicionales y reto oral/escrito. Tablas y ejemplos originales conservados. CI confirmado en bc71134; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 35 — Sentence patterns: definición bilingüe, siete patrones, funciones sintácticas, objetos y complementos, sujetos it/there, orden y ampliación por capas, complementación verbal, frases reutilizables, tipos de oración y cláusula, transformaciones, activa/pasiva, conversaciones, QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas; se precisa C y A. CI confirmado en 21fa9ac; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 36 — WH questions: definición bilingüe, preguntas cerradas e informativas, IPA, selección interrogativa, auxiliares y tiempos, sujeto/objeto, negativas, How y What, indirectas, cortesía, contracciones, entonación, seguimiento, conversaciones, QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en 55cbcf1; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 37 — Modal verbs: definición bilingüe, estructuras, IPA, nueve modales y expresiones relacionadas, capacidad y permiso temporal, obligación/prohibición/ausencia de necesidad, deducción, modales continuos/perfectos/pasivos, hipótesis, cortesía, conversaciones, requisitos QA y 40 ejercicios adicionales. Tablas originales conservadas. CI confirmado en 7789b1f; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 38 — Patrones de vocabulario e intensidad: definición bilingüe, contables/incontables, cuantificadores, intensidad, suficiencia/exceso, comparativos, raíces/bases, derivación/flexión, prefijos y sufijos, familias, cognados, falsos amigos, colocaciones, IPA, método de estudio, conversaciones, QA y 40 ejercicios adicionales. Tablas originales conservadas; la lección 39 profundizará en correspondencias entre idiomas. CI confirmado en 5895523; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 39 — Terminaciones: definición bilingüe, correspondencias ampliadas, excepciones y categorías, verbos y adverbios, acentuación e IPA, falsos amigos, método de producción, glosario QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto oral/escrito con sesión sugerida de 60 minutos. Tablas originales conservadas e índice actualizado. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+
+## Cierre editorial de Gramática y estructuras
+
+7 de 7 lecciones ampliadas; 39 de 49 en total. Se incorpora el repaso integrador de las siete lecciones y un proyecto cotidiano/profesional. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Vocabulario (7 lecciones).

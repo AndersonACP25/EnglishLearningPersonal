@@ -7,6 +7,12 @@ title: Introducción
 
 Amplía los patrones de oración, conectores, preguntas, modales y vocabulario después del bloque de tiempos verbales.
 
+<div className="elp-lesson-tags">
+  <span>7 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
+</div>
+
+Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa el [repaso integrador y proyecto final de la lección 39](./39-terminaciones.md#final-project--communicate-clearly), que incluye una sesión complementaria de 60 minutos.
+
 ## Lecciones disponibles
 
 - [33 · Preposiciones de lugar, tiempo y movimiento](./33-preposiciones.md)
