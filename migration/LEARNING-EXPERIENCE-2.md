@@ -9,7 +9,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
 | 5 | Acerca del proyecto, autor y novedades | CI #127 exitoso |
-| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.2 implementada; CI #128 validó 6.1 |
+| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.3.1 implementada; CI #130 validó 6.2 |
 | 7 | Highlight persistente por lección | Pendiente |
 | 8 | Validación y cierre | Pendiente |
 
@@ -66,3 +66,7 @@ Se traduce la portada completa en i18n/en/docusaurus-plugin-content-docs/current
 ### Estabilización CI #129
 
 La compilación inglesa detectó dos enlaces rotos de la portada: ./study-guide.md y ./resources/index.md apuntaban a archivos fuente ausentes del árbol traducido. Se reemplazan por enlaces nativos Link a las rutas públicas /study-guide y /resources, que Docusaurus localiza con el prefijo correspondiente. Se agrega un E2E de navegación a ambos documentos de respaldo. No se deshabilita onBrokenLinks: throw ni se duplica contenido. Pendiente CI del nuevo SHA.
+
+## Fase 6.3.1 — buscador y favoritos
+
+CI #130 confirmado exitoso. Se usa @docusaurus/Translate con identificadores estáticos y catálogo i18n/en/code.json. Se traducen interfaz, mensajes, etiquetas accesibles, categorías y los 53 tags del buscador, sin modificar claves, índice ni rutas. Favoritos comparte almacenamiento entre idiomas y reutiliza la normalización del buscador. Se adapta E2E existente y se agrega escenario bilingüe de filtros y favoritos. El contenido de lecciones y catálogo nativo de tags todavía mantiene sus textos originales. Pendiente validar CI del nuevo SHA.

@@ -14,7 +14,7 @@ import Link from '@docusaurus/Link';
     <img src="/img/elp-logo.svg" alt="EnglishLearningPersonal logo" width="160" height="160" />
   </section>
   <div className="elp-stats"><div><strong>69</strong><span>Lessons</span></div><div><strong>7</strong><span>Sections</span></div><div><strong>200</strong><span>Flashcards</span></div><div><strong>28</strong><span>Interactive exercises</span></div></div>
-  <p className="learning-example" lang="en">English interface: the home page and project presentation are translated. Lessons and interactive tools still use Spanish explanations while translation continues.</p>
+  <p className="learning-example" lang="en">English interface: the home page and project presentation are translated. Search and favorites are available in English. Lessons and other interactive tools still use Spanish explanations while translation continues.</p>
   <h2>Learning tools</h2>
   <div className="elp-tool-grid"><Link className="elp-nav-card" to="/traductor"><span className="elp-card-tag">ES → EN</span><h3>Translator</h3><p>Translate and listen to words.</p><span className="elp-card-action">Open →</span></Link>
 <Link className="elp-nav-card" to="/pronunciacion-audio"><span className="elp-card-tag">Audio</span><h3>Pronunciation</h3><p>Listen and repeat.</p><span className="elp-card-action">Open →</span></Link>

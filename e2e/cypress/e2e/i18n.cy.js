@@ -8,7 +8,7 @@ describe('Internacionalización inicial', () => {
     cy.location('pathname').should('match', /^\/en\/buscar\/?$/);
     cy.get('#elp-search').should('be.enabled').type('Present Simple');
     cy.contains('h2', '51 · Present Simple').should('be.visible');
-    cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'Ver lección').click();
+    cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'View lesson').click();
     cy.location('pathname').should('match', /^\/en\//);
     cy.get('.markdown').should('be.visible');
   });
@@ -43,5 +43,20 @@ describe('Internacionalización inicial', () => {
     cy.contains('a', 'Reference sources').should('have.attr', 'href', '/en/resources').click();
     cy.location('pathname').should('match', /^\/en\/resources\/?$/);
     cy.get('.markdown').should('be.visible');
+  });
+  it('traduce los filtros y comparte favoritos entre idiomas', () => {
+    cy.visit('/en/buscar');
+    cy.get('#elp-category').should('be.enabled').select('verb-tenses');
+    cy.get('#elp-category option:selected').should('have.text', 'Verb tenses');
+    cy.get('#elp-tag').select('presente');
+    cy.get('#elp-tag option:selected').should('have.text', 'Present');
+    cy.get('section[aria-label="Results"] article').should('have.length', 4);
+    cy.contains('h2', '51 · Present Simple').closest('article').find('button[aria-label^="Save to favorites:"]').should('be.enabled').click();
+    cy.visit('/favoritos');
+    cy.contains('h2', '51 · Present Simple').should('be.visible');
+    cy.visit('/en/favoritos');
+    cy.contains('h1', 'Favorites').should('be.visible');
+    cy.contains('h2', '51 · Present Simple').closest('article').find('button[aria-label^="Remove from favorites:"]').should('be.enabled').click();
+    cy.contains('h2', 'No favorites yet').should('be.visible');
   });
 });

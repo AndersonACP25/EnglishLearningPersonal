@@ -1,0 +1,344 @@
+{
+  "search.title": {
+    "message": "Search"
+  },
+  "search.description": {
+    "message": "Find words, rules and examples in your English notes."
+  },
+  "search.placeholder": {
+    "message": "e.g. went, past, linking…"
+  },
+  "search.results": {
+    "message": "Results"
+  },
+  "search.kicker": {
+    "message": "ELP library"
+  },
+  "search.heading": {
+    "message": "Search your notes"
+  },
+  "search.intro": {
+    "message": "Find words, translations, rules and examples from the lessons."
+  },
+  "search.label": {
+    "message": "Search lessons"
+  },
+  "search.clear": {
+    "message": "Clear"
+  },
+  "search.category": {
+    "message": "Category"
+  },
+  "search.allCategories": {
+    "message": "All categories"
+  },
+  "search.tag": {
+    "message": "Tag"
+  },
+  "search.allTags": {
+    "message": "All tags"
+  },
+  "search.exploreTags": {
+    "message": "Explore tags"
+  },
+  "search.reset": {
+    "message": "Reset filters"
+  },
+  "search.loading": {
+    "message": "Loading index…"
+  },
+  "search.error": {
+    "message": "The search index could not be loaded. Reload the page with an internet connection."
+  },
+  "search.empty": {
+    "message": "No matches found. Try another word, a shorter phrase or different filters."
+  },
+  "search.open": {
+    "message": "View lesson →"
+  },
+  "search.more": {
+    "message": "Show more results"
+  },
+  "search.suggestions": {
+    "message": "Explore {count} documents or try a search:"
+  },
+  "search.count.one": {
+    "message": "1 result"
+  },
+  "search.count.other": {
+    "message": "{count} results"
+  },
+  "search.filterTag": {
+    "message": "Filter by tag: {tag}"
+  },
+  "taxonomy.category.fundamentals": {
+    "message": "Fundamentals"
+  },
+  "taxonomy.category.present-communication": {
+    "message": "Present tense and communication"
+  },
+  "taxonomy.category.pronunciation": {
+    "message": "Pronunciation"
+  },
+  "taxonomy.category.verb-tenses": {
+    "message": "Verb tenses"
+  },
+  "taxonomy.category.grammar": {
+    "message": "Grammar and structures"
+  },
+  "taxonomy.category.vocabulary": {
+    "message": "Everyday vocabulary"
+  },
+  "taxonomy.category.professional-english": {
+    "message": "Professional English"
+  },
+  "taxonomy.category.practice": {
+    "message": "Practice"
+  },
+  "taxonomy.category.general": {
+    "message": "Information and guides"
+  },
+  "taxonomy.tag.pronunciacion": {
+    "message": "Pronunciation"
+  },
+  "taxonomy.tag.fonetica": {
+    "message": "Phonetics"
+  },
+  "taxonomy.tag.listening": {
+    "message": "Listening"
+  },
+  "taxonomy.tag.linking": {
+    "message": "Linking"
+  },
+  "taxonomy.tag.vocales": {
+    "message": "Vowels"
+  },
+  "taxonomy.tag.gramatica": {
+    "message": "Grammar"
+  },
+  "taxonomy.tag.vocabulario": {
+    "message": "Vocabulary"
+  },
+  "taxonomy.tag.tiempos-verbales": {
+    "message": "Verb tenses"
+  },
+  "taxonomy.tag.conjugacion": {
+    "message": "Conjugation"
+  },
+  "taxonomy.tag.comunicacion": {
+    "message": "Communication"
+  },
+  "taxonomy.tag.fundamentos": {
+    "message": "Fundamentals"
+  },
+  "taxonomy.tag.ingles-profesional": {
+    "message": "Professional English"
+  },
+  "taxonomy.tag.qa": {
+    "message": "QA"
+  },
+  "taxonomy.tag.practica": {
+    "message": "Practice"
+  },
+  "taxonomy.tag.alfabeto": {
+    "message": "Alphabet"
+  },
+  "taxonomy.tag.numeros": {
+    "message": "Numbers"
+  },
+  "taxonomy.tag.fechas-tiempo": {
+    "message": "Dates and time"
+  },
+  "taxonomy.tag.escritura": {
+    "message": "Writing"
+  },
+  "taxonomy.tag.pronombres": {
+    "message": "Pronouns"
+  },
+  "taxonomy.tag.estructura-oracion": {
+    "message": "Sentence structure"
+  },
+  "taxonomy.tag.familia": {
+    "message": "Family"
+  },
+  "taxonomy.tag.sustantivos": {
+    "message": "Nouns"
+  },
+  "taxonomy.tag.articulos": {
+    "message": "Articles"
+  },
+  "taxonomy.tag.posesivos": {
+    "message": "Possessives"
+  },
+  "taxonomy.tag.cantidades": {
+    "message": "Quantities"
+  },
+  "taxonomy.tag.adjetivos": {
+    "message": "Adjectives"
+  },
+  "taxonomy.tag.preguntas": {
+    "message": "Questions"
+  },
+  "taxonomy.tag.profesiones": {
+    "message": "Occupations"
+  },
+  "taxonomy.tag.presente": {
+    "message": "Present"
+  },
+  "taxonomy.tag.imperativo": {
+    "message": "Imperative"
+  },
+  "taxonomy.tag.simple": {
+    "message": "Simple"
+  },
+  "taxonomy.tag.adverbios": {
+    "message": "Adverbs"
+  },
+  "taxonomy.tag.phrasal-verbs": {
+    "message": "Phrasal verbs"
+  },
+  "taxonomy.tag.continuo": {
+    "message": "Continuous"
+  },
+  "taxonomy.tag.pasado": {
+    "message": "Past"
+  },
+  "taxonomy.tag.verbos-irregulares": {
+    "message": "Irregular verbs"
+  },
+  "taxonomy.tag.futuro": {
+    "message": "Future"
+  },
+  "taxonomy.tag.preposiciones": {
+    "message": "Prepositions"
+  },
+  "taxonomy.tag.conectores": {
+    "message": "Connectors"
+  },
+  "taxonomy.tag.modales": {
+    "message": "Modal verbs"
+  },
+  "taxonomy.tag.formacion-palabras": {
+    "message": "Word formation"
+  },
+  "taxonomy.tag.ortografia": {
+    "message": "Spelling"
+  },
+  "taxonomy.tag.comida": {
+    "message": "Food"
+  },
+  "taxonomy.tag.compras": {
+    "message": "Shopping"
+  },
+  "taxonomy.tag.ropa": {
+    "message": "Clothing"
+  },
+  "taxonomy.tag.colores": {
+    "message": "Colors"
+  },
+  "taxonomy.tag.casa": {
+    "message": "Home"
+  },
+  "taxonomy.tag.aula": {
+    "message": "Classroom"
+  },
+  "taxonomy.tag.lugares": {
+    "message": "Places"
+  },
+  "taxonomy.tag.perfecto": {
+    "message": "Perfect"
+  },
+  "taxonomy.tag.infinitivo": {
+    "message": "Infinitive"
+  },
+  "taxonomy.tag.matematicas": {
+    "message": "Mathematics"
+  },
+  "taxonomy.tag.dinero": {
+    "message": "Money"
+  },
+  "favorites.title": {
+    "message": "Favorites"
+  },
+  "favorites.description": {
+    "message": "Your saved lessons and words."
+  },
+  "favorites.placeholder": {
+    "message": "e.g. past, meeting…"
+  },
+  "favorites.kicker": {
+    "message": "My ELP library"
+  },
+  "favorites.intro": {
+    "message": "Everything you want to study again, in one place."
+  },
+  "favorites.all": {
+    "message": "All"
+  },
+  "favorites.lessons": {
+    "message": "Lessons"
+  },
+  "favorites.words": {
+    "message": "Words and verbs"
+  },
+  "favorites.loading": {
+    "message": "Loading favorites…"
+  },
+  "favorites.explore": {
+    "message": "Explore lessons"
+  },
+  "favorites.practice": {
+    "message": "Practice flashcards"
+  },
+  "favorites.warning": {
+    "message": "Changes may not be saved when you close the browser."
+  },
+  "favorites.note": {
+    "message": "Favorites are stored on this device and do not sync across devices."
+  },
+  "favorites.type": {
+    "message": "Type"
+  },
+  "favorites.search": {
+    "message": "Search favorites"
+  },
+  "favorites.count.one": {
+    "message": "1 saved item"
+  },
+  "favorites.count.other": {
+    "message": "{count} saved items"
+  },
+  "favorites.lesson": {
+    "message": "Lesson"
+  },
+  "favorites.word": {
+    "message": "Word or verb"
+  },
+  "favorites.noMatches": {
+    "message": "No matches"
+  },
+  "favorites.empty": {
+    "message": "No favorites yet"
+  },
+  "favorites.tryFilter": {
+    "message": "Try another filter."
+  },
+  "favorites.emptyHelp": {
+    "message": "Save lessons from the library or words from flashcards."
+  },
+  "favorite.remove": {
+    "message": "Remove from favorites: {title}"
+  },
+  "favorite.save": {
+    "message": "Save to favorites: {title}"
+  },
+  "favorite.saved": {
+    "message": "Saved"
+  },
+  "favorite.button": {
+    "message": "Save"
+  },
+  "favorite.warning": {
+    "message": "Storage is unavailable; changes may be lost."
+  }
+}
