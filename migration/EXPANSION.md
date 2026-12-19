@@ -9,7 +9,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
-| Vocabulario | 7 | 0 |
+| Vocabulario | 7 | 7 |
 | Inglés profesional | 3 | 0 |
 
 ## Registro
@@ -114,8 +114,28 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 38 — Patrones de vocabulario e intensidad: definición bilingüe, contables/incontables, cuantificadores, intensidad, suficiencia/exceso, comparativos, raíces/bases, derivación/flexión, prefijos y sufijos, familias, cognados, falsos amigos, colocaciones, IPA, método de estudio, conversaciones, QA y 40 ejercicios adicionales. Tablas originales conservadas; la lección 39 profundizará en correspondencias entre idiomas. CI confirmado en 5895523; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 39 — Terminaciones: definición bilingüe, correspondencias ampliadas, excepciones y categorías, verbos y adverbios, acentuación e IPA, falsos amigos, método de producción, glosario QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto oral/escrito con sesión sugerida de 60 minutos. Tablas originales conservadas e índice actualizado. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 39 — Terminaciones: definición bilingüe, correspondencias ampliadas, excepciones y categorías, verbos y adverbios, acentuación e IPA, falsos amigos, método de producción, glosario QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto oral/escrito con sesión sugerida de 60 minutos. Tablas originales conservadas e índice actualizado. CI confirmado en 82884ad; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Gramática y estructuras
 
 7 de 7 lecciones ampliadas; 39 de 49 en total. Se incorpora el repaso integrador de las siete lecciones y un proyecto cotidiano/profesional. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Vocabulario (7 lecciones).
+
+## Fase 6 — Vocabulario
+
+- 40 — Comida, alimentos y cantidades: definición bilingüe, food/meal/dish, comidas, categorías ampliadas con IPA, cocina, recipientes y cantidades, contables/incontables, sabores y texturas, preferencias y restricciones, gastronomía dominicana, conversaciones, lista de compras, vocabulario laboral y QA, 40 ejercicios adicionales y reto oral. Tablas originales conservadas; se aclara banana/plantain. CI confirmado en 9defb56; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 41 — Pedir comida, precios y pagos: definición bilingüe, restaurante y menú, atención por etapas, pedidos corteses, modificaciones y restricciones, modalidades de pedido, precios/monedas, medios de pago, cuenta ficticia, incidencias, IPA, conversaciones, POS/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas y aclaraciones contextuales añadidas. CI confirmado en 6870787; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 42 — Colores, ropa y accesorios: definición bilingüe, IPA, tonalidades, color nominal/adjetival, orden de adjetivos, prendas cotidianas/formales, calzado, accesorios, materiales, estampados, contabilidad, verbos y phrasal verbs, fit/match/suit, tallas, compra/cambio, vestimenta, cuidado, e-commerce/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en 223d473; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 43 — La casa: definición bilingüe, tipos de vivienda, habitaciones, construcción, mobiliario y electrodomésticos por espacios con IPA, there is/are, preposiciones, descripción, tareas domésticas, phrasal verbs, mantenimiento, alquiler, conversaciones, oficina en casa y QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en c345e49; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 44 — El aula y materiales de estudio: definición bilingüe, materiales con IPA, mobiliario y tecnología, personas y espacios, asignaturas, instrucciones y aclaraciones, borrow/lend, verbos y patrones académicos, universidad, evaluaciones, plazos, exposiciones, trabajo grupal, clases virtuales, Informática/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 4d16dae; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 45 — Lugares y direcciones: definición bilingüe, comercios y servicios con IPA, entorno urbano, calles, indicaciones, preposiciones, plano ficticio, transporte y vocabulario dominicano, infraestructura, verbos, distancias y duración, conversaciones, diligencias, localización/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 74c7d54; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 46 — 100 palabras: definición bilingüe, 100 colocaciones complementarias, familias, IPA, cronograma de diez sesiones de 30 minutos, recuperación activa, repaso espaciado manual, QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto final con sesión sugerida de 60 minutos. Verificada igualdad exacta de las 100 tarjetas (IDs, categorías, orden y campos) mediante lógica equivalente al parser vigente. Índice actualizado. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+
+## Cierre editorial de Vocabulario
+
+7 de 7 lecciones ampliadas; 46 de 49 en total. Se conservan las flashcards originales sin cambios de implementación. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Inglés profesional (3 lecciones).
