@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 5 |
+| Presente y comunicación | 10 | 6 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -62,4 +62,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 21 — Do y does: definición bilingüe, pronunciación, auxiliar/principal/enfático, preguntas cerradas y WH, sujeto/objeto, preguntas indirectas, negaciones, respuestas cortas, contraste be/modales/have, introducción a did/done, sustitución verbal, ejemplos QA, 30 ejercicios y resumen. Tabla original conservada y reglas matizadas. CI confirmado en d21951f; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 22 — Make frente a do: definición bilingüe, colocaciones por contexto, pronunciación y conjugación, causativo, make sure, traducciones alternativas, conversaciones, QA, 30 ejercicios y resumen. Tabla y ejemplos originales conservados. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 22 — Make frente a do: definición bilingüe, colocaciones por contexto, pronunciación y conjugación, causativo, make sure, traducciones alternativas, conversaciones, QA, 30 ejercicios y resumen. Tabla y ejemplos originales conservados. CI confirmado en 93a2eca; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 23 — Presente simple: definición bilingüe, usos, afirmación/negación/pregunta, concordancia, be, adverbios y expresiones de frecuencia, verbos de estado, contraste con continuo, conversaciones, QA y resultados esperado/real, 32 ejercicios y resumen. Apuntes y ejemplos originales conservados. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
