@@ -10,7 +10,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
 | Vocabulario | 7 | 7 |
-| Inglés profesional | 3 | 1 |
+| Inglés profesional | 3 | 3 |
 
 ## Registro
 
@@ -142,4 +142,12 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 ## Fase 7 — Inglés profesional
 
-- 47 — QA Automation: definición bilingüe, fundamentos y distinciones, requisitos, diseño y ejecución manual, tipos de pruebas, defectos, UI, automatización y ejemplo ilustrativo Playwright/TypeScript, API/SQL, Git/CI/CD, métricas ficticias, reuniones, PR, gramática profesional, entrevistas, IPA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. Pendiente CI y lectura visual/lingüística; ejemplos técnicos no ejecutados contra sistemas reales; Vercel fuera del alcance actual.
+- 47 — QA Automation: definición bilingüe, fundamentos y distinciones, requisitos, diseño y ejecución manual, tipos de pruebas, defectos, UI, automatización y ejemplo ilustrativo Playwright/TypeScript, API/SQL, Git/CI/CD, métricas ficticias, reuniones, PR, gramática profesional, entrevistas, IPA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 16961c7; lectura visual/lingüística pendiente; ejemplos técnicos no ejecutados contra sistemas reales; Vercel fuera del alcance actual.
+
+- 48 — Survival phrases: definición bilingüe, conversación, reparación comunicativa, cortesía, opiniones, necesidades, reuniones, mensajes, diálogos, pronunciación, 40 ejercicios adicionales y reto oral. Tablas originales conservadas.
+
+- 49 — Práctica integrada: definición bilingüe, cuatro habilidades, 65 actividades diagnósticas adicionales con soluciones, proyecto final cotidiano/académico/profesional, entrevista, rúbrica, continuidad flexible de cuatro semanas, herramientas y registro de errores. Tablas y actividades originales conservadas. Índice profesional y guía de estudio actualizados. Pendiente CI y revisión visual/lingüística del cierre.
+
+## Cierre de la ampliación editorial
+
+49 de 49 lecciones ampliadas en siete bloques. Se conserva la estructura original y la implementación de las herramientas. La ampliación editorial no equivale a validación pedagógica independiente, cotejo literal completo del PDF ni certificación MCER. Pendientes revisión visual, lingüística y cotejo del manual fuente. No se solicitó despliegue en Vercel.
