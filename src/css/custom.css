@@ -70,8 +70,6 @@
 .elp-lesson-list {display:grid;gap:.65rem;margin-block:1rem 1.5rem;}
 .elp-lesson-card {display:flex;align-items:center;gap:.85rem;border:1px solid var(--ifm-toc-border-color);border-radius:.75rem;padding:.8rem 1rem;background:var(--ifm-background-surface-color);}
 .elp-lesson-card a {flex:1;font-weight:600;}.elp-lesson-number {background:var(--learning-surface);color:var(--ifm-color-primary);border-radius:.55rem;padding:.4rem .65rem;font-weight:700;font-variant-numeric:tabular-nums;}
-.footer--dark {--ifm-footer-background-color:#082b50;--ifm-footer-color:#e1eaf5;--ifm-footer-link-color:#d0e1f4;--ifm-footer-title-color:#fff;border-top:3px solid #ff851b;}
-.footer__title {letter-spacing:.03em;}.footer__copyright {border-top:1px solid #ffffff30;padding-top:1rem;font-size:.9rem;}.footer__logo {border-radius:.5rem;background:white;padding:.25rem;}
 @media(max-width:600px){.elp-home-hero {grid-template-columns:1fr;}.elp-home-hero img {grid-row:1;}.elp-stats {grid-template-columns:repeat(2,minmax(0,1fr));}.elp-home-actions a{flex:1 1 150px;}}
 @media(prefers-reduced-motion:reduce){.elp-nav-card,.elp-lesson-list ul li a{transition:none;}.elp-nav-card:is(:hover,:focus-visible){transform:none;}}
 
@@ -118,3 +116,25 @@
   .elp-lesson-list ul li a{padding:.75rem;gap:.6rem;}
   .elp-stats div{min-width:0;}
 }
+
+/* Author presentation and native blog author spacing. */
+.elp-author-card {display:flex;align-items:flex-start;gap:1.25rem;padding:1.4rem;border:1px solid var(--ifm-toc-border-color);border-radius:1rem;background:var(--learning-surface);margin:1rem 0 2rem}
+.elp-author-avatar {display:grid;place-items:center;width:100px;height:100px;flex-shrink:0;border-radius:50%;background:var(--ifm-color-primary-darkest);color:#fff;font-size:1.8rem;font-weight:700;overflow:hidden}
+.elp-author-avatar img {width:100%;height:100%;object-fit:cover;display:block}
+.elp-author-info {min-width:0;flex:1}
+.elp-author-info strong {display:block;font-size:1.2rem;margin-bottom:.6rem}
+.elp-author-info p {margin-bottom:.8rem}
+.avatar__intro {display:flex;flex-direction:column;gap:.3rem}
+.avatar__name,.avatar__subtitle {display:block;line-height:1.5}
+.avatar__subtitle {margin-top:.15rem}
+@media(max-width:600px){.elp-author-card{flex-direction:column;align-items:center;text-align:center}.elp-author-avatar{width:84px;height:84px}}
+/* Footer: a quieter hierarchy, larger touch targets and flexible navigation. */
+.footer--dark {--ifm-footer-background-color:#082b50;--ifm-footer-color:#e1eaf5;--ifm-footer-link-color:#d0e1f4;--ifm-footer-title-color:#fff;background:linear-gradient(130deg,#082b50,#0c213b);border-top:3px solid #ff851b;padding:3rem 0 1.4rem}
+.footer__links {row-gap:1.5rem;margin-bottom:2rem}
+.footer__title {font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.9rem}
+.footer__item {margin:.15rem 0}
+.footer__link-item {display:inline-block;padding:.3rem 0;line-height:1.5;font-size:.92rem;transition:color .15s}
+.footer__link-item:hover {color:#fff;text-decoration:underline;text-underline-offset:.2em}
+.footer__logo {border-radius:.7rem;background:#fff;padding:.35rem;margin:0 0 .8rem}
+.footer__copyright {border-top:1px solid #ffffff30;padding-top:1rem;font-size:.85rem;color:#d0e1f4}
+@media(max-width:996px){.footer--dark{padding:2rem 0 1.25rem}.footer__links{row-gap:1.25rem}}

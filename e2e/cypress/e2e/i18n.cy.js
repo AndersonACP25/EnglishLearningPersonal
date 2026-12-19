@@ -1,3 +1,7 @@
+import {conjugation,flashcards,exercises} from '../support/actions/practice';
+import {search} from '../support/actions/search';
+import {selectors} from '../support/selectors';
+
 describe('Internacionalización inicial', () => {
   it('sirve español e inglés sin modificar las rutas originales', () => {
     cy.visit('/');
@@ -6,7 +10,7 @@ describe('Internacionalización inicial', () => {
     cy.get('html').should('have.attr', 'lang', 'en');
     cy.get('a[href="/en/buscar"]').filter(':visible').first().should('contain.text', 'Search').click();
     cy.location('pathname').should('match', /^\/en\/buscar\/?$/);
-    cy.get('#elp-search').should('be.enabled').type('Present Simple');
+    cy.get(selectors.search.input).should('be.enabled').type('Present Simple');
     cy.contains('h2', '51 · Present Simple').should('be.visible');
     cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'View lesson').click();
     cy.location('pathname').should('match', /^\/en\//);
@@ -46,11 +50,11 @@ describe('Internacionalización inicial', () => {
   });
   it('traduce los filtros y comparte favoritos entre idiomas', () => {
     cy.visit('/en/buscar');
-    cy.get('#elp-category').should('be.enabled').select('verb-tenses');
+    search.category('verb-tenses');
     cy.get('#elp-category option:selected').should('have.text', 'Verb tenses');
-    cy.get('#elp-tag').select('presente');
+    search.tag('presente');
     cy.get('#elp-tag option:selected').should('have.text', 'Present');
-    cy.get('section[aria-label="Results"] article').should('have.length', 4);
+    search.articles('en').should('have.length', 4);
     cy.contains('h2', '51 · Present Simple').closest('article').find('button[aria-label^="Save to favorites:"]').should('be.enabled').click();
     cy.visit('/favoritos');
     cy.contains('h2', '51 · Present Simple').should('be.visible');
@@ -73,30 +77,28 @@ describe('Internacionalización inicial', () => {
   it('conserva las conjugaciones y traduce sus controles', () => {
     cy.visit('/en/conjugaciones');
     cy.contains('h3', 'Conjugation comparator').should('be.visible');
-    cy.get('select[id$="-verb"]').select('write');
-    cy.get('select[id$="-person"]').select('She');
-    cy.get('select[id$="-type"]').select('question');
+    conjugation.verb('write');
+    conjugation.person('She');
+    conjugation.type('question');
     cy.get('select[id$="-type"] option:selected').should('have.text', 'Interrogative');
     cy.contains('strong', 'Does she write reports?').should('be.visible');
   });
   it('localiza flashcards sin alterar el contenido de las tarjetas', () => {
     cy.visit('/en/flashcards');
     cy.contains('h2', 'Set up your session').should('be.visible');
-    cy.contains('button', 'Start session').click();
-    cy.contains('button', 'Reveal answer').click();
-    cy.contains('button', 'I remembered').click();
+    flashcards.rateKnown('en');
     cy.window().then(win => expect(Object.values(JSON.parse(win.localStorage.getItem('elp-flashcards-v1') || '{}'))).to.include('known'));
   });
   it('localiza ejercicios y conserva su evaluación', () => {
     cy.visit('/en/ejercicios');
     cy.contains('h1', 'Interactive exercises').should('be.visible');
-    cy.get('[data-testid="exercise-type"]').should('be.enabled').select('fill');
-    cy.contains('button', 'Start practice').click();
-    cy.get('[data-testid="exercise-answer"]').type('zzzzwronganswer');
-    cy.contains('button', 'Check answer').click();
+    exercises.chooseType('fill');
+    exercises.start('en');
+    exercises.answer().type('zzzzwronganswer');
+    exercises.check('en');
     cy.contains('h3', 'Review your answer').should('be.visible');
-    cy.contains('button', 'Next question').click();
-    cy.get('[data-testid="exercise-answer"]').should('have.value', '');
+    exercises.next('en');
+    exercises.answer().should('have.value', '');
   });
   it('localiza los controles del modo de estudio', () => {
     cy.visit('/en/fundamentals/numeros');
@@ -124,7 +126,7 @@ describe('Internacionalización inicial', () => {
   it('localiza el filtro lateral y conserva el enlace al cronograma', () => {
     cy.visit('/en/verb-tenses/');
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('be.visible').type('55');
-    cy.get('.theme-doc-sidebar-container').contains('55 · Past Simple').should('be.visible');
+    cy.get('.theme-doc-sidebar-container').contains('Past Simple').should('be.visible');
     cy.get('.theme-doc-sidebar-container').contains('button', 'Clear').click();
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('have.value', '');
     cy.get('.markdown').contains('a', 'cronograma complementario de tiempos verbales').click();
@@ -134,14 +136,28 @@ describe('Internacionalización inicial', () => {
   });
   it('comparte el progreso de flashcards y preferencias de estudio entre idiomas', () => {
     cy.visit('/en/flashcards');
-    cy.contains('button', 'Start session').click();
-    cy.contains('button', 'Reveal answer').click();
-    cy.contains('button', 'I remembered').click();
+    flashcards.rateKnown('en');
     cy.visit('/flashcards');
     cy.contains('p', '1 marcadas como aprendidas en este dispositivo').should('be.visible');
     cy.visit('/en/fundamentals/numeros');
     cy.get('section[aria-label="Study mode"]').contains('button', 'Enable study mode').should('be.enabled').click();
     cy.visit('/fundamentals/numeros');
     cy.get('section[aria-label="Modo de estudio"]').contains('button', 'Volver a lectura').should('be.visible');
+  });
+  it('navega entre los dos idiomas desde los enlaces del selector', () => {
+    cy.visit('/');
+    cy.get('.navbar a[href="/en/"]').first().should('exist');
+    cy.get('.navbar a[href="/en/"]').first().click({force:true});
+    cy.location('pathname').should('match', /^\/en\/?$/);
+    cy.contains('h1', 'Learn English.').should('be.visible');
+    cy.get('.navbar a[href="/"]').should('exist');
+  });
+  it('muestra la fotografía del autor en ambos idiomas', () => {
+    for (const route of ['/acerca', '/en/acerca']) {
+      cy.visit(route);
+      cy.get(selectors.author.photo).scrollIntoView().should('be.visible').and($img => {
+        expect($img[0].naturalWidth).to.be.greaterThan(0);
+      });
+    }
   });
 });

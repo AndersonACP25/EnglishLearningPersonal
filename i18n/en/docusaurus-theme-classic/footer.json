@@ -5,9 +5,6 @@
   "link.title.Practica": {
     "message": "Practice"
   },
-  "link.title.Mi biblioteca": {
-    "message": "My library"
-  },
   "link.item.label.Inicio": {
     "message": "Home"
   },
@@ -45,6 +42,15 @@
     "message": "Project on GitHub"
   },
   "copyright": {
-    "message": "EnglishLearningPersonal · Learn at your own pace. Practice every day."
+    "message": "© 2026 EnglishLearningPersonal · Created by Anderson Castillo · Learn at your own pace."
+  },
+  "link.title.Proyecto y biblioteca": {
+    "message": "Project and library"
+  },
+  "link.item.label.Etiquetas": {
+    "message": "Tags"
+  },
+  "link.item.label.Recursos": {
+    "message": "Resources"
   }
 }

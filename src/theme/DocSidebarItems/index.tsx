@@ -15,6 +15,14 @@ function filterItems(items: readonly PropSidebarItem[], query: string): PropSide
     return children.length ? [{...item, items: children, collapsed: false, collapsible: false}] : [];
   });
 }
+// Keep original labels for numeric search; remove prefixes only in the rendered tree.
+function displayItems(items: readonly PropSidebarItem[]): PropSidebarItem[] {
+  return items.map(item => {
+    if (item.type === 'category') return {...item, items:displayItems(item.items)};
+    if (item.type === 'link') return {...item,label:item.label.replace(/^\d{2}\s*[·.\-–—]\s*/, '')};
+    return item;
+  });
+}
 function count(items: readonly PropSidebarItem[]): number {
   return items.reduce((sum, item) => sum + (item.type === 'category' ? count(item.items) : item.type === 'link' ? 1 : 0), 0);
 }
@@ -29,7 +37,7 @@ function RootSidebar(props: Props) {
       </label>
       {value && <div className={styles.meta}><span role="status">{count(items)===1 ? translate({id:"sidebar.match.one",message:"1 coincidencia"}) : translate({id:"sidebar.match.other",message:"{count} coincidencias"}, {count:count(items)})}</span><button type="button" onClick={() => setQuery('')}>{translate({id:"sidebar.clear",message:"Limpiar"})}</button></div>}
     </li>
-    {items.length ? <Original {...props} key={value ? 'filtered' : 'all'} items={items}/> : <li className={styles.empty}>{translate({id:"sidebar.empty",message:"No hay lecciones que coincidan."})}</li>}
+    {items.length ? <Original {...props} key={value ? 'filtered' : 'all'} items={displayItems(items)}/> : <li className={styles.empty}>{translate({id:"sidebar.empty",message:"No hay lecciones que coincidan."})}</li>}
   </>;
 }
 export default function DocSidebarItems(props: Props) {

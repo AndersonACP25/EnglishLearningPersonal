@@ -247,3 +247,7 @@ Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/
 ## Resaltados de lectura
 
 Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de lista y elige un color. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización entre dispositivos. Pendiente smoke móvil y modo oscuro.
+
+## Vista previa bilingüe local
+
+`npm start` ejecuta Docusaurus en modo desarrollo para un único idioma. Para probar el selector ES/EN y evitar 404 al navegar entre idiomas, usar `npm run preview:local`, que compila y sirve ambos idiomas en http://localhost:3000/. Para hot reload en inglés, usar `npm run start -- --locale en`. El componente LastUpdated conserva las fechas reales de Git en producción y muestra 19/12/2026 como fecha de referencia en desarrollo, sin el texto de simulación. El sidebar oculta los prefijos numéricos visualmente, pero permite buscar por número y mantiene IDs y rutas.
