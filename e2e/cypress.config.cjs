@@ -11,5 +11,26 @@ module.exports = defineConfig({
     supportFile: 'cypress/support/e2e.js',
     testIsolation: true,
     defaultCommandTimeout: 10000,
+    setupNodeEvents(on,config){
+      // A separate real HTTP origin is used for offline integration testing.
+      // Its server can destroy incoming connections without touching Cypress,
+      // the browser's control channel, or any external network.
+      const {startOfflineServer}=require('./support/offline-server.cjs');
+      let server;
+      on('task',{
+        async 'offline:start'(){
+          if(!server)server=await startOfflineServer(config.projectRoot);
+          server.setOffline(false);
+          return server.origin;
+        },
+        'offline:network'(down){
+          if(!server)throw Error('Offline test server not started');
+          server.setOffline(down);
+          return null;
+        },
+      });
+      on('after:run',async()=>{if(server)await server.close();});
+      return config;
+    },
   },
 });

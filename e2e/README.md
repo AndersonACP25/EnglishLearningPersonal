@@ -28,3 +28,7 @@ Referencias: https://docs.cypress.io/app/core-concepts/best-practices y https://
 ## Transiciones de React (CI #143)
 
 Los tres escenarios de flashcards fallaron por botones separados del DOM durante la transición de estado. El inicio de sesión espera hidratación y lectura de valoraciones locales; las acciones usan data-testid, vuelven a consultar el elemento antes de hacer clic y esperan la transición observable (revelar disponible, respuesta visible, respuesta cerrada). No se añaden esperas fijas, force, reintentos globales ni cambios de timeout. La causa exacta de cada separación no se ha reproducido localmente; el siguiente CI verifica el ajuste.
+
+## Offline Learning
+
+`support/offline-server.cjs` levanta un origen HTTP local aislado en puerto dinámico y sirve los archivos de build sin transformar. Las tareas offline:start y offline:network controlan exclusivamente ese servidor. La prueba de integración descarga desde UI, verifica que el manifiesto no se puede consultar con el servidor desconectado y navega con el navegador (no cy.visit durante la desconexión). `navigator.onLine` puede seguir siendo true: esto comprueba ausencia de respuesta del origen, no modo avión del dispositivo. Se restaura el servidor en afterEach y se cierra en after:run. No requiere servicios externos. Las pruebas manuales de móvil, cancelación y actualización se documentan aparte.

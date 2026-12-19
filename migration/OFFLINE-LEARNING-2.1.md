@@ -5,8 +5,8 @@
 | 1. Inventario y motor de paquetes | CI #147 aprobado |
 | 2. Gestor de descargas | CI #148 aprobado |
 | 3. Experiencia offline | CI #149 aprobado |
-| 4. Actualización, cancelación y almacenamiento | Implementado, CI pendiente |
-| 5. QA CORE, Cypress y móvil | Pendiente |
+| 4. Actualización, cancelación y almacenamiento | CI #150 aprobado |
+| 5. QA CORE, Cypress y móvil | Automatización publicada; CI y dispositivo pendientes |
 | 6. Documentación y release | Pendiente |
 
 Decisión: inventario posterior a build completo ES/EN; hashes SHA-256 del contenido; descarga explícita y activación por puntero tras éxito. Se conserva caché runtime v3 y datos locales. Los grupos se derivan de rutas emitidas; assets JS de todo idioma seleccionado para soportar chunks dinámicos. No se promete ahorro proporcional por bloque. La generación falla si faltan rutas CORE de algún idioma. La interfaz se incorpora en fase 2. Pendientes: validar build real, respuesta de hosting sin transformación de bytes, consistencia ante actualización/evicción, uso de espacio real y pruebas offline en navegador/móvil.
@@ -26,3 +26,7 @@ CI #148 aprobado en ambos jobs. Indicador localizado, hook de conectividad compa
 ### Fase 4
 
 CI #149 aprobado. ID de descarga, cancelación por AbortController antes del commit, staging abandonado, comparación de versión por hash y actualización manual con selección guardada, fecha de descarga, cuota estimada y solicitud explícita de persistencia. No se garantiza que el navegador conserve datos indefinidamente. Las pruebas reales del ciclo de descarga, cancelación y modo avión siguen pendientes.
+
+### Fase 5
+
+CI #150 aprobado. Nuevo escenario de integración con servidor HTTP de pruebas aislado que sirve el build real; tras descarga por UI, corta respuestas del origen y comprueba fallo de manifest no cacheado, navegación de documento a lección y flashcards, persistencia y eliminación. No modifica red del equipo ni simula solo navigator.onLine. Se mantienen pruebas de conectividad UI. Validación de cancelación/rollback y actualización real pendiente; ver checklist móvil. No afirmar éxito hasta CI.

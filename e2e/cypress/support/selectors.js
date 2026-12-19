@@ -1,5 +1,6 @@
 // Stable IDs and semantic landmarks; do not bind tests to CSS module hashes.
 export const selectors = {
+  offline:{estimate:'[data-testid="offline-estimate"]',download:'[data-testid="offline-download"]',pack:'[data-testid="offline-pack"]',empty:'[data-testid="offline-empty"]',cancel:'[data-testid="offline-cancel"]',banner:'[data-testid="connection-banner"]',translator:'[data-testid="translator-offline"]'},
   search: {input:'#elp-search',category:'#elp-category',tag:'#elp-tag',results:lang=>`section[aria-label="${lang==='en'?'Results':'Resultados'}"]`},
   conjugation:{verb:'select[id$="-verb"]',person:'select[id$="-person"]',type:'select[id$="-type"]'},
   flashcards:{start:'[data-testid="flashcard-start"]',reveal:'[data-testid="flashcard-reveal"]',known:'[data-testid="flashcard-known"]',answer:'[data-testid="flashcard-answer"]'},
