@@ -21,7 +21,7 @@ export function capture(root:HTMLElement, selection:Selection|null) {
   if(first<0||last<first) return null;
   const block=nodes[first].parentElement?.closest(selector);
   if(!block || nodes[last].parentElement?.closest(selector)!==block) return null;
-  if([...block.querySelectorAll(excluded)].some(el=>range.intersectsNode(el))) return null;
+  if(Array.from(block.querySelectorAll(excluded)).some(el=>range.intersectsNode(el))) return null;
   const start=nodes.slice(0,first).reduce((n,node)=>n+node.length,0)+range.startOffset;
   const end=nodes.slice(0,last).reduce((n,node)=>n+node.length,0)+range.endOffset;
   const quote=nodes.map(n=>n.data).join('').slice(start,end);

@@ -94,3 +94,7 @@ CI #135 exitoso. Se localiza el filtro del sidebar y sus estados accesibles, se 
 ## Fase 7 — resaltados persistentes
 
 CI #136 exitoso. Resaltador de cuatro colores, selección dentro de párrafo/lista, almacenamiento local por permalink (idiomas separados), restauración con offsets y cita textual única, listado y eliminación individual/total. CSS Custom Highlight API sin alterar DOM gestionado por React, sin dependencias. Se excluyen tablas, controles, código, detalles y tabs. Máximo 100 por documento y 2000 caracteres por selección. Dos CORE y un E2E de selección, recarga y eliminación. Pendiente CI, soporte real en dispositivos, revisión visual y lockfile Cypress.
+
+### Estabilización CI #137
+
+TypeScript detectó TS2488 en dom.ts: NodeListOf<Element> no es iterable según las bibliotecas configuradas. Se utiliza Array.from(querySelectorAll(...)) en lugar de spread, conservando la comprobación de elementos excluidos. No se modifica tsconfig ni se relaja la validación. Pendiente nuevo CI.
