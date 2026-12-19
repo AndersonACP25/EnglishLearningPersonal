@@ -903,3 +903,4 @@ La sesión es opcional. Prioriza la lectura y comunicación oral de cálculos an
 - [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
 - [41 · Pedir comida, precios y pagos](../vocabulary/41-pedir-comida.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
+- [67 · Money and Shopping](../vocabulary/67-dinero-compras.md)

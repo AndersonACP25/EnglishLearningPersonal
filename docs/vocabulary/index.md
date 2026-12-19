@@ -8,7 +8,7 @@ title: Introducción
 Practica el vocabulario del manual en situaciones cotidianas y profesionales.
 
 <div className="elp-lesson-tags">
-  <span>7 lecciones</span><span>Vocabulario cotidiano</span><span>Práctica integradora</span>
+  <span>8 lecciones</span><span>Vocabulario cotidiano</span><span>Práctica integradora</span>
 </div>
 
 Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabras.md#learning-plan--cronograma-de-diez-sesiones) y completa el [proyecto integrador A day in English](./46-100-palabras.md#final-project--a-day-in-english). Puedes practicar las cien palabras originales mediante las [flashcards](/flashcards).
@@ -19,6 +19,7 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 
 - [40 · Comida, alimentos y cantidades](./40-comida.md)
 - [41 · Pedir comida, precios y pagos](./41-pedir-comida.md)
+- [67 · Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)
 - [42 · Colores, ropa y accesorios](./42-colores-ropa.md)
 - [43 · La casa](./43-casa.md)
 - [44 · El aula y los materiales de estudio](./44-aula.md)

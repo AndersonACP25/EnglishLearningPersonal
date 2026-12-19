@@ -626,3 +626,4 @@ Crea un menú ficticio con cinco productos, precios en pesos dominicanos y dos a
 - [38 · Patrones de vocabulario e intensidad](../grammar/38-patrones-vocabulario.md)
 - [40 · Comida, alimentos y cantidades](./40-comida.md)
 - [42 · Colores y ropa](./42-colores-ropa.md)
+- [67 · Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)

@@ -11,7 +11,7 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 5 | 63 | Conjugación y formas verbales | Publicada; CI confirmado en 2195f40 (#104) |
 | 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI confirmado en c1d8b95 (#106); fusionadas |
 | 7 | 66 | Matemáticas básicas en inglés | Publicada; CI pendiente |
-| 8 | 67 | Dinero, monedas, compras y devuelta | Pendiente |
+| 8 | 67 | Dinero, monedas, compras y devuelta | Publicada en rama; CI pendiente |
 | 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
 | 10 | 69 | Trabajos y ocupaciones | Pendiente |
 
@@ -80,3 +80,7 @@ Lecciones 64–65 completas editorialmente: 95 ejercicios con soluciones. Siguie
 ## Fase 7 — Matemáticas básicas
 
 - 66 — Basic Mathematics: teoría bilingüe, símbolos, cuatro operaciones, vocabulario de operandos y resultados, números negativos, tipos de números, desigualdades, fracciones, decimales, porcentajes y puntos porcentuales, razones, potencias, raíces, orden de operaciones, álgebra, redondeo, geometría, estadística, IPA, conversación cotidiana, métricas de QA con denominadores explícitos, 20 errores, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de fundamentos y lección 02 enlazados. 17/20 nuevas lecciones (66 en total). CI y revisión visual/lingüística pendientes. PR #17 fusionado y CI final #106 exitoso.
+
+## Fase 8 — Dinero y compras
+
+- 67 — Money and Shopping: teoría bilingüe, divisas, monedas, billetes, lectura de precios, tiendas, descuentos, métodos de pago, devuelta, facturas, recibos, reembolsos, IPA, cuatro conversaciones, QA, 20 errores, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de vocabulario y lecciones 41/66 enlazados. 18/20 nuevas lecciones (67 en total). CI final y revisión visual/lingüística pendientes. Siguiente fase: 68, terminaciones y patrones ortográficos.
