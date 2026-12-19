@@ -52,6 +52,21 @@ Después de estudiar el mapa de tiempos y las lecciones de pasado y futuro, rese
 
 Prioriza formas frecuentes y reserva las formas perfectas más complejas para sesiones posteriores si lo necesitas. En Mixed Tenses, practica primero pasado simple, presente simple/continuo y futuro con will o going to; después incorpora perfectos según tu progreso. Puedes distribuir las cuatro horas en días diferentes y repetir una sesión cuando sea necesario. No hay una obligación de aprender las doce formas de memoria en cuatro horas.
 
+## Cronogramas complementarios y cierre
+
+Los siguientes planes ya están desarrollados en las lecciones. Puedes sustituir una sesión normal por una complementaria y distribuirlas en varias semanas.
+
+| Plan | Duración sugerida | Enlace |
+| --- | --- | --- |
+| Presente, pasado, futuro y combinación | 4 sesiones de 60 minutos | [Tiempos verbales](#cronograma-complementario--tiempos-verbales) |
+| Gramática y estructuras | 1 sesión de 60 minutos | [Proyecto de gramática](./grammar/39-terminaciones.md#final-project--communicate-clearly) |
+| 100 palabras | 10 sesiones de 30 minutos | [Cronograma de vocabulario](./vocabulary/46-100-palabras.md#learning-plan--cronograma-de-diez-sesiones) |
+| Cierre de vocabulario | 1 sesión de 60 minutos | [A day in English](./vocabulary/46-100-palabras.md#final-project--a-day-in-english) |
+| Diagnóstico y proyecto global | Distribución flexible | [Práctica integrada](./professional-english/49-practica-integrada.md) |
+| Continuidad | 4 semanas flexibles | [Plan de seguimiento](./professional-english/49-practica-integrada.md#four-week-follow-up--continuidad-de-cuatro-semanas) |
+
+Los cuatro primeros planes suman once horas sugeridas de práctica principal, además de los repasos breves. No representan la duración total del manual ni deben realizarse consecutivamente. El proyecto global y las cuatro semanas de continuidad son flexibles.
+
 ## Niveles del inglés y alcance del estudio
 
 El Marco Común Europeo de Referencia describe seis niveles principales. La etapa previa suele llamarse Pre A1; Basic 00 o A0 son etiquetas informales de algunos cursos. Este cuaderno parte de las bases y desarrolla contenidos frecuentes de A1 a B1, con algunas formas de consulta posterior. El nivel real se demuestra usando el idioma, no por terminar un documento.

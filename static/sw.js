@@ -1,5 +1,5 @@
 /* ELP: caché ligera de recursos públicos del mismo origen. */
-const CACHE = 'elp-offline-v1';
+const CACHE = 'elp-offline-v2';
 const PREFIX = 'elp-offline-';
 const OFFLINE = '/offline.html';
 

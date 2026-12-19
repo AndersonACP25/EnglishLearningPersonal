@@ -218,3 +218,7 @@ Posibles próximos pasos: dashboard personal, historial de sesiones, metas, repe
 ## Privacidad y limitaciones
 
 Repositorio público: no publicar secretos, documentos privados ni información personal. El material fonético aproximado y las traducciones automáticas requieren criterio pedagógico. No se ofrece certificación de nivel MCER. Revisar en PC y móvil las herramientas modificadas antes de considerar una fase validada.
+
+### Navegación y traductor renovados
+
+Los siete índices comparten tarjetas de lecciones con numeración 01–49. El filtro del sidebar busca por nombre o número, sin sustituir el buscador de contenido completo. El buscador admite formatos de carga del índice y consulta metadatos de rutas de Docusaurus. El traductor utiliza dos paneles, intercambio de idiomas, audio y copia; conserva los proveedores originales y el envío explícito con Traducir para evitar consultas externas por cada pulsación. El límite se mide en bytes UTF-8. Validar funcionalmente en PC, móvil y modo oscuro tras publicar.
