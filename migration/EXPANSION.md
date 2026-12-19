@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 13 |
+| Fundamentos | 17 | 14 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -38,4 +38,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 12 — Artículos: definición bilingüe, a/an según sonido, the y referencia contextual, artículo cero, nombres geográficos, instituciones, determinantes, selección contextual, pronunciación, ejemplos QA, 24 ejercicios y resumen. Se conservan y matizan las reglas y ejemplos originales. CI confirmado en 8eaf197; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 13 — Determinantes, posesivos y cantidades: definición bilingüe, demostrativos y pronunciación, posesivos, genitivo, whose, cuantificadores, contabilidad, distributivos, orden nominal, ejemplos QA, 27 ejercicios y resumen. Tablas originales conservadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 13 — Determinantes, posesivos y cantidades: definición bilingüe, demostrativos y pronunciación, posesivos, genitivo, whose, cuantificadores, contabilidad, distributivos, orden nominal, ejemplos QA, 27 ejercicios y resumen. Tablas originales conservadas. CI confirmado en f0b539b; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 14 — Pronombres objeto: definición bilingüe, sujeto/objeto, objetos directos e indirectos, verbos con destinatario, preposiciones, pronunciación clara y reducciones, phrasal verbs separables, contraste con posesivos y reflexivos, singular they, ejemplos QA, 25 ejercicios y resumen. Tabla original y ejemplos conservados; se precisa la definición original. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
