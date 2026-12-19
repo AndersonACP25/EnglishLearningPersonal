@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 8 |
+| Fundamentos | 17 | 9 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -28,4 +28,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 07 — Pronombres: definición bilingüe, personas gramaticales, pronunciación aproximada, you, it, singular they y there, concordancia, familias de indefinidos, adjetivos, comparación de sujeto/objeto/posesivos, ejemplos QA, 20 ejercicios y resumen. Tablas originales conservadas; se matiza la clasificación de -where y el imperativo. CI y preview confirmados en d21e175; lectura visual pendiente.
 
-- 08 — To be: definición bilingüe, identidad, estados, am/is/are, afirmación/negación/pregunta, respuestas cortas, WH, contracciones, was/were, will be, formas auxiliares introductorias, it/there, existencia, expresiones cotidianas, ejemplos QA, 27 ejercicios y resumen. Conservadas las tablas originales. Pendiente CI, preview y lectura visual.
+- 08 — To be: definición bilingüe, identidad, estados, am/is/are, afirmación/negación/pregunta, respuestas cortas, WH, contracciones, was/were, will be, formas auxiliares introductorias, it/there, existencia, expresiones cotidianas, ejemplos QA, 27 ejercicios y resumen. Conservadas las tablas originales. CI y preview confirmados en 70dd3d2; lectura visual pendiente.
+
+- 09 — Complementos de to be: definición bilingüe, grupos nominales y determinantes, adjetivos, intensidad, -ed/-ing, adverbios y frases preposicionales, contraste adjetivo/adverbio, preguntas, tiempos, be como enlace o auxiliar, ejemplos QA, 24 ejercicios y resumen. Se conserva la tabla original y se precisan la clasificación de complementos y las reglas de artículos y adjetivos. Pendiente CI, preview y lectura visual.
