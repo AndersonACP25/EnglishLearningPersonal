@@ -15,3 +15,5 @@ Consulta la [práctica integrada y rutina de estudio](../professional-english/49
 - [Ejercicios interactivos](/ejercicios): practica gramática, vocabulario y traducción con corrección inmediata.
 
 - [Favoritos](/favoritos): consulta las lecciones, palabras y verbos que hayas guardado.
+
+- [Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx): compara las doce formas verbales por verbo, pronombre y tipo de oración.
