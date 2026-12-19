@@ -7,6 +7,12 @@ title: Introducción
 
 Puente de pronunciación después de las estructuras básicas. Las lecturas entre corchetes son aproximaciones; no sustituyen el audio ni la transcripción IPA.
 
+<div className="elp-lesson-tags">
+  <span>2 lecciones</span><span>Teoría bilingüe</span><span>Escucha y producción oral</span>
+</div>
+
+Comienza con los contrastes de sonidos, el acento y el habla continua. Después estudia las combinaciones vocálicas y completa el repaso integrador y el proyecto oral de la [lección 29](./29-vocales-juntas.md). Usa el [laboratorio de pronunciación](../practice/pronunciacion.mdx) como complemento, no como evaluador automático de tu voz.
+
 ## Lecciones disponibles
 
 - [28 · Pronunciación y linking](./28-pronunciacion-linking.md)
