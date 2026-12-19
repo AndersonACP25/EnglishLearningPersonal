@@ -12,7 +12,7 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI confirmado en c1d8b95 (#106); fusionadas |
 | 7 | 66 | Matemáticas básicas en inglés | Publicada; CI pendiente |
 | 8 | 67 | Dinero, monedas, compras y devuelta | Publicada en rama; CI pendiente |
-| 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
+| 9 | 68 | Terminaciones y patrones ortográficos | Publicada en rama; CI pendiente |
 | 10 | 69 | Trabajos y ocupaciones | Pendiente |
 
 Objetivo inicial: 20 nuevas lecciones, 69 en total. El desglose sigue el modelo pedagógico de doce formas verbales; no implica que todas tengan la misma estructura morfológica ni frecuencia. Las lecciones 23, 26 y 30–32 se conservan como introducción y consulta; las páginas especializadas profundizarán con enlaces cruzados, evitando duplicación innecesaria.
@@ -84,3 +84,7 @@ Lecciones 64–65 completas editorialmente: 95 ejercicios con soluciones. Siguie
 ## Fase 8 — Dinero y compras
 
 - 67 — Money and Shopping: teoría bilingüe, divisas, monedas, billetes, lectura de precios, tiendas, descuentos, métodos de pago, devuelta, facturas, recibos, reembolsos, IPA, cuatro conversaciones, QA, 20 errores, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de vocabulario y lecciones 41/66 enlazados. 18/20 nuevas lecciones (67 en total). CI final y revisión visual/lingüística pendientes. Siguiente fase: 68, terminaciones y patrones ortográficos.
+
+## Fase 9 — Terminaciones y patrones ortográficos
+
+- 68 — Word Formation and Spelling: 29 correspondencias español-inglés con límites, familias y categorías, prefijos y sufijos, nueve grupos de reglas ortográficas, variantes US/UK, IPA y acento, falsos amigos, método de aprendizaje, conversación, QA, 20 errores frecuentes, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de gramática y lecciones 38/39 enlazados. 19/20 nuevas lecciones (68 en total). CI final y revisión visual/lingüística pendientes. Siguiente fase: 69, trabajos y ocupaciones.

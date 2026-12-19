@@ -607,3 +607,4 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 - [35 · Sentence patterns](./35-sentence-patterns.md)
 - [36 · WH Questions](./36-wh-questions.md)
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
+- [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)
