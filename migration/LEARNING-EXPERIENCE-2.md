@@ -5,13 +5,13 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | Fase | Alcance | Estado |
 | --- | --- | --- |
 | 1 | Buscador y acciones Guardar/Ver lección | CI #122: smoke E2E exitoso |
-| 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | CI #122: 9/9 E2E; lockfile pendiente de versionado |
-| 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
-| 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
+| 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | Lockfile recuperado del CI #138 y versionado; nuevo CI pendiente |
+| 3 | Tags nativos, categorías y filtros combinados | 69/69 etiquetadas; validada en CI #138 |
+| 4 | Tabs, última actualización y SEO | Implementada; CI #138 exitoso |
 | 5 | Acerca del proyecto, autor y novedades | CI #127 exitoso |
-| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.4.2 implementada; CI #135 validó 6.4.1 |
-| 7 | Highlight persistente por lección | Pendiente |
-| 8 | Validación y cierre | Pendiente |
+| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.4.2 validada en CI #136 y regresión #138 |
+| 7 | Highlight persistente por lección | CI #138 exitoso |
+| 8 | Validación y cierre | Cierre técnico implementado; CI y smoke visual pendientes |
 
 Cypress reemplaza la propuesta de Playwright para E2E, no las pruebas unitarias de Node. No instalar dependencias sin lockfile reproducible. Idiomas iniciales: español (predeterminado) e inglés; traducción progresiva. Highlight debe preservar Markdown, accesibilidad y datos locales.
 
@@ -98,3 +98,7 @@ CI #136 exitoso. Resaltador de cuatro colores, selección dentro de párrafo/lis
 ### Estabilización CI #137
 
 TypeScript detectó TS2488 en dom.ts: NodeListOf<Element> no es iterable según las bibliotecas configuradas. Se utiliza Array.from(querySelectorAll(...)) en lugar de spread, conservando la comprobación de elementos excluidos. No se modifica tsconfig ni se relaja la validación. Pendiente nuevo CI.
+
+## Fase 8 — cierre técnico
+
+CI #138 exitoso en el SHA 58e84f091346bd7e6393232341cde0263890befc. Se incorpora el lockfile original generado por npm y recuperado del artefacto cypress-lockfile (ID 17328324003): lockfile v3, 170 entradas, Cypress 16.5.1, registro oficial npm. Se elimina generación temporal y artefacto de lockfile; npm ci instala ambos paquetes y el caché E2E considera ambos lockfiles. No se modifican versiones, pruebas ni código de aplicación. El estado combinado de Vercel para dicho SHA indica build-rate-limit; no se confirma despliegue. Pendiente CI del nuevo SHA, preview, smoke real PC/móvil/modo oscuro y aprobación del propietario. Traducción editorial integral de 69 lecciones fuera del cierre de interfaz.

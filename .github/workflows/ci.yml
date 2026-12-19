@@ -47,18 +47,10 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            e2e/package-lock.json
       - run: npm ci
-      - name: Generar lockfile inicial de Cypress si todavía no existe
-        run: |
-          if [ ! -f e2e/package-lock.json ]; then
-            npm --prefix e2e install --package-lock-only --ignore-scripts --no-audit --no-fund
-          fi
-      - name: Conservar lockfile para versionado
-        uses: actions/upload-artifact@v4
-        with:
-          name: cypress-lockfile
-          path: e2e/package-lock.json
-          retention-days: 7
       - run: npm ci --prefix e2e
       - run: npm run build
       - name: Iniciar servidor y ejecutar smoke E2E

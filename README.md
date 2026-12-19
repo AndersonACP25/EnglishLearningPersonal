@@ -234,7 +234,7 @@ Los siete índices comparten tarjetas de lecciones con numeración 01–69. El f
 
 Cypress es el framework elegido para automatización de navegador. La suite vive en `e2e/` para separar sus dependencias del sitio y conservar el lockfile principal. Usa Node 22. Los casos CORE cubren navegación, búsqueda, favoritos, móvil, conjugaciones, flashcards y ejercicios. No requiere Cypress Cloud ni credenciales.
 
-Instalación inicial: `npm --prefix e2e install` (genera el lockfile de Cypress; debe versionarse). Una vez versionado: `npm ci --prefix e2e`. En una terminal, `npm run build` y `npm run serve -- --port 3000`; en otra, `npm run e2e:open` (interactivo) o `npm run e2e:run` (headless Electron). CI ejecuta el job E2E después de las validaciones CORE y conserva capturas de fallos. La generación temporal del lockfile en CI debe retirarse cuando se versione.
+Instalación reproducible: `npm ci` y `npm ci --prefix e2e`. Ambos lockfiles están versionados; al cambiar dependencias, actualizar el lockfile correspondiente con npm y revisar el diff. En una terminal, `npm run build` y `npm run serve -- --port 3000`; en otra, `npm run e2e:open` (interactivo) o `npm run e2e:run` (headless Electron). CI ejecuta el job E2E después de las validaciones CORE y conserva capturas de fallos. CI utiliza únicamente npm ci para instalar dependencias y conserva las evidencias de fallos.
 
 ## Presentación y descubrimiento
 
