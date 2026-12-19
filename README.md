@@ -38,6 +38,8 @@ Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENT
 | Ejercicios | /ejercicios | Selección múltiple, completar y traducción; explicaciones y repaso de errores. |
 | Favoritos | /favoritos | Guardar lecciones, palabras y verbos; buscar y filtrar. |
 | Modo de estudio | Dentro de las lecciones | Ocultar y revelar celdas de tablas compatibles. |
+| Acerca del proyecto | /acerca | Origen, propósito, autor y tecnologías. |
+| Novedades | /novedades | Blog nativo y seguimiento de la evolución. |
 | PWA | Navegador compatible | Instalación y consulta offline limitada. |
 
 Las funcionalidades se describen según el código de esta revisión; su disponibilidad en producción depende de la fusión y el despliegue. Las 28 preguntas interactivas no incluyen automáticamente los ejercicios escritos de las lecciones.

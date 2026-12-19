@@ -8,7 +8,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | CI #122: 9/9 E2E; lockfile pendiente de versionado |
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
-| 5 | Acerca del proyecto, autor y novedades | Pendiente |
+| 5 | Acerca del proyecto, autor y novedades | Implementada; CI pendiente |
 | 6 | Internacionalización: interfaz y estrategia de traducción gradual | Pendiente |
 | 7 | Highlight persistente por lección | Pendiente |
 | 8 | Validación y cierre | Pendiente |
@@ -46,3 +46,7 @@ CI #123: 20/20 CORE, 11/11 E2E. Se añaden etiquetas nativas a las otras 67 lecc
 ## Fase 4
 
 Se usan Tabs y TabItem nativos en la lección 51 como comparación adicional; se conservan las tablas y los enlaces originales. Last Update muestra la fecha del último cambio Git en los documentos, sin publicar nombres de autores; CI descarga el historial completo. SEO: descripción explícita de portada, keywords generales y configuración del sitemap del preset clásico; se conservan URL canónica, metadatos nativos y tarjeta social existente. Sin nuevas dependencias, sin cambiar rutas. Se añade un escenario Cypress de cambio de pestañas. CI #124: CORE 21/21 confirmado; E2E todavía en ejecución al iniciar el lote. Validación de fechas y metadatos en producción pendiente.
+
+## Fase 5
+
+Se incorpora una página Markdown/MDX independiente en src/pages/acerca.mdx y el blog nativo bajo /novedades, con autor centralizado en blog/authors.yml, dos publicaciones iniciales, feeds RSS y Atom, enlaces en navegación y pie de página, y dos escenarios Cypress. No se agrega CMS, backend ni dependencias. Las publicaciones son borradores editoriales del proyecto para aprobación del propietario; no incluyen datos personales adicionales ni afirmaciones de certificación. CI #125 CORE 21/21 aprobado, E2E aún en curso al consultar. Pendiente validar el nuevo SHA y versionar lockfile de Cypress.
