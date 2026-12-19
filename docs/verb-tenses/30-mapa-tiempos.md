@@ -646,3 +646,7 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 - [52 · Present Continuous](./52-present-continuous.md)
 - [53 · Present Perfect](./53-present-perfect.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
+- [55 · Past Simple](./55-past-simple.md)
+- [56 · Past Continuous](./56-past-continuous.md)
+- [57 · Past Perfect](./57-past-perfect.md)
+- [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)
