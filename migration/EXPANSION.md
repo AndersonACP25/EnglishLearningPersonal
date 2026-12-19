@@ -9,7 +9,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
-| Vocabulario | 7 | 1 |
+| Vocabulario | 7 | 2 |
 | Inglés profesional | 3 | 0 |
 
 ## Registro
@@ -122,4 +122,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 ## Fase 6 — Vocabulario
 
-- 40 — Comida, alimentos y cantidades: definición bilingüe, food/meal/dish, comidas, categorías ampliadas con IPA, cocina, recipientes y cantidades, contables/incontables, sabores y texturas, preferencias y restricciones, gastronomía dominicana, conversaciones, lista de compras, vocabulario laboral y QA, 40 ejercicios adicionales y reto oral. Tablas originales conservadas; se aclara banana/plantain. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 40 — Comida, alimentos y cantidades: definición bilingüe, food/meal/dish, comidas, categorías ampliadas con IPA, cocina, recipientes y cantidades, contables/incontables, sabores y texturas, preferencias y restricciones, gastronomía dominicana, conversaciones, lista de compras, vocabulario laboral y QA, 40 ejercicios adicionales y reto oral. Tablas originales conservadas; se aclara banana/plantain. CI confirmado en 9defb56; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 41 — Pedir comida, precios y pagos: definición bilingüe, restaurante y menú, atención por etapas, pedidos corteses, modificaciones y restricciones, modalidades de pedido, precios/monedas, medios de pago, cuenta ficticia, incidencias, IPA, conversaciones, POS/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas y aclaraciones contextuales añadidas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
