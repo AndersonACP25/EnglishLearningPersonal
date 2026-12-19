@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 6 |
+| Fundamentos | 17 | 7 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -24,4 +24,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 05 — Hora, duración y agenda: definición bilingüe, lectura digital y past/to, formatos de 12/24 horas, partes del día, duración, frecuencia, puntualidad, zonas horarias, reuniones, métricas QA, 18 ejercicios y resumen. Conservadas las tablas originales. CI y preview confirmados en e77496a; lectura visual pendiente.
 
-- 06 — Correo electrónico y caracteres: definición bilingüe, partes del correo y del mensaje, vocabulario, símbolos adicionales y contextualizados, dictado, URL, archivos, redacción profesional, ejemplos QA, errores frecuentes, 16 ejercicios y resumen. Conservadas las tablas originales; se matiza el uso de dot. Pendiente CI, preview y lectura visual.
+- 06 — Correo electrónico y caracteres: definición bilingüe, partes del correo y del mensaje, vocabulario, símbolos adicionales y contextualizados, dictado, URL, archivos, redacción profesional, ejemplos QA, errores frecuentes, 16 ejercicios y resumen. Conservadas las tablas originales; se matiza el uso de dot. CI y preview confirmados en 2e4833e; lectura visual pendiente.
+
+- 07 — Pronombres: definición bilingüe, personas gramaticales, pronunciación aproximada, you, it, singular they y there, concordancia, familias de indefinidos, adjetivos, comparación de sujeto/objeto/posesivos, ejemplos QA, 20 ejercicios y resumen. Tablas originales conservadas; se matiza la clasificación de -where y el imperativo. Pendiente CI, preview y lectura visual.
