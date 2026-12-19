@@ -36,14 +36,14 @@ pnpm-debug.log*
 *.tsbuildinfo
 
 # ==========================================
-# Testing - Playwright
+# Testing - Cypress
 # ==========================================
 /coverage/
 /test-results/
-/playwright-report/
-/playwright/.cache/
-/playwright/.auth/
-/blob-report/
+/e2e/cypress/screenshots/
+/e2e/cypress/videos/
+/e2e/cypress/downloads/
+/e2e/cypress.env.json
 
 # ==========================================
 # Hosting y despliegue

@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, preguntas, comunicacion]
 title: "36 · WH questions y contracciones"
 sidebar_position: 5
 description: Aprende preguntas WH, auxiliares, sujeto y objeto, preguntas indirectas, combinaciones de How, contracciones y conversaciones profesionales.

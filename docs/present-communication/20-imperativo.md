@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, comunicacion, imperativo]
 title: "20 · El imperativo"
 sidebar_position: 4
 description: Aprende el imperativo afirmativo y negativo, las peticiones corteses, sugerencias con let's e instrucciones técnicas y de QA.

@@ -1,0 +1,41 @@
+{
+  "item.label.Lecciones": {
+    "message": "Lessons"
+  },
+  "item.label.Herramientas": {
+    "message": "Tools"
+  },
+  "item.label.Traductor": {
+    "message": "Translator"
+  },
+  "item.label.Pronunciación": {
+    "message": "Pronunciation"
+  },
+  "item.label.Conjugaciones": {
+    "message": "Conjugations"
+  },
+  "item.label.Flashcards": {
+    "message": "Flashcards"
+  },
+  "item.label.Ejercicios": {
+    "message": "Exercises"
+  },
+  "item.label.Etiquetas": {
+    "message": "Tags"
+  },
+  "item.label.Proyecto": {
+    "message": "Project"
+  },
+  "item.label.Acerca del proyecto": {
+    "message": "About the project"
+  },
+  "item.label.Novedades": {
+    "message": "News"
+  },
+  "item.label.Favoritos": {
+    "message": "Favorites"
+  },
+  "item.label.Buscar": {
+    "message": "Search"
+  }
+}

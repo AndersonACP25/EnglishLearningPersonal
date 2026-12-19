@@ -32,7 +32,8 @@ module.exports = function flashcardsPlugin(context) {
     async contentLoaded({content, actions}) {
       const data = await actions.createData('decks.json', JSON.stringify(content));
       actions.setGlobalData({verbs: content.verbs});
-      actions.addRoute({path: '/flashcards', component: '@site/src/components/Flashcards/index.tsx', modules: {decks: data}, exact: true});
+      const base = context.baseUrl || '/';
+      actions.addRoute({path: base + 'flashcards', component: '@site/src/components/Flashcards/index.tsx', modules: {decks: data}, exact: true});
     }
   };
 };

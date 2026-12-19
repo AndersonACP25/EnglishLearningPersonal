@@ -1,9 +1,12 @@
 ---
+tags: [tiempos-verbales, pasado, conjugacion, verbos-irregulares]
 title: "31 · El pasado en inglés"
 sidebar_position: 3
 slug: /verb-tenses/31-pasado
 description: Aprende las cuatro formas del pasado, was y were, did, verbos regulares e irregulares, narración y comunicación profesional.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Tiempos verbales</span><span>Teoría bilingüe</span><span>Verbos irregulares</span><span>Inglés profesional</span>
@@ -550,7 +553,7 @@ Traducción: El líder pregunta qué hizo QA ayer. QA ejecutó las pruebas de hu
 
 ## Sesión de práctica — 60 minutos de pasado
 
-Esta sesión complementa la [guía de estudio](../study-guide.md). No exige memorizar los cien verbos ni dominar las cuatro formas inmediatamente.
+Esta sesión complementa la <Link to="/study-guide">guía de estudio</Link>. No exige memorizar los cien verbos ni dominar las cuatro formas inmediatamente.
 
 | Minutos | Actividad |
 | --- | --- |

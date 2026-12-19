@@ -38,6 +38,8 @@ Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENT
 | Ejercicios | /ejercicios | Selección múltiple, completar y traducción; explicaciones y repaso de errores. |
 | Favoritos | /favoritos | Guardar lecciones, palabras y verbos; buscar y filtrar. |
 | Modo de estudio | Dentro de las lecciones | Ocultar y revelar celdas de tablas compatibles. |
+| Acerca del proyecto | /acerca | Origen, propósito, autor y tecnologías. |
+| Novedades | /novedades | Blog nativo y seguimiento de la evolución. |
 | PWA | Navegador compatible | Instalación y consulta offline limitada. |
 
 Las funcionalidades se describen según el código de esta revisión; su disponibilidad en producción depende de la fusión y el despliegue. Las 28 preguntas interactivas no incluyen automáticamente los ejercicios escritos de las lecciones.
@@ -227,3 +229,21 @@ Repositorio público: no publicar secretos, documentos privados ni información 
 ### Navegación y traductor renovados
 
 Los siete índices comparten tarjetas de lecciones con numeración 01–69. El filtro del sidebar busca por nombre o número, sin sustituir el buscador de contenido completo. El buscador admite formatos de carga del índice y consulta metadatos de rutas de Docusaurus. El traductor utiliza dos paneles, intercambio de idiomas, audio y copia; conserva los proveedores originales y el envío explícito con Traducir para evitar consultas externas por cada pulsación. El límite se mide en bytes UTF-8. Validar funcionalmente en PC, móvil y modo oscuro tras publicar.
+
+## Cypress E2E
+
+Cypress es el framework elegido para automatización de navegador. La suite vive en `e2e/` para separar sus dependencias del sitio y conservar el lockfile principal. Usa Node 22. Los casos CORE cubren navegación, búsqueda, favoritos, móvil, conjugaciones, flashcards y ejercicios. No requiere Cypress Cloud ni credenciales.
+
+Instalación reproducible: `npm ci` y `npm ci --prefix e2e`. Ambos lockfiles están versionados; al cambiar dependencias, actualizar el lockfile correspondiente con npm y revisar el diff. En una terminal, `npm run build` y `npm run serve -- --port 3000`; en otra, `npm run e2e:open` (interactivo) o `npm run e2e:run` (headless Electron). CI ejecuta el job E2E después de las validaciones CORE y conserva capturas de fallos. CI utiliza únicamente npm ci para instalar dependencias y conserva las evidencias de fallos.
+
+## Presentación y descubrimiento
+
+El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, categoría y etiqueta. Las 69 lecciones se clasifican por temas, no por niveles MCER arbitrarios. La lección 51 incluye una comparación con Tabs nativos; se conservan sus tablas. La fecha de última actualización se obtiene del historial Git (requiere historial disponible en el entorno de compilación). La portada tiene descripción SEO y se genera un sitemap con el preset clásico; se mantiene la imagen social existente. No se requieren dependencias adicionales.
+
+## Internacionalización progresiva
+
+Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, pie de página, portada, presentación, guía de estudio, novedades y las ocho interfaces interactivas cuentan con traducción inglesa. Se conservan las explicaciones originales de las 69 lecciones y los datos educativos bilingües. El catálogo de etiquetas mantiene sus claves y rutas. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
+
+## Resaltados de lectura
+
+Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de lista y elige un color. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización entre dispositivos. Pendiente smoke móvil y modo oscuro.

@@ -15,3 +15,14 @@
 .result p { font-size: .95rem; margin-bottom: .5rem; }
 .result span { font-size: .85rem; font-weight: 600; color: var(--ifm-color-primary); }
 @media (max-width: 480px) { .inputRow { flex-wrap: wrap; } .inputRow input { flex-basis: 100%; } .inputRow button { width: 100%; } }
+
+.resultActions { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.75rem; border-top:1px solid var(--ifm-toc-border-color); padding-top:.75rem; margin-top:.75rem; }
+.lessonLink { font-weight:650; display:inline-flex; align-items:center; min-height:40px; }
+@media(max-width:480px){.resultActions{gap:.5rem;} .result{padding:.85rem;}}
+
+.filters {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:.8rem;margin-top:1rem;}
+.filters select {display:block;width:100%;min-width:0;padding:.65rem;margin-top:.35rem;border:1px solid var(--ifm-toc-border-color);border-radius:.55rem;font:inherit;background:var(--ifm-background-surface-color);color:var(--ifm-font-color-base);}
+.filterActions,.metadata {display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;margin:.5rem 0;}
+.metadata span,.tag {background:var(--learning-surface);border:1px solid var(--ifm-toc-border-color);border-radius:999px;padding:.15rem .55rem;font-size:.78rem;color:var(--ifm-color-primary);font-weight:600;}
+.tag {cursor:pointer;font-family:inherit;}
+.tag:hover {border-color:var(--ifm-color-primary);}

@@ -1,8 +1,11 @@
 ---
+tags: [tiempos-verbales, pasado, simple, conjugacion]
 title: "55 · Past Simple — Pasado simple a profundidad"
 sidebar_position: 3.1
 description: Aprende el pasado simple con verbos regulares e irregulares, did, was y were, pronunciación de -ed, hábitos pasados y narración.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
@@ -599,7 +602,7 @@ Las correcciones corresponden al significado y registro neutro indicado. Did + V
 
 ## Study session — Práctica sugerida de 60 minutos
 
-La sesión puede sustituir la hora de pasado ya prevista en el [cronograma complementario](../study-guide.md#cronograma-complementario--tiempos-verbales). No añade una obligación de estudio.
+La sesión puede sustituir la hora de pasado ya prevista en el <Link to="/study-guide#cronograma-complementario--tiempos-verbales">cronograma complementario</Link>. No añade una obligación de estudio.
 
 | Minutos | Actividad |
 | --- | --- |

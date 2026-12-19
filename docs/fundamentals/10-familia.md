@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, vocabulario, familia]
 title: "10 · La familia"
 sidebar_position: 11
 description: Aprende el vocabulario familiar, los parentescos, los posesivos y las estructuras para describir relaciones en inglés.

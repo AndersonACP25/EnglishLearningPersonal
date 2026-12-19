@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, numeros, vocabulario]
 title: "03 · Números ordinales"
 sidebar_position: 4
 description: Aprende a formar y utilizar ordinales en fechas, posiciones, pisos, instrucciones y situaciones profesionales.

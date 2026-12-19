@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, phrasal-verbs, comunicacion]
 title: "25 · Get y phrasal verbs de uso frecuente"
 sidebar_position: 9
 description: Aprende los significados de get y los phrasal verbs, sus partículas, conjugación, separación, pronombres y aplicaciones cotidianas y profesionales.

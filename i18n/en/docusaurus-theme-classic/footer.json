@@ -1,0 +1,50 @@
+{
+  "link.title.Aprende": {
+    "message": "Learn"
+  },
+  "link.title.Practica": {
+    "message": "Practice"
+  },
+  "link.title.Mi biblioteca": {
+    "message": "My library"
+  },
+  "link.item.label.Inicio": {
+    "message": "Home"
+  },
+  "link.item.label.Guía de estudio": {
+    "message": "Study guide"
+  },
+  "link.item.label.Buscar lecciones": {
+    "message": "Find lessons"
+  },
+  "link.item.label.Traductor": {
+    "message": "Translator"
+  },
+  "link.item.label.Pronunciación": {
+    "message": "Pronunciation"
+  },
+  "link.item.label.Conjugaciones": {
+    "message": "Conjugations"
+  },
+  "link.item.label.Flashcards": {
+    "message": "Flashcards"
+  },
+  "link.item.label.Ejercicios": {
+    "message": "Exercises"
+  },
+  "link.item.label.Favoritos": {
+    "message": "Favorites"
+  },
+  "link.item.label.Acerca del proyecto": {
+    "message": "About the project"
+  },
+  "link.item.label.Novedades": {
+    "message": "News"
+  },
+  "link.item.label.Proyecto en GitHub": {
+    "message": "Project on GitHub"
+  },
+  "copyright": {
+    "message": "EnglishLearningPersonal · Learn at your own pace. Practice every day."
+  }
+}

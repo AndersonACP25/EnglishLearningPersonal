@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, casa]
 title: "43 · La casa"
 sidebar_position: 5
 description: Aprende vocabulario de viviendas, habitaciones, mobiliario, electrodomésticos, tareas domésticas y descripciones con práctica bilingüe.

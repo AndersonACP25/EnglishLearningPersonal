@@ -150,3 +150,89 @@ test('favorites canonicalize routes, persist toggles and notify listeners',()=>{
     unsubscribe();
   }finally{if(old)Object.defineProperty(globalThis,'window',old);else delete globalThis.window;}
 });
+
+// Contract between the generated index and the search route; exercise the real plugin.
+test('search plugin supplies a synchronous generated JSON module and indexes real lessons',async()=>{
+  const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
+  const content=await plugin.loadContent();
+  let route, generated;
+  await plugin.contentLoaded({content,actions:{createData:async(name,value)=>{generated=JSON.parse(value);return '/generated/'+name;},addRoute:value=>{route=value;}}});
+  assert.equal(route.modules.indexData,'/generated/search-index.json');
+  const docs=readSearchIndex(generated);
+  assert.ok(docs.length>=69);
+  assert.ok(searchDocuments(docs,'pronunciacion').length>0);
+  assert.ok(searchDocuments(docs,'Present Simple').length>0);
+  assert.ok(docs.some(d=>d.route==='/conjugaciones'));
+});
+
+test('normalization preserves letters and strips only combining accents',()=>{
+  const {normalize}=load('src/components/SearchPage/search.ts');
+  assert.equal(normalize('Present Simple'),'present simple');
+  assert.equal(normalize('PRONUNCIACIÓN'),'pronunciacion');
+  assert.equal(normalize('went'),'went');
+  assert.equal(normalize('  QA Automation  '),'qa automation');
+});
+
+test('generated search corpus contains normalized title and content after JSON serialization',async()=>{
+  const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
+  const corpus=readSearchIndex(JSON.parse(JSON.stringify({version:2,documents:await plugin.loadContent()})));
+  assert.ok(corpus.length>=69);
+  for(const d of corpus){
+    assert.equal(d.searchTitle, normalizeForTest(d.title));
+    assert.equal(d.searchText, normalizeForTest(d.text));
+  }
+  const present=searchDocuments(corpus,'  PRESENT   SIMPLE  ');
+  assert.ok(present.some(r=>r.doc.id.endsWith('51-present-simple')));
+  assert.ok(searchDocuments(corpus,'pronunciacion').some(r=>r.doc.searchTitle.includes('pronunciacion')||r.doc.searchText.includes('pronunciacion')));
+  assert.deepEqual(searchDocuments(corpus,'zzzzelpnoresultzzzz'),[]);
+  function normalizeForTest(value){return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();}
+});
+
+test('category and native tag filters combine with query without mutating corpus',async()=>{
+  const {filterDocuments}=load('src/components/SearchPage/search.ts');
+  const corpus=await require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')}).loadContent();
+  const total=corpus.length;
+  const pronunciation=filterDocuments(corpus,'pronunciation','fonetica');
+  assert.equal(pronunciation.length,2);
+  assert.ok(pronunciation.every(d=>d.category==='pronunciation' && d.tags.some(t=>t.key==='fonetica')));
+  assert.ok(searchDocuments(pronunciation,'pronunciacion').length>0);
+  assert.deepEqual(filterDocuments(corpus,'grammar','fonetica'),[]);
+  assert.equal(filterDocuments(corpus,'','').length,total);
+});
+
+test('all 69 numbered lessons have native taxonomy tags',async()=>{
+  const corpus=await require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')}).loadContent();
+  const lessons=corpus.filter(d=>/(?:^|\/)\d{2}-[^/]+$/.test(d.id));
+  assert.equal(lessons.length,69);
+  const {tags}=require('../plugins/local-search/taxonomy');
+  const native=require('node:fs').readFileSync(path.resolve(__dirname,'../docs/tags.yml'),'utf8');
+  for(const d of lessons){
+    assert.ok(d.tags.length>=2,d.id);
+    for(const t of d.tags){assert.equal(t.label,tags[t.key]);assert.ok(native.includes(t.key+':\n'),t.key);}
+  }
+  const {filterDocuments}=load('src/components/SearchPage/search.ts');
+  const present=filterDocuments(corpus,'verb-tenses','presente');
+  assert.equal(present.length,4);
+  assert.ok(searchDocuments(present,'perfect').length>=2);
+});
+
+// Translation contract: native tag keys, URLs and search labels must stay aligned.
+test('English taxonomy preserves all native tag keys and permalinks',()=>{
+  const fs=require('node:fs');
+  const read=file=>fs.readFileSync(path.resolve(__dirname,'..',file),'utf8');
+  const parse=source=>Object.fromEntries([...source.matchAll(/^([a-z-]+):\n  label: ("[^"]+")\n  permalink: (\/[^\n]+)$/gm)].map(m=>[m[1],{label:JSON.parse(m[2]),permalink:m[3]}]));
+  const es=parse(read('docs/tags.yml'));
+  const en=parse(read('i18n/en/docusaurus-plugin-content-docs/current/tags.yml'));
+  const messages=JSON.parse(read('i18n/en/code.json'));
+  assert.equal(Object.keys(es).length,53);
+  assert.deepEqual(Object.keys(en).sort(),Object.keys(es).sort());
+  for(const key of Object.keys(es)){
+    assert.equal(en[key].permalink,es[key].permalink,key);
+    assert.equal(en[key].label,messages['taxonomy.tag.'+key].message,key);
+  }
+});
+test('localized lesson favorites share the same canonical identity',()=>{
+  const {lessonFavorite}=load('src/components/Favorites/store.ts');
+  assert.deepEqual(lessonFavorite('Present Simple','/en/verb-tenses/present-simple/?q=1#top'),lessonFavorite('Present Simple','/verb-tenses/present-simple'));
+  assert.equal(lessonFavorite('Home','/en/').id,'lesson:/');
+});

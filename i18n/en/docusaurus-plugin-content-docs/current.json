@@ -1,0 +1,42 @@
+{
+  "sidebar.learningSidebar.category.Fundamentos": {
+    "message": "Fundamentals",
+    "description": "The label for category Fundamentos in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Presente y comunicación": {
+    "message": "Present tense and communication",
+    "description": "The label for category Presente y comunicación in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Fonética y pronunciación": {
+    "message": "Phonetics and pronunciation",
+    "description": "The label for category Fonética y pronunciación in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Tiempos verbales": {
+    "message": "Verb tenses",
+    "description": "The label for category Tiempos verbales in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Gramática y estructuras": {
+    "message": "Grammar and structures",
+    "description": "The label for category Gramática y estructuras in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Vocabulario cotidiano": {
+    "message": "Everyday vocabulary",
+    "description": "The label for category Vocabulario cotidiano in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Inglés profesional y práctica": {
+    "message": "Professional English and practice",
+    "description": "The label for category Inglés profesional y práctica in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Práctica adicional": {
+    "message": "Additional practice",
+    "description": "The label for category Práctica adicional in sidebar learningSidebar"
+  },
+  "sidebar.learningSidebar.category.Recursos": {
+    "message": "Resources",
+    "description": "The label for category Recursos in sidebar learningSidebar"
+  },
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  }
+}

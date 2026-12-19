@@ -21,6 +21,8 @@ jobs:
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
       - uses: actions/setup-node@v6
         with:
           node-version: '22'
@@ -31,3 +33,44 @@ jobs:
       - run: npm test
       - run: npm run typecheck
       - run: npm run build
+
+  e2e:
+    name: Cypress E2E
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            e2e/package-lock.json
+      - run: npm ci
+      - run: npm ci --prefix e2e
+      - run: npm run build
+      - name: Iniciar servidor y ejecutar smoke E2E
+        run: |
+          npm run serve -- --host localhost --port 3000 > /tmp/elp-server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 60); do
+            if curl --fail --silent http://localhost:3000/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://localhost:3000/ >/dev/null
+          npm run e2e:run
+      - name: Evidencias de fallos E2E
+        if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: cypress-failure-evidence
+          path: |
+            e2e/cypress/screenshots/
+            /tmp/elp-server.log
+          if-no-files-found: ignore
+          retention-days: 7

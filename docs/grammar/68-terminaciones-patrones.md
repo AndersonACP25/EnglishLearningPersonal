@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, formacion-palabras, ortografia, vocabulario]
 title: "68 · Word Formation and Spelling — Terminaciones y patrones ortográficos"
 sidebar_position: 8.1
 description: Amplía tu vocabulario con correspondencias español-inglés, familias de palabras, prefijos, sufijos, reglas ortográficas y excepciones.

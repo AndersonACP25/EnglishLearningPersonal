@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, presente, continuo, conjugacion]
 title: "52 · Present Continuous — Presente continuo a profundidad"
 sidebar_position: 2.2
 description: Domina el presente continuo, am/is/are, formación y pronunciación de -ing, acciones temporales, cambios, acuerdos futuros y contrastes.

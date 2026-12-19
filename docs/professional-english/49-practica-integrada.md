@@ -1,8 +1,11 @@
 ---
+tags: [ingles-profesional, qa, practica]
 title: "49 · Práctica integrada y rutina de estudio"
 sidebar_position: 4
 description: Cierre de las 49 lecciones con práctica acumulativa, diagnóstico, proyecto final, planificación flexible y evaluación de cuatro habilidades.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Inglés profesional</span><span>Repaso global</span><span>Proyecto final</span><span>Autoevaluación</span>
@@ -131,7 +134,7 @@ Consulta las [fuentes de referencia](../resources/index.md) del manual para ampl
 | Vocabulario | 40–46 | Desenvolverte en situaciones cotidianas y recuperar palabras. |
 | Inglés profesional | 47–49 | Explicar pruebas, pedir aclaraciones y comunicar resultados. |
 
-Utiliza la [guía de estudio](../study-guide.md) para navegar por el cronograma. Estos bloques no equivalen a niveles oficiales del MCER ni a una certificación.
+Utiliza la <Link to="/study-guide">guía de estudio</Link> para navegar por el cronograma. Estos bloques no equivalen a niveles oficiales del MCER ni a una certificación.
 
 ## Four skills — Las cuatro habilidades
 
@@ -486,7 +489,7 @@ El objetivo es detectar patrones. Si repites un error, vuelve a la explicación 
 
 ## Temas relacionados
 
-- [Guía de estudio](../study-guide.md)
+- <Link to="/study-guide">Guía de estudio</Link>
 - [Fundamentos](../fundamentals/index.md)
 - [Presente y comunicación](../present-communication/index.md)
 - [Pronunciación](../pronunciation/index.md)

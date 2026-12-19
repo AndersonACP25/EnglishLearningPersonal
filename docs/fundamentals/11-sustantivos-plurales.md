@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, gramatica, sustantivos]
 title: "11 · Sustantivos y plurales"
 sidebar_position: 12
 description: Aprende los tipos de sustantivos, la contabilidad, los plurales regulares e irregulares y su pronunciación.

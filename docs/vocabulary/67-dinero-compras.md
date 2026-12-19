@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, compras, dinero, comunicacion]
 title: "67 · Money and Shopping — Dinero, monedas, compras y devuelta"
 sidebar_position: 3.1
 description: Aprende a leer precios, pagar, pedir cambio, entender descuentos y conversar en tiendas en inglés.

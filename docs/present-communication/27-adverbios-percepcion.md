@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, adverbios, comunicacion]
 title: "27 · Adverbios y percepción"
 sidebar_position: 11
 description: Aprende los adverbios, formación, posición, grado, percepción y diferencias con los adjetivos. Repasa las diez lecciones del bloque.

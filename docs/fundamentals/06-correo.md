@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, comunicacion, escritura]
 title: "06 · Correo electrónico y caracteres"
 sidebar_position: 7
 description: Aprende a dictar correos, pronunciar símbolos, leer direcciones web y comunicarte por email en inglés.

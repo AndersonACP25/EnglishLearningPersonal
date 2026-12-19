@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, numeros, vocabulario]
 title: "02 · Números, cantidades, decimales y porcentajes"
 sidebar_position: 3
 description: Aprende a leer cantidades, números grandes, dinero, decimales, fracciones, porcentajes y métricas en inglés.

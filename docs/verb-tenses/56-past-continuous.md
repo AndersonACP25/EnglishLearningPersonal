@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, pasado, continuo, conjugacion]
 title: "56 · Past Continuous — Pasado continuo a profundidad"
 sidebar_position: 3.2
 description: Aprende was y were con -ing, acciones simultáneas, interrupciones, when y while, narración, pronunciación y contrastes temporales.

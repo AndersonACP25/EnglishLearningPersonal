@@ -5,3 +5,6 @@
 .options label { display: flex; gap: .45rem; align-items: center; font-size: .9rem; }
 .reveal { border: 1px solid var(--ifm-toc-border-color); background: var(--ifm-background-surface-color); color: var(--ifm-color-primary); border-radius: .4rem; padding: .3rem .65rem; font: inherit; font-size: .85rem; cursor: pointer; }
 .reveal:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
+
+.headingActions {display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.65rem;}
+@media(max-width:480px){.headingActions{justify-content:flex-start;width:100%;}}

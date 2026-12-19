@@ -1,8 +1,11 @@
 ---
+tags: [tiempos-verbales, futuro, perfecto, continuo, conjugacion]
 title: "62 · Future Perfect Continuous — Futuro perfecto continuo a profundidad"
 sidebar_position: 4.4
 description: Domina will have been y -ing, duración hasta una referencia futura, contrastes, planificación de QA y repaso de las doce formas verbales.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
@@ -653,7 +656,7 @@ Estas preguntas orientan la selección; no representan todos los usos posibles. 
 
 ## Study session — Sesión integradora de 60 minutos
 
-Esta propuesta puede sustituir la hora de futuro del [cronograma complementario](../study-guide.md#cronograma-complementario--tiempos-verbales). No añade tiempo obligatorio.
+Esta propuesta puede sustituir la hora de futuro del <Link to="/study-guide#cronograma-complementario--tiempos-verbales">cronograma complementario</Link>. No añade tiempo obligatorio.
 
 | Minutos | Actividad |
 | --- | --- |

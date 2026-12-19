@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, tiempos-verbales, presente, simple]
 title: "23 · Presente simple"
 sidebar_position: 7
 description: Aprende el presente simple, sus estructuras, usos, concordancia, expresiones de frecuencia y diferencias con el presente continuo.

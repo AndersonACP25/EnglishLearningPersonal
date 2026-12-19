@@ -1,5 +1,6 @@
 const fs = require('node:fs/promises');
 const path = require('node:path');
+const {categories, tags: tagLabels} = require('./taxonomy');
 
 async function walk(directory) {
   const entries = await fs.readdir(directory, {withFileTypes: true});
@@ -24,7 +25,14 @@ function parseDocument(source, relativePath) {
   const defaultRoute = '/' + [dirname === '.' ? '' : dirname, basename === 'index' ? '' : routeName].filter(Boolean).join('/');
   const route = slug ? (slug.startsWith('/') ? slug : '/' + [path.posix.dirname(id) === '.' ? '' : path.posix.dirname(id), slug].filter(Boolean).join('/')) : defaultRoute;
   const text = body.replace(/<[^>]+>/g, ' ').replace(/!?(\[([^\]]+)\])\([^)]+\)/g, '$2').replace(/^\s*:::\w*\s*/gm, '').replace(/\|/g, ' · ').replace(/^[\s#*-]+$/gm, '').replace(/\s+/g, ' ').trim();
-  return {id, title, route, text};
+  // Prepare the search corpus at build time. Keep the display text unchanged.
+  const fold = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  const section = id.split('/')[0];
+  const category = Object.hasOwn(categories, section) ? section : 'general';
+  // Native front matter tags use a controlled inline array of taxonomy keys.
+  const tagLine = metadata.match(/^tags:\s*\[([^\]\r\n]*)\]\s*$/m);
+  const tags = tagLine ? [...new Set(tagLine[1].split(',').map(key => key.trim().replace(/^['"]|['"]$/g, '')).filter(key => Object.hasOwn(tagLabels, key)))] : [];
+  return {id, title, route, text, searchTitle: fold(title), searchText: fold(text), category, categoryLabel: categories[category], tags: tags.map(key => ({key, label: tagLabels[key]}))};
 }
 
 module.exports = function localSearchPlugin(context) {
@@ -37,8 +45,9 @@ module.exports = function localSearchPlugin(context) {
       return Promise.all(files.map(async file => parseDocument(await fs.readFile(file, 'utf8'), path.relative(root, file).split(path.sep).join('/'))));
     },
     async contentLoaded({content, actions}) {
-      const index = await actions.createData('search-index.json', JSON.stringify({documents: content}));
-      actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: {path: index, __import: true}}, exact: true});
+      const index = await actions.createData('search-index.json', JSON.stringify({version: 3, documents: content}));
+      const base = context.baseUrl || '/';
+      actions.addRoute({path: base + 'buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
     }
   };
 };

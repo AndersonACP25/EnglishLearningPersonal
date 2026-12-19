@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, preposiciones, fechas-tiempo]
 title: "33 · Preposiciones de lugar, tiempo y movimiento"
 sidebar_position: 2
 description: Aprende las preposiciones de lugar, tiempo, movimiento y relación, sus contrastes y aplicaciones cotidianas y profesionales.

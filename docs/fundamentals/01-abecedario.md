@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, pronunciacion, alfabeto]
 title: "01 · Abecedario y sonidos de las letras"
 sidebar_position: 2
 description: Aprende las 26 letras del inglés, sus nombres, el deletreo y sus usos cotidianos y profesionales.

@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, ingles-profesional, practica]
 title: "46 · 100 palabras de uso cotidiano y profesional"
 sidebar_position: 8
 slug: /vocabulary/46-100-palabras

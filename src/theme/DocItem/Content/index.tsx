@@ -1,3 +1,4 @@
+import Highlights from '@site/src/components/Highlights';
 import React, {type ComponentProps} from 'react';
 import Content from '@theme-original/DocItem/Content';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
@@ -9,5 +10,5 @@ import Toolbar from '@site/src/components/StudyMode/Toolbar';
 
 export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {metadata} = useDoc();
-  return <StudyProvider><FavoriteButton item={lessonFavorite(metadata.title, metadata.permalink)}/><Toolbar/><Content {...props}/></StudyProvider>;
+  return <StudyProvider><Toolbar action={<FavoriteButton item={lessonFavorite(metadata.title, metadata.permalink)}/>}/><Highlights key={metadata.permalink} lessonKey={metadata.permalink}><Content {...props}/></Highlights></StudyProvider>;
 }

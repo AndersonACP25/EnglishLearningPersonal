@@ -1,4 +1,5 @@
 ---
+tags: [pronunciacion, fonetica, linking, listening, practica]
 title: "28 · Pronunciación y linking"
 sidebar_position: 2
 description: Aprende fonemas, IPA, vocales, consonantes, acentuación, ritmo, entonación y linking con ejercicios de percepción y producción oral.

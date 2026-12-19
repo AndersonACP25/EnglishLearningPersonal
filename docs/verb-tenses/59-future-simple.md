@@ -1,8 +1,11 @@
 ---
+tags: [tiempos-verbales, futuro, simple, conjugacion]
 title: "59 · Future Simple — Futuro simple a profundidad"
 sidebar_position: 4.1
 description: Aprende will, won't, shall, be going to, predicciones, decisiones, promesas, acuerdos, cláusulas temporales y condiciones.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Comunicación</span><span>Práctica</span>
@@ -634,7 +637,7 @@ Las correcciones corresponden al significado indicado y al inglés estándar neu
 
 ## Study session — Práctica flexible de 60 minutos
 
-Esta sesión puede sustituir la hora de futuro del [cronograma complementario](../study-guide.md#cronograma-complementario--tiempos-verbales). No añade una obligación.
+Esta sesión puede sustituir la hora de futuro del <Link to="/study-guide#cronograma-complementario--tiempos-verbales">cronograma complementario</Link>. No añade una obligación.
 
 | Minutos | Actividad |
 | --- | --- |

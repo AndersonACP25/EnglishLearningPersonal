@@ -1,0 +1,11 @@
+{
+  "title": {
+    "message": "ELP News"
+  },
+  "description": {
+    "message": "The evolution of EnglishLearningPersonal: new lessons, tools and improvements."
+  },
+  "sidebar.title": {
+    "message": "Recent posts"
+  }
+}

@@ -1,3 +1,4 @@
+import {translate as t} from '@docusaurus/Translate';
 import React, {useId, useState} from 'react';
 import {useSpeech} from './useSpeech';
 import styles from './styles.module.css';
@@ -22,47 +23,47 @@ export default function Pronunciation({initialText = '', examples = []}: Props) 
 
   return (
     <section className={styles.player} aria-labelledby={id + '-title'}>
-      <h2 id={id + '-title'}>Escucha y repite</h2>
-      <p>Escribe una palabra o frase en inglés. Escúchala, repítela y compara tu pronunciación.</p>
-      <label htmlFor={id + '-text'}>Texto en inglés</label>
+      <h2 id={id + '-title'}>{t({id:"pronunciation.title",message:"Escucha y repite"})}</h2>
+      <p>{t({id:"pronunciation.intro",message:"Escribe una palabra o frase en inglés. Escúchala, repítela y compara tu pronunciación."})}</p>
+      <label htmlFor={id + '-text'}>{t({id:"pronunciation.text",message:"Texto en inglés"})}</label>
       <textarea id={id + '-text'} rows={3} lang="en" maxLength={500} value={text} placeholder="Example: How are you today?" onChange={event => setText(event.target.value)} />
       <div className={styles.settings}>
         <div>
-          <label htmlFor={id + '-accent'}>Acento</label>
+          <label htmlFor={id + '-accent'}>{t({id:"audio.accent",message:"Acento"})}</label>
           <select id={id + '-accent'} value={lang} onChange={event => {setLang(event.target.value); setVoice('');}}>
-            <option value="en-US">Estados Unidos</option>
-            <option value="en-GB">Reino Unido</option>
+            <option value="en-US">{t({id:"audio.us",message:"Estados Unidos"})}</option>
+            <option value="en-GB">{t({id:"audio.uk",message:"Reino Unido"})}</option>
           </select>
         </div>
         <div>
-          <label htmlFor={id + '-voice'}>Voz</label>
+          <label htmlFor={id + '-voice'}>{t({id:"pronunciation.voice",message:"Voz"})}</label>
           <select id={id + '-voice'} value={voice} onChange={event => setVoice(event.target.value)}>
-            <option value="">Automática</option>
+            <option value="">{t({id:"pronunciation.automatic",message:"Automática"})}</option>
             {voices.map(item => <option key={item.voiceURI} value={item.voiceURI}>{item.name}</option>)}
           </select>
         </div>
         <div>
-          <label htmlFor={id + '-rate'}>Velocidad</label>
+          <label htmlFor={id + '-rate'}>{t({id:"audio.rate",message:"Velocidad"})}</label>
           <select id={id + '-rate'} value={rate} onChange={event => setRate(Number(event.target.value))}>
-            <option value={0.65}>0.65× · Muy lenta</option>
-            <option value={0.8}>0.8× · Lenta</option>
-            <option value={1}>1× · Normal</option>
-            <option value={1.2}>1.2× · Rápida</option>
+            <option value={0.65}>{t({id:"pronunciation.verySlow",message:"0.65× · Muy lenta"})}</option>
+            <option value={0.8}>{t({id:"pronunciation.slow",message:"0.8× · Lenta"})}</option>
+            <option value={1}>{t({id:"pronunciation.normal",message:"1× · Normal"})}</option>
+            <option value={1.2}>{t({id:"pronunciation.fast",message:"1.2× · Rápida"})}</option>
           </select>
         </div>
       </div>
       <div className={styles.actions}>
-        <button type="button" className="button button--primary" disabled={!speech.supported || !text.trim()} onClick={() => play()}> {speech.speaking ? 'Volver a escuchar' : '▶ Escuchar'}</button>
-        <button type="button" className="button button--outline button--secondary" disabled={!speech.speaking} onClick={speech.stop}>Detener</button>
-        <button type="button" className="button button--outline button--secondary" disabled={!text} onClick={() => {speech.stop(); setText('');}}>Limpiar</button>
+        <button type="button" className="button button--primary" disabled={!speech.supported || !text.trim()} onClick={() => play()}> {speech.speaking ? t({id:"pronunciation.replay",message:"Volver a escuchar"}) : t({id:"pronunciation.play",message:"▶ Escuchar"})}</button>
+        <button type="button" className="button button--outline button--secondary" disabled={!speech.speaking} onClick={speech.stop}>{t({id:"pronunciation.stop",message:"Detener"})}</button>
+        <button type="button" className="button button--outline button--secondary" disabled={!text} onClick={() => {speech.stop(); setText('');}}>{t({id:"pronunciation.clear",message:"Limpiar"})}</button>
       </div>
       {examples.length > 0 && <div className={styles.examples}>
-        <h3>Ejemplos para practicar</h3>
+        <h3>{t({id:"pronunciation.examples",message:"Ejemplos para practicar"})}</h3>
         {examples.map(example => <button type="button" key={example} lang="en" className="button button--outline button--primary" onClick={() => {setText(example); if (speech.supported) play(example);}}>{example}</button>)}
       </div>}
-      <p role="status" aria-live="polite" className={styles.status}>{speech.error || (!speech.supported ? 'La reproducción de voz requiere un navegador compatible.' : speech.speaking ? 'Reproduciendo…' : 'Listo para escuchar.')}</p>
-      {speech.supported && voices.length === 0 && <p className={styles.status}>No se ha detectado una voz específica para este acento. El navegador puede elegir otra voz disponible.</p>}
-      <small>La voz es sintética y depende del navegador y del sistema. Algunas voces necesitan conexión a Internet. No sustituye una grabación de un hablante nativo.</small>
+      <p role="status" aria-live="polite" className={styles.status}>{speech.error || (!speech.supported ? t({id:"pronunciation.unsupported",message:"La reproducción de voz requiere un navegador compatible."}) : speech.speaking ? t({id:"pronunciation.playing",message:"Reproduciendo…"}) : t({id:"pronunciation.ready",message:"Listo para escuchar."}))}</p>
+      {speech.supported && voices.length === 0 && <p className={styles.status}>{t({id:"pronunciation.noVoice",message:"No se ha detectado una voz específica para este acento. El navegador puede elegir otra voz disponible."})}</p>}
+      <small>{t({id:"pronunciation.disclaimer",message:"La voz es sintética y depende del navegador y del sistema. Algunas voces necesitan conexión a Internet. No sustituye una grabación de un hablante nativo."})}</small>
     </section>
   );
 }

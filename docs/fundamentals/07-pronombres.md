@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, gramatica, pronombres]
 title: "07 · Pronombres personales e indefinidos"
 sidebar_position: 8
 description: Aprende los pronombres personales e indefinidos, la concordancia verbal y la construcción de oraciones en inglés.

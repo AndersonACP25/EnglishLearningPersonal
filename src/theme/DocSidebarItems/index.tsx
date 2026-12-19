@@ -1,3 +1,4 @@
+import {translate} from '@docusaurus/Translate';
 import React, {useMemo, useState} from 'react';
 import Original from '@theme-original/DocSidebarItems';
 import type {Props} from '@theme/DocSidebarItems';
@@ -23,12 +24,12 @@ function RootSidebar(props: Props) {
   const items = useMemo(() => value ? filterItems(props.items, value) : props.items, [props.items, value]);
   return <>
     <li className={styles.filter}>
-      <label htmlFor={undefined}>Filtrar lecciones
-        <input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder="Ej. 23, presente…" aria-label="Filtrar lecciones del menú" />
+      <label>{translate({id:"sidebar.filter",message:"Filtrar lecciones"})}
+        <input type="search" value={query} onChange={event => setQuery(event.target.value)} placeholder={translate({id:"sidebar.placeholder",message:"Ej. 23, presente…"})} aria-label={translate({id:"sidebar.filterLabel",message:"Filtrar lecciones del menú"})} />
       </label>
-      {value && <div className={styles.meta}><span role="status">{count(items)} coincidencias</span><button type="button" onClick={() => setQuery('')}>Limpiar</button></div>}
+      {value && <div className={styles.meta}><span role="status">{count(items)===1 ? translate({id:"sidebar.match.one",message:"1 coincidencia"}) : translate({id:"sidebar.match.other",message:"{count} coincidencias"}, {count:count(items)})}</span><button type="button" onClick={() => setQuery('')}>{translate({id:"sidebar.clear",message:"Limpiar"})}</button></div>}
     </li>
-    {items.length ? <Original {...props} key={value ? 'filtered' : 'all'} items={items}/> : <li className={styles.empty}>No hay lecciones que coincidan.</li>}
+    {items.length ? <Original {...props} key={value ? 'filtered' : 'all'} items={items}/> : <li className={styles.empty}>{translate({id:"sidebar.empty",message:"No hay lecciones que coincidan."})}</li>}
   </>;
 }
 export default function DocSidebarItems(props: Props) {

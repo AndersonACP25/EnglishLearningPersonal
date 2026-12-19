@@ -1,0 +1,1007 @@
+{
+  "search.title": {
+    "message": "Search"
+  },
+  "search.description": {
+    "message": "Find words, rules and examples in your English notes."
+  },
+  "search.placeholder": {
+    "message": "e.g. went, past, linking…"
+  },
+  "search.results": {
+    "message": "Results"
+  },
+  "search.kicker": {
+    "message": "ELP library"
+  },
+  "search.heading": {
+    "message": "Search your notes"
+  },
+  "search.intro": {
+    "message": "Find words, translations, rules and examples from the lessons."
+  },
+  "search.label": {
+    "message": "Search lessons"
+  },
+  "search.clear": {
+    "message": "Clear"
+  },
+  "search.category": {
+    "message": "Category"
+  },
+  "search.allCategories": {
+    "message": "All categories"
+  },
+  "search.tag": {
+    "message": "Tag"
+  },
+  "search.allTags": {
+    "message": "All tags"
+  },
+  "search.exploreTags": {
+    "message": "Explore tags"
+  },
+  "search.reset": {
+    "message": "Reset filters"
+  },
+  "search.loading": {
+    "message": "Loading index…"
+  },
+  "search.error": {
+    "message": "The search index could not be loaded. Reload the page with an internet connection."
+  },
+  "search.empty": {
+    "message": "No matches found. Try another word, a shorter phrase or different filters."
+  },
+  "search.open": {
+    "message": "View lesson →"
+  },
+  "search.more": {
+    "message": "Show more results"
+  },
+  "search.suggestions": {
+    "message": "Explore {count} documents or try a search:"
+  },
+  "search.count.one": {
+    "message": "1 result"
+  },
+  "search.count.other": {
+    "message": "{count} results"
+  },
+  "search.filterTag": {
+    "message": "Filter by tag: {tag}"
+  },
+  "taxonomy.category.fundamentals": {
+    "message": "Fundamentals"
+  },
+  "taxonomy.category.present-communication": {
+    "message": "Present tense and communication"
+  },
+  "taxonomy.category.pronunciation": {
+    "message": "Pronunciation"
+  },
+  "taxonomy.category.verb-tenses": {
+    "message": "Verb tenses"
+  },
+  "taxonomy.category.grammar": {
+    "message": "Grammar and structures"
+  },
+  "taxonomy.category.vocabulary": {
+    "message": "Everyday vocabulary"
+  },
+  "taxonomy.category.professional-english": {
+    "message": "Professional English"
+  },
+  "taxonomy.category.practice": {
+    "message": "Practice"
+  },
+  "taxonomy.category.general": {
+    "message": "Information and guides"
+  },
+  "taxonomy.tag.pronunciacion": {
+    "message": "Pronunciation"
+  },
+  "taxonomy.tag.fonetica": {
+    "message": "Phonetics"
+  },
+  "taxonomy.tag.listening": {
+    "message": "Listening"
+  },
+  "taxonomy.tag.linking": {
+    "message": "Linking"
+  },
+  "taxonomy.tag.vocales": {
+    "message": "Vowels"
+  },
+  "taxonomy.tag.gramatica": {
+    "message": "Grammar"
+  },
+  "taxonomy.tag.vocabulario": {
+    "message": "Vocabulary"
+  },
+  "taxonomy.tag.tiempos-verbales": {
+    "message": "Verb tenses"
+  },
+  "taxonomy.tag.conjugacion": {
+    "message": "Conjugation"
+  },
+  "taxonomy.tag.comunicacion": {
+    "message": "Communication"
+  },
+  "taxonomy.tag.fundamentos": {
+    "message": "Fundamentals"
+  },
+  "taxonomy.tag.ingles-profesional": {
+    "message": "Professional English"
+  },
+  "taxonomy.tag.qa": {
+    "message": "QA"
+  },
+  "taxonomy.tag.practica": {
+    "message": "Practice"
+  },
+  "taxonomy.tag.alfabeto": {
+    "message": "Alphabet"
+  },
+  "taxonomy.tag.numeros": {
+    "message": "Numbers"
+  },
+  "taxonomy.tag.fechas-tiempo": {
+    "message": "Dates and time"
+  },
+  "taxonomy.tag.escritura": {
+    "message": "Writing"
+  },
+  "taxonomy.tag.pronombres": {
+    "message": "Pronouns"
+  },
+  "taxonomy.tag.estructura-oracion": {
+    "message": "Sentence structure"
+  },
+  "taxonomy.tag.familia": {
+    "message": "Family"
+  },
+  "taxonomy.tag.sustantivos": {
+    "message": "Nouns"
+  },
+  "taxonomy.tag.articulos": {
+    "message": "Articles"
+  },
+  "taxonomy.tag.posesivos": {
+    "message": "Possessives"
+  },
+  "taxonomy.tag.cantidades": {
+    "message": "Quantities"
+  },
+  "taxonomy.tag.adjetivos": {
+    "message": "Adjectives"
+  },
+  "taxonomy.tag.preguntas": {
+    "message": "Questions"
+  },
+  "taxonomy.tag.profesiones": {
+    "message": "Occupations"
+  },
+  "taxonomy.tag.presente": {
+    "message": "Present"
+  },
+  "taxonomy.tag.imperativo": {
+    "message": "Imperative"
+  },
+  "taxonomy.tag.simple": {
+    "message": "Simple"
+  },
+  "taxonomy.tag.adverbios": {
+    "message": "Adverbs"
+  },
+  "taxonomy.tag.phrasal-verbs": {
+    "message": "Phrasal verbs"
+  },
+  "taxonomy.tag.continuo": {
+    "message": "Continuous"
+  },
+  "taxonomy.tag.pasado": {
+    "message": "Past"
+  },
+  "taxonomy.tag.verbos-irregulares": {
+    "message": "Irregular verbs"
+  },
+  "taxonomy.tag.futuro": {
+    "message": "Future"
+  },
+  "taxonomy.tag.preposiciones": {
+    "message": "Prepositions"
+  },
+  "taxonomy.tag.conectores": {
+    "message": "Connectors"
+  },
+  "taxonomy.tag.modales": {
+    "message": "Modal verbs"
+  },
+  "taxonomy.tag.formacion-palabras": {
+    "message": "Word formation"
+  },
+  "taxonomy.tag.ortografia": {
+    "message": "Spelling"
+  },
+  "taxonomy.tag.comida": {
+    "message": "Food"
+  },
+  "taxonomy.tag.compras": {
+    "message": "Shopping"
+  },
+  "taxonomy.tag.ropa": {
+    "message": "Clothing"
+  },
+  "taxonomy.tag.colores": {
+    "message": "Colors"
+  },
+  "taxonomy.tag.casa": {
+    "message": "Home"
+  },
+  "taxonomy.tag.aula": {
+    "message": "Classroom"
+  },
+  "taxonomy.tag.lugares": {
+    "message": "Places"
+  },
+  "taxonomy.tag.perfecto": {
+    "message": "Perfect"
+  },
+  "taxonomy.tag.infinitivo": {
+    "message": "Infinitive"
+  },
+  "taxonomy.tag.matematicas": {
+    "message": "Mathematics"
+  },
+  "taxonomy.tag.dinero": {
+    "message": "Money"
+  },
+  "favorites.title": {
+    "message": "Favorites"
+  },
+  "favorites.description": {
+    "message": "Your saved lessons and words."
+  },
+  "favorites.placeholder": {
+    "message": "e.g. past, meeting…"
+  },
+  "favorites.kicker": {
+    "message": "My ELP library"
+  },
+  "favorites.intro": {
+    "message": "Everything you want to study again, in one place."
+  },
+  "favorites.all": {
+    "message": "All"
+  },
+  "favorites.lessons": {
+    "message": "Lessons"
+  },
+  "favorites.words": {
+    "message": "Words and verbs"
+  },
+  "favorites.loading": {
+    "message": "Loading favorites…"
+  },
+  "favorites.explore": {
+    "message": "Explore lessons"
+  },
+  "favorites.practice": {
+    "message": "Practice flashcards"
+  },
+  "favorites.warning": {
+    "message": "Changes may not be saved when you close the browser."
+  },
+  "favorites.note": {
+    "message": "Favorites are stored on this device and do not sync across devices."
+  },
+  "favorites.type": {
+    "message": "Type"
+  },
+  "favorites.search": {
+    "message": "Search favorites"
+  },
+  "favorites.count.one": {
+    "message": "1 saved item"
+  },
+  "favorites.count.other": {
+    "message": "{count} saved items"
+  },
+  "favorites.lesson": {
+    "message": "Lesson"
+  },
+  "favorites.word": {
+    "message": "Word or verb"
+  },
+  "favorites.noMatches": {
+    "message": "No matches"
+  },
+  "favorites.empty": {
+    "message": "No favorites yet"
+  },
+  "favorites.tryFilter": {
+    "message": "Try another filter."
+  },
+  "favorites.emptyHelp": {
+    "message": "Save lessons from the library or words from flashcards."
+  },
+  "favorite.remove": {
+    "message": "Remove from favorites: {title}"
+  },
+  "favorite.save": {
+    "message": "Save to favorites: {title}"
+  },
+  "favorite.saved": {
+    "message": "Saved"
+  },
+  "favorite.button": {
+    "message": "Save"
+  },
+  "favorite.warning": {
+    "message": "Storage is unavailable; changes may be lost."
+  },
+  "translator.kicker": {
+    "message": "ELP tools"
+  },
+  "translator.title": {
+    "message": "Translator"
+  },
+  "translator.intro": {
+    "message": "Translate words and phrases. Listen to how they sound."
+  },
+  "translator.output": {
+    "message": "Translation"
+  },
+  "translator.pronunciation": {
+    "message": "English pronunciation"
+  },
+  "translator.privacy": {
+    "message": "Translation: MyMemory · IPA: Free Dictionary API · Browser audio. Text is sent to external services only when you translate. Do not enter private data. Internet access is required and service limits apply."
+  },
+  "translator.description": {
+    "message": "Translate and listen to English words and phrases."
+  },
+  "translator.swap": {
+    "message": "Swap languages"
+  },
+  "translator.placeholder": {
+    "message": "Type or paste text…"
+  },
+  "translator.clear": {
+    "message": "Clear text"
+  },
+  "translator.listenSourceStop": {
+    "message": "Listen to source text or stop audio"
+  },
+  "translator.listenSource": {
+    "message": "Listen to source text"
+  },
+  "translator.listenTargetStop": {
+    "message": "Listen to translation or stop audio"
+  },
+  "translator.listenTarget": {
+    "message": "Listen to translation"
+  },
+  "translator.copy": {
+    "message": "Copy translation"
+  },
+  "translator.listenEnglish": {
+    "message": "Listen to English or stop audio"
+  },
+  "translator.spanish": {
+    "message": "Spanish"
+  },
+  "translator.english": {
+    "message": "English"
+  },
+  "translator.timeout": {
+    "message": "The request timed out. Try again."
+  },
+  "translator.connection": {
+    "message": "Could not connect."
+  },
+  "translator.copyError": {
+    "message": "Automatic copying failed. Select the text to copy it."
+  },
+  "translator.loading": {
+    "message": "Translating…"
+  },
+  "translator.copied": {
+    "message": "Copied"
+  },
+  "translator.limit": {
+    "message": "Reduce the text to 500 bytes."
+  },
+  "translator.direction": {
+    "message": "Spanish and English · Text translation"
+  },
+  "translator.submit": {
+    "message": "Translate"
+  },
+  "translator.noIPA": {
+    "message": "IPA is not available for this request. You can listen to the text."
+  },
+  "translator.source": {
+    "message": "Text in {language}"
+  },
+  "translator.target": {
+    "message": "Translation in {language}"
+  },
+  "audio.accent": {
+    "message": "Accent"
+  },
+  "audio.rate": {
+    "message": "Speed"
+  },
+  "audio.us": {
+    "message": "United States"
+  },
+  "audio.uk": {
+    "message": "United Kingdom"
+  },
+  "translator.invalid": {
+    "message": "Enter between 1 and 500 bytes of text."
+  },
+  "translator.unavailable": {
+    "message": "The translation service is unavailable."
+  },
+  "translator.quota": {
+    "message": "Translation failed. The service limit may have been reached."
+  },
+  "pronunciation.title": {
+    "message": "Listen and repeat"
+  },
+  "pronunciation.intro": {
+    "message": "Type an English word or phrase. Listen, repeat and compare your pronunciation."
+  },
+  "pronunciation.text": {
+    "message": "English text"
+  },
+  "pronunciation.voice": {
+    "message": "Voice"
+  },
+  "pronunciation.automatic": {
+    "message": "Automatic"
+  },
+  "pronunciation.verySlow": {
+    "message": "0.65× · Very slow"
+  },
+  "pronunciation.slow": {
+    "message": "0.8× · Slow"
+  },
+  "pronunciation.normal": {
+    "message": "1× · Normal"
+  },
+  "pronunciation.fast": {
+    "message": "1.2× · Fast"
+  },
+  "pronunciation.stop": {
+    "message": "Stop"
+  },
+  "pronunciation.clear": {
+    "message": "Clear"
+  },
+  "pronunciation.examples": {
+    "message": "Practice examples"
+  },
+  "pronunciation.noVoice": {
+    "message": "No voice was found for this accent. The browser may select another available voice."
+  },
+  "pronunciation.disclaimer": {
+    "message": "Speech is synthetic and depends on your browser and system. Some voices require internet access. It does not replace a native speaker recording."
+  },
+  "pronunciation.replay": {
+    "message": "Listen again"
+  },
+  "pronunciation.play": {
+    "message": "▶ Listen"
+  },
+  "pronunciation.unsupported": {
+    "message": "Speech playback requires a compatible browser."
+  },
+  "pronunciation.playing": {
+    "message": "Playing…"
+  },
+  "pronunciation.ready": {
+    "message": "Ready to listen."
+  },
+  "audio.playError": {
+    "message": "Audio playback failed. Check your device's language voices and try again."
+  },
+  "audio.startError": {
+    "message": "Audio could not start in this browser."
+  },
+  "conjugation.affirmative": {
+    "message": "Affirmative"
+  },
+  "conjugation.negative": {
+    "message": "Negative"
+  },
+  "conjugation.question": {
+    "message": "Interrogative"
+  },
+  "conjugation.copied": {
+    "message": "Text copied."
+  },
+  "conjugation.copyError": {
+    "message": "Automatic copying failed. Select and copy the text manually."
+  },
+  "conjugation.noAudio": {
+    "message": "Audio is unavailable in this browser."
+  },
+  "conjugation.title": {
+    "message": "Conjugation comparator"
+  },
+  "conjugation.noDeck": {
+    "message": "The irregular verb catalog could not be loaded. Regular verbs are still available."
+  },
+  "conjugation.all": {
+    "message": "All"
+  },
+  "conjugation.disclaimer": {
+    "message": "Grammar structure examples; some verbs and subjects need a specific context to sound natural. Negative forms are shown without contractions."
+  },
+  "conjugation.listen": {
+    "message": "Listen"
+  },
+  "conjugation.copy": {
+    "message": "Copy"
+  },
+  "conjugation.copyAll": {
+    "message": "Copy comparison"
+  },
+  "conjugation.stop": {
+    "message": "Stop audio"
+  },
+  "conjugation.reset": {
+    "message": "Reset"
+  },
+  "conjugation.verb": {
+    "message": "Verb"
+  },
+  "conjugation.person": {
+    "message": "Pronoun"
+  },
+  "conjugation.type": {
+    "message": "Sentence type"
+  },
+  "conjugation.tense": {
+    "message": "Tense"
+  },
+  "conjugation.count": {
+    "message": "{count} verbs available · Change the options to compare structures."
+  },
+  "conjugation.variants": {
+    "message": "Catalog variants: {variants}. The first form is used for examples."
+  },
+  "conjugation.listenTense": {
+    "message": "Listen to {tense}"
+  },
+  "conjugation.copyTense": {
+    "message": "Copy {tense}"
+  },
+  "conjugation.note.be": {
+    "message": "Continuous forms of be usually describe temporary behavior. Careful is used as the complement."
+  },
+  "conjugation.note.have": {
+    "message": "Continuous forms are natural for activities such as have lunch, but usually not possession. Lunch is used as the complement."
+  },
+  "conjugation.note.know": {
+    "message": "Know usually avoids continuous forms when expressing knowledge."
+  },
+  "conjugation.note.cost": {
+    "message": "Cost meaning to have a price is usually not used in continuous forms."
+  },
+  "conjugation.note.mean": {
+    "message": "Mean usually avoids continuous forms when expressing meaning."
+  },
+  "conjugation.note.understand": {
+    "message": "Understand usually prefers simple forms when describing a mental state."
+  },
+  "flashcards.description": {
+    "message": "Review vocabulary and irregular verbs with interactive cards."
+  },
+  "flashcards.learned": {
+    "message": "Learned cards"
+  },
+  "flashcards.setup": {
+    "message": "Session setup"
+  },
+  "flashcards.progress": {
+    "message": "Session progress"
+  },
+  "flashcards.kicker": {
+    "message": "ELP practice"
+  },
+  "flashcards.intro": {
+    "message": "Recall the answer before revealing it. Study in short sessions and review difficult cards."
+  },
+  "flashcards.heading": {
+    "message": "Set up your session"
+  },
+  "flashcards.allCategories": {
+    "message": "All"
+  },
+  "flashcards.enEs": {
+    "message": "English → Spanish"
+  },
+  "flashcards.esEn": {
+    "message": "Spanish → English"
+  },
+  "flashcards.start": {
+    "message": "Start session"
+  },
+  "flashcards.finished": {
+    "message": "Session complete!"
+  },
+  "flashcards.repeat": {
+    "message": "Repeat session"
+  },
+  "flashcards.otherDeck": {
+    "message": "Choose another deck"
+  },
+  "flashcards.listen": {
+    "message": "Listen"
+  },
+  "flashcards.reveal": {
+    "message": "Reveal answer"
+  },
+  "flashcards.review": {
+    "message": "Need to review"
+  },
+  "flashcards.known": {
+    "message": "I remembered"
+  },
+  "flashcards.end": {
+    "message": "End session"
+  },
+  "flashcards.storageError": {
+    "message": "Progress could not be saved permanently in this browser."
+  },
+  "flashcards.note": {
+    "message": "Progress is saved in this browser and does not sync across devices. Audio uses system voices; some require internet access."
+  },
+  "flashcards.vocabLesson": {
+    "message": "Vocabulary lesson"
+  },
+  "flashcards.verbsLesson": {
+    "message": "Irregular verbs lesson"
+  },
+  "flashcards.deck": {
+    "message": "Deck"
+  },
+  "flashcards.category": {
+    "message": "Category"
+  },
+  "flashcards.direction": {
+    "message": "Direction"
+  },
+  "flashcards.size": {
+    "message": "Cards per session"
+  },
+  "flashcards.random": {
+    "message": "Random order"
+  },
+  "flashcards.onlyReview": {
+    "message": "Only cards marked for review"
+  },
+  "flashcards.onlyFavorites": {
+    "message": "Favorites only"
+  },
+  "flashcards.allCards": {
+    "message": "All available cards"
+  },
+  "flashcards.english": {
+    "message": "English"
+  },
+  "flashcards.spanish": {
+    "message": "Spanish"
+  },
+  "flashcards.base": {
+    "message": "Base (V1)"
+  },
+  "flashcards.past": {
+    "message": "Past (V2)"
+  },
+  "flashcards.participle": {
+    "message": "Participle (V3)"
+  },
+  "flashcards.total": {
+    "message": "{count} cards"
+  },
+  "flashcards.learnedCount": {
+    "message": "{count} marked as learned on this device"
+  },
+  "flashcards.words": {
+    "message": "Vocabulary ({count})"
+  },
+  "flashcards.verbs": {
+    "message": "Irregular verbs ({count})"
+  },
+  "flashcards.available": {
+    "message": "{count} cards available"
+  },
+  "flashcards.score": {
+    "message": "{known} of {total}"
+  },
+  "flashcards.reviewCount": {
+    "message": "{count} to review."
+  },
+  "flashcards.approx": {
+    "message": "Approximate pronunciation: {value}"
+  },
+  "flashcards.remembered": {
+    "message": "cards remembered."
+  },
+  "flashcards.listenExample": {
+    "message": "Listen to example"
+  },
+  "flashcards.listenVerb": {
+    "message": "Listen to verb"
+  },
+  "flashcards.category.0": {
+    "message": "People and relationships"
+  },
+  "flashcards.category.1": {
+    "message": "Work and organization"
+  },
+  "flashcards.category.2": {
+    "message": "Learning and communication"
+  },
+  "flashcards.category.3": {
+    "message": "Time and frequency"
+  },
+  "flashcards.category.4": {
+    "message": "Travel and transport"
+  },
+  "flashcards.category.5": {
+    "message": "Shopping and money"
+  },
+  "flashcards.category.6": {
+    "message": "Environment and weather"
+  },
+  "flashcards.category.7": {
+    "message": "Well-being and sensations"
+  },
+  "flashcards.category.8": {
+    "message": "Qualities and emotions"
+  },
+  "flashcards.category.9": {
+    "message": "Useful actions"
+  },
+  "flashcards.category.10": {
+    "message": "Irregular verbs"
+  },
+  "exercises.title": {
+    "message": "Interactive exercises"
+  },
+  "exercises.description": {
+    "message": "Practice English and check your answers."
+  },
+  "exercises.progress": {
+    "message": "Practice progress"
+  },
+  "exercises.placeholder": {
+    "message": "Type your answer…"
+  },
+  "exercises.kicker": {
+    "message": "ELP practice"
+  },
+  "exercises.intro": {
+    "message": "Practice grammar, vocabulary and translation. Learn from each answer."
+  },
+  "exercises.setup": {
+    "message": "Set up practice"
+  },
+  "exercises.all": {
+    "message": "All"
+  },
+  "exercises.choice": {
+    "message": "Multiple choice"
+  },
+  "exercises.fill": {
+    "message": "Fill in the blank"
+  },
+  "exercises.translation": {
+    "message": "Translation"
+  },
+  "exercises.allQuestions": {
+    "message": "All"
+  },
+  "exercises.start": {
+    "message": "Start practice"
+  },
+  "exercises.finished": {
+    "message": "Practice complete!"
+  },
+  "exercises.review": {
+    "message": "Review your answers"
+  },
+  "exercises.reviewLessonLink": {
+    "message": "Review lesson →"
+  },
+  "exercises.repeat": {
+    "message": "Repeat practice"
+  },
+  "exercises.mistakes": {
+    "message": "Review mistakes"
+  },
+  "exercises.new": {
+    "message": "New practice"
+  },
+  "exercises.check": {
+    "message": "Check answer"
+  },
+  "exercises.model": {
+    "message": "Model answer:"
+  },
+  "exercises.translationNote": {
+    "message": "Answers are compared with predefined solutions; other valid translations may not match."
+  },
+  "exercises.listen": {
+    "message": "Listen to answer"
+  },
+  "exercises.reviewLesson": {
+    "message": "Review lesson"
+  },
+  "exercises.end": {
+    "message": "End practice"
+  },
+  "exercises.note": {
+    "message": "Results apply to this session. Translations are compared with model answers, not AI."
+  },
+  "exercises.topic": {
+    "message": "Topic"
+  },
+  "exercises.type": {
+    "message": "Type"
+  },
+  "exercises.questions": {
+    "message": "Questions"
+  },
+  "exercises.yourAnswer": {
+    "message": "Your answer"
+  },
+  "exercises.correct": {
+    "message": "Correct!"
+  },
+  "exercises.incorrect": {
+    "message": "Review your answer"
+  },
+  "exercises.result": {
+    "message": "View results"
+  },
+  "exercises.next": {
+    "message": "Next question"
+  },
+  "exercises.count": {
+    "message": "{count} exercises available"
+  },
+  "exercises.available": {
+    "message": "{count} questions available · {size} in this session"
+  },
+  "exercises.score": {
+    "message": "{correct} of {total} answers match the solutions."
+  },
+  "exercises.reviewAnswer": {
+    "message": "Your answer: {answer}"
+  },
+  "exercises.reviewModel": {
+    "message": "Model answer: {answer}"
+  },
+  "exercises.category.grammar": {
+    "message": "Grammar"
+  },
+  "exercises.category.vocabulary": {
+    "message": "Vocabulary"
+  },
+  "exercises.category.translation": {
+    "message": "Translation"
+  },
+  "study.title": {
+    "message": "Study mode"
+  },
+  "study.help": {
+    "message": "Choose what to hide in supported tables. Select Reveal to show each cell."
+  },
+  "study.reset": {
+    "message": "Hide again"
+  },
+  "study.read": {
+    "message": "Return to reading"
+  },
+  "study.enable": {
+    "message": "Enable study mode"
+  },
+  "study.hide.translation": {
+    "message": "Hide translations"
+  },
+  "study.hide.pronunciation": {
+    "message": "Hide pronunciations"
+  },
+  "study.hide.example": {
+    "message": "Hide examples"
+  },
+  "study.hide.answer": {
+    "message": "Hide answers"
+  },
+  "study.hide": {
+    "message": "Hide"
+  },
+  "study.reveal": {
+    "message": "Reveal"
+  },
+  "study.revealLabel": {
+    "message": "Reveal hidden content"
+  },
+  "sidebar.filter": {
+    "message": "Filter lessons"
+  },
+  "sidebar.placeholder": {
+    "message": "e.g. 23, present…"
+  },
+  "sidebar.filterLabel": {
+    "message": "Filter lessons in menu"
+  },
+  "sidebar.match.one": {
+    "message": "1 match"
+  },
+  "sidebar.match.other": {
+    "message": "{count} matches"
+  },
+  "sidebar.clear": {
+    "message": "Clear"
+  },
+  "sidebar.empty": {
+    "message": "No matching lessons."
+  },
+  "highlight.title": {
+    "message": "Highlights"
+  },
+  "highlight.help": {
+    "message": "Select text in a paragraph or list and choose a color. Highlights are saved in this browser."
+  },
+  "highlight.yellow": {
+    "message": "Yellow"
+  },
+  "highlight.green": {
+    "message": "Green"
+  },
+  "highlight.blue": {
+    "message": "Blue"
+  },
+  "highlight.pink": {
+    "message": "Pink"
+  },
+  "highlight.remove": {
+    "message": "Remove"
+  },
+  "highlight.clear": {
+    "message": "Remove all"
+  },
+  "highlight.confirm": {
+    "message": "Remove all highlights from this lesson?"
+  },
+  "highlight.empty": {
+    "message": "No highlights yet."
+  },
+  "highlight.unsupported": {
+    "message": "This browser does not support visual highlighting. You can review and remove saved selections."
+  },
+  "highlight.error": {
+    "message": "The highlight could not be saved on this device."
+  },
+  "highlight.invalid": {
+    "message": "Select text from one paragraph or list item without overlapping highlights."
+  },
+  "highlight.limit": {
+    "message": "Maximum of 100 highlights per lesson."
+  },
+  "highlight.missing": {
+    "message": "Text not found in this version."
+  },
+  "highlight.count": {
+    "message": "{count} highlights"
+  }
+}
