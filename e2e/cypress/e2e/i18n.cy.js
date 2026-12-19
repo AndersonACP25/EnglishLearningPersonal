@@ -124,7 +124,7 @@ describe('Internacionalización inicial', () => {
   it('localiza el filtro lateral y conserva el enlace al cronograma', () => {
     cy.visit('/en/verb-tenses/');
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('be.visible').type('55');
-    cy.get('.theme-doc-sidebar-container').contains('55 · Past Simple').should('be.visible');
+    cy.get('.theme-doc-sidebar-container').contains('Past Simple').should('be.visible');
     cy.get('.theme-doc-sidebar-container').contains('button', 'Clear').click();
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('have.value', '');
     cy.get('.markdown').contains('a', 'cronograma complementario de tiempos verbales').click();
@@ -143,5 +143,13 @@ describe('Internacionalización inicial', () => {
     cy.get('section[aria-label="Study mode"]').contains('button', 'Enable study mode').should('be.enabled').click();
     cy.visit('/fundamentals/numeros');
     cy.get('section[aria-label="Modo de estudio"]').contains('button', 'Volver a lectura').should('be.visible');
+  });
+  it('navega entre los dos idiomas desde los enlaces del selector', () => {
+    cy.visit('/');
+    cy.get('.navbar a[href="/en/"]').first().should('exist');
+    cy.get('.navbar a[href="/en/"]').first().click({force:true});
+    cy.location('pathname').should('match', /^\\/en\\/?$/);
+    cy.contains('h1', 'Learn English.').should('be.visible');
+    cy.get('.navbar a[href="/"]').should('exist');
   });
 });

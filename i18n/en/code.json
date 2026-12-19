@@ -1003,5 +1003,8 @@
   },
   "highlight.count": {
     "message": "{count} highlights"
+  },
+  "elp.lastUpdated": {
+    "message": "Last updated"
   }
 }
