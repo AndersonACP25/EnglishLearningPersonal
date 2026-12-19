@@ -458,3 +458,7 @@ Explica qué estás haciendo ahora o describe una escena ficticia. Utiliza seis 
 - [23 · Presente simple](./23-presente-simple.md)
 - [24 · Rutinas](./24-rutinas.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
+
+:::tip Profundiza en este tiempo
+Consulta [52 · Present Continuous](../verb-tenses/52-present-continuous.md) para estudiar reglas de -ing, excepciones, concordancia, preguntas indirectas, acuerdos futuros, voz pasiva progresiva y práctica especializada.
+:::

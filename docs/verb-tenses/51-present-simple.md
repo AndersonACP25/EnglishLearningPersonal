@@ -316,7 +316,7 @@ El presente continuo también puede expresar cambios o acuerdos futuros. El simp
 | Present perfect | I've tested the app twice today. | Experiencia o resultado anterior relacionado con el presente. |
 | Present perfect continuous | I've been testing the app for an hour. | Actividad anterior y duración relevante ahora. |
 
-Estas formas tendrán sus propias páginas de estudio. Por ahora, identifica el enfoque de cada frase.
+Profundiza en el [Present Continuous](./52-present-continuous.md). Las formas perfectas tendrán sus propias páginas de estudio.
 
 ## Future reference — Presente con referencia futura
 
@@ -584,4 +584,5 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 - [23 · Introducción al presente simple](../present-communication/23-presente-simple.md)
 - [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- [52 · Present Continuous](./52-present-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

@@ -642,3 +642,5 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 ## Lecciones especializadas por tiempo
 
 - [51 · Present Simple](./51-present-simple.md)
+
+- [52 · Present Continuous](./52-present-continuous.md)
