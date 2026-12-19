@@ -29,6 +29,29 @@ Lee la explicación, observa dos ejemplos, escribe tres oraciones sin mirar y co
 
 En esta versión web, cada tema tiene una página propia. Usa el menú lateral y el índice de cada lección para navegar. Las notas y correcciones se destacan con bloques informativos y advertencias.
 
+## Cronograma complementario — Tiempos verbales
+
+Después de estudiar el mapa de tiempos y las lecciones de pasado y futuro, reserva cuatro sesiones de una hora. Esta propuesta flexible complementa la ruta principal; no exige fechas fijas ni certifica un nivel.
+
+| Sesión | Duración | Enfoque prioritario | Producción |
+| --- | --- | --- | --- |
+| Present | 60 minutos | [Presente simple](./present-communication/23-presente-simple.md), [presente continuo](./present-communication/26-presente-continuo.md), introducción al perfecto. | Describe hábitos, actividades actuales y experiencias. |
+| Past | 60 minutos | [Pasado](./verb-tenses/31-pasado.md): simple, was/were, did, continuo y reconocimiento de los perfectos. | Narra lo que hiciste ayer y una ejecución ficticia. |
+| Future | 60 minutos | [Futuro](./verb-tenses/32-futuro.md): will, going to, acuerdos y horarios; reconocimiento de formas avanzadas. | Explica planes y compromisos. |
+| Mixed Tenses | 60 minutos | [Mapa de tiempos](./verb-tenses/30-mapa-tiempos.md), selección y contraste. | Completa el [proyecto integrador](./verb-tenses/32-futuro.md#final-project--yesterday-today-and-tomorrow) sobre ayer, hoy y mañana. |
+
+### Distribución de cada hora
+
+| Minutos | Actividad |
+| --- | --- |
+| 0–10 | Recuperar conocimientos sin mirar los apuntes. |
+| 10–25 | Teoría, estructuras y ejemplos. |
+| 25–45 | Ejercicios escritos y transformación de oraciones. |
+| 45–55 | Escucha, pronunciación y conversación. |
+| 55–60 | Autoevaluación y registro de errores. |
+
+Prioriza formas frecuentes y reserva las formas perfectas más complejas para sesiones posteriores si lo necesitas. En Mixed Tenses, practica primero pasado simple, presente simple/continuo y futuro con will o going to; después incorpora perfectos según tu progreso. Puedes distribuir las cuatro horas en días diferentes y repetir una sesión cuando sea necesario. No hay una obligación de aprender las doce formas de memoria en cuatro horas.
+
 ## Niveles del inglés y alcance del estudio
 
 El Marco Común Europeo de Referencia describe seis niveles principales. La etapa previa suele llamarse Pre A1; Basic 00 o A0 son etiquetas informales de algunos cursos. Este cuaderno parte de las bases y desarrolla contenidos frecuentes de A1 a B1, con algunas formas de consulta posterior. El nivel real se demuestra usando el idioma, no por terminar un documento.
