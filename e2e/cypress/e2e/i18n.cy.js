@@ -34,4 +34,14 @@ describe('Internacionalización inicial', () => {
     cy.location('pathname').should('match', /^\/en\/?$/);
     cy.contains('h1', 'Learn English.').should('be.visible');
   });
+  it('mantiene accesibles las referencias todavía no traducidas', () => {
+    cy.visit('/en/');
+    cy.contains('a', 'Study guide and levels').should('have.attr', 'href', '/en/study-guide').click();
+    cy.location('pathname').should('match', /^\/en\/study-guide\/?$/);
+    cy.get('.markdown').should('be.visible');
+    cy.visit('/en/');
+    cy.contains('a', 'Reference sources').should('have.attr', 'href', '/en/resources').click();
+    cy.location('pathname').should('match', /^\/en\/resources\/?$/);
+    cy.get('.markdown').should('be.visible');
+  });
 });

@@ -62,3 +62,7 @@ CI #127 confirmado: 21/21 CORE y 15/15 E2E. Se habilitan es y en con localeDropd
 ## Fase 6.2 — portada y presentación traducidas
 
 Se traduce la portada completa en i18n/en/docusaurus-plugin-content-docs/current/intro.md y Acerca del proyecto en i18n/en/docusaurus-plugin-content-pages/acerca.mdx, conservando estructura, estilos, métricas y rutas. Se mantiene un aviso explícito sobre el contenido y herramientas todavía en español. Se añaden dos escenarios Cypress de navegación localizada. Sin cambios en las 69 lecciones originales ni nuevas dependencias. Pendiente CI del nuevo SHA.
+
+### Estabilización CI #129
+
+La compilación inglesa detectó dos enlaces rotos de la portada: ./study-guide.md y ./resources/index.md apuntaban a archivos fuente ausentes del árbol traducido. Se reemplazan por enlaces nativos Link a las rutas públicas /study-guide y /resources, que Docusaurus localiza con el prefijo correspondiente. Se agrega un E2E de navegación a ambos documentos de respaldo. No se deshabilita onBrokenLinks: throw ni se duplica contenido. Pendiente CI del nuevo SHA.

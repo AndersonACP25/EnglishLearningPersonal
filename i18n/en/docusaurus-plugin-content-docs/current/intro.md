@@ -38,4 +38,4 @@ import Link from '@docusaurus/Link';
 
 Read a lesson, review its examples, write three sentences of your own and practice aloud. Combine reading, listening, writing and speaking.
 
-[Study guide and levels](./study-guide.md) · [Reference sources](./resources/index.md)
+<Link to="/study-guide">Study guide and levels</Link> · <Link to="/resources">Reference sources</Link>
