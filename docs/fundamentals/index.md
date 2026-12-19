@@ -7,6 +7,12 @@ title: Introducción
 
 Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica en voz alta.
 
+<div className="elp-lesson-tags">
+  <span>17 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
+</div>
+
+Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza el repaso integrador y el proyecto oral de la [lección 17](./17-informacion-personal.md) para identificar los temas que necesitas reforzar. Completar la lectura no equivale a una certificación de nivel.
+
 ## Lecciones disponibles
 
 <div className="elp-lesson-list">

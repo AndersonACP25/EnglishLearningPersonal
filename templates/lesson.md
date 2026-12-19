@@ -4,13 +4,26 @@ sidebar_position: 1
 description: Resumen breve de la lección.
 ---
 
-<!-- Ajustar metadatos y eliminar comentarios. Conservar numeración pedagógica y slug existente si se edita una lección. -->
+<!-- Conservar numeración, slug y datos originales. Eliminar comentarios al publicar. -->
 
-## Definición
+<div className="elp-lesson-tags">
+  <span>Categoría</span><span>Teoría bilingüe</span><span>Práctica</span>
+</div>
 
-Explicación en español.
+Introducción contextual.
 
-## Estructuras y reglas
+## Objetivos de aprendizaje
+
+- Objetivos concretos del tema.
+
+## Definition — Definición
+
+<div className="elp-definition-pair">
+  <div lang="en"><strong>English</strong><p>Simple English definition.</p></div>
+  <div lang="es"><strong>Español</strong><p>Definición ampliada en español.</p></div>
+</div>
+
+## Conceptos y reglas
 
 ## Ejemplos
 
@@ -22,14 +35,16 @@ Explicación en español.
 Nota de aprendizaje.
 :::
 
-:::caution Error frecuente
-Explicar el error y su corrección si corresponde.
-:::
+## Casos de uso
 
-## Práctica
+## Common mistakes — Errores frecuentes
 
-<!-- Preferir respuestas desplegables para texto libre; usar encabezados claros en tablas compatibles con el modo de estudio. No inventar IPA. -->
+## Practice — Práctica
+
+<!-- Usar details para respuestas; no inventar IPA ni niveles MCER. -->
+
+## Key takeaways — Resumen
 
 ## Temas relacionados
 
-<!-- Añadir enlaces Markdown relativos a archivos existentes. Omitir apartados no aplicables. -->
+<!-- Enlaces Markdown relativos. Omitir o adaptar apartados según el tema. -->

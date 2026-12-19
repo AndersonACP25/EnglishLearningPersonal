@@ -40,6 +40,10 @@ Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENT
 
 Las funcionalidades del PR de estabilización se documentan según el código de esa rama; su disponibilidad en producción depende de la fusión y despliegue.
 
+## Ampliación editorial de lecciones
+
+Se inicia una segunda pasada pedagógica de las 49 lecciones, bloque por bloque. Cada tema ampliado incorpora objetivos, definición bilingüe, teoría, ejemplos, errores frecuentes, práctica y resumen según corresponda, sin perder los apuntes originales. La plantilla y estilos compartidos mantienen consistencia visual. Consultar [seguimiento editorial](migration/EXPANSION.md).
+
 ## Fundamentos de aprendizaje
 
 - **Recuperación activa (active recall):** intentar recordar una respuesta antes de verla. Se aplica mediante flashcards, ejercicios y modo de estudio.

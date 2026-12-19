@@ -1,0 +1,53 @@
+# Ampliación editorial
+
+Este seguimiento registra ampliaciones posteriores a la migración original. No equivale al cotejo literal del PDF ni a certificación MCER.
+
+| Bloque | Lecciones originales | Ampliadas |
+| --- | ---: | ---: |
+| Fundamentos | 17 | 17 |
+| Presente y comunicación | 10 | 0 |
+| Pronunciación | 2 | 0 |
+| Tiempos verbales | 3 | 0 |
+| Gramática y estructuras | 7 | 0 |
+| Vocabulario | 7 | 0 |
+| Inglés profesional | 3 | 0 |
+
+## Registro
+
+- 01 — Abecedario: definición bilingüe, objetivos, terminología, mayúsculas, nombres y sonidos, deletreo, confusiones, ejemplos cotidianos y QA, práctica con soluciones y resumen. Tabla original de 26 letras conservada. Se matiza el papel vocálico de Y. CI confirmado en 4ae889d; lectura visual pendiente.
+
+- 02 — Números: definición bilingüe, objetivos, contraste -teen/-ty, construcción de cantidades, escalas, variantes US/UK, fracciones, porcentajes, operaciones, precios, códigos, métricas, errores frecuentes, 12 ejercicios y resumen. Se conservaron las tablas y ejemplos originales. CI y preview confirmados en b0f76cf; lectura visual pendiente.
+
+- 03 — Ordinales: definición bilingüe, comparación con cardinales, sufijos y excepciones 11–13, cambios ortográficos, ordinales grandes, gramática, fechas US/UK, pisos, fracciones, ejemplos QA, errores frecuentes, 12 ejercicios y resumen. Tabla original de 30 ordinales conservada. CI y preview confirmados en 78899ab; lectura visual pendiente.
+
+- 04 — Fechas: definición bilingüe, días y meses, abreviaturas, estaciones y contexto tropical, años bisiestos, períodos, lectura de años, formatos US/UK/ISO, preposiciones, expresiones relativas, plazos, conversaciones, escenarios QA, errores frecuentes, 15 ejercicios y resumen. Se conservan las tablas originales y se matiza la regla de lectura de años. CI y preview confirmados en 792e834; lectura visual pendiente.
+
+- 05 — Hora, duración y agenda: definición bilingüe, lectura digital y past/to, formatos de 12/24 horas, partes del día, duración, frecuencia, puntualidad, zonas horarias, reuniones, métricas QA, 18 ejercicios y resumen. Conservadas las tablas originales. CI y preview confirmados en e77496a; lectura visual pendiente.
+
+- 06 — Correo electrónico y caracteres: definición bilingüe, partes del correo y del mensaje, vocabulario, símbolos adicionales y contextualizados, dictado, URL, archivos, redacción profesional, ejemplos QA, errores frecuentes, 16 ejercicios y resumen. Conservadas las tablas originales; se matiza el uso de dot. CI y preview confirmados en 2e4833e; lectura visual pendiente.
+
+- 07 — Pronombres: definición bilingüe, personas gramaticales, pronunciación aproximada, you, it, singular they y there, concordancia, familias de indefinidos, adjetivos, comparación de sujeto/objeto/posesivos, ejemplos QA, 20 ejercicios y resumen. Tablas originales conservadas; se matiza la clasificación de -where y el imperativo. CI y preview confirmados en d21e175; lectura visual pendiente.
+
+- 08 — To be: definición bilingüe, identidad, estados, am/is/are, afirmación/negación/pregunta, respuestas cortas, WH, contracciones, was/were, will be, formas auxiliares introductorias, it/there, existencia, expresiones cotidianas, ejemplos QA, 27 ejercicios y resumen. Conservadas las tablas originales. CI y preview confirmados en 70dd3d2; lectura visual pendiente.
+
+- 09 — Complementos de to be: definición bilingüe, grupos nominales y determinantes, adjetivos, intensidad, -ed/-ing, adverbios y frases preposicionales, contraste adjetivo/adverbio, preguntas, tiempos, be como enlace o auxiliar, ejemplos QA, 24 ejercicios y resumen. Se conserva la tabla original y se precisan la clasificación de complementos y las reglas de artículos y adjetivos. CI y preview confirmados en d3fb5f2; lectura visual pendiente.
+
+- 10 — Familia: definición bilingüe, tipos de familia, árbol genealógico ficticio, parentescos directos y extendidos, in-laws, step/half, plurales, be/have/has, posesivos, genitivo sajón, descripción, conversaciones, QA, 20 ejercicios y resumen. Se conserva la tabla original y sus ejemplos. CI confirmado en 5bdc65a; preview limitado por cuota Vercel y lectura visual pendiente.
+
+- 11 — Sustantivos y plurales: definición bilingüe, funciones nominales, clasificación, contabilidad contextual, unidades, cuantificadores, concordancia, plurales regulares/irregulares/compuestos, pronunciación, QA, 22 ejercicios y soluciones del ejercicio original. Tablas originales conservadas. CI confirmado en f427dbc; revisión visual pendiente.
+
+- 12 — Artículos: definición bilingüe, a/an según sonido, the y referencia contextual, artículo cero, nombres geográficos, instituciones, determinantes, selección contextual, pronunciación, ejemplos QA, 24 ejercicios y resumen. Se conservan y matizan las reglas y ejemplos originales. CI confirmado en 8eaf197; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 13 — Determinantes, posesivos y cantidades: definición bilingüe, demostrativos y pronunciación, posesivos, genitivo, whose, cuantificadores, contabilidad, distributivos, orden nominal, ejemplos QA, 27 ejercicios y resumen. Tablas originales conservadas. CI confirmado en f0b539b; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 14 — Pronombres objeto: definición bilingüe, sujeto/objeto, objetos directos e indirectos, verbos con destinatario, preposiciones, pronunciación clara y reducciones, phrasal verbs separables, contraste con posesivos y reflexivos, singular they, ejemplos QA, 25 ejercicios y resumen. Tabla original y ejemplos conservados; se precisa la definición original. CI confirmado en ba73053; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 15 — Adjetivos: definición bilingüe, posición atributiva/predicativa, orden, adjetivo/adverbio, intensidad, -ed/-ing, opuestos, comparativos y superlativos regulares/irregulares, igualdad e inferioridad, métricas QA ficticias, 28 ejercicios y resumen. Tablas y práctica originales conservadas; se matiza la invariabilidad por género/número. CI confirmado en d13f623; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 16 — Preguntar y describir objetos: definición bilingüe, identificación y confirmación, vocabulario cotidiano y tecnológico, colores, dimensiones, formas, materiales, estados, ubicación, pertenencia, finalidad, precio, comparaciones, conversaciones, componentes UI y descripción de bugs, 28 ejercicios y resumen. Tablas y ejemplos originales conservados; se precisan las reglas de concordancia. CI confirmado en 49ec1c1; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 17 — Información personal: definición bilingüe, formularios, saludos, origen, nacionalidades e idiomas, profesiones, work con preposiciones, estudios, habilidades, presentaciones, entrevista QA, 28 ejercicios, repaso de 17 lecciones y proyecto oral. Tablas originales conservadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+
+## Cierre editorial de Fundamentos
+
+17 de 17 lecciones ampliadas. Se incorporó un repaso integrador y un proyecto oral en la lección 17. La ampliación no sustituye la revisión visual/lingüística ni el cotejo literal pendiente del manual fuente. No equivale a certificación MCER. El bloque siguiente es Presente y comunicación (10 lecciones).
