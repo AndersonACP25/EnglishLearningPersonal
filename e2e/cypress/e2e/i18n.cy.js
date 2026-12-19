@@ -17,4 +17,21 @@ describe('Internacionalización inicial', () => {
     cy.get('html').should('have.attr', 'lang', 'en');
     cy.contains('button', 'Comenzar sesión').should('be.visible');
   });
+  it('muestra la portada inglesa completa y conserva sus enlaces', () => {
+    cy.visit('/en/');
+    cy.contains('h1', 'Learn English.').should('be.visible');
+    cy.contains('h2', 'Learning tools').should('be.visible');
+    cy.contains('h2', 'Learning path').should('be.visible');
+    cy.contains('strong', /^69$/).should('be.visible');
+    cy.contains('a', 'Start learning').click();
+    cy.location('pathname').should('match', /^\/en\/fundamentals\/?$/);
+  });
+  it('presenta el proyecto en inglés y vuelve a la portada localizada', () => {
+    cy.visit('/en/acerca');
+    cy.contains('h2', 'About the author').should('be.visible');
+    cy.contains('strong', 'Anderson Castillo').should('be.visible');
+    cy.contains('a', 'Explore lessons').click();
+    cy.location('pathname').should('match', /^\/en\/?$/);
+    cy.contains('h1', 'Learn English.').should('be.visible');
+  });
 });

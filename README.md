@@ -242,4 +242,4 @@ El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, 
 
 ## Internacionalización progresiva
 
-Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. En esta primera etapa se traducen navegación y pie de página; las lecciones y herramientas conservan contenido español hasta completar sus lotes de traducción. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
+Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, el pie de página, la portada y Acerca del proyecto cuentan con versión inglesa; las lecciones y herramientas conservan contenido español hasta completar sus lotes de traducción. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.

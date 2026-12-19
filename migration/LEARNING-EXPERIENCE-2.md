@@ -9,7 +9,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
 | 5 | Acerca del proyecto, autor y novedades | CI #127 exitoso |
-| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.1 implementada; CI bilingüe pendiente |
+| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.2 implementada; CI #128 validó 6.1 |
 | 7 | Highlight persistente por lección | Pendiente |
 | 8 | Validación y cierre | Pendiente |
 
@@ -57,4 +57,8 @@ Se incorpora una página Markdown/MDX independiente en src/pages/acerca.mdx y el
 
 ## Fase 6.1 — infraestructura bilingüe
 
-CI #127 confirmado: 21/21 CORE y 15/15 E2E. Se habilitan es y en con localeDropdown nativo, catálogos de traducción de navegación, footer y blog. Los plugins personalizados respetan baseUrl del locale; los favoritos usan rutas canónicas sin prefijo en para evitar duplicados. Las lecciones y las interfaces de las herramientas siguen en español como respaldo hasta los siguientes lotes. Se añaden dos E2E de rutas localizadas y búsqueda/flashcards. Sin dependencias ni cambios de almacenamiento. Pendiente validar compilación de ambos idiomas y navegación real; lockfile Cypress sigue pendiente.
+CI #127 confirmado: 21/21 CORE y 15/15 E2E. Se habilitan es y en con localeDropdown nativo, catálogos de traducción de navegación, footer y blog. Los plugins personalizados respetan baseUrl del locale; los favoritos usan rutas canónicas sin prefijo en para evitar duplicados. Las lecciones y las interfaces de las herramientas siguen en español como respaldo hasta los siguientes lotes. Se añaden dos E2E de rutas localizadas y búsqueda/flashcards. Sin dependencias ni cambios de almacenamiento. CI #128 confirmado: 21/21 CORE y 17/17 E2E; compilación bilingüe aprobada. Lockfile Cypress sigue pendiente.
+
+## Fase 6.2 — portada y presentación traducidas
+
+Se traduce la portada completa en i18n/en/docusaurus-plugin-content-docs/current/intro.md y Acerca del proyecto en i18n/en/docusaurus-plugin-content-pages/acerca.mdx, conservando estructura, estilos, métricas y rutas. Se mantiene un aviso explícito sobre el contenido y herramientas todavía en español. Se añaden dos escenarios Cypress de navegación localizada. Sin cambios en las 69 lecciones originales ni nuevas dependencias. Pendiente CI del nuevo SHA.
