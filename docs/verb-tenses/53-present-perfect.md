@@ -367,7 +367,7 @@ Primero se pregunta por experiencia; después se solicita un acontecimiento pasa
 | We've tested five scenarios. | We've been testing scenarios for two hours. |
 | I've known him for years. | Con know en este sentido, normalmente no se usa el continuo. |
 
-La forma simple suele destacar resultado o cantidad completada; la continua, actividad o duración. Sin embargo, ambas pueden expresar situaciones que continúan: I've lived here for years e I've been living here for years. La elección depende del énfasis. Profundizaremos en la lección siguiente.
+La forma simple suele destacar resultado o cantidad completada; la continua, actividad o duración. Sin embargo, ambas pueden expresar situaciones que continúan: I've lived here for years e I've been living here for years. La elección depende del énfasis. Profundiza en el [Present Perfect Continuous](./54-present-perfect-continuous.md).
 
 ## Have as auxiliary, main verb and perfect with have
 
@@ -649,3 +649,4 @@ Esta sesión es flexible y puede sustituir parte del cronograma existente.
 - [51 · Present Simple](./51-present-simple.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
+- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
