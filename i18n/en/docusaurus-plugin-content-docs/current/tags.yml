@@ -1,0 +1,211 @@
+pronunciacion:
+  label: "Pronunciation"
+  permalink: /pronunciacion
+
+fonetica:
+  label: "Phonetics"
+  permalink: /fonetica
+
+listening:
+  label: "Listening"
+  permalink: /listening
+
+linking:
+  label: "Linking"
+  permalink: /linking
+
+vocales:
+  label: "Vowels"
+  permalink: /vocales
+
+gramatica:
+  label: "Grammar"
+  permalink: /gramatica
+
+vocabulario:
+  label: "Vocabulary"
+  permalink: /vocabulario
+
+tiempos-verbales:
+  label: "Verb tenses"
+  permalink: /tiempos-verbales
+
+conjugacion:
+  label: "Conjugation"
+  permalink: /conjugacion
+
+comunicacion:
+  label: "Communication"
+  permalink: /comunicacion
+
+fundamentos:
+  label: "Fundamentals"
+  permalink: /fundamentos
+
+ingles-profesional:
+  label: "Professional English"
+  permalink: /ingles-profesional
+
+qa:
+  label: "QA"
+  permalink: /qa
+
+practica:
+  label: "Practice"
+  permalink: /practica
+
+alfabeto:
+  label: "Alphabet"
+  permalink: /alfabeto
+
+numeros:
+  label: "Numbers"
+  permalink: /numeros
+
+fechas-tiempo:
+  label: "Dates and time"
+  permalink: /fechas-tiempo
+
+escritura:
+  label: "Writing"
+  permalink: /escritura
+
+pronombres:
+  label: "Pronouns"
+  permalink: /pronombres
+
+estructura-oracion:
+  label: "Sentence structure"
+  permalink: /estructura-oracion
+
+familia:
+  label: "Family"
+  permalink: /familia
+
+sustantivos:
+  label: "Nouns"
+  permalink: /sustantivos
+
+articulos:
+  label: "Articles"
+  permalink: /articulos
+
+posesivos:
+  label: "Possessives"
+  permalink: /posesivos
+
+cantidades:
+  label: "Quantities"
+  permalink: /cantidades
+
+adjetivos:
+  label: "Adjectives"
+  permalink: /adjetivos
+
+preguntas:
+  label: "Questions"
+  permalink: /preguntas
+
+profesiones:
+  label: "Occupations"
+  permalink: /profesiones
+
+presente:
+  label: "Present"
+  permalink: /presente
+
+imperativo:
+  label: "Imperative"
+  permalink: /imperativo
+
+simple:
+  label: "Simple"
+  permalink: /simple
+
+adverbios:
+  label: "Adverbs"
+  permalink: /adverbios
+
+phrasal-verbs:
+  label: "Phrasal verbs"
+  permalink: /phrasal-verbs
+
+continuo:
+  label: "Continuous"
+  permalink: /continuo
+
+pasado:
+  label: "Past"
+  permalink: /pasado
+
+verbos-irregulares:
+  label: "Irregular verbs"
+  permalink: /verbos-irregulares
+
+futuro:
+  label: "Future"
+  permalink: /futuro
+
+preposiciones:
+  label: "Prepositions"
+  permalink: /preposiciones
+
+conectores:
+  label: "Connectors"
+  permalink: /conectores
+
+modales:
+  label: "Modal verbs"
+  permalink: /modales
+
+formacion-palabras:
+  label: "Word formation"
+  permalink: /formacion-palabras
+
+ortografia:
+  label: "Spelling"
+  permalink: /ortografia
+
+comida:
+  label: "Food"
+  permalink: /comida
+
+compras:
+  label: "Shopping"
+  permalink: /compras
+
+ropa:
+  label: "Clothing"
+  permalink: /ropa
+
+colores:
+  label: "Colors"
+  permalink: /colores
+
+casa:
+  label: "Home"
+  permalink: /casa
+
+aula:
+  label: "Classroom"
+  permalink: /aula
+
+lugares:
+  label: "Places"
+  permalink: /lugares
+
+perfecto:
+  label: "Perfect"
+  permalink: /perfecto
+
+infinitivo:
+  label: "Infinitive"
+  permalink: /infinitivo
+
+matematicas:
+  label: "Mathematics"
+  permalink: /matematicas
+
+dinero:
+  label: "Money"
+  permalink: /dinero

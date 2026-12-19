@@ -9,7 +9,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
 | 5 | Acerca del proyecto, autor y novedades | CI #127 exitoso |
-| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.3.1 implementada; CI #130 validó 6.2 |
+| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.4.1 implementada; CI #133 validó 6.3.3 |
 | 7 | Highlight persistente por lección | Pendiente |
 | 8 | Validación y cierre | Pendiente |
 
@@ -78,3 +78,7 @@ CI #131 exitoso. Se traducen los tres componentes compartidos y los mensajes del
 ## Fase 6.3.3 — flashcards, ejercicios y modo de estudio
 
 CI #132 confirmado exitoso. Se localizan controles, categorías, progreso, mensajes, estados y etiquetas accesibles de flashcards, ejercicios y modo de estudio, incluidos botones de revelar/ocultar celdas. Se preservan IDs, respuestas, preguntas, explicaciones educativas, claves de almacenamiento y lógica de evaluación. Se añaden tres E2E y se actualiza el escenario existente de flashcards en inglés. Las ocho interfaces principales quedan implementadas; contenido y validación bilingüe integral pertenecen al lote 6.4. Pendiente CI y lockfile de Cypress.
+
+## Fase 6.4.1 — contenido complementario
+
+CI #133 exitoso. Se traducen las nueve categorías de navegación lateral, las 53 etiquetas nativas con claves y permalinks intactos, la guía de estudio, dos publicaciones de novedades y el cargo del autor. Los enlaces a lecciones individuales de la guía inglesa se representan mediante referencias numeradas y buscador cuando no se han comprobado sus rutas públicas; se conservan las recomendaciones educativas. Se añaden dos E2E de catálogo y blog. Las 69 lecciones mantienen su contenido original. Pendiente CI y auditoría bilingüe, incluidos filtros de sidebar y enlaces de herramientas; lockfile Cypress pendiente.

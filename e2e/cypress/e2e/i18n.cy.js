@@ -107,4 +107,18 @@ describe('Internacionalización inicial', () => {
       cy.contains('button', 'Enable study mode').should('be.visible');
     });
   });
+  it('muestra categorías y etiquetas nativas en inglés', () => {
+    cy.visit('/en/study-guide');
+    cy.contains('h1', 'Study guide').should('be.visible');
+    cy.contains('h2', 'Learning path').should('be.visible');
+    cy.get('.theme-doc-sidebar-container').contains('Fundamentals').should('be.visible');
+    cy.visit('/en/tags');
+    cy.contains('a', 'Phonetics').should('be.visible');
+  });
+  it('publica novedades traducidas sin cambiar el slug', () => {
+    cy.visit('/en/novedades');
+    cy.contains('a', 'From personal notes to a learning platform').click();
+    cy.location('pathname').should('include', '/en/novedades/de-apuntes-a-plataforma');
+    cy.contains('h1', 'From personal notes to a learning platform').should('be.visible');
+  });
 });
