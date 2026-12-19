@@ -8,7 +8,7 @@ title: Introducción
 Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica en voz alta.
 
 <div className="elp-lesson-tags">
-  <span>17 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
+  <span>18 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
 </div>
 
 Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza el repaso integrador y el proyecto oral de la [lección 17](./17-informacion-personal.md) para identificar los temas que necesitas reforzar. Completar la lectura no equivale a una certificación de nivel.
@@ -30,6 +30,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
+- [50 · Possessive Nouns: genitivo sajón](./50-possessive-nouns.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
 - [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
 - [16 · Preguntar y describir objetos](./16-describir-objetos.md)

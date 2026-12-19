@@ -1,0 +1,36 @@
+# Segunda ampliación editorial
+
+La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade lecciones independientes sin renumerar las anteriores. El orden del menú seguirá el recorrido pedagógico; los nuevos identificadores comenzarán en 50.
+
+| Fase | IDs previstos | Tema | Estado |
+| --- | --- | --- | --- |
+| 1 | 50 | Possessive Nouns | CI confirmado en 3e92d50 |
+| 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI final pendiente |
+| 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 5 | 63 | Conjugación y formas verbales | Pendiente |
+| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | Pendiente |
+| 7 | 66 | Matemáticas básicas en inglés | Pendiente |
+| 8 | 67 | Dinero, monedas, compras y devuelta | Pendiente |
+| 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
+| 10 | 69 | Trabajos y ocupaciones | Pendiente |
+
+Objetivo inicial: 20 nuevas lecciones, 69 en total. El desglose sigue el modelo pedagógico de doce formas verbales; no implica que todas tengan la misma estructura morfológica ni frecuencia. Las lecciones 23, 26 y 30–32 se conservan como introducción y consulta; las páginas especializadas profundizarán con enlaces cruzados, evitando duplicación innecesaria.
+
+Cada lección incluirá teoría bilingüe, reglas, excepciones cuando corresponda, ejemplos, práctica con respuestas y contexto profesional cuando sea pertinente. Mantener el estilo de tarjetas, sidebar y rutas existentes. No cambiar los parsers de flashcards ni añadir dependencias para contenido editorial. Publicar por fases con CI proporcional y aprobación del propietario.
+
+## Registro
+
+- 50 — Genitivo sajón: singular, plural regular e irregular, nombres terminados en s, apellidos, grupos, posesión conjunta e individual, relaciones temporales, of, sustantivos modificadores, posesivos frente a contracciones, pronunciación, QA y 40 ejercicios con soluciones. Índice de Fundamentos y lección 13 enlazados. CI confirmado en 3e92d50; revisión visual/lingüística pendiente.
+
+- 51 — Present Simple: definición bilingüe, usos, conjugación, concordancia, reglas y pronunciación, do/does, be, modales, preguntas por sujeto e indirectas, frecuencia, estados, contraste con formas continuas y perfectas, referencia futura, énfasis, QA, 45 ejercicios y sesión sugerida de 60 minutos que desarrolla el cronograma existente. Índice, mapa y lección 23 enlazados. CI confirmado en 90c83d8; revisión visual/lingüística pendiente.
+
+- 52 — Present Continuous: definición bilingüe, estructuras, concordancia, contracciones, preguntas WH y por sujeto, reglas de -ing y excepciones, variantes US/UK, marcadores y adverbios, verbos de estado, contrastes, acuerdos futuros, pasiva progresiva, IPA, QA, 45 ejercicios y sesión opcional de 30 minutos. Índice, mapa y lecciones 26/51 enlazados. CI confirmado en 7632478; revisión visual/lingüística pendiente.
+
+- 53 — Present Perfect: definición bilingüe, estructuras, participios regulares e irregulares, pronunciación -ed, marcadores, for/since/ago/during, experiencias y estados, been/gone, contraste con pasado simple y perfecto continuo, have auxiliar/léxico, pasiva, QA, 45 ejercicios y sesión flexible de 30 minutos. Índice, mapa y lecciones 51/52 enlazados. CI confirmado en cf29959; revisión visual/lingüística pendiente.
+
+- 54 — Present Perfect Continuous: teoría bilingüe, estructuras, cadena verbal, duración, actividad reciente/repetida, marcadores, estados, contrastes, pasiva, IPA, QA, 45 ejercicios, 15 actividades integradoras y sesión flexible de 60 minutos que puede sustituir la sesión general de presente. Índice, mapa y lecciones 51–53 enlazados. CI final y revisión visual/lingüística pendientes.
+
+## Cierre de Present Tenses
+
+Cuatro lecciones especializadas, 180 ejercicios individuales y 15 actividades integradoras. 5/20 nuevas lecciones publicadas (54 en total). Siguiente fase: Past Tenses (55–58). No se modifica el cronograma obligatorio ni la implementación de las herramientas.
