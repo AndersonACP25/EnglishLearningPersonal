@@ -46,7 +46,8 @@ module.exports = function localSearchPlugin(context) {
     },
     async contentLoaded({content, actions}) {
       const index = await actions.createData('search-index.json', JSON.stringify({version: 3, documents: content}));
-      actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
+      const base = context.baseUrl || '/';
+      actions.addRoute({path: base + 'buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
     }
   };
 };

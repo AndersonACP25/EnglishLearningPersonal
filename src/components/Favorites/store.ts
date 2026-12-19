@@ -5,7 +5,7 @@ let memory: Favorite[] | undefined;
 let warning = false;
 
 export function lessonFavorite(title: string, route: string): Favorite {
-  const clean = route.split(/[?#]/)[0].replace(/\/+$/, '') || '/';
+  const clean = route.split(/[?#]/)[0].replace(/^\/en(?=\/|$)/, '').replace(/\/+$/, '') || '/';
   return {id: 'lesson:' + clean, kind: 'lesson', title, route: clean};
 }
 

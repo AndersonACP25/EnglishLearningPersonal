@@ -239,3 +239,7 @@ Instalación inicial: `npm --prefix e2e install` (genera el lockfile de Cypress;
 ## Presentación y descubrimiento
 
 El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, categoría y etiqueta. Las 69 lecciones se clasifican por temas, no por niveles MCER arbitrarios. La lección 51 incluye una comparación con Tabs nativos; se conservan sus tablas. La fecha de última actualización se obtiene del historial Git (requiere historial disponible en el entorno de compilación). La portada tiene descripción SEO y se genera un sitemap con el preset clásico; se mantiene la imagen social existente. No se requieren dependencias adicionales.
+
+## Internacionalización progresiva
+
+Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. En esta primera etapa se traducen navegación y pie de página; las lecciones y herramientas conservan contenido español hasta completar sus lotes de traducción. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.

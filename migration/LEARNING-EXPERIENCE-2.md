@@ -8,12 +8,12 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | CI #122: 9/9 E2E; lockfile pendiente de versionado |
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
-| 5 | Acerca del proyecto, autor y novedades | Implementada; CI pendiente |
-| 6 | Internacionalización: interfaz y estrategia de traducción gradual | Pendiente |
+| 5 | Acerca del proyecto, autor y novedades | CI #127 exitoso |
+| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.1 implementada; CI bilingüe pendiente |
 | 7 | Highlight persistente por lección | Pendiente |
 | 8 | Validación y cierre | Pendiente |
 
-Cypress reemplaza la propuesta de Playwright para E2E, no las pruebas unitarias de Node. No instalar dependencias sin lockfile reproducible. Idiomas iniciales por definir antes de traducir contenido. Highlight debe preservar Markdown, accesibilidad y datos locales.
+Cypress reemplaza la propuesta de Playwright para E2E, no las pruebas unitarias de Node. No instalar dependencias sin lockfile reproducible. Idiomas iniciales: español (predeterminado) e inglés; traducción progresiva. Highlight debe preservar Markdown, accesibilidad y datos locales.
 
 ## Fase 1
 
@@ -54,3 +54,7 @@ Se incorpora una página Markdown/MDX independiente en src/pages/acerca.mdx y el
 ### Estabilización CI #126
 
 21/21 CORE y 14/15 E2E aprobados. El escenario del blog localizaba primero el enlace de navegación oculto mediante cy.contains global y luego intentaba filtrarlo por visibilidad. Se acota la búsqueda al cuerpo de la publicación y a la ruta /acerca, manteniendo la comprobación de visibilidad, navegación y retorno a la biblioteca. No se cambia la aplicación, no se omiten pruebas ni se amplían timeouts. Pendiente nuevo CI.
+
+## Fase 6.1 — infraestructura bilingüe
+
+CI #127 confirmado: 21/21 CORE y 15/15 E2E. Se habilitan es y en con localeDropdown nativo, catálogos de traducción de navegación, footer y blog. Los plugins personalizados respetan baseUrl del locale; los favoritos usan rutas canónicas sin prefijo en para evitar duplicados. Las lecciones y las interfaces de las herramientas siguen en español como respaldo hasta los siguientes lotes. Se añaden dos E2E de rutas localizadas y búsqueda/flashcards. Sin dependencias ni cambios de almacenamiento. Pendiente validar compilación de ambos idiomas y navegación real; lockfile Cypress sigue pendiente.
