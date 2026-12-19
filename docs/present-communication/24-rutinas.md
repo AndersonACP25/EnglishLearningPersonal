@@ -1,4 +1,5 @@
 ---
+tags: [comunicacion, vocabulario, presente, adverbios]
 title: "24 · Rutinas, actividades y frecuencia"
 sidebar_position: 8
 description: Describe rutinas diarias, horarios, hábitos, frecuencia, pasatiempos y jornadas profesionales mediante ejemplos y práctica bilingüe.

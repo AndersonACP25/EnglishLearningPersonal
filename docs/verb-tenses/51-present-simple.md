@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, presente, simple, conjugacion]
 title: "51 · Present Simple — Presente simple a profundidad"
 sidebar_position: 2.1
 description: Domina el presente simple con conjugación, auxiliares, preguntas, estados, frecuencia, horarios, pronunciación y ejercicios.

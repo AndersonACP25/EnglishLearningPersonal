@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, conjugacion, comunicacion]
 title: "22 · Make frente a do"
 sidebar_position: 6
 description: Diferencia make y do mediante colocaciones, estructuras gramaticales, situaciones cotidianas y ejemplos profesionales.

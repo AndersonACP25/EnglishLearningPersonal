@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, futuro, conjugacion]
 title: "32 · El futuro en inglés"
 sidebar_position: 4
 description: Aprende a expresar el futuro con will, going to, acuerdos, horarios, aspectos verbales y práctica integradora.

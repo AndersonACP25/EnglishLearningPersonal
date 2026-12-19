@@ -1,4 +1,5 @@
 ---
+tags: [tiempos-verbales, presente, perfecto, continuo, conjugacion]
 title: "54 · Present Perfect Continuous — Presente perfecto continuo a profundidad"
 sidebar_position: 2.4
 description: Aprende have y has con been y -ing, duración hasta el presente, actividades recientes, resultados visibles y contrastes entre las cuatro formas del presente.
