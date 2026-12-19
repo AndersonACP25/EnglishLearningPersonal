@@ -15,6 +15,8 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 
 ## Lecciones disponibles
 
+<div className="elp-lesson-list">
+
 - [33 · Preposiciones de lugar, tiempo y movimiento](./33-preposiciones.md)
 - [34 · English connectors y linking words](./34-connectors.md)
 - [35 · Sentence patterns y orden de la oración](./35-sentence-patterns.md)
@@ -22,3 +24,5 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 - [37 · Modal verbs y can frente a may](./37-modal-verbs.md)
 - [38 · Patrones de vocabulario e intensidad](./38-patrones-vocabulario.md)
 - [39 · Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)
+
+</div>

@@ -12,6 +12,10 @@ Aplica las estructuras del manual a conversaciones, reuniones y documentación d
 
 ## Lecciones disponibles
 
+<div className="elp-lesson-list">
+
 - [47 · Vocabulario de QA Automation](./47-qa-automation.md)
 - [48 · Survival phrases para comunicarse](./48-survival-phrases.md)
 - [49 · Práctica integrada y rutina de estudio](./49-practica-integrada.md)
+
+</div>

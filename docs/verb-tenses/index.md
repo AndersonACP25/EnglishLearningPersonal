@@ -17,6 +17,10 @@ Al completar las tres lecciones, realiza el [repaso integrador y proyecto final]
 
 ## Lecciones disponibles
 
+<div className="elp-lesson-list">
+
 - [30 · Mapa de tiempos y aspectos verbales](./30-mapa-tiempos.md)
 - [31 · El pasado en inglés](./31-pasado.md)
 - [32 · El futuro en inglés](./32-futuro.md)
+
+</div>

@@ -89,3 +89,23 @@
 .elp-definition-pair > div {padding:1rem;border:1px solid var(--ifm-toc-border-color);border-inline-start:3px solid var(--ifm-color-primary);border-radius:.65rem;background:var(--learning-surface);}
 .elp-definition-pair strong {display:block;color:var(--ifm-color-primary);margin-bottom:.4rem;font-size:.85rem;}
 .elp-definition-pair p {margin:0;}
+
+/* Catálogos de lecciones: número original, no contador local. */
+.elp-lesson-list ul {list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.elp-lesson-list ul li {margin:0!important;}
+.elp-lesson-list ul li a {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;border:1px solid var(--ifm-toc-border-color);border-radius:.65rem;background:var(--ifm-background-surface-color);color:var(--ifm-font-color-base);font-weight:600;line-height:1.45;transition:border-color .15s,background .15s;}
+.elp-lesson-list ul li a::before {content:none;}
+.elp-lesson-list ul li a:hover,.elp-lesson-list ul li a:focus-visible {background:var(--learning-surface);border-color:var(--ifm-color-primary);text-decoration:none;}
+.elp-lesson-list ul li a::after {flex-shrink:0;}
+/* Navegación documental: compacta, legible, con estado activo inequívoco. */
+:root {--doc-sidebar-width:300px;}
+.theme-doc-sidebar-container {background:var(--ifm-background-surface-color);}
+.theme-doc-sidebar-menu {font-size:.86rem;line-height:1.4;}
+.theme-doc-sidebar-menu .menu__link {border-radius:.35rem;line-height:1.4;padding:.45rem .65rem;font-weight:450;overflow-wrap:anywhere;}
+.theme-doc-sidebar-menu .menu__list-item-collapsible {border-radius:.35rem;}
+.theme-doc-sidebar-menu .menu__list-item-collapsible > .menu__link {font-weight:650;}
+.theme-doc-sidebar-menu .menu__list .menu__list {border-inline-start:1px solid var(--ifm-toc-border-color);margin-inline-start:.8rem;padding-inline-start:.45rem;}
+.theme-doc-sidebar-menu .menu__link--active:not(.menu__link--sublist) {background:var(--learning-surface);box-shadow:inset 3px 0 var(--ifm-color-primary);font-weight:650;}
+.theme-doc-sidebar-menu .menu__link:hover {background:var(--learning-surface);}
+.theme-doc-sidebar-menu .menu__link:focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:-2px;}
+@media(min-width:997px){.theme-doc-sidebar-container .menu {padding:.75rem .85rem;scrollbar-width:thin;}}

@@ -30,3 +30,34 @@ export function searchDocuments(documents: SearchDocument[], query: string) {
     return [{doc, score, excerpt}];
   }).sort((a, b) => b.score - a.score || a.doc.title.localeCompare(b.doc.title, 'es'));
 }
+
+/** Accept JSON, default exports, arrays and nested module wrappers. */
+export function readSearchIndex(value: unknown): SearchDocument[] {
+  for (let depth = 0; depth < 5; depth++) {
+    if (typeof value === 'string') {
+      try {value = JSON.parse(value);} catch {return [];}
+      continue;
+    }
+    if (Array.isArray(value)) return value.filter((item): item is SearchDocument =>
+      Boolean(item && typeof item.id === 'string' && typeof item.title === 'string' &&
+        typeof item.route === 'string' && typeof item.text === 'string'));
+    if (!value || typeof value !== 'object') return [];
+    const object = value as Record<string, unknown>;
+    value = object.documents ?? object.default;
+  }
+  return [];
+}
+
+/** Match generated docs metadata by ID (Docusaurus removes number prefixes). */
+export function resolveDocuments(documents: SearchDocument[], data: unknown): SearchDocument[] {
+  const routes = new Map<string, string>();
+  const visit = (value: unknown) => {
+    if (!value || typeof value !== 'object') return;
+    const record = value as Record<string, unknown>;
+    if (typeof record.id === 'string' && typeof record.path === 'string') routes.set(record.id, record.path);
+    for (const child of Object.values(record)) visit(child);
+  };
+  visit(data);
+  const canonical = (id: string) => id.split('/').map(segment => segment.replace(/^\d+[-_]/, '')).join('/');
+  return documents.map(doc => ({...doc, route: routes.get(doc.id) ?? routes.get(canonical(doc.id)) ?? doc.route}));
+}

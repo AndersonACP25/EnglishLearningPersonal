@@ -30,6 +30,7 @@ function parseDocument(source, relativePath) {
 module.exports = function localSearchPlugin(context) {
   return {
     name: 'elp-local-search',
+    getPathsToWatch() { return [path.join(context.siteDir, 'docs', '**', '*.{md,mdx}')]; },
     async loadContent() {
       const root = path.join(context.siteDir, 'docs');
       const files = await walk(root);
@@ -37,7 +38,7 @@ module.exports = function localSearchPlugin(context) {
     },
     async contentLoaded({content, actions}) {
       const index = await actions.createData('search-index.json', JSON.stringify({documents: content}));
-      actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
+      actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: {path: index, __import: true}}, exact: true});
     }
   };
 };

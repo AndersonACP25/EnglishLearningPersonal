@@ -46,7 +46,7 @@ export function useSpeech() {
     utterance.rate = rate;
     const selected = voices.find(voice => voice.voiceURI === voiceURI && voice.lang.toLowerCase().replace('_', '-') === lang.toLowerCase());
       // Prefer the requested accent; allow the browser to select a fallback.
-    const matching = selected || voices.find(voice => voice.lang.toLowerCase().replace('_', '-') === lang.toLowerCase());
+    const matching = selected || synth.getVoices().find(voice => voice.lang.toLowerCase().replace('_', '-') === lang.toLowerCase());
     if (matching) utterance.voice = matching;
     current.current = utterance;
     utterance.onend = () => {
@@ -58,7 +58,7 @@ export function useSpeech() {
       if (current.current !== utterance) return;
       current.current = null;
       setSpeaking(false);
-      if (!['canceled', 'interrupted'].includes(event.error)) setError('No se pudo reproducir el audio. Comprueba las voces de inglés del dispositivo y vuelve a intentarlo.');
+      if (!['canceled', 'interrupted'].includes(event.error)) setError('No se pudo reproducir el audio. Comprueba las voces del idioma en el dispositivo y vuelve a intentarlo.');
     };
     try {
       setSpeaking(true);

@@ -15,13 +15,17 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 
 ## Lecciones disponibles
 
-18. [Have y has](./18-have-has.md)
-19. [Verbos comunes y tercera persona](./19-verbos-comunes.md)
-20. [El imperativo](./20-imperativo.md)
-21. [Do y does como auxiliar y como verbo](./21-do-does.md)
-22. [Make frente a do](./22-make-do.md)
-23. [Presente simple](./23-presente-simple.md)
-24. [Rutinas, actividades y frecuencia](./24-rutinas.md)
-25. [Get y phrasal verbs de uso frecuente](./25-get-phrasal-verbs.md)
-26. [Presente continuo](./26-presente-continuo.md)
-27. [Adverbios y percepción](./27-adverbios-percepcion.md)
+<div className="elp-lesson-list">
+
+- [18 · Have y has](./18-have-has.md)
+- [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
+- [20 · El imperativo](./20-imperativo.md)
+- [21 · Do y does como auxiliar y como verbo](./21-do-does.md)
+- [22 · Make frente a do](./22-make-do.md)
+- [23 · Presente simple](./23-presente-simple.md)
+- [24 · Rutinas, actividades y frecuencia](./24-rutinas.md)
+- [25 · Get y phrasal verbs de uso frecuente](./25-get-phrasal-verbs.md)
+- [26 · Presente continuo](./26-presente-continuo.md)
+- [27 · Adverbios y percepción](./27-adverbios-percepcion.md)
+
+</div>

@@ -1,0 +1,7 @@
+.filter {list-style:none;padding:.65rem .35rem .85rem;margin:0 0 .65rem;border-bottom:1px solid var(--ifm-toc-border-color);}
+.filter label {display:block;font-size:.72rem;letter-spacing:.045em;text-transform:uppercase;font-weight:700;color:var(--ifm-color-emphasis-700);}
+.filter input {display:block;width:100%;min-width:0;margin-top:.45rem;padding:.56rem .7rem;border:1px solid var(--ifm-toc-border-color);border-radius:.5rem;background:var(--ifm-background-surface-color);color:var(--ifm-font-color-base);font:inherit;font-size:.85rem;font-weight:400;letter-spacing:normal;text-transform:none;}
+.filter input:focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:2px;}
+.meta {display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.75rem;margin-top:.5rem;color:var(--ifm-color-emphasis-700);}
+.meta button {background:none;border:0;color:var(--ifm-color-primary);cursor:pointer;font:inherit;}
+.empty {list-style:none;padding:.5rem;font-size:.85rem;color:var(--ifm-color-emphasis-700);}
