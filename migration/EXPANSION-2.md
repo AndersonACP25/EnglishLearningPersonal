@@ -9,8 +9,8 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en c9e2712; fusionadas |
 | 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 78c9b63; fusionadas |
 | 5 | 63 | Conjugación y formas verbales | Publicada; CI confirmado en 2195f40 (#104) |
-| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI final pendiente |
-| 7 | 66 | Matemáticas básicas en inglés | Pendiente |
+| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI confirmado en c1d8b95 (#106); fusionadas |
+| 7 | 66 | Matemáticas básicas en inglés | Publicada; CI pendiente |
 | 8 | 67 | Dinero, monedas, compras y devuelta | Pendiente |
 | 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
 | 10 | 69 | Trabajos y ocupaciones | Pendiente |
@@ -71,8 +71,12 @@ Las doce lecciones 51–62 están publicadas en sus respectivas ramas: 540 ejerc
 
 - 64 — Have vs. Have Got: teoría bilingüe, posesión, concordancia, preguntas, negaciones, respuestas, contracciones, variantes US/UK, actividades, estados, otros tiempos, perfecto de get, have auxiliar, introducción a obligación, expresiones con be, cuantificadores, IPA, conversación, QA, 20 errores, 45 ejercicios y sesión flexible de 30 minutos. Índice y lecciones 18/63 enlazados. 15/20 nuevas lecciones (64 en total). CI confirmado en 3cd9e27 (#105); revisión visual/lingüística pendiente.
 
-- 65 — To, Have To y Want To: teoría bilingüe, infinitivo y preposición, obligación, deseo, necesidad, modales, negaciones, otros tiempos, patrones verbales, infinitivo sin to, V-ing, to/for, propósito, used to, IPA, QA, 20 errores, 50 ejercicios y sesión flexible de 45 minutos. Índice y lecciones 64/33 enlazados. 16/20 nuevas lecciones (65 en total). CI final y revisión visual/lingüística pendientes.
+- 65 — To, Have To y Want To: teoría bilingüe, infinitivo y preposición, obligación, deseo, necesidad, modales, negaciones, otros tiempos, patrones verbales, infinitivo sin to, V-ing, to/for, propósito, used to, IPA, QA, 20 errores, 50 ejercicios y sesión flexible de 45 minutos. Índice y lecciones 64/33 enlazados. 16/20 nuevas lecciones (65 en total). CI confirmado en c1d8b95 (#106); revisión visual/lingüística pendiente.
 
 ## Cierre de fase 6
 
 Lecciones 64–65 completas editorialmente: 95 ejercicios con soluciones. Siguiente fase: 66, matemáticas básicas en inglés.
+
+## Fase 7 — Matemáticas básicas
+
+- 66 — Basic Mathematics: teoría bilingüe, símbolos, cuatro operaciones, vocabulario de operandos y resultados, números negativos, tipos de números, desigualdades, fracciones, decimales, porcentajes y puntos porcentuales, razones, potencias, raíces, orden de operaciones, álgebra, redondeo, geometría, estadística, IPA, conversación cotidiana, métricas de QA con denominadores explícitos, 20 errores, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de fundamentos y lección 02 enlazados. 17/20 nuevas lecciones (66 en total). CI y revisión visual/lingüística pendientes. PR #17 fusionado y CI final #106 exitoso.
