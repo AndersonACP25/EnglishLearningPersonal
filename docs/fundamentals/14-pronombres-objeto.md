@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, gramatica, pronombres]
 title: "14 · Pronombres objeto"
 sidebar_position: 15
 description: Aprende los pronombres objeto, objetos directos e indirectos, preposiciones y diferencias con los pronombres sujeto y posesivos.

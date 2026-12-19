@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, comunicacion, preguntas, adjetivos]
 title: "16 · Preguntar y describir objetos"
 sidebar_position: 17
 description: Aprende a identificar, describir, comparar y localizar objetos en inglés, con vocabulario visual, preguntas, conversaciones y ejemplos de QA.

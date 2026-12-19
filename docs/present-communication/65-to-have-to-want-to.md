@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, modales, comunicacion, infinitivo]
 title: "65 · To, Have To y Want To — Infinitivo, obligación y deseo"
 sidebar_position: 2.2
 description: Aprende to como marca de infinitivo y preposición, have to, want to, need to, to frente a for, modales y patrones verbales con práctica bilingüe.

@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, comunicacion, vocabulario, profesiones]
 title: "17 · Información personal, países y profesiones"
 sidebar_position: 18
 description: Aprende a presentarte, hablar de países, nacionalidades, idiomas, estudios y profesiones, y participar en entrevistas básicas en inglés.

@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, numeros, matematicas, vocabulario]
 title: "66 · Basic Mathematics — Matemáticas básicas en inglés"
 sidebar_position: 3.1
 description: Aprende a leer operaciones, símbolos, fracciones, decimales, porcentajes, potencias, raíces, ecuaciones y métricas en inglés.

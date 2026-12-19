@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, gramatica, posesivos, sustantivos]
 title: "50 · Possessive Nouns: genitivo sajón"
 sidebar_position: 14.5
 description: Aprende el uso de 's y del apóstrofo final con sustantivos singulares, plurales, irregulares, nombres terminados en s, posesión conjunta y otras relaciones.

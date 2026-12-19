@@ -1,4 +1,5 @@
 ---
+tags: [gramatica, conjugacion, posesivos, comunicacion]
 title: "64 · Have vs. Have Got — Diferencias y usos"
 sidebar_position: 2.1
 description: Aprende have, has, have got y has got para posesión, relaciones, salud, disponibilidad, actividades, preguntas, negaciones y diferencias regionales.
