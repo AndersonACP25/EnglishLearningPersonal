@@ -10,7 +10,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
 | Vocabulario | 7 | 7 |
-| Inglés profesional | 3 | 0 |
+| Inglés profesional | 3 | 1 |
 
 ## Registro
 
@@ -134,8 +134,12 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 45 — Lugares y direcciones: definición bilingüe, comercios y servicios con IPA, entorno urbano, calles, indicaciones, preposiciones, plano ficticio, transporte y vocabulario dominicano, infraestructura, verbos, distancias y duración, conversaciones, diligencias, localización/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 74c7d54; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 46 — 100 palabras: definición bilingüe, 100 colocaciones complementarias, familias, IPA, cronograma de diez sesiones de 30 minutos, recuperación activa, repaso espaciado manual, QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto final con sesión sugerida de 60 minutos. Verificada igualdad exacta de las 100 tarjetas (IDs, categorías, orden y campos) mediante lógica equivalente al parser vigente. Índice actualizado. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 46 — 100 palabras: definición bilingüe, 100 colocaciones complementarias, familias, IPA, cronograma de diez sesiones de 30 minutos, recuperación activa, repaso espaciado manual, QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto final con sesión sugerida de 60 minutos. Verificada igualdad exacta de las 100 tarjetas (IDs, categorías, orden y campos) mediante lógica equivalente al parser vigente. Índice actualizado. CI confirmado en ee3ab08; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Vocabulario
 
 7 de 7 lecciones ampliadas; 46 de 49 en total. Se conservan las flashcards originales sin cambios de implementación. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Inglés profesional (3 lecciones).
+
+## Fase 7 — Inglés profesional
+
+- 47 — QA Automation: definición bilingüe, fundamentos y distinciones, requisitos, diseño y ejecución manual, tipos de pruebas, defectos, UI, automatización y ejemplo ilustrativo Playwright/TypeScript, API/SQL, Git/CI/CD, métricas ficticias, reuniones, PR, gramática profesional, entrevistas, IPA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. Pendiente CI y lectura visual/lingüística; ejemplos técnicos no ejecutados contra sistemas reales; Vercel fuera del alcance actual.
