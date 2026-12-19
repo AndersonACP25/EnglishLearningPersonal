@@ -9,7 +9,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
-| Vocabulario | 7 | 6 |
+| Vocabulario | 7 | 7 |
 | Inglés profesional | 3 | 0 |
 
 ## Registro
@@ -132,4 +132,10 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 44 — El aula y materiales de estudio: definición bilingüe, materiales con IPA, mobiliario y tecnología, personas y espacios, asignaturas, instrucciones y aclaraciones, borrow/lend, verbos y patrones académicos, universidad, evaluaciones, plazos, exposiciones, trabajo grupal, clases virtuales, Informática/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 4d16dae; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 45 — Lugares y direcciones: definición bilingüe, comercios y servicios con IPA, entorno urbano, calles, indicaciones, preposiciones, plano ficticio, transporte y vocabulario dominicano, infraestructura, verbos, distancias y duración, conversaciones, diligencias, localización/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 45 — Lugares y direcciones: definición bilingüe, comercios y servicios con IPA, entorno urbano, calles, indicaciones, preposiciones, plano ficticio, transporte y vocabulario dominicano, infraestructura, verbos, distancias y duración, conversaciones, diligencias, localización/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 74c7d54; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 46 — 100 palabras: definición bilingüe, 100 colocaciones complementarias, familias, IPA, cronograma de diez sesiones de 30 minutos, recuperación activa, repaso espaciado manual, QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto final con sesión sugerida de 60 minutos. Verificada igualdad exacta de las 100 tarjetas (IDs, categorías, orden y campos) mediante lógica equivalente al parser vigente. Índice actualizado. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+
+## Cierre editorial de Vocabulario
+
+7 de 7 lecciones ampliadas; 46 de 49 en total. Se conservan las flashcards originales sin cambios de implementación. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Inglés profesional (3 lecciones).
