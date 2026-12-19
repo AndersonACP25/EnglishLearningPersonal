@@ -7,6 +7,8 @@ title: Introducción
 
 Consulta el mapa de doce formas, las estructuras del pasado y del futuro y los 100 verbos irregulares incluidos en la lección 31.
 
+Además de las lecciones, consulta el [cronograma complementario de tiempos verbales](../study-guide.md#cronograma-complementario--tiempos-verbales), con sesiones de 60 minutos de presente, pasado, futuro y repaso mixto.
+
 ## Lecciones disponibles
 
 - [30 · Mapa de tiempos y aspectos verbales](./30-mapa-tiempos.md)

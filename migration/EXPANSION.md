@@ -7,7 +7,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Fundamentos | 17 | 17 |
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
-| Tiempos verbales | 3 | 1 |
+| Tiempos verbales | 3 | 2 |
 | Gramática y estructuras | 7 | 0 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
@@ -90,4 +90,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 ## Fase 4 — Tiempos verbales
 
-- 30 — Mapa de tiempos y aspectos: definición bilingüe, tiempo/aspecto/referencia, formas verbales, auxiliares, doce combinaciones con afirmación/negación/pregunta y ejemplos, contraste temporal, presente perfecto, marcadores y contracciones, selección de formas, conversaciones, QA, 38 ejercicios y resumen. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 30 — Mapa de tiempos y aspectos: definición bilingüe, tiempo/aspecto/referencia, formas verbales, auxiliares, doce combinaciones con afirmación/negación/pregunta y ejemplos, contraste temporal, presente perfecto, marcadores y contracciones, selección de formas, conversaciones, QA, 38 ejercicios y resumen. Tablas originales conservadas. CI confirmado en ee0f505; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 31 — Pasado: definición bilingüe, cuatro formas, did/was/were, preguntas de sujeto, marcadores, narración, used to/would, contraste con perfecto, ortografía y pronunciación de -ed, grupos de irregulares, QA, sesión de 60 minutos, 40 ejercicios adicionales y reto oral. Las 100 filas fuente de flashcards conservan exactamente sus celdas y orden. Guía de estudio e índice actualizados con cuatro sesiones de una hora (presente, pasado, futuro y repaso mixto). Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
