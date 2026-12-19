@@ -340,5 +340,263 @@
   },
   "favorite.warning": {
     "message": "Storage is unavailable; changes may be lost."
+  },
+  "translator.kicker": {
+    "message": "ELP tools"
+  },
+  "translator.title": {
+    "message": "Translator"
+  },
+  "translator.intro": {
+    "message": "Translate words and phrases. Listen to how they sound."
+  },
+  "translator.output": {
+    "message": "Translation"
+  },
+  "translator.pronunciation": {
+    "message": "English pronunciation"
+  },
+  "translator.privacy": {
+    "message": "Translation: MyMemory · IPA: Free Dictionary API · Browser audio. Text is sent to external services only when you translate. Do not enter private data. Internet access is required and service limits apply."
+  },
+  "translator.description": {
+    "message": "Translate and listen to English words and phrases."
+  },
+  "translator.swap": {
+    "message": "Swap languages"
+  },
+  "translator.placeholder": {
+    "message": "Type or paste text…"
+  },
+  "translator.clear": {
+    "message": "Clear text"
+  },
+  "translator.listenSourceStop": {
+    "message": "Listen to source text or stop audio"
+  },
+  "translator.listenSource": {
+    "message": "Listen to source text"
+  },
+  "translator.listenTargetStop": {
+    "message": "Listen to translation or stop audio"
+  },
+  "translator.listenTarget": {
+    "message": "Listen to translation"
+  },
+  "translator.copy": {
+    "message": "Copy translation"
+  },
+  "translator.listenEnglish": {
+    "message": "Listen to English or stop audio"
+  },
+  "translator.spanish": {
+    "message": "Spanish"
+  },
+  "translator.english": {
+    "message": "English"
+  },
+  "translator.timeout": {
+    "message": "The request timed out. Try again."
+  },
+  "translator.connection": {
+    "message": "Could not connect."
+  },
+  "translator.copyError": {
+    "message": "Automatic copying failed. Select the text to copy it."
+  },
+  "translator.loading": {
+    "message": "Translating…"
+  },
+  "translator.copied": {
+    "message": "Copied"
+  },
+  "translator.limit": {
+    "message": "Reduce the text to 500 bytes."
+  },
+  "translator.direction": {
+    "message": "Spanish and English · Text translation"
+  },
+  "translator.submit": {
+    "message": "Translate"
+  },
+  "translator.noIPA": {
+    "message": "IPA is not available for this request. You can listen to the text."
+  },
+  "translator.source": {
+    "message": "Text in {language}"
+  },
+  "translator.target": {
+    "message": "Translation in {language}"
+  },
+  "audio.accent": {
+    "message": "Accent"
+  },
+  "audio.rate": {
+    "message": "Speed"
+  },
+  "audio.us": {
+    "message": "United States"
+  },
+  "audio.uk": {
+    "message": "United Kingdom"
+  },
+  "translator.invalid": {
+    "message": "Enter between 1 and 500 bytes of text."
+  },
+  "translator.unavailable": {
+    "message": "The translation service is unavailable."
+  },
+  "translator.quota": {
+    "message": "Translation failed. The service limit may have been reached."
+  },
+  "pronunciation.title": {
+    "message": "Listen and repeat"
+  },
+  "pronunciation.intro": {
+    "message": "Type an English word or phrase. Listen, repeat and compare your pronunciation."
+  },
+  "pronunciation.text": {
+    "message": "English text"
+  },
+  "pronunciation.voice": {
+    "message": "Voice"
+  },
+  "pronunciation.automatic": {
+    "message": "Automatic"
+  },
+  "pronunciation.verySlow": {
+    "message": "0.65× · Very slow"
+  },
+  "pronunciation.slow": {
+    "message": "0.8× · Slow"
+  },
+  "pronunciation.normal": {
+    "message": "1× · Normal"
+  },
+  "pronunciation.fast": {
+    "message": "1.2× · Fast"
+  },
+  "pronunciation.stop": {
+    "message": "Stop"
+  },
+  "pronunciation.clear": {
+    "message": "Clear"
+  },
+  "pronunciation.examples": {
+    "message": "Practice examples"
+  },
+  "pronunciation.noVoice": {
+    "message": "No voice was found for this accent. The browser may select another available voice."
+  },
+  "pronunciation.disclaimer": {
+    "message": "Speech is synthetic and depends on your browser and system. Some voices require internet access. It does not replace a native speaker recording."
+  },
+  "pronunciation.replay": {
+    "message": "Listen again"
+  },
+  "pronunciation.play": {
+    "message": "▶ Listen"
+  },
+  "pronunciation.unsupported": {
+    "message": "Speech playback requires a compatible browser."
+  },
+  "pronunciation.playing": {
+    "message": "Playing…"
+  },
+  "pronunciation.ready": {
+    "message": "Ready to listen."
+  },
+  "audio.playError": {
+    "message": "Audio playback failed. Check your device's language voices and try again."
+  },
+  "audio.startError": {
+    "message": "Audio could not start in this browser."
+  },
+  "conjugation.affirmative": {
+    "message": "Affirmative"
+  },
+  "conjugation.negative": {
+    "message": "Negative"
+  },
+  "conjugation.question": {
+    "message": "Interrogative"
+  },
+  "conjugation.copied": {
+    "message": "Text copied."
+  },
+  "conjugation.copyError": {
+    "message": "Automatic copying failed. Select and copy the text manually."
+  },
+  "conjugation.noAudio": {
+    "message": "Audio is unavailable in this browser."
+  },
+  "conjugation.title": {
+    "message": "Conjugation comparator"
+  },
+  "conjugation.noDeck": {
+    "message": "The irregular verb catalog could not be loaded. Regular verbs are still available."
+  },
+  "conjugation.all": {
+    "message": "All"
+  },
+  "conjugation.disclaimer": {
+    "message": "Grammar structure examples; some verbs and subjects need a specific context to sound natural. Negative forms are shown without contractions."
+  },
+  "conjugation.listen": {
+    "message": "Listen"
+  },
+  "conjugation.copy": {
+    "message": "Copy"
+  },
+  "conjugation.copyAll": {
+    "message": "Copy comparison"
+  },
+  "conjugation.stop": {
+    "message": "Stop audio"
+  },
+  "conjugation.reset": {
+    "message": "Reset"
+  },
+  "conjugation.verb": {
+    "message": "Verb"
+  },
+  "conjugation.person": {
+    "message": "Pronoun"
+  },
+  "conjugation.type": {
+    "message": "Sentence type"
+  },
+  "conjugation.tense": {
+    "message": "Tense"
+  },
+  "conjugation.count": {
+    "message": "{count} verbs available · Change the options to compare structures."
+  },
+  "conjugation.variants": {
+    "message": "Catalog variants: {variants}. The first form is used for examples."
+  },
+  "conjugation.listenTense": {
+    "message": "Listen to {tense}"
+  },
+  "conjugation.copyTense": {
+    "message": "Copy {tense}"
+  },
+  "conjugation.note.be": {
+    "message": "Continuous forms of be usually describe temporary behavior. Careful is used as the complement."
+  },
+  "conjugation.note.have": {
+    "message": "Continuous forms are natural for activities such as have lunch, but usually not possession. Lunch is used as the complement."
+  },
+  "conjugation.note.know": {
+    "message": "Know usually avoids continuous forms when expressing knowledge."
+  },
+  "conjugation.note.cost": {
+    "message": "Cost meaning to have a price is usually not used in continuous forms."
+  },
+  "conjugation.note.mean": {
+    "message": "Mean usually avoids continuous forms when expressing meaning."
+  },
+  "conjugation.note.understand": {
+    "message": "Understand usually prefers simple forms when describing a mental state."
   }
 }

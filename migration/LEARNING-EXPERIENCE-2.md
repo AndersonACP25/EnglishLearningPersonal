@@ -70,3 +70,7 @@ La compilación inglesa detectó dos enlaces rotos de la portada: ./study-guide.
 ## Fase 6.3.1 — buscador y favoritos
 
 CI #130 confirmado exitoso. Se usa @docusaurus/Translate con identificadores estáticos y catálogo i18n/en/code.json. Se traducen interfaz, mensajes, etiquetas accesibles, categorías y los 53 tags del buscador, sin modificar claves, índice ni rutas. Favoritos comparte almacenamiento entre idiomas y reutiliza la normalización del buscador. Se adapta E2E existente y se agrega escenario bilingüe de filtros y favoritos. El contenido de lecciones y catálogo nativo de tags todavía mantiene sus textos originales. Pendiente validar CI del nuevo SHA.
+
+## Fase 6.3.2 — traductor, pronunciación y conjugaciones
+
+CI #131 exitoso. Se traducen los tres componentes compartidos y los mensajes del hook de audio mediante el catálogo nativo. El servicio de traducción y el modelo de conjugación conservan su lógica independiente; sus errores y notas conocidas se localizan en la presentación. Se mantienen las traducciones españolas de los verbos como datos educativos. Dos E2E verifican controles localizados y conjugación; no llaman al servicio de traducción externo ni requieren audio real. Los documentos que contienen herramientas siguen en español. Pendiente CI y lockfile de Cypress.

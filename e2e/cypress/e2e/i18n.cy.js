@@ -59,4 +59,24 @@ describe('Internacionalización inicial', () => {
     cy.contains('h2', '51 · Present Simple').closest('article').find('button[aria-label^="Remove from favorites:"]').should('be.enabled').click();
     cy.contains('h2', 'No favorites yet').should('be.visible');
   });
+  it('traduce las interfaces de traducción y pronunciación', () => {
+    cy.visit('/en/traductor');
+    cy.contains('h1', 'Translator').should('be.visible');
+    cy.get('#translation-input').type('Hello');
+    cy.contains('button', /^Translate$/).should('be.enabled');
+    cy.get('button[aria-label="Swap languages"]').click();
+    cy.get('#translation-input').should('have.attr', 'lang', 'en');
+    cy.visit('/en/pronunciacion-audio');
+    cy.contains('h2', 'Listen and repeat').should('be.visible');
+    cy.contains('label', 'English text').should('be.visible');
+  });
+  it('conserva las conjugaciones y traduce sus controles', () => {
+    cy.visit('/en/conjugaciones');
+    cy.contains('h3', 'Conjugation comparator').should('be.visible');
+    cy.get('select[id$="-verb"]').select('write');
+    cy.get('select[id$="-person"]').select('She');
+    cy.get('select[id$="-type"]').select('question');
+    cy.get('select[id$="-type"] option:selected').should('have.text', 'Interrogative');
+    cy.contains('strong', 'Does she write reports?').should('be.visible');
+  });
 });

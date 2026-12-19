@@ -1,3 +1,4 @@
+import {translate as t} from '@docusaurus/Translate';
 import {useEffect, useRef, useState} from 'react';
 
 export function useSpeech() {
@@ -58,7 +59,7 @@ export function useSpeech() {
       if (current.current !== utterance) return;
       current.current = null;
       setSpeaking(false);
-      if (!['canceled', 'interrupted'].includes(event.error)) setError('No se pudo reproducir el audio. Comprueba las voces del idioma en el dispositivo y vuelve a intentarlo.');
+      if (!['canceled', 'interrupted'].includes(event.error)) setError(t({id:"audio.playError",message:"No se pudo reproducir el audio. Comprueba las voces del idioma en el dispositivo y vuelve a intentarlo."}));
     };
     try {
       setSpeaking(true);
@@ -66,7 +67,7 @@ export function useSpeech() {
     } catch {
       current.current = null;
       setSpeaking(false);
-      setError('No se pudo iniciar el audio en este navegador.');
+      setError(t({id:"audio.startError",message:"No se pudo iniciar el audio en este navegador."}));
     }
   }
 
