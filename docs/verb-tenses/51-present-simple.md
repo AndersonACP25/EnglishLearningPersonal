@@ -5,6 +5,9 @@ sidebar_position: 2.1
 description: Domina el presente simple con conjugación, auxiliares, preguntas, estados, frecuencia, horarios, pronunciación y ejercicios.
 ---
 
+import Tabs from '@theme/Tabs';
+import TabItem from '@theme/TabItem';
+
 <div className="elp-lesson-tags">
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
@@ -59,6 +62,44 @@ S significa sujeto; V1, forma base; C, complemento opcional según el verbo. V-s
 | Pregunta WH por objeto | WH + do + S + V1? | WH + does + S + V1? |
 
 Be y los modales tienen estructuras propias. No apliques esta tabla indiscriminadamente a todos los verbos.
+
+### Comparación rápida por tipo de oración
+
+Selecciona una pestaña para comparar las tres formas con el mismo verbo.
+
+<Tabs>
+  <TabItem value="affirmative" label="Afirmativa" default>
+
+**Estructura:** Subject + V1 / V-s + complement
+
+- I work every day. — Trabajo todos los días.
+- She works every day. — Ella trabaja todos los días.
+
+En tercera persona singular, añade la terminación correspondiente al verbo.
+
+  </TabItem>
+  <TabItem value="negative" label="Negativa">
+
+**Estructura:** Subject + do/does not + V1 + complement
+
+- I don't work every day. — No trabajo todos los días.
+- She doesn't work every day. — Ella no trabaja todos los días.
+
+Después de does, utiliza la forma base: work, no works.
+
+  </TabItem>
+  <TabItem value="question" label="Interrogativa">
+
+**Estructura:** Do/Does + subject + V1 + complement?
+
+- Do you work every day? — ¿Trabajas todos los días?
+- Does she work every day? — ¿Ella trabaja todos los días?
+
+Recuerda que be y los modales siguen sus propias reglas.
+
+  </TabItem>
+</Tabs>
+
 
 ## Affirmative — Afirmaciones y conjugación
 

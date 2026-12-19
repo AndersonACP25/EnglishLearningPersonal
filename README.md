@@ -233,3 +233,7 @@ Los siete índices comparten tarjetas de lecciones con numeración 01–69. El f
 Cypress es el framework elegido para automatización de navegador. La suite vive en `e2e/` para separar sus dependencias del sitio y conservar el lockfile principal. Usa Node 22. Los casos CORE cubren navegación, búsqueda, favoritos, móvil, conjugaciones, flashcards y ejercicios. No requiere Cypress Cloud ni credenciales.
 
 Instalación inicial: `npm --prefix e2e install` (genera el lockfile de Cypress; debe versionarse). Una vez versionado: `npm ci --prefix e2e`. En una terminal, `npm run build` y `npm run serve -- --port 3000`; en otra, `npm run e2e:open` (interactivo) o `npm run e2e:run` (headless Electron). CI ejecuta el job E2E después de las validaciones CORE y conserva capturas de fallos. La generación temporal del lockfile en CI debe retirarse cuando se versione.
+
+## Presentación y descubrimiento
+
+El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, categoría y etiqueta. Las 69 lecciones se clasifican por temas, no por niveles MCER arbitrarios. La lección 51 incluye una comparación con Tabs nativos; se conservan sus tablas. La fecha de última actualización se obtiene del historial Git (requiere historial disponible en el entorno de compilación). La portada tiene descripción SEO y se genera un sitemap con el preset clásico; se mantiene la imagen social existente. No se requieren dependencias adicionales.

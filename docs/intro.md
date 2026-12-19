@@ -2,6 +2,7 @@
 sidebar_position: 1
 slug: /
 title: Inicio
+description: Aprende inglés a tu ritmo con 69 lecciones, vocabulario, pronunciación, conjugaciones, flashcards y ejercicios interactivos gratuitos.
 hide_title: true
 ---
 

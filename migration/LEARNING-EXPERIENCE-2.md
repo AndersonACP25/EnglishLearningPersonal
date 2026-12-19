@@ -7,7 +7,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 1 | Buscador y acciones Guardar/Ver lección | CI #122: smoke E2E exitoso |
 | 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | CI #122: 9/9 E2E; lockfile pendiente de versionado |
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
-| 4 | Tabs, última actualización y SEO | Pendiente |
+| 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
 | 5 | Acerca del proyecto, autor y novedades | Pendiente |
 | 6 | Internacionalización: interfaz y estrategia de traducción gradual | Pendiente |
 | 7 | Highlight persistente por lección | Pendiente |
@@ -42,3 +42,7 @@ CI #122: 19/19 CORE y 9/9 Cypress. Se agrega taxonomía con claves estables, cat
 ### Fase 3.2 — clasificación completa
 
 CI #123: 20/20 CORE, 11/11 E2E. Se añaden etiquetas nativas a las otras 67 lecciones; las dos de pronunciación conservan sus etiquetas. Taxonomía de 53 claves temáticas, sin niveles MCER arbitrarios. No se cambia el cuerpo de las lecciones ni sus rutas. Se incorpora prueba de inventario de las 69 lecciones y E2E de filtro presente. CI del nuevo SHA y lockfile de Cypress pendientes.
+
+## Fase 4
+
+Se usan Tabs y TabItem nativos en la lección 51 como comparación adicional; se conservan las tablas y los enlaces originales. Last Update muestra la fecha del último cambio Git en los documentos, sin publicar nombres de autores; CI descarga el historial completo. SEO: descripción explícita de portada, keywords generales y configuración del sitemap del preset clásico; se conservan URL canónica, metadatos nativos y tarjeta social existente. Sin nuevas dependencias, sin cambiar rutas. Se añade un escenario Cypress de cambio de pestañas. CI #124: CORE 21/21 confirmado; E2E todavía en ejecución al iniciar el lote. Validación de fechas y metadatos en producción pendiente.

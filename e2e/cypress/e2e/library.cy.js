@@ -88,4 +88,14 @@ describe('Biblioteca y búsqueda', () => {
     cy.get('#elp-search').type('perfect');
     cy.contains('h2', '53 · Present Perfect').should('be.visible');
   });
+  it('permite alternar las formas gramaticales en pestañas nativas', () => {
+    cy.searchLessons('Present Simple');
+    cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'Ver lección').click();
+    cy.contains('[role="tab"]', 'Negativa').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', "She doesn't work every day.");
+    cy.contains('[role="tab"]', 'Interrogativa').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', 'Does she work every day?');
+    cy.contains('[role="tab"]', 'Afirmativa').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', 'She works every day.');
+  });
 });
