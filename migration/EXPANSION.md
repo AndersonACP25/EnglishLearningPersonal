@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 0 |
+| Presente y comunicación | 10 | 1 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -46,8 +46,12 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 16 — Preguntar y describir objetos: definición bilingüe, identificación y confirmación, vocabulario cotidiano y tecnológico, colores, dimensiones, formas, materiales, estados, ubicación, pertenencia, finalidad, precio, comparaciones, conversaciones, componentes UI y descripción de bugs, 28 ejercicios y resumen. Tablas y ejemplos originales conservados; se precisan las reglas de concordancia. CI confirmado en 49ec1c1; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 17 — Información personal: definición bilingüe, formularios, saludos, origen, nacionalidades e idiomas, profesiones, work con preposiciones, estudios, habilidades, presentaciones, entrevista QA, 28 ejercicios, repaso de 17 lecciones y proyecto oral. Tablas originales conservadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 17 — Información personal: definición bilingüe, formularios, saludos, origen, nacionalidades e idiomas, profesiones, work con preposiciones, estudios, habilidades, presentaciones, entrevista QA, 28 ejercicios, repaso de 17 lecciones y proyecto oral. Tablas originales conservadas. CI confirmado en 68e2942; lectura visual pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Fundamentos
 
 17 de 17 lecciones ampliadas. Se incorporó un repaso integrador y un proyecto oral en la lección 17. La ampliación no sustituye la revisión visual/lingüística ni el cotejo literal pendiente del manual fuente. No equivale a certificación MCER. El bloque siguiente es Presente y comunicación (10 lecciones).
+
+## Fase 2 — Presente y comunicación
+
+- 18 — Have y has: definición bilingüe, pronunciación, concordancia, posesión y actividades, contraste be, negación y preguntas, have got, have to, introducción a had y have auxiliar, conversaciones, ejemplos QA, 28 ejercicios y resumen. Tablas originales conservadas; se matiza el uso de do/does. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
