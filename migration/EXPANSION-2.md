@@ -7,7 +7,7 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 1 | 50 | Possessive Nouns | CI confirmado en 3e92d50 |
 | 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 72a0152; fusionadas |
 | 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en c9e2712; fusionadas |
-| 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 1/4 publicada; CI pendiente |
+| 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 2/4 publicadas; último CI pendiente |
 | 5 | 63 | Conjugación y formas verbales | Pendiente |
 | 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | Pendiente |
 | 7 | 66 | Matemáticas básicas en inglés | Pendiente |
@@ -51,4 +51,6 @@ Cuatro lecciones especializadas, 180 ejercicios individuales y 15 actividades in
 
 ## Fase 4 — Future Tenses
 
-- 59 — Future Simple: teoría bilingüe, will/won't, estructuras, decisiones, predicciones, promesas, going to, shall, alternativas de futuro, modales, marcadores, condiciones, subordinadas temporales, pasiva, IPA, QA, 45 ejercicios y sesión flexible de 60 minutos. Índice, mapa y lección 32 enlazados. CI y revisión visual/lingüística pendientes.
+- 59 — Future Simple: teoría bilingüe, will/won't, estructuras, decisiones, predicciones, promesas, going to, shall, alternativas de futuro, modales, marcadores, condiciones, subordinadas temporales, pasiva, IPA, QA, 45 ejercicios y sesión flexible de 60 minutos. Índice, mapa y lección 32 enlazados. CI confirmado en 93ee9b7; revisión visual/lingüística pendiente.
+
+- 60 — Future Continuous: definición bilingüe, will be + V-ing, estructuras, preguntas sobre planes, reglas -ing, simultaneidad, marcadores, subordinadas temporales, verbos de estado, contrastes, pasiva progresiva poco frecuente, IPA, QA, 45 ejercicios y sesión flexible de 30 minutos. Índice, mapa y lección 59 enlazados. CI y revisión visual/lingüística pendientes.
