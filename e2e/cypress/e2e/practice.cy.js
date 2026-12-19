@@ -22,12 +22,12 @@ describe('Herramientas de aprendizaje', () => {
   });
   it('evalúa una respuesta incorrecta y avanza a otra pregunta', () => {
     cy.visit('/ejercicios');
-    cy.contains('label', 'Tipo').find('select').select('fill');
+    cy.get('[data-testid="exercise-type"]').should('be.enabled').select('fill').should('have.value', 'fill');
     cy.contains('button', 'Comenzar práctica').click();
-    cy.get('input[placeholder="Escribe tu respuesta…"]').type('zzzzincorrecto');
+    cy.get('[data-testid="exercise-answer"]').type('zzzzincorrecto');
     cy.contains('button', 'Comprobar respuesta').click();
     cy.contains('h3', 'Revisa tu respuesta').should('be.visible');
     cy.contains('button', 'Siguiente pregunta').click();
-    cy.get('input[placeholder="Escribe tu respuesta…"]').should('have.value', '');
+    cy.get('[data-testid="exercise-answer"]').should('have.value', '');
   });
 });

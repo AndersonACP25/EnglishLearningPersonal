@@ -13,8 +13,10 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
   const docsData = useAllDocsData();
   const [loaded, setLoaded] = useState<unknown>(indexData);
   const [loadError, setLoadError] = useState(false);
+  const [ready, setReady] = useState(false);
   useEffect(() => {
     let active = true;
+    setReady(true);
     setLoaded(indexData);
     setLoadError(false);
     if (indexData && typeof (indexData as PromiseLike<unknown>).then === 'function') {
@@ -40,12 +42,12 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
         <div className={styles.searchBar} role="search">
           <label htmlFor="elp-search">Buscar en las lecciones</label>
           <div className={styles.inputRow}>
-            <input id="elp-search" type="search" value={query} onChange={event => change(event.target.value)} placeholder="Ej. went, pasado, linking…" autoComplete="off" />
+            <input id="elp-search" type="search" disabled={!ready || !documents.length} value={query} onChange={event => change(event.currentTarget.value)} placeholder="Ej. went, pasado, linking…" autoComplete="off" />
             {query && <button type="button" className="button button--secondary" onClick={() => change('')}>Limpiar</button>}
           </div>
         </div>
         {waiting ? <p role="status">Cargando índice…</p> : loadError || !documents.length ? <p role="alert">No se pudo cargar el índice de búsqueda. Recarga la página con conexión a Internet.</p> : <>
-          {!active && <section><p>Explora {documents.length} documentos o prueba una búsqueda:</p><div className={styles.suggestions}>{suggestions.map(item => <button type="button" key={item} className="button button--outline button--primary" onClick={() => change(item)}>{item}</button>)}</div></section>}
+          {!active && <section><p>Explora {documents.length} documentos o prueba una búsqueda:</p><div className={styles.suggestions}>{suggestions.map(item => <button type="button" disabled={!ready} key={item} className="button button--outline button--primary" onClick={() => change(item)}>{item}</button>)}</div></section>}
           <section aria-label="Resultados">
             <p role="status" aria-live="polite">{results.length} {results.length === 1 ? 'resultado' : 'resultados'}</p>
             {!results.length && <p>No encontramos coincidencias. Prueba otra palabra o una frase más corta.</p>}

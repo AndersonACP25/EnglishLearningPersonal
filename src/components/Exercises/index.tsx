@@ -8,6 +8,8 @@ import {useSpeech} from '../Pronunciation/useSpeech';
 import styles from './styles.module.css';
 
 export default function Exercises() {
+  const [ready, setReady] = useState(false);
+  useEffect(() => setReady(true), []);
   const [category, setCategory] = useState('');
   const [kind, setKind] = useState('');
   const [size, setSize] = useState(10);
@@ -63,12 +65,12 @@ export default function Exercises() {
           <section className={styles.panel}>
             <h2>Configura la práctica</h2>
             <div className={styles.settings}>
-              <label>Tema<select value={category} onChange={e => {setCategory(e.currentTarget.value); setKind('');}}><option value="">Todos</option>{categories.map(c => <option key={c} value={c}>{c}</option>)}</select></label>
-              <label>Tipo<select value={kind} onChange={e => setKind(e.target.value)}><option value="">Todos</option><option value="choice" disabled={!types.has("choice")}>Selección múltiple</option><option value="fill" disabled={!types.has("fill")}>Completar</option><option value="translation" disabled={!types.has("translation")}>Traducción</option></select></label>
-              <label>Preguntas<select value={size} onChange={e => setSize(Number(e.target.value))}><option value={5}>5</option><option value={10}>10</option><option value={20}>20</option><option value={1000}>Todas</option></select></label>
+              <label>Tema<select disabled={!ready} value={category} onChange={e => {setCategory(e.currentTarget.value); setKind('');}}><option value="">Todos</option>{categories.map(c => <option key={c} value={c}>{c}</option>)}</select></label>
+              <label>Tipo<select data-testid="exercise-type" disabled={!ready} value={kind} onChange={e => setKind(e.target.value)}><option value="">Todos</option><option value="choice" disabled={!types.has("choice")}>Selección múltiple</option><option value="fill" disabled={!types.has("fill")}>Completar</option><option value="translation" disabled={!types.has("translation")}>Traducción</option></select></label>
+              <label>Preguntas<select disabled={!ready} value={size} onChange={e => setSize(Number(e.target.value))}><option value={5}>5</option><option value={10}>10</option><option value={20}>20</option><option value={1000}>Todas</option></select></label>
             </div>
             <p>{pool.length} preguntas disponibles · {Math.min(size, pool.length)} en esta sesión</p>
-            <button type="button" className="button button--primary" disabled={!pool.length} onClick={() => start(pool)}>Comenzar práctica</button>
+            <button type="button" className="button button--primary" disabled={!ready || !pool.length} onClick={() => start(pool)}>Comenzar práctica</button>
           </section>
         ) : finished ? (
           <section className={styles.panel}>
@@ -89,7 +91,7 @@ export default function Exercises() {
             <form onSubmit={submit}>
               <fieldset disabled={submitted}>
                 <legend><h2 ref={promptRef} tabIndex={-1}>{current.prompt}</h2></legend>
-                {current.type === 'choice' ? <div className={styles.options}>{current.options?.map(option => <label className={styles.option} key={option}><input type="radio" name="exercise-answer" value={option} checked={answer === option} onChange={() => setAnswer(option)} />{option}</label>)}</div> : <label>Tu respuesta<input className={styles.answer} value={answer} onChange={e => setAnswer(e.target.value)} autoComplete="off" maxLength={500} placeholder="Escribe tu respuesta…" /></label>}
+                {current.type === 'choice' ? <div className={styles.options}>{current.options?.map(option => <label className={styles.option} key={option}><input type="radio" name="exercise-answer" value={option} checked={answer === option} onChange={() => setAnswer(option)} />{option}</label>)}</div> : <label>Tu respuesta<input data-testid="exercise-answer" className={styles.answer} value={answer} onChange={e => setAnswer(e.target.value)} autoComplete="off" maxLength={500} placeholder="Escribe tu respuesta…" /></label>}
               </fieldset>
               {!submitted && <button type="submit" className="button button--primary" disabled={!answer.trim()}>Comprobar respuesta</button>}
             </form>

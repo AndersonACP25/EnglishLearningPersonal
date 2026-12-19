@@ -9,19 +9,17 @@ describe('Biblioteca y búsqueda', () => {
   });
   it('encuentra resultados sin tildes y abre una lección', () => {
     cy.searchLessons('pronunciacion');
-    cy.get('section[aria-label="Resultados"] article').first().within(() => {
-      cy.get('h2').should('not.be.empty');
-      cy.contains('a', 'Ver lección').then(link => {
-        const href = link.attr('href');
-        cy.wrap(link).click();
-        cy.location('pathname').should('eq', new URL(href, 'http://localhost:3000').pathname);
-      });
+    cy.get('section[aria-label="Resultados"] article').first().find('h2').should('not.be.empty');
+    cy.get('section[aria-label="Resultados"] article').first().contains('a', 'Ver lección').then(link => {
+      const href = link.attr('href');
+      cy.wrap(link).click();
+      cy.location('pathname').should('eq', new URL(href, 'http://localhost:3000').pathname);
     });
     cy.get('.markdown').should('be.visible');
   });
   it('muestra estado vacío y permite limpiar la consulta', () => {
     cy.visit('/buscar');
-    cy.get('#elp-search').type('zzzzelpnoresultzzzz');
+    cy.get('#elp-search').should('be.enabled').type('zzzzelpnoresultzzzz').should('have.value', 'zzzzelpnoresultzzzz');
     cy.contains('No encontramos coincidencias').should('be.visible');
     cy.contains('button', 'Limpiar').click();
     cy.get('#elp-search').should('have.value', '');
@@ -34,7 +32,7 @@ describe('Biblioteca y búsqueda', () => {
       cy.get('button[aria-pressed="true"]').should('be.visible');
     });
     cy.reload();
-    cy.get('#elp-search').type('Present Simple');
+    cy.get('#elp-search').should('be.enabled').type('Present Simple').should('have.value', 'Present Simple');
     cy.get('section[aria-label="Resultados"] article').first().within(() => {
       cy.get('button[aria-pressed="true"]').should('be.visible').click();
       cy.get('button[aria-pressed="false"]').should('be.visible');

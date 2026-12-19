@@ -22,3 +22,7 @@ El plugin de búsqueda entregaba el índice mediante importación dinámica; se 
 ## Fase 2
 
 Cypress 16.5.1 en paquete aislado e2e (Node 22), ocho escenarios CORE y job E2E separado después del CI original. No utiliza Cypress Cloud ni Playwright. npm no está disponible por red en el entorno de edición; CI genera inicialmente e2e/package-lock.json y conserva el artefacto para versionarlo. Tras recuperar el lockfile, eliminar el paso de generación inicial; npm ci debe ser el único método de instalación en CI. Pendiente confirmar ejecución real y ajustar selectores/rutas si fallan.
+
+### Estabilización CI #119
+
+4/8 E2E aprobados. Capturas: búsqueda mostraba texto escrito pero cero coincidencias; ejercicios iniciaba selección múltiple pese al filtro fill. Hipótesis común: interacción antes de hidratar React en SSG. Se bloquean controles hasta que el componente esté montado y el índice disponible; pruebas esperan habilitación, comprueban valores y usan selectores estables. No se aumentan timeouts, reintentos ni se omiten pruebas. Lockfile generado por CI, pendiente de versionado. Nueva ejecución pendiente.
