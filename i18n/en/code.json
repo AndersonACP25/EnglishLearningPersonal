@@ -955,5 +955,53 @@
   },
   "sidebar.empty": {
     "message": "No matching lessons."
+  },
+  "highlight.title": {
+    "message": "Highlights"
+  },
+  "highlight.help": {
+    "message": "Select text in a paragraph or list and choose a color. Highlights are saved in this browser."
+  },
+  "highlight.yellow": {
+    "message": "Yellow"
+  },
+  "highlight.green": {
+    "message": "Green"
+  },
+  "highlight.blue": {
+    "message": "Blue"
+  },
+  "highlight.pink": {
+    "message": "Pink"
+  },
+  "highlight.remove": {
+    "message": "Remove"
+  },
+  "highlight.clear": {
+    "message": "Remove all"
+  },
+  "highlight.confirm": {
+    "message": "Remove all highlights from this lesson?"
+  },
+  "highlight.empty": {
+    "message": "No highlights yet."
+  },
+  "highlight.unsupported": {
+    "message": "This browser does not support visual highlighting. You can review and remove saved selections."
+  },
+  "highlight.error": {
+    "message": "The highlight could not be saved on this device."
+  },
+  "highlight.invalid": {
+    "message": "Select text from one paragraph or list item without overlapping highlights."
+  },
+  "highlight.limit": {
+    "message": "Maximum of 100 highlights per lesson."
+  },
+  "highlight.missing": {
+    "message": "Text not found in this version."
+  },
+  "highlight.count": {
+    "message": "{count} highlights"
   }
 }

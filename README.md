@@ -243,3 +243,7 @@ El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, 
 ## Internacionalización progresiva
 
 Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, pie de página, portada, presentación, guía de estudio, novedades y las ocho interfaces interactivas cuentan con traducción inglesa. Se conservan las explicaciones originales de las 69 lecciones y los datos educativos bilingües. El catálogo de etiquetas mantiene sus claves y rutas. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
+
+## Resaltados de lectura
+
+Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de lista y elige un color. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización entre dispositivos. Pendiente smoke móvil y modo oscuro.

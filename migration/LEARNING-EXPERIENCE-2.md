@@ -90,3 +90,7 @@ La compilación inglesa detectó referencias relativas a la guía de estudio des
 ## Fase 6.4.2 — auditoría bilingüe
 
 CI #135 exitoso. Se localiza el filtro del sidebar y sus estados accesibles, se corrige el aviso de la presentación inglesa y se documenta la regla de enlaces entre árboles traducidos. Dos pruebas CORE comprueban paridad de 53 tags y favoritos canónicos; dos E2E cubren filtro lateral, ancla del cronograma y persistencia de flashcards y modo de estudio entre idiomas. Se mantienen 69 lecciones originales y sus datos educativos. Cierre de implementación de la interfaz, no de la traducción editorial integral. Pendiente nuevo CI, revisión visual y versionado del lockfile Cypress.
+
+## Fase 7 — resaltados persistentes
+
+CI #136 exitoso. Resaltador de cuatro colores, selección dentro de párrafo/lista, almacenamiento local por permalink (idiomas separados), restauración con offsets y cita textual única, listado y eliminación individual/total. CSS Custom Highlight API sin alterar DOM gestionado por React, sin dependencias. Se excluyen tablas, controles, código, detalles y tabs. Máximo 100 por documento y 2000 caracteres por selección. Dos CORE y un E2E de selección, recarga y eliminación. Pendiente CI, soporte real en dispositivos, revisión visual y lockfile Cypress.
