@@ -8,7 +8,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
-| Gramática y estructuras | 7 | 5 |
+| Gramática y estructuras | 7 | 6 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
 
@@ -110,4 +110,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 36 — WH questions: definición bilingüe, preguntas cerradas e informativas, IPA, selección interrogativa, auxiliares y tiempos, sujeto/objeto, negativas, How y What, indirectas, cortesía, contracciones, entonación, seguimiento, conversaciones, QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en 55cbcf1; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 37 — Modal verbs: definición bilingüe, estructuras, IPA, nueve modales y expresiones relacionadas, capacidad y permiso temporal, obligación/prohibición/ausencia de necesidad, deducción, modales continuos/perfectos/pasivos, hipótesis, cortesía, conversaciones, requisitos QA y 40 ejercicios adicionales. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 37 — Modal verbs: definición bilingüe, estructuras, IPA, nueve modales y expresiones relacionadas, capacidad y permiso temporal, obligación/prohibición/ausencia de necesidad, deducción, modales continuos/perfectos/pasivos, hipótesis, cortesía, conversaciones, requisitos QA y 40 ejercicios adicionales. Tablas originales conservadas. CI confirmado en 7789b1f; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 38 — Patrones de vocabulario e intensidad: definición bilingüe, contables/incontables, cuantificadores, intensidad, suficiencia/exceso, comparativos, raíces/bases, derivación/flexión, prefijos y sufijos, familias, cognados, falsos amigos, colocaciones, IPA, método de estudio, conversaciones, QA y 40 ejercicios adicionales. Tablas originales conservadas; la lección 39 profundizará en correspondencias entre idiomas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
