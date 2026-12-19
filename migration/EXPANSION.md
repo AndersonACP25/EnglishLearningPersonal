@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 12 |
+| Fundamentos | 17 | 13 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -36,4 +36,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 11 — Sustantivos y plurales: definición bilingüe, funciones nominales, clasificación, contabilidad contextual, unidades, cuantificadores, concordancia, plurales regulares/irregulares/compuestos, pronunciación, QA, 22 ejercicios y soluciones del ejercicio original. Tablas originales conservadas. CI confirmado en f427dbc; revisión visual pendiente.
 
-- 12 — Artículos: definición bilingüe, a/an según sonido, the y referencia contextual, artículo cero, nombres geográficos, instituciones, determinantes, selección contextual, pronunciación, ejemplos QA, 24 ejercicios y resumen. Se conservan y matizan las reglas y ejemplos originales. Pendiente CI y lectura visual; no se solicita despliegue en Vercel por indicación del usuario.
+- 12 — Artículos: definición bilingüe, a/an según sonido, the y referencia contextual, artículo cero, nombres geográficos, instituciones, determinantes, selección contextual, pronunciación, ejemplos QA, 24 ejercicios y resumen. Se conservan y matizan las reglas y ejemplos originales. CI confirmado en 8eaf197; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 13 — Determinantes, posesivos y cantidades: definición bilingüe, demostrativos y pronunciación, posesivos, genitivo, whose, cuantificadores, contabilidad, distributivos, orden nominal, ejemplos QA, 27 ejercicios y resumen. Tablas originales conservadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
