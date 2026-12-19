@@ -2,7 +2,7 @@ import type {Question} from './questions';
 
 export function normalizeAnswer(value: string): string {
   return value.normalize('NFC').toLowerCase().replace(/[‘’]/g, "'")
-    .replace(/[¿?¡!.,;:]/g, '').replace(/\s+/g, ' ').trim();
+    .replace(/(?<!\d)[.,]|[.,](?!\d)|[¿?¡!;:]/g, '').replace(/\s+/g, ' ').trim();
 }
 
 export function isCorrect(question: Question, answer: string): boolean {

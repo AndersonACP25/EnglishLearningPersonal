@@ -1,0 +1,152 @@
+const {test} = require('node:test');
+const assert = require('node:assert/strict');
+const path = require('node:path');
+const load = require('./load-ts.cjs');
+const {buildVerbs, conjugate} = load('src/components/Conjugation/model.ts');
+const {searchDocuments, readSearchIndex, resolveDocuments} = load('src/components/SearchPage/search.ts');
+const {isCorrect, normalizeAnswer, summarize} = load('src/components/Exercises/evaluate.ts');
+const {questions} = load('src/components/Exercises/questions.ts');
+const flashcards = require('../plugins/flashcards');
+const decks = () => flashcards({siteDir: path.resolve(__dirname,'..')}).loadContent();
+const doc = (id,title,text,route='/'+id) => ({id,title,text,route});
+function storage(initial={}) {
+  const data=new Map(Object.entries(initial));
+  return {getItem:key=>data.get(key)??null,setItem:(key,value)=>data.set(key,String(value))};
+}
+test('original decks retain 100 stable IDs each',async()=>{
+  const {words,verbs}=await decks();
+  for(const [prefix,cards] of [['word',words],['verb',verbs]]) {
+    assert.equal(cards.length,100);
+    assert.deepEqual(cards.map(c=>c.id),Array.from({length:100},(_,i)=>prefix+'-'+(i+1)));
+    assert.ok(cards.every(c=>c.english && c.spanish && c.category));
+  }
+  assert.ok(verbs.every(c=>c.forms.length===3 && c.forms.every(Boolean)));
+});
+test('catalog has 118 unique verbs and correct spelling',async()=>{
+  const verbs=buildVerbs((await decks()).verbs);
+  assert.equal(verbs.length,118);
+  assert.equal(new Set(verbs.map(v=>v.base)).size,118);
+  for(const [base,third,ing] of [['cut','cuts','cutting'],['study','studies','studying'],['lie','lies','lying'],['panic','panics','panicking'],['stop','stops','stopping'],['open','opens','opening'],['have','has','having'],['go','goes','going'],['be','is','being'],['see','sees','seeing']]){
+    const v=verbs.find(v=>v.base===base);
+    assert.deepEqual([v.third,v.ing],[third,ing],base);
+  }
+});
+test('twelve affirmative forms of write match independent examples',async()=>{
+  const v=buildVerbs((await decks()).verbs).find(v=>v.base==='write');
+  assert.deepEqual(conjugate(v,'She','affirmative'),[
+    'She writes reports.','She is writing reports.','She has written reports.','She has been writing reports.',
+    'She wrote reports.','She was writing reports.','She had written reports.','She had been writing reports.',
+    'She will write reports.','She will be writing reports.','She will have written reports.','She will have been writing reports.'
+  ]);
+});
+test('questions and negatives use correct auxiliary chains',async()=>{
+  const v=buildVerbs((await decks()).verbs).find(v=>v.base==='write');
+  assert.deepEqual(conjugate(v,'He','question'),[
+    'Does he write reports?','Is he writing reports?','Has he written reports?','Has he been writing reports?',
+    'Did he write reports?','Was he writing reports?','Had he written reports?','Had he been writing reports?',
+    'Will he write reports?','Will he be writing reports?','Will he have written reports?','Will he have been writing reports?'
+  ]);
+  assert.deepEqual(conjugate(v,'They','negative'),[
+    'They do not write reports.','They are not writing reports.','They have not written reports.','They have not been writing reports.',
+    'They did not write reports.','They were not writing reports.','They had not written reports.','They had not been writing reports.',
+    'They will not write reports.','They will not be writing reports.','They will not have written reports.','They will not have been writing reports.'
+  ]);
+});
+test('be agrees with each pronoun',async()=>{
+  const v=buildVerbs((await decks()).verbs).find(v=>v.base==='be');
+  for(const [person,present,past] of [['I','Am','Was'],['You','Are','Were'],['He','Is','Was'],['She','Is','Was'],['It','Is','Was'],['We','Are','Were'],['They','Are','Were']]){
+    const subject=person==='I'?'I':person.toLowerCase();
+    const result=conjugate(v,person,'question');
+    assert.equal(result[0],present+' '+subject+' careful?');
+    assert.equal(result[4],past+' '+subject+' careful?');
+  }
+});
+test('all catalog combinations produce twelve structurally complete sentences',async()=>{
+  const verbs=buildVerbs((await decks()).verbs);
+  for(const v of verbs)for(const person of ['I','You','He','She','It','We','They'])for(const kind of ['affirmative','negative','question']){
+    const forms=conjugate(v,person,kind);
+    assert.equal(forms.length,12);
+    assert.ok(forms.every(s=>s.endsWith(kind==='question'?'?':'.')&&!/undefined|\bnull\b| {2,}/.test(s)));
+  }
+});
+test('search ignores accents and case and prioritizes titles',()=>{
+  const items=[doc('body','Otro tema','La pronunciación es importante.'),doc('title','Pronunciación','Sonidos')];
+  assert.equal(searchDocuments(items,' PRONUNCIACION ')[0].doc.id,'title');
+  assert.deepEqual(searchDocuments(items,'xyz'),[]);
+  assert.deepEqual(searchDocuments(items,'   '),[]);
+});
+test('search accepts wrapped indexes and rejects malformed input',()=>{
+  const d=doc('a','Title','Text');
+  assert.deepEqual(readSearchIndex({default:JSON.stringify({documents:[d,null,{id:'bad'}]})}),[d]);
+  assert.deepEqual(readSearchIndex('not json'),[]);
+});
+test('search resolves generated routes and preserves fallback slugs',()=>{
+  const items=[doc('fundamentals/02-numeros','Numbers','Text'),doc('other','Other','Text','/custom')];
+  assert.deepEqual(resolveDocuments(items,{default:{docs:[{id:'fundamentals/numeros',path:'/fundamentals/numeros'}]}}).map(d=>d.route),['/fundamentals/numeros','/custom']);
+});
+test('answers accept case, apostrophes, spaces and listed alternatives',()=>{
+  const q=questions.find(q=>q.id==='t08');
+  assert.ok(isCorrect(q,"  YOU DON’T HAVE TO ATTEND! "));
+  assert.ok(isCorrect(q,'You do not have to attend'));
+  assert.ok(!isCorrect(q,'You must not attend'));
+  assert.ok(!isCorrect(q,' '));
+});
+test('numerical punctuation is preserved',()=>{
+  assert.equal(normalizeAnswer(' 12.50. '),'12.50');
+  assert.notEqual(normalizeAnswer('12.50'),normalizeAnswer('1250'));
+  assert.notEqual(normalizeAnswer('1,000'),normalizeAnswer('1000'));
+});
+test('exercise bank has unique IDs and valid options',()=>{
+  assert.equal(questions.length,28);
+  assert.equal(new Set(questions.map(q=>q.id)).size,questions.length);
+  for(const q of questions){
+    assert.ok(q.answers.length && q.answers.every(a=>a.trim()));
+    if(q.type==='choice')assert.ok(q.options.some(o=>isCorrect(q,o)));
+  }
+});
+test('score handles empty and mixed attempts',()=>{
+  assert.deepEqual(summarize([]),{correct:0,total:0,percentage:0});
+  assert.deepEqual(summarize([true,false,true].map(correct=>({correct}))),{correct:2,total:3,percentage:67});
+});
+test('shuffle preserves contents and original input',()=>{
+  const {shuffle,plainEnglish}=load('src/components/Flashcards/session.ts');
+  const original=[1,2,3,4];
+  assert.deepEqual(shuffle(original).sort(),original);
+  assert.deepEqual(original,[1,2,3,4]);
+  assert.equal(plainEnglish('write [rait]'),'write');
+});
+test('ratings persist and handle invalid entries or blocked storage',()=>{
+  const {readRatings,saveRatings}=load('src/components/Flashcards/session.ts');
+  const old=Object.getOwnPropertyDescriptor(globalThis,'localStorage');
+  try{
+    Object.defineProperty(globalThis,'localStorage',{configurable:true,value:storage({'elp-flashcards-v1':JSON.stringify({'word-1':'known','verb-2':'review','other':'known','word-3':'invalid'})})});
+    assert.deepEqual(readRatings(),{'word-1':'known','verb-2':'review'});
+    assert.ok(saveRatings({'word-4':'review'}));
+    assert.deepEqual(readRatings(),{'word-4':'review'});
+    Object.defineProperty(globalThis,'localStorage',{configurable:true,value:{getItem(){throw Error('blocked')},setItem(){throw Error('blocked')}}});
+    assert.deepEqual(readRatings(),{});
+    assert.equal(saveRatings({}),false);
+  }finally{if(old)Object.defineProperty(globalThis,'localStorage',old);else delete globalThis.localStorage;}
+});
+test('favorites canonicalize routes, persist toggles and notify listeners',()=>{
+  const store=load('src/components/Favorites/store.ts');
+  assert.deepEqual(store.readFavorites(),[]);
+  const old=Object.getOwnPropertyDescriptor(globalThis,'window');
+  const win=new EventTarget();
+  win.localStorage=storage({'elp-favorites-v1':JSON.stringify([{id:'bad',kind:'lesson',title:'Bad',route:'//external.example'}])});
+  Object.defineProperty(globalThis,'window',{configurable:true,value:win});
+  try{
+    assert.deepEqual(store.readFavorites(),[]);
+    const item=store.lessonFavorite('Numbers','/numbers/?a=1#top');
+    assert.equal(item.id,'lesson:/numbers');
+    let notifications=0;
+    const unsubscribe=store.subscribeFavorites(()=>notifications++);
+    store.toggleFavorite(item);
+    assert.deepEqual(store.readFavorites(),[item]);
+    assert.deepEqual(JSON.parse(win.localStorage.getItem('elp-favorites-v1')),[item]);
+    store.toggleFavorite(item);
+    assert.deepEqual(store.readFavorites(),[]);
+    assert.equal(notifications,2);
+    unsubscribe();
+  }finally{if(old)Object.defineProperty(globalThis,'window',old);else delete globalThis.window;}
+});

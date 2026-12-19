@@ -44,7 +44,7 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 8. Actualizar README, skills, reglas y documentación afectada cuando cambien arquitectura, funciones, seguridad o flujo de trabajo.
 
 ## Calidad proporcional
-- CI: npm ci, auditoría npm audit --json informativa, npm run typecheck y npm run build con detección de enlaces rotos activa.
+- CI: npm ci, auditoría npm audit --json informativa, npm test, npm run typecheck y npm run build con detección de enlaces rotos activa.
 - No agregar suites E2E extensas, umbrales de cobertura, commitlint, hooks obligatorios ni controles rígidos de contenido sin necesidad y aprobación.
 - Priorizar pruebas específicas de lógica CORE (búsqueda, evaluación, filtros, persistencia y parsing) y smoke manual en PC/móvil.
 - Comprobar compatibilidad de datos existentes en localStorage; versionar claves si cambia el esquema y definir migración o degradación segura.

@@ -135,6 +135,7 @@ Abrir http://localhost:3000.
 | --- | --- |
 | npm ci | Instalar las versiones del lockfile. |
 | npm run start | Servidor de desarrollo con recarga. |
+| npm test | Ejecutar pruebas unitarias CORE con Node.js. |
 | npm run typecheck | Revisar tipos sin emitir archivos. |
 | npm run build | Generar sitio estático y validar enlaces. |
 | npm run serve | Servir el build de producción localmente. |
@@ -176,7 +177,7 @@ localStorage conserva favoritos, estado de flashcards y preferencias de estudio 
 
 ## CI/CD, seguridad y publicación
 
-GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, typecheck y build. Se mantiene la detección de enlaces rotos. No se imponen suites E2E, cobertura mínima ni commitlint.
+GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, pruebas CORE, typecheck y build. Se mantiene la detección de enlaces rotos. No se imponen suites E2E, cobertura mínima ni commitlint.
 
 Vercel: proyecto estático, preset Docusaurus, raíz del repositorio, instalación npm ci, build npm run build, salida build, Node.js 22 recomendado. Los previews pueden ejecutarse en paralelo al CI y por cada actualización de rama.
 
@@ -225,4 +226,4 @@ Repositorio público: no publicar secretos, documentos privados ni información 
 
 ### Navegación y traductor renovados
 
-Los siete índices comparten tarjetas de lecciones con numeración 01–49. El filtro del sidebar busca por nombre o número, sin sustituir el buscador de contenido completo. El buscador admite formatos de carga del índice y consulta metadatos de rutas de Docusaurus. El traductor utiliza dos paneles, intercambio de idiomas, audio y copia; conserva los proveedores originales y el envío explícito con Traducir para evitar consultas externas por cada pulsación. El límite se mide en bytes UTF-8. Validar funcionalmente en PC, móvil y modo oscuro tras publicar.
+Los siete índices comparten tarjetas de lecciones con numeración 01–69. El filtro del sidebar busca por nombre o número, sin sustituir el buscador de contenido completo. El buscador admite formatos de carga del índice y consulta metadatos de rutas de Docusaurus. El traductor utiliza dos paneles, intercambio de idiomas, audio y copia; conserva los proveedores originales y el envío explícito con Traducir para evitar consultas externas por cada pulsación. El límite se mide en bytes UTF-8. Validar funcionalmente en PC, móvil y modo oscuro tras publicar.

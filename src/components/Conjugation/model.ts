@@ -6,7 +6,7 @@ const clean = (value: string) => value.replace(/\s*\[[^\]]*\]/g, '').trim();
 const first = (value: string) => clean(value).split(/\s*\/\s*/)[0];
 const third = (base: string) => base === 'have' ? 'has' : base === 'be' ? 'is' : /[^aeiou]y$/.test(base) ? base.slice(0, -1) + 'ies' : /(?:s|sh|ch|x|z|o)$/.test(base) ? base + 'es' : base + 's';
 // Curated doubling exceptions for the bounded vocabulary, not a universal spelling algorithm.
-const doubled = new Set(['begin','bet','dig','forget','get','hit','let','put','run','set','shut','sit','swim','win','stop','plan','prefer']);
+const doubled = new Set(['begin','bet','cut','dig','forget','get','hit','let','put','run','set','shut','sit','swim','win','stop','plan','prefer']);
 const ing = (base: string) => /ie$/.test(base) ? base.slice(0,-2) + 'ying' : doubled.has(base) ? base + base.slice(-1) + 'ing' : /ic$/.test(base) ? base + 'king' : /e$/.test(base) && !/(?:ee|oe|ye)$/.test(base) && base !== 'be' && base !== 'singe' ? base.slice(0,-1) + 'ing' : base + 'ing';
 const stateNotes: Record<string,string> = {
   be:'Las formas continuas de be suelen describir conducta temporal. Se usa careful como complemento.',
