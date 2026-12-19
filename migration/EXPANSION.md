@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 16 |
+| Fundamentos | 17 | 17 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -44,4 +44,10 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 15 — Adjetivos: definición bilingüe, posición atributiva/predicativa, orden, adjetivo/adverbio, intensidad, -ed/-ing, opuestos, comparativos y superlativos regulares/irregulares, igualdad e inferioridad, métricas QA ficticias, 28 ejercicios y resumen. Tablas y práctica originales conservadas; se matiza la invariabilidad por género/número. CI confirmado en d13f623; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 16 — Preguntar y describir objetos: definición bilingüe, identificación y confirmación, vocabulario cotidiano y tecnológico, colores, dimensiones, formas, materiales, estados, ubicación, pertenencia, finalidad, precio, comparaciones, conversaciones, componentes UI y descripción de bugs, 28 ejercicios y resumen. Tablas y ejemplos originales conservados; se precisan las reglas de concordancia. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 16 — Preguntar y describir objetos: definición bilingüe, identificación y confirmación, vocabulario cotidiano y tecnológico, colores, dimensiones, formas, materiales, estados, ubicación, pertenencia, finalidad, precio, comparaciones, conversaciones, componentes UI y descripción de bugs, 28 ejercicios y resumen. Tablas y ejemplos originales conservados; se precisan las reglas de concordancia. CI confirmado en 49ec1c1; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 17 — Información personal: definición bilingüe, formularios, saludos, origen, nacionalidades e idiomas, profesiones, work con preposiciones, estudios, habilidades, presentaciones, entrevista QA, 28 ejercicios, repaso de 17 lecciones y proyecto oral. Tablas originales conservadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+
+## Cierre editorial de Fundamentos
+
+17 de 17 lecciones ampliadas. Se incorporó un repaso integrador y un proyecto oral en la lección 17. La ampliación no sustituye la revisión visual/lingüística ni el cotejo literal pendiente del manual fuente. No equivale a certificación MCER. El bloque siguiente es Presente y comunicación (10 lecciones).
