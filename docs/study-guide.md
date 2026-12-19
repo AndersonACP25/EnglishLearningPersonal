@@ -38,7 +38,7 @@ Después de estudiar el mapa de tiempos y las lecciones de pasado y futuro, rese
 | Present | 60 minutos | [Presente simple](./present-communication/23-presente-simple.md), [presente continuo](./present-communication/26-presente-continuo.md), introducción al perfecto. | Describe hábitos, actividades actuales y experiencias. |
 | Past | 60 minutos | [Pasado](./verb-tenses/31-pasado.md): simple, was/were, did, continuo y reconocimiento de los perfectos. | Narra lo que hiciste ayer y una ejecución ficticia. |
 | Future | 60 minutos | [Futuro](./verb-tenses/32-futuro.md): will, going to, acuerdos y horarios; reconocimiento de formas avanzadas. | Explica planes y compromisos. |
-| Mixed Tenses | 60 minutos | [Mapa de tiempos](./verb-tenses/30-mapa-tiempos.md), selección y contraste. | Simula una conversación sobre ayer, hoy y mañana. |
+| Mixed Tenses | 60 minutos | [Mapa de tiempos](./verb-tenses/30-mapa-tiempos.md), selección y contraste. | Completa el [proyecto integrador](./verb-tenses/32-futuro.md#final-project--yesterday-today-and-tomorrow) sobre ayer, hoy y mañana. |
 
 ### Distribución de cada hora
 
