@@ -9,7 +9,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
-| Vocabulario | 7 | 3 |
+| Vocabulario | 7 | 4 |
 | Inglés profesional | 3 | 0 |
 
 ## Registro
@@ -126,4 +126,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 41 — Pedir comida, precios y pagos: definición bilingüe, restaurante y menú, atención por etapas, pedidos corteses, modificaciones y restricciones, modalidades de pedido, precios/monedas, medios de pago, cuenta ficticia, incidencias, IPA, conversaciones, POS/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas y aclaraciones contextuales añadidas. CI confirmado en 6870787; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 42 — Colores, ropa y accesorios: definición bilingüe, IPA, tonalidades, color nominal/adjetival, orden de adjetivos, prendas cotidianas/formales, calzado, accesorios, materiales, estampados, contabilidad, verbos y phrasal verbs, fit/match/suit, tallas, compra/cambio, vestimenta, cuidado, e-commerce/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 42 — Colores, ropa y accesorios: definición bilingüe, IPA, tonalidades, color nominal/adjetival, orden de adjetivos, prendas cotidianas/formales, calzado, accesorios, materiales, estampados, contabilidad, verbos y phrasal verbs, fit/match/suit, tallas, compra/cambio, vestimenta, cuidado, e-commerce/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en 223d473; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 43 — La casa: definición bilingüe, tipos de vivienda, habitaciones, construcción, mobiliario y electrodomésticos por espacios con IPA, there is/are, preposiciones, descripción, tareas domésticas, phrasal verbs, mantenimiento, alquiler, conversaciones, oficina en casa y QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
