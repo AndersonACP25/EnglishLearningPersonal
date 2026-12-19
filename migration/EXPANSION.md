@@ -6,7 +6,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
 | Presente y comunicación | 10 | 10 |
-| Pronunciación | 2 | 0 |
+| Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
 | Vocabulario | 7 | 0 |
@@ -72,8 +72,18 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 26 — Presente continuo: definición bilingüe, usos, afirmaciones, negaciones, preguntas, concordancia, reglas -ing y variantes, pronunciación, expresiones temporales, verbos de estado, contraste simple/continuo, acuerdos futuros, funciones de -ing, conversaciones, QA y 34 ejercicios. Tabla y ejemplos originales conservados; terminología y reglas matizadas. CI confirmado en 3bac02a; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 27 — Adverbios y percepción: definición bilingüe, clasificación, ortografía, pronunciación, posición y alcance, grado, comparativos, excepciones, verbos de percepción, conversaciones, QA, 34 ejercicios, repaso de las diez lecciones y proyecto final. Tablas originales conservadas; se matizan las reglas y los porcentajes orientativos. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 27 — Adverbios y percepción: definición bilingüe, clasificación, ortografía, pronunciación, posición y alcance, grado, comparativos, excepciones, verbos de percepción, conversaciones, QA, 34 ejercicios, repaso de las diez lecciones y proyecto final. Tablas originales conservadas; se matizan las reglas y los porcentajes orientativos. CI confirmado en fe1b9d8; lectura visual pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Presente y comunicación
 
 10 de 10 lecciones ampliadas; 27 de 49 en total. Repaso integrador, proyecto oral y escrito y autoevaluación en la lección 27. Se mantiene pendiente la revisión visual y lingüística y el cotejo literal del manual fuente. El siguiente bloque es Pronunciación (2 lecciones).
+
+## Fase 3 — Pronunciación
+
+- 28 — Pronunciación y linking: definición bilingüe, fonemas e IPA, articulación, vocales y diptongos, pares mínimos, consonantes, letras mudas, acentuación, schwa, linking, formas débiles, ritmo, entonación, terminaciones, vocabulario QA, método de escucha y producción, 34 ejercicios y resumen. Tablas originales conservadas; se precisan las diferencias entre variedades, transcripciones y aproximaciones. CI confirmado en 732499b; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 29 — Vocales juntas: definición bilingüe, grafemas y sonidos, monoptongos, diptongos, hiatos, combinaciones y excepciones, homógrafos/homófonos, vocales próximas a r, e final, acentuación, enlaces, contrastes, vocabulario QA, método de consulta, 36 ejercicios, 10 actividades integradoras y proyecto oral. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+
+## Cierre editorial de Pronunciación
+
+2 de 2 lecciones ampliadas; 29 de 49 en total. Se incorpora un repaso de las dos lecciones, proyecto de escucha/lectura/grabación y autoevaluación en la lección 29. Se reutiliza el laboratorio existente sin introducir reconocimiento de voz ni calificación automática. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Tiempos verbales (3 lecciones).
