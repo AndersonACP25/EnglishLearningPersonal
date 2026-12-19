@@ -308,7 +308,7 @@ El presente perfecto relaciona el pasado con ahora. El pasado perfecto lo relaci
 | We had executed eight tests. | We had been executing tests for an hour. |
 | I had known him for years. | Know en este sentido suele evitar el continuo. |
 
-La forma simple suele destacar resultados, cantidades o estados; la continua destaca actividad o duración. Ambas pueden relacionarse con situaciones que continúan hasta el momento pasado. La lección 58 desarrollará el perfecto continuo.
+La forma simple suele destacar resultados, cantidades o estados; la continua destaca actividad o duración. Ambas pueden relacionarse con situaciones que continúan hasta el momento pasado. Profundiza en [58 · Past Perfect Continuous](./58-past-perfect-continuous.md).
 
 ## Passive voice — Pasado perfecto pasivo
 
@@ -593,3 +593,4 @@ Puede sustituir parte del cronograma existente de pasado.
 - [56 · Past Continuous](./56-past-continuous.md)
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
+- [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)

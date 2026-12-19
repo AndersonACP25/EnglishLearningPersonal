@@ -567,3 +567,4 @@ Esta sesión puede sustituir parte del cronograma existente de pasado; no añade
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [57 · Past Perfect](./57-past-perfect.md)
+- [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)
