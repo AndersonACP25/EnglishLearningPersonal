@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, gramatica, conjugacion]
 title: "08 · To be: identidad, estados y existencia"
 sidebar_position: 9
 description: Aprende las formas del verbo to be, sus contracciones, preguntas, negaciones y expresiones de identidad, estado y existencia.

@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, fechas-tiempo, comunicacion]
 title: "05 · La hora, duración y agenda"
 sidebar_position: 6
 description: Aprende a expresar horas, duración, frecuencia, horarios, plazos y reuniones en inglés.

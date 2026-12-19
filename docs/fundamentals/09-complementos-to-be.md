@@ -1,4 +1,5 @@
 ---
+tags: [fundamentos, gramatica, estructura-oracion]
 title: "09 · Complementos de to be"
 sidebar_position: 10
 description: Aprende a construir oraciones con to be y complementos nominales, adjetivales y expresiones de lugar y tiempo.
