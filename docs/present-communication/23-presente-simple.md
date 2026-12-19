@@ -428,3 +428,7 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 - [21 · Do y does](./21-do-does.md)
 - [22 · Make y do](./22-make-do.md)
 - [26 · Presente continuo](./26-presente-continuo.md)
+
+:::tip Profundiza en este tiempo
+Consulta [51 · Present Simple](../verb-tenses/51-present-simple.md) para estudiar concordancia compleja, preguntas por sujeto, preguntas indirectas, verbos de estado, contraste temporal y práctica especializada.
+:::

@@ -4,8 +4,8 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 
 | Fase | IDs previstos | Tema | Estado |
 | --- | --- | --- | --- |
-| 1 | 50 | Possessive Nouns | Publicado en rama; CI pendiente |
-| 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 1 | 50 | Possessive Nouns | CI confirmado en 3e92d50 |
+| 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 1/4 publicada; CI pendiente |
 | 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
 | 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
 | 5 | 63 | Conjugación y formas verbales | Pendiente |
@@ -21,4 +21,6 @@ Cada lección incluirá teoría bilingüe, reglas, excepciones cuando correspond
 
 ## Registro
 
-- 50 — Genitivo sajón: singular, plural regular e irregular, nombres terminados en s, apellidos, grupos, posesión conjunta e individual, relaciones temporales, of, sustantivos modificadores, posesivos frente a contracciones, pronunciación, QA y 40 ejercicios con soluciones. Índice de Fundamentos y lección 13 enlazados. CI y revisión visual/lingüística pendientes.
+- 50 — Genitivo sajón: singular, plural regular e irregular, nombres terminados en s, apellidos, grupos, posesión conjunta e individual, relaciones temporales, of, sustantivos modificadores, posesivos frente a contracciones, pronunciación, QA y 40 ejercicios con soluciones. Índice de Fundamentos y lección 13 enlazados. CI confirmado en 3e92d50; revisión visual/lingüística pendiente.
+
+- 51 — Present Simple: definición bilingüe, usos, conjugación, concordancia, reglas y pronunciación, do/does, be, modales, preguntas por sujeto e indirectas, frecuencia, estados, contraste con formas continuas y perfectas, referencia futura, énfasis, QA, 45 ejercicios y sesión sugerida de 60 minutos que desarrolla el cronograma existente. Índice, mapa y lección 23 enlazados. CI y revisión visual/lingüística pendientes.
