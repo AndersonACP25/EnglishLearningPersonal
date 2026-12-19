@@ -32,6 +32,7 @@ Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENT
 | Buscador | /buscar | Índice local de títulos y contenido; coincidencias parciales, relevancia y acceso a lecciones. |
 | Traductor | /traductor | Español ↔ inglés, copia, IPA disponible y audio. |
 | Pronunciación | /pronunciacion-audio | Texto libre, voces disponibles, acento y velocidad. |
+| Comparador de conjugaciones | /conjugaciones | 100 verbos irregulares del manual y 18 regulares, 7 pronombres, 12 tiempos, afirmaciones, negaciones, preguntas, audio y copia. |
 | Flashcards | /flashcards | 100 palabras y 100 verbos; categorías, sesiones, audio y autoevaluación. |
 | Ejercicios | /ejercicios | Selección múltiple, completar y traducción; explicaciones y repaso de errores. |
 | Favoritos | /favoritos | Guardar lecciones, palabras y verbos; buscar y filtrar. |

@@ -656,3 +656,5 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 - [62 · Future Perfect Continuous](./62-future-perfect-continuous.md)
 
 Consulta también el [repaso global de las doce formas](./62-future-perfect-continuous.md#twelve-tenses--comparación-general-de-las-doce-formas).
+
+- [63 · Conjugaciones y comparador interactivo](./63-conjugaciones.mdx)

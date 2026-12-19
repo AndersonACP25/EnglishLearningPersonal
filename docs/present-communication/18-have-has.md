@@ -415,3 +415,4 @@ Describe tres pertenencias, una relación familiar y dos actividades diarias. Lu
 - [21 · Do y does](./21-do-does.md)
 - [23 · Presente simple](./23-presente-simple.md)
 - [26 · Presente continuo](./26-presente-continuo.md)
+- [64 · Have vs. Have Got — Lección especializada](./64-have-vs-have-got.md)
