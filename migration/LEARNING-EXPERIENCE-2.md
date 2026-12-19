@@ -82,3 +82,7 @@ CI #132 confirmado exitoso. Se localizan controles, categorías, progreso, mensa
 ## Fase 6.4.1 — contenido complementario
 
 CI #133 exitoso. Se traducen las nueve categorías de navegación lateral, las 53 etiquetas nativas con claves y permalinks intactos, la guía de estudio, dos publicaciones de novedades y el cargo del autor. Los enlaces a lecciones individuales de la guía inglesa se representan mediante referencias numeradas y buscador cuando no se han comprobado sus rutas públicas; se conservan las recomendaciones educativas. Se añaden dos E2E de catálogo y blog. Las 69 lecciones mantienen su contenido original. Pendiente CI y auditoría bilingüe, incluidos filtros de sidebar y enlaces de herramientas; lockfile Cypress pendiente.
+
+### Estabilización CI #134
+
+La compilación inglesa detectó referencias relativas a la guía de estudio desde nueve documentos de respaldo que permanecen en español. Se corrigen las once referencias con Link nativo a la ruta pública /study-guide, conservando el fragmento original del cronograma mediante un identificador explícito en la guía inglesa. Se mantiene la validación estricta de enlaces; no se cambia contenido educativo. Pendiente CI del nuevo SHA.

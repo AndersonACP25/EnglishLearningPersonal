@@ -5,6 +5,8 @@ sidebar_position: 2.4
 description: Aprende have y has con been y -ing, duración hasta el presente, actividades recientes, resultados visibles y contrastes entre las cuatro formas del presente.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
 </div>
@@ -590,7 +592,7 @@ Las preguntas son ayudas pedagógicas, no definiciones exhaustivas. Los verbos d
 
 ## Study session — Sesión integradora de 60 minutos
 
-Esta propuesta puede sustituir la sesión general de presente ya definida en el [cronograma complementario](../study-guide.md#cronograma-complementario--tiempos-verbales). No se suma obligatoriamente a ella.
+Esta propuesta puede sustituir la sesión general de presente ya definida en el <Link to="/study-guide#cronograma-complementario--tiempos-verbales">cronograma complementario</Link>. No se suma obligatoriamente a ella.
 
 | Minutos | Actividad |
 | --- | --- |

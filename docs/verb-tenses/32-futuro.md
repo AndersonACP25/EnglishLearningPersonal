@@ -5,6 +5,8 @@ sidebar_position: 4
 description: Aprende a expresar el futuro con will, going to, acuerdos, horarios, aspectos verbales y práctica integradora.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Tiempos verbales</span><span>Teoría bilingüe</span><span>Comunicación profesional</span><span>Repaso integrador</span>
 </div>
@@ -481,7 +483,7 @@ The tests will pass es una predicción, no un resultado verificado. We expect th
 | 45–55 | Escuchar y practicar una conversación sobre mañana y un plan profesional. |
 | 55–60 | Corregir errores, seleccionar tres frases útiles y registrar dudas. |
 
-Prioriza will, going to y los acuerdos cotidianos. Future Perfect y Future Perfect Continuous pueden estudiarse como reconocimiento guiado en esta primera sesión. Consulta la [guía de estudio](../study-guide.md#cronograma-complementario--tiempos-verbales).
+Prioriza will, going to y los acuerdos cotidianos. Future Perfect y Future Perfect Continuous pueden estudiarse como reconocimiento guiado en esta primera sesión. Consulta la <Link to="/study-guide#cronograma-complementario--tiempos-verbales">guía de estudio</Link>.
 
 ## Final review — Repaso integrador de tiempos verbales
 
@@ -595,5 +597,5 @@ La autoevaluación orienta la práctica posterior; no certifica un nivel de ingl
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
 - [30 · Mapa de tiempos y aspectos](./30-mapa-tiempos.md)
 - [31 · El pasado en inglés](./31-pasado.md)
-- [Guía de estudio](../study-guide.md)
+- <Link to="/study-guide">Guía de estudio</Link>
 - [Volver al índice de tiempos verbales](./index.md)

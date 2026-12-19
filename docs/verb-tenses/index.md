@@ -3,11 +3,13 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Tiempos verbales
 
 Consulta el mapa de doce formas, las estructuras del pasado y del futuro y los 100 verbos irregulares incluidos en la lección 31.
 
-Además de las lecciones, consulta el [cronograma complementario de tiempos verbales](../study-guide.md#cronograma-complementario--tiempos-verbales), con sesiones de 60 minutos de presente, pasado, futuro y repaso mixto.
+Además de las lecciones, consulta el <Link to="/study-guide#cronograma-complementario--tiempos-verbales">cronograma complementario de tiempos verbales</Link>, con sesiones de 60 minutos de presente, pasado, futuro y repaso mixto.
 
 <div className="elp-lesson-tags">
   <span>16 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>

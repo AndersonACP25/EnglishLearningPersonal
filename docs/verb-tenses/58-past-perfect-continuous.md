@@ -5,6 +5,8 @@ sidebar_position: 3.4
 description: Aprende had been y -ing, duración anterior, actividades recientes respecto al pasado, marcadores, contrastes y repaso de los cuatro tiempos del pasado.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
 </div>
@@ -597,7 +599,7 @@ Las preguntas orientan la elección; no son reglas exhaustivas.
 
 ## Study session — Sesión integradora de 60 minutos
 
-Esta propuesta puede sustituir la hora de pasado del [cronograma complementario](../study-guide.md#cronograma-complementario--tiempos-verbales); no añade tiempo obligatorio.
+Esta propuesta puede sustituir la hora de pasado del <Link to="/study-guide#cronograma-complementario--tiempos-verbales">cronograma complementario</Link>; no añade tiempo obligatorio.
 
 | Minutos | Actividad |
 | --- | --- |

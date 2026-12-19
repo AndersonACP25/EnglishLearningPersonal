@@ -71,7 +71,7 @@ Read the explanation, examine two examples, write three sentences without lookin
 
 Each topic has its own web page. Use the sidebar and lesson table of contents to navigate. Notes and corrections appear in information and warning blocks.
 
-## Supplementary schedule — Verb tenses
+## Supplementary schedule — Verb tenses {#cronograma-complementario--tiempos-verbales}
 
 After studying the tense overview and the past and future lessons, set aside four one-hour sessions. Use the specialized lessons listed above to go deeper according to your needs. This flexible plan complements the main path; it does not impose fixed dates or certify a level.
 
@@ -114,7 +114,7 @@ These plans are developed in the original lessons. Replace a regular session wit
 
 | Plan | Suggested duration | Reference |
 | --- | --- | --- |
-| Present, past, future and mixed tenses | 4 sessions of 60 minutes | <Link to="#supplementary-schedule--verb-tenses">Verb tenses schedule</Link> |
+| Present, past, future and mixed tenses | 4 sessions of 60 minutes | <Link to="#cronograma-complementario--tiempos-verbales">Verb tenses schedule</Link> |
 | Grammar and structures | 1 session of 60 minutes | Lesson 39 grammar project |
 | 100 words | 10 sessions of 30 minutes | Lesson 46 vocabulary schedule |
 | Vocabulary wrap-up | 1 session of 60 minutes | A day in English, lesson 46 |
