@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 7 |
+| Presente y comunicación | 10 | 8 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -66,4 +66,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 23 — Presente simple: definición bilingüe, usos, afirmación/negación/pregunta, concordancia, be, adverbios y expresiones de frecuencia, verbos de estado, contraste con continuo, conversaciones, QA y resultados esperado/real, 32 ejercicios y resumen. Apuntes y ejemplos originales conservados. CI confirmado en 73506f0; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 24 — Rutinas: definición bilingüe, actividades diarias, posesivos, horarios, duración, transporte, frecuencia, conectores, pasatiempos, play/go/do, contraste simple/continuo, jornada ficticia y conversaciones, rutina QA, 32 ejercicios y resumen. Tablas y ejemplos originales conservados. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 24 — Rutinas: definición bilingüe, actividades diarias, posesivos, horarios, duración, transporte, frecuencia, conectores, pasatiempos, play/go/do, contraste simple/continuo, jornada ficticia y conversaciones, rutina QA, 32 ejercicios y resumen. Tablas y ejemplos originales conservados. CI confirmado en 4ebd096; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 25 — Get y phrasal verbs: definición bilingüe, conjugación y variantes, significados por estructura, get causativo/pasivo, partículas, separación y pronombres, clasificación gramatical, 29 expresiones adicionales en tablas, formas verbales y nominales técnicas, conversaciones, QA, 34 ejercicios y resumen. Tablas y ejemplos originales conservados. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
