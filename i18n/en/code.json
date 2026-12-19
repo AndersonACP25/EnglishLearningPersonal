@@ -598,5 +598,341 @@
   },
   "conjugation.note.understand": {
     "message": "Understand usually prefers simple forms when describing a mental state."
+  },
+  "flashcards.description": {
+    "message": "Review vocabulary and irregular verbs with interactive cards."
+  },
+  "flashcards.learned": {
+    "message": "Learned cards"
+  },
+  "flashcards.setup": {
+    "message": "Session setup"
+  },
+  "flashcards.progress": {
+    "message": "Session progress"
+  },
+  "flashcards.kicker": {
+    "message": "ELP practice"
+  },
+  "flashcards.intro": {
+    "message": "Recall the answer before revealing it. Study in short sessions and review difficult cards."
+  },
+  "flashcards.heading": {
+    "message": "Set up your session"
+  },
+  "flashcards.allCategories": {
+    "message": "All"
+  },
+  "flashcards.enEs": {
+    "message": "English → Spanish"
+  },
+  "flashcards.esEn": {
+    "message": "Spanish → English"
+  },
+  "flashcards.start": {
+    "message": "Start session"
+  },
+  "flashcards.finished": {
+    "message": "Session complete!"
+  },
+  "flashcards.repeat": {
+    "message": "Repeat session"
+  },
+  "flashcards.otherDeck": {
+    "message": "Choose another deck"
+  },
+  "flashcards.listen": {
+    "message": "Listen"
+  },
+  "flashcards.reveal": {
+    "message": "Reveal answer"
+  },
+  "flashcards.review": {
+    "message": "Need to review"
+  },
+  "flashcards.known": {
+    "message": "I remembered"
+  },
+  "flashcards.end": {
+    "message": "End session"
+  },
+  "flashcards.storageError": {
+    "message": "Progress could not be saved permanently in this browser."
+  },
+  "flashcards.note": {
+    "message": "Progress is saved in this browser and does not sync across devices. Audio uses system voices; some require internet access."
+  },
+  "flashcards.vocabLesson": {
+    "message": "Vocabulary lesson"
+  },
+  "flashcards.verbsLesson": {
+    "message": "Irregular verbs lesson"
+  },
+  "flashcards.deck": {
+    "message": "Deck"
+  },
+  "flashcards.category": {
+    "message": "Category"
+  },
+  "flashcards.direction": {
+    "message": "Direction"
+  },
+  "flashcards.size": {
+    "message": "Cards per session"
+  },
+  "flashcards.random": {
+    "message": "Random order"
+  },
+  "flashcards.onlyReview": {
+    "message": "Only cards marked for review"
+  },
+  "flashcards.onlyFavorites": {
+    "message": "Favorites only"
+  },
+  "flashcards.allCards": {
+    "message": "All available cards"
+  },
+  "flashcards.english": {
+    "message": "English"
+  },
+  "flashcards.spanish": {
+    "message": "Spanish"
+  },
+  "flashcards.base": {
+    "message": "Base (V1)"
+  },
+  "flashcards.past": {
+    "message": "Past (V2)"
+  },
+  "flashcards.participle": {
+    "message": "Participle (V3)"
+  },
+  "flashcards.total": {
+    "message": "{count} cards"
+  },
+  "flashcards.learnedCount": {
+    "message": "{count} marked as learned on this device"
+  },
+  "flashcards.words": {
+    "message": "Vocabulary ({count})"
+  },
+  "flashcards.verbs": {
+    "message": "Irregular verbs ({count})"
+  },
+  "flashcards.available": {
+    "message": "{count} cards available"
+  },
+  "flashcards.score": {
+    "message": "{known} of {total}"
+  },
+  "flashcards.reviewCount": {
+    "message": "{count} to review."
+  },
+  "flashcards.approx": {
+    "message": "Approximate pronunciation: {value}"
+  },
+  "flashcards.remembered": {
+    "message": "cards remembered."
+  },
+  "flashcards.listenExample": {
+    "message": "Listen to example"
+  },
+  "flashcards.listenVerb": {
+    "message": "Listen to verb"
+  },
+  "flashcards.category.0": {
+    "message": "People and relationships"
+  },
+  "flashcards.category.1": {
+    "message": "Work and organization"
+  },
+  "flashcards.category.2": {
+    "message": "Learning and communication"
+  },
+  "flashcards.category.3": {
+    "message": "Time and frequency"
+  },
+  "flashcards.category.4": {
+    "message": "Travel and transport"
+  },
+  "flashcards.category.5": {
+    "message": "Shopping and money"
+  },
+  "flashcards.category.6": {
+    "message": "Environment and weather"
+  },
+  "flashcards.category.7": {
+    "message": "Well-being and sensations"
+  },
+  "flashcards.category.8": {
+    "message": "Qualities and emotions"
+  },
+  "flashcards.category.9": {
+    "message": "Useful actions"
+  },
+  "flashcards.category.10": {
+    "message": "Irregular verbs"
+  },
+  "exercises.title": {
+    "message": "Interactive exercises"
+  },
+  "exercises.description": {
+    "message": "Practice English and check your answers."
+  },
+  "exercises.progress": {
+    "message": "Practice progress"
+  },
+  "exercises.placeholder": {
+    "message": "Type your answer…"
+  },
+  "exercises.kicker": {
+    "message": "ELP practice"
+  },
+  "exercises.intro": {
+    "message": "Practice grammar, vocabulary and translation. Learn from each answer."
+  },
+  "exercises.setup": {
+    "message": "Set up practice"
+  },
+  "exercises.all": {
+    "message": "All"
+  },
+  "exercises.choice": {
+    "message": "Multiple choice"
+  },
+  "exercises.fill": {
+    "message": "Fill in the blank"
+  },
+  "exercises.translation": {
+    "message": "Translation"
+  },
+  "exercises.allQuestions": {
+    "message": "All"
+  },
+  "exercises.start": {
+    "message": "Start practice"
+  },
+  "exercises.finished": {
+    "message": "Practice complete!"
+  },
+  "exercises.review": {
+    "message": "Review your answers"
+  },
+  "exercises.reviewLessonLink": {
+    "message": "Review lesson →"
+  },
+  "exercises.repeat": {
+    "message": "Repeat practice"
+  },
+  "exercises.mistakes": {
+    "message": "Review mistakes"
+  },
+  "exercises.new": {
+    "message": "New practice"
+  },
+  "exercises.check": {
+    "message": "Check answer"
+  },
+  "exercises.model": {
+    "message": "Model answer:"
+  },
+  "exercises.translationNote": {
+    "message": "Answers are compared with predefined solutions; other valid translations may not match."
+  },
+  "exercises.listen": {
+    "message": "Listen to answer"
+  },
+  "exercises.reviewLesson": {
+    "message": "Review lesson"
+  },
+  "exercises.end": {
+    "message": "End practice"
+  },
+  "exercises.note": {
+    "message": "Results apply to this session. Translations are compared with model answers, not AI."
+  },
+  "exercises.topic": {
+    "message": "Topic"
+  },
+  "exercises.type": {
+    "message": "Type"
+  },
+  "exercises.questions": {
+    "message": "Questions"
+  },
+  "exercises.yourAnswer": {
+    "message": "Your answer"
+  },
+  "exercises.correct": {
+    "message": "Correct!"
+  },
+  "exercises.incorrect": {
+    "message": "Review your answer"
+  },
+  "exercises.result": {
+    "message": "View results"
+  },
+  "exercises.next": {
+    "message": "Next question"
+  },
+  "exercises.count": {
+    "message": "{count} exercises available"
+  },
+  "exercises.available": {
+    "message": "{count} questions available · {size} in this session"
+  },
+  "exercises.score": {
+    "message": "{correct} of {total} answers match the solutions."
+  },
+  "exercises.reviewAnswer": {
+    "message": "Your answer: {answer}"
+  },
+  "exercises.reviewModel": {
+    "message": "Model answer: {answer}"
+  },
+  "exercises.category.grammar": {
+    "message": "Grammar"
+  },
+  "exercises.category.vocabulary": {
+    "message": "Vocabulary"
+  },
+  "exercises.category.translation": {
+    "message": "Translation"
+  },
+  "study.title": {
+    "message": "Study mode"
+  },
+  "study.help": {
+    "message": "Choose what to hide in supported tables. Select Reveal to show each cell."
+  },
+  "study.reset": {
+    "message": "Hide again"
+  },
+  "study.read": {
+    "message": "Return to reading"
+  },
+  "study.enable": {
+    "message": "Enable study mode"
+  },
+  "study.hide.translation": {
+    "message": "Hide translations"
+  },
+  "study.hide.pronunciation": {
+    "message": "Hide pronunciations"
+  },
+  "study.hide.example": {
+    "message": "Hide examples"
+  },
+  "study.hide.answer": {
+    "message": "Hide answers"
+  },
+  "study.hide": {
+    "message": "Hide"
+  },
+  "study.reveal": {
+    "message": "Reveal"
+  },
+  "study.revealLabel": {
+    "message": "Reveal hidden content"
   }
 }

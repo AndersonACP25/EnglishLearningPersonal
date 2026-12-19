@@ -74,3 +74,7 @@ CI #130 confirmado exitoso. Se usa @docusaurus/Translate con identificadores est
 ## Fase 6.3.2 — traductor, pronunciación y conjugaciones
 
 CI #131 exitoso. Se traducen los tres componentes compartidos y los mensajes del hook de audio mediante el catálogo nativo. El servicio de traducción y el modelo de conjugación conservan su lógica independiente; sus errores y notas conocidas se localizan en la presentación. Se mantienen las traducciones españolas de los verbos como datos educativos. Dos E2E verifican controles localizados y conjugación; no llaman al servicio de traducción externo ni requieren audio real. Los documentos que contienen herramientas siguen en español. Pendiente CI y lockfile de Cypress.
+
+## Fase 6.3.3 — flashcards, ejercicios y modo de estudio
+
+CI #132 confirmado exitoso. Se localizan controles, categorías, progreso, mensajes, estados y etiquetas accesibles de flashcards, ejercicios y modo de estudio, incluidos botones de revelar/ocultar celdas. Se preservan IDs, respuestas, preguntas, explicaciones educativas, claves de almacenamiento y lógica de evaluación. Se añaden tres E2E y se actualiza el escenario existente de flashcards en inglés. Las ocho interfaces principales quedan implementadas; contenido y validación bilingüe integral pertenecen al lote 6.4. Pendiente CI y lockfile de Cypress.

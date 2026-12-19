@@ -1,3 +1,4 @@
+import {translate} from '@docusaurus/Translate';
 import React, {Children, isValidElement, cloneElement, useState, type ReactNode, type ComponentPropsWithoutRef, type ReactElement} from 'react';
 import {useStudy, type Kind} from './context';
 import styles from './styles.module.css';
@@ -22,7 +23,7 @@ export function classifyHeader(label: string): Kind[] {
 }
 function Reveal({children}: {children: ReactNode}) {
   const [shown, setShown] = useState(false);
-  return shown ? <>{children} <button type="button" className={styles.reveal} onClick={() => setShown(false)}>Ocultar</button></> : <button type="button" className={styles.reveal} aria-label="Revelar contenido oculto" onClick={() => setShown(true)}>Ver</button>;
+  return shown ? <>{children} <button type="button" className={styles.reveal} onClick={() => setShown(false)}>{translate({id:"study.hide",message:"Ocultar"})}</button></> : <button type="button" className={styles.reveal} aria-label={translate({id:"study.revealLabel",message:"Revelar contenido oculto"})} onClick={() => setShown(true)}>{translate({id:"study.reveal",message:"Ver"})}</button>;
 }
 export default function StudyTable({children, ...props}: ComponentPropsWithoutRef<'table'>) {
   const {settings, revision} = useStudy();

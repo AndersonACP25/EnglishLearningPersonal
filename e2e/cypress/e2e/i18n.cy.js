@@ -15,7 +15,7 @@ describe('Internacionalización inicial', () => {
   it('conserva la herramienta de flashcards en el segundo idioma', () => {
     cy.visit('/en/flashcards');
     cy.get('html').should('have.attr', 'lang', 'en');
-    cy.contains('button', 'Comenzar sesión').should('be.visible');
+    cy.contains('button', 'Start session').should('be.visible');
   });
   it('muestra la portada inglesa completa y conserva sus enlaces', () => {
     cy.visit('/en/');
@@ -78,5 +78,33 @@ describe('Internacionalización inicial', () => {
     cy.get('select[id$="-type"]').select('question');
     cy.get('select[id$="-type"] option:selected').should('have.text', 'Interrogative');
     cy.contains('strong', 'Does she write reports?').should('be.visible');
+  });
+  it('localiza flashcards sin alterar el contenido de las tarjetas', () => {
+    cy.visit('/en/flashcards');
+    cy.contains('h2', 'Set up your session').should('be.visible');
+    cy.contains('button', 'Start session').click();
+    cy.contains('button', 'Reveal answer').click();
+    cy.contains('button', 'I remembered').click();
+    cy.window().then(win => expect(Object.values(JSON.parse(win.localStorage.getItem('elp-flashcards-v1') || '{}'))).to.include('known'));
+  });
+  it('localiza ejercicios y conserva su evaluación', () => {
+    cy.visit('/en/ejercicios');
+    cy.contains('h1', 'Interactive exercises').should('be.visible');
+    cy.get('[data-testid="exercise-type"]').should('be.enabled').select('fill');
+    cy.contains('button', 'Start practice').click();
+    cy.get('[data-testid="exercise-answer"]').type('zzzzwronganswer');
+    cy.contains('button', 'Check answer').click();
+    cy.contains('h3', 'Review your answer').should('be.visible');
+    cy.contains('button', 'Next question').click();
+    cy.get('[data-testid="exercise-answer"]').should('have.value', '');
+  });
+  it('localiza los controles del modo de estudio', () => {
+    cy.visit('/en/fundamentals/numeros');
+    cy.get('section[aria-label="Study mode"]').within(() => {
+      cy.contains('button', 'Enable study mode').should('be.enabled').click();
+      cy.contains('label', 'Hide translations').should('be.visible');
+      cy.contains('button', 'Return to reading').click();
+      cy.contains('button', 'Enable study mode').should('be.visible');
+    });
   });
 });
