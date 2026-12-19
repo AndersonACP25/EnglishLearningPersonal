@@ -7,7 +7,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Fundamentos | 17 | 17 |
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
-| Tiempos verbales | 3 | 0 |
+| Tiempos verbales | 3 | 1 |
 | Gramática y estructuras | 7 | 0 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
@@ -82,8 +82,12 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 28 — Pronunciación y linking: definición bilingüe, fonemas e IPA, articulación, vocales y diptongos, pares mínimos, consonantes, letras mudas, acentuación, schwa, linking, formas débiles, ritmo, entonación, terminaciones, vocabulario QA, método de escucha y producción, 34 ejercicios y resumen. Tablas originales conservadas; se precisan las diferencias entre variedades, transcripciones y aproximaciones. CI confirmado en 732499b; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 29 — Vocales juntas: definición bilingüe, grafemas y sonidos, monoptongos, diptongos, hiatos, combinaciones y excepciones, homógrafos/homófonos, vocales próximas a r, e final, acentuación, enlaces, contrastes, vocabulario QA, método de consulta, 36 ejercicios, 10 actividades integradoras y proyecto oral. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 29 — Vocales juntas: definición bilingüe, grafemas y sonidos, monoptongos, diptongos, hiatos, combinaciones y excepciones, homógrafos/homófonos, vocales próximas a r, e final, acentuación, enlaces, contrastes, vocabulario QA, método de consulta, 36 ejercicios, 10 actividades integradoras y proyecto oral. Tablas originales conservadas. CI confirmado en 6b72d10; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
 ## Cierre editorial de Pronunciación
 
 2 de 2 lecciones ampliadas; 29 de 49 en total. Se incorpora un repaso de las dos lecciones, proyecto de escucha/lectura/grabación y autoevaluación en la lección 29. Se reutiliza el laboratorio existente sin introducir reconocimiento de voz ni calificación automática. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Tiempos verbales (3 lecciones).
+
+## Fase 4 — Tiempos verbales
+
+- 30 — Mapa de tiempos y aspectos: definición bilingüe, tiempo/aspecto/referencia, formas verbales, auxiliares, doce combinaciones con afirmación/negación/pregunta y ejemplos, contraste temporal, presente perfecto, marcadores y contracciones, selección de formas, conversaciones, QA, 38 ejercicios y resumen. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
