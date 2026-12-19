@@ -8,8 +8,8 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 72a0152; fusionadas |
 | 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en c9e2712; fusionadas |
 | 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 78c9b63; fusionadas |
-| 5 | 63 | Conjugación y formas verbales | Publicada; CI pendiente |
-| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | Pendiente |
+| 5 | 63 | Conjugación y formas verbales | Publicada; CI confirmado en 2195f40 (#104) |
+| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 1/2 publicada; CI pendiente |
 | 7 | 66 | Matemáticas básicas en inglés | Pendiente |
 | 8 | 67 | Dinero, monedas, compras y devuelta | Pendiente |
 | 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
@@ -65,4 +65,8 @@ Las doce lecciones 51–62 están publicadas en sus respectivas ramas: 540 ejerc
 
 ## Fase 5 — Conjugaciones
 
-- 63 — Conjugación y formas verbales: teoría bilingüe, cinco formas, reglas ortográficas y fonéticas, patrones irregulares, auxiliares, concordancia, matriz de doce tiempos, QA, 20 errores y 50 ejercicios con respuestas. Comparador React reutiliza el catálogo irregular mediante datos globales del plugin; 18 regulares adicionales, siete pronombres, tres tipos de oración, filtro, audio y copia. No modifica filas originales ni datos de flashcards. 14/20 nuevas lecciones (63 en total). CI y revisión funcional pendientes.
+- 63 — Conjugación y formas verbales: teoría bilingüe, cinco formas, reglas ortográficas y fonéticas, patrones irregulares, auxiliares, concordancia, matriz de doce tiempos, QA, 20 errores y 50 ejercicios con respuestas. Comparador React reutiliza el catálogo irregular mediante datos globales del plugin; 18 regulares adicionales, siete pronombres, tres tipos de oración, filtro, audio y copia. No modifica filas originales ni datos de flashcards. 14/20 nuevas lecciones (63 en total). CI confirmado en 2195f40 (#104); revisión funcional pendiente.
+
+## Fase 6 — Have, Have Got y To
+
+- 64 — Have vs. Have Got: teoría bilingüe, posesión, concordancia, preguntas, negaciones, respuestas, contracciones, variantes US/UK, actividades, estados, otros tiempos, perfecto de get, have auxiliar, introducción a obligación, expresiones con be, cuantificadores, IPA, conversación, QA, 20 errores, 45 ejercicios y sesión flexible de 30 minutos. Índice y lecciones 18/63 enlazados. 15/20 nuevas lecciones (64 en total). CI y revisión visual/lingüística pendientes.
