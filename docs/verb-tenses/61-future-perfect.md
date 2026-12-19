@@ -340,7 +340,7 @@ El continuo presenta una actividad en desarrollo alrededor del punto de referenc
 | She'll have lived here for five years by June. | She'll have been living here for five years by June. | Ambas pueden describir duración; cambia el énfasis. |
 | I'll have known him for years. | Know en este sentido normalmente evita el continuo. | Estado. |
 
-El perfecto continuo se desarrollará en la lección 62. No implica necesariamente que una actividad quede sin terminar, y el perfecto simple no exige que todos los estados hayan terminado.
+Profundiza en [62 · Future Perfect Continuous](./62-future-perfect-continuous.md). No implica necesariamente que una actividad quede sin terminar, y el perfecto simple no exige que todos los estados hayan terminado.
 
 ## Perfect forms across time — Los perfectos y su referencia
 
@@ -663,3 +663,4 @@ Esta sesión puede sustituir parte del cronograma existente de futuro. No añade
 - [59 · Future Simple](./59-future-simple.md)
 - [60 · Future Continuous](./60-future-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
+- [62 · Future Perfect Continuous](./62-future-perfect-continuous.md)

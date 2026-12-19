@@ -7,7 +7,7 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 1 | 50 | Possessive Nouns | CI confirmado en 3e92d50 |
 | 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 72a0152; fusionadas |
 | 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en c9e2712; fusionadas |
-| 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 3/4 publicadas; último CI pendiente |
+| 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI final pendiente |
 | 5 | 63 | Conjugación y formas verbales | Pendiente |
 | 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | Pendiente |
 | 7 | 66 | Matemáticas básicas en inglés | Pendiente |
@@ -55,4 +55,10 @@ Cuatro lecciones especializadas, 180 ejercicios individuales y 15 actividades in
 
 - 60 — Future Continuous: definición bilingüe, will be + V-ing, estructuras, preguntas sobre planes, reglas -ing, simultaneidad, marcadores, subordinadas temporales, verbos de estado, contrastes, pasiva progresiva poco frecuente, IPA, QA, 45 ejercicios y sesión flexible de 30 minutos. Índice, mapa y lección 59 enlazados. CI confirmado en 0ed4757; revisión visual/lingüística pendiente.
 
-- 61 — Future Perfect: teoría bilingüe, will have + V3, participios, estructuras, plazos, by/until/on, subordinadas temporales, duración de estados, contrastes con otras formas perfectas y futuras, have had/have been, pasiva, IPA, QA, 45 ejercicios y sesión flexible de 30 minutos. Índice, mapa y lecciones 59/60 enlazados. CI y revisión visual/lingüística pendientes.
+- 61 — Future Perfect: teoría bilingüe, will have + V3, participios, estructuras, plazos, by/until/on, subordinadas temporales, duración de estados, contrastes con otras formas perfectas y futuras, have had/have been, pasiva, IPA, QA, 45 ejercicios y sesión flexible de 30 minutos. Índice, mapa y lecciones 59/60 enlazados. CI confirmado en aca36af; revisión visual/lingüística pendiente.
+
+- 62 — Future Perfect Continuous: teoría bilingüe, will have been + V-ing, duración y referencia futura, repetición, marcadores, estados, contrastes, alternativas, pasiva, IPA, QA, 45 ejercicios, 15 actividades integradoras y sesión flexible de 60 minutos. Comparación general de las doce formas, 12 traducciones de reto global y sesión de repaso mixto de 60 minutos que desarrolla la hora existente. Índice, mapa y lecciones 59–61 enlazados. CI final y revisión visual/lingüística pendientes.
+
+## Cierre de Future Tenses y tiempos especializados
+
+Las doce lecciones 51–62 están publicadas en sus respectivas ramas: 540 ejercicios individuales, 45 actividades integradoras por bloques y 12 traducciones globales adicionales en la lección 62. 13/20 nuevas lecciones publicadas (62 en total). Se mantienen las lecciones originales, las flashcards y el cronograma obligatorio. Siguiente fase: lección 63, conjugación y formas verbales. Pendiente CI final y fusión del PR #16.
