@@ -21,9 +21,9 @@ Al completar las tres lecciones de referencia, realiza el [repaso integrador y p
 
 <div className="elp-lesson-list">
 
-- [30 · Mapa de tiempos y aspectos verbales](./30-mapa-tiempos.md)
-- [31 · El pasado en inglés](./31-pasado.md)
-- [32 · El futuro en inglés](./32-futuro.md)
+- [Mapa de tiempos y aspectos verbales](./30-mapa-tiempos.md)
+- [El pasado en inglés](./31-pasado.md)
+- [El futuro en inglés](./32-futuro.md)
 
 </div>
 
@@ -31,10 +31,10 @@ Al completar las tres lecciones de referencia, realiza el [repaso integrador y p
 
 <div className="elp-lesson-list">
 
-- [51 · Present Simple — Presente simple a profundidad](./51-present-simple.md)
-- [52 · Present Continuous — Presente continuo a profundidad](./52-present-continuous.md)
-- [53 · Present Perfect — Presente perfecto a profundidad](./53-present-perfect.md)
-- [54 · Present Perfect Continuous — Presente perfecto continuo a profundidad](./54-present-perfect-continuous.md)
+- [Present Simple — Presente simple a profundidad](./51-present-simple.md)
+- [Present Continuous — Presente continuo a profundidad](./52-present-continuous.md)
+- [Present Perfect — Presente perfecto a profundidad](./53-present-perfect.md)
+- [Present Perfect Continuous — Presente perfecto continuo a profundidad](./54-present-perfect-continuous.md)
 
 </div>
 
@@ -44,10 +44,10 @@ Las cuatro formas del presente ya disponen de lecciones especializadas. Completa
 
 <div className="elp-lesson-list">
 
-- [55 · Past Simple — Pasado simple a profundidad](./55-past-simple.md)
-- [56 · Past Continuous — Pasado continuo a profundidad](./56-past-continuous.md)
-- [57 · Past Perfect — Pasado perfecto a profundidad](./57-past-perfect.md)
-- [58 · Past Perfect Continuous — Pasado perfecto continuo a profundidad](./58-past-perfect-continuous.md)
+- [Past Simple — Pasado simple a profundidad](./55-past-simple.md)
+- [Past Continuous — Pasado continuo a profundidad](./56-past-continuous.md)
+- [Past Perfect — Pasado perfecto a profundidad](./57-past-perfect.md)
+- [Past Perfect Continuous — Pasado perfecto continuo a profundidad](./58-past-perfect-continuous.md)
 
 </div>
 
@@ -57,10 +57,10 @@ Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa e
 
 <div className="elp-lesson-list">
 
-- [59 · Future Simple — Futuro simple a profundidad](./59-future-simple.md)
-- [60 · Future Continuous — Futuro continuo a profundidad](./60-future-continuous.md)
-- [61 · Future Perfect — Futuro perfecto a profundidad](./61-future-perfect.md)
-- [62 · Future Perfect Continuous — Futuro perfecto continuo a profundidad](./62-future-perfect-continuous.md)
+- [Future Simple — Futuro simple a profundidad](./59-future-simple.md)
+- [Future Continuous — Futuro continuo a profundidad](./60-future-continuous.md)
+- [Future Perfect — Futuro perfecto a profundidad](./61-future-perfect.md)
+- [Future Perfect Continuous — Futuro perfecto continuo a profundidad](./62-future-perfect-continuous.md)
 
 </div>
 
@@ -74,6 +74,6 @@ Las doce lecciones especializadas están disponibles. Consulta la [comparación 
 
 <div className="elp-lesson-list">
 
-- [63 · Conjugaciones y formas verbales — Comparador interactivo](./63-conjugaciones.mdx)
+- [Conjugaciones y formas verbales — Comparador interactivo](./63-conjugaciones.mdx)
 
 </div>

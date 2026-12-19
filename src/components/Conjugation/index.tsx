@@ -55,7 +55,7 @@ export default function Conjugation() {
   return (
     <section className={styles.panel} aria-labelledby={id+'-title'}>
       <h3 id={id+'-title'}>{t({id:"conjugation.title",message:"Comparador de conjugaciones"})}</h3>
-      <p className={styles.intro}>{t({id:"conjugation.count",message:"{count} verbos disponibles · Cambia las opciones para comparar estructuras."}, {count:verbs.length})}</p>
+      <p className={styles.intro}>{verbs.length === 1 ? t({id:"conjugation.count.one",message:"{count} verbo disponible · Cambia las opciones para comparar estructuras."}, {count:verbs.length}) : t({id:"conjugation.count.other",message:"{count} verbos disponibles · Cambia las opciones para comparar estructuras."}, {count:verbs.length})}</p>
       {!data?.verbs?.length && <p role="status">{t({id:"conjugation.noDeck",message:"No se ha cargado el catálogo irregular. Los verbos regulares siguen disponibles."})}</p>}
       <div className={styles.controls}>
         <label htmlFor={id+'-verb'}>{t({id:"conjugation.verb",message:"Verbo"})}<select id={id+'-verb'} value={verb.base} onChange={e=>change(()=>setSelected(e.target.value))}>

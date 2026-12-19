@@ -1,6 +1,7 @@
 import {translate as t} from '@docusaurus/Translate';
 import React, {useEffect, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
+import {useConnection} from '../Offline/useConnection';
 import {useSpeech} from '../Pronunciation/useSpeech';
 import {translate, type Translation} from './translate';
 import styles from './styles.module.css';
@@ -21,6 +22,7 @@ function localizedError(error: unknown): string {
   }
 }
 export default function Translator() {
+  const online=useConnection();
   const [input,setInput] = useState('');
   const [direction,setDirection] = useState<Direction>('es-en');
   const [result,setResult] = useState<Translation|null>(null);
@@ -47,7 +49,7 @@ export default function Translator() {
     resetResult(); setDirection(value => value === 'es-en' ? 'en-es' : 'es-en'); setInput(next); inputRef.current?.focus();
   }
   async function submit(event: React.FormEvent) {
-    event.preventDefault(); if (!valid || loading) return; resetResult();
+    event.preventDefault(); if (!valid || loading || !online) return; resetResult();
     const controller = new AbortController(); request.current = controller; setLoading(true);
     const timer = window.setTimeout(() => controller.abort(), 15000);
     try {const value = await translate(input,direction,controller.signal); if (request.current === controller) setResult(value);}
@@ -59,6 +61,7 @@ export default function Translator() {
   return <Layout title={t({id:"translator.title",message:"Traductor"})} description={t({id:"translator.description",message:"Traduce y escucha palabras y frases en inglés."})}>
     <main className={styles.page}>
       <header className={styles.header}><p className="learning-kicker">{t({id:"translator.kicker",message:"Herramientas ELP"})}</p><h1>{t({id:"translator.title",message:"Traductor"})}</h1><p>{t({id:"translator.intro",message:"Traduce palabras y frases. Escucha cómo suenan."})}</p></header>
+      {!online&&<p role="status" className="alert alert--warning" data-testid="translator-offline">{t({id:'connection.translator',message:'La traducción requiere Internet. Puedes conservar el texto y volver a intentarlo al reconectar.'})}</p>}
       <form className={styles.translator} onSubmit={submit}>
         <div className={styles.languages}>
           <span className={styles.language}>{source}</span>
@@ -77,7 +80,7 @@ export default function Translator() {
             <div className={styles.panelActions}><button type="button" className={styles.iconButton} disabled={!speech.supported || !result?.text} aria-label={t({id:"translator.listenTargetStop",message:"Escuchar traducción o detener audio"})} title={t({id:"translator.listenTarget",message:"Escuchar traducción"})} onClick={()=>listen(result?.text || '',direction === 'es-en')}><Icon name={speech.speaking?'stop':'audio'}/></button><button type="button" className={styles.iconButton} disabled={!result} aria-label={t({id:"translator.copy",message:"Copiar traducción"})} title={t({id:"translator.copy",message:"Copiar traducción"})} onClick={copy}><Icon name="copy"/></button><span role="status" className={styles.counter}>{copied?t({id:"translator.copied",message:"Copiado"}):''}</span></div>
           </section>
         </div>
-        <div className={styles.footer}><span className={bytes>500?styles.overLimit:styles.counter}>{bytes>500?t({id:"translator.limit",message:"Reduce el texto a 500 bytes."}):t({id:"translator.direction",message:"Español e inglés · Traducción de texto"})}</span><button type="submit" className="button button--primary" disabled={!valid||loading}>{loading?t({id:"translator.loading",message:"Traduciendo…"}):t({id:"translator.submit",message:"Traducir"})}</button></div>
+        <div className={styles.footer}><span className={bytes>500?styles.overLimit:styles.counter}>{bytes>500?t({id:"translator.limit",message:"Reduce el texto a 500 bytes."}):t({id:"translator.direction",message:"Español e inglés · Traducción de texto"})}</span><button type="submit" className="button button--primary" disabled={!valid||loading||!online}>{loading?t({id:"translator.loading",message:"Traduciendo…"}):t({id:"translator.submit",message:"Traducir"})}</button></div>
         {error && <p role="alert" className={styles.error}>{error}</p>}
       </form>
       <section className={styles.pronunciation}><div><h2>{t({id:"translator.pronunciation",message:"Pronunciación en inglés"})}</h2><p lang="en">{english.trim() || '—'}</p>{english.trim() && <p className={styles.counter}>{result?.phonetics.length?'IPA: '+result.phonetics.join(' · '):t({id:"translator.noIPA",message:"IPA no disponible para esta consulta. Puedes escuchar el texto."})}</p>}</div>

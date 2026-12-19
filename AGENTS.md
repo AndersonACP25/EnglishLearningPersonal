@@ -77,3 +77,10 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - Specs por flujo de usuario, con Arrange/Act/Assert y aserciones explícitas en el spec. Reutilizar acciones funcionales de `e2e/cypress/support/actions/` y selectores de `support/selectors.js`; reservar Custom Commands para flujos transversales.
 - No crear clases POM por defecto, ni exponer estado interno de React solo para automatizar. Las acciones de este proyecto operan por UI; los App Actions directos quedan reservados para preparación de estado cuando exista una API estable.
 - Preferir IDs/data-testid para controles, roles/labels y texto para comportamiento visible o i18n. Usar reintentos nativos, no waits fijos, mantener aislamiento y no esconder assertions de negocio en helpers.
+
+## Offline Learning
+- Generar inventario desde el build real, no desde slugs deducidos. Mantener archivos públicos de mismo origen, comprobar respuesta y hash, descargar a caché temporal antes de activar un paquete. Preservar paquete previo ante fallo y no borrar localStorage de estudio. No cachear API externa, secretos ni respuestas privadas. Validar navegación offline real y distinguir caché de descarga explícita.
+
+## Consistencia editorial e internacionalización
+- En listas de navegación de lecciones, ocultar prefijos numéricos visibles sin cambiar IDs, rutas, orden pedagógico ni referencias del material. La búsqueda por número y los identificadores originales se conservan.
+- Para contadores dinámicos en ES/EN, utilizar claves estáticas de traducción `.one` y `.other`, con singular cuando el valor sea 1 y plural para 0 y demás enteros. Ajustar sustantivo, adjetivo y verbo de la oración; no concatenar una `s` ni reutilizar cadenas plurales para singular. Si se agregan idiomas con otras reglas, usar su categoría de pluralización correspondiente. Comprobar 0, 1 y múltiples en QA. Mantener etiquetas descriptivas y claves i18n estables.

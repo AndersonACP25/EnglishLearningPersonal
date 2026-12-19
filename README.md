@@ -172,14 +172,15 @@ Una **Progressive Web App** es un sitio que puede instalarse desde navegadores c
 
 - Android/Chrome: menú → Instalar aplicación o Agregar a pantalla de inicio.
 - iOS/Safari: Compartir → Agregar a pantalla de inicio.
-- El service worker se registra en producción. Para probar: npm run build, npm run serve, abrir y recargar tras tomar control el worker, visitar una lección y probar una recarga sin Internet.
-- El offline es parcial: depende de páginas y recursos previamente almacenados. No garantiza todas las rutas, navegación interna ni traducción. Algunas voces necesitan Internet.
+- El service worker se registra en la aplicación compilada, mediante HTTPS o localhost. Para probar ambos idiomas y la PWA, ejecutar `npm run preview:local`.
+- Desde Herramientas → Contenido offline, seleccionar idiomas y bloques, consultar tamaño y descargar. Esperar confirmación antes de desconectar. La caché de navegación previa sigue disponible como complemento.
+- El paquete incluye las páginas seleccionadas y recursos compartidos. El traductor requiere Internet y algunas voces también. El navegador puede liberar almacenamiento; instalar la PWA no equivale a descargar el paquete.
 
 localStorage conserva favoritos, estado de flashcards y preferencias de estudio por navegador y origen. No sincroniza PC y celular ni previews con producción; puede perderse al borrar datos del navegador. No almacena cuentas ni ofrece copia de seguridad todavía.
 
 ## CI/CD, seguridad y publicación
 
-GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, pruebas CORE, typecheck y build. Se mantiene la detección de enlaces rotos. No se imponen suites E2E, cobertura mínima ni commitlint.
+GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, pruebas CORE, typecheck y build. Se mantiene la detección de enlaces rotos. El job Cypress E2E se ejecuta después de CORE, TypeScript y build. No se imponen umbrales de cobertura ni commitlint.
 
 Vercel: proyecto estático, preset Docusaurus, raíz del repositorio, instalación npm ci, build npm run build, salida build, Node.js 22 recomendado. Los previews pueden ejecutarse en paralelo al CI y por cada actualización de rama.
 
@@ -216,7 +217,7 @@ chore(ai): actualizar instrucciones de agentes
 | 3 Agentes y skills | Implementada, con actualización de reglas |
 | 4 Migración | 49 lecciones incorporadas; cotejo integral pendiente |
 | 5 CI/CD | Implementada |
-| 6 PWA | Implementada; instalación comprobada por el propietario, offline limitado |
+| 6 PWA | Implementada; gestor de paquetes offline y validación de integración CI #151; smoke móvil pendiente |
 | 7 Herramientas de aprendizaje | Implementada; estabilización y smoke funcional pendientes |
 | 8 Seguimiento e IA | Pendiente de definición e implementación |
 
@@ -251,3 +252,26 @@ Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de l
 ## Vista previa bilingüe local
 
 `npm start` ejecuta Docusaurus en modo desarrollo para un único idioma. Para probar el selector ES/EN y evitar 404 al navegar entre idiomas, usar `npm run preview:local`, que compila y sirve ambos idiomas en http://localhost:3000/. Para hot reload en inglés, usar `npm run start -- --locale en`. El componente LastUpdated conserva las fechas reales de Git en producción y muestra 19/12/2026 como fecha de referencia en desarrollo, sin el texto de simulación. El sidebar oculta los prefijos numéricos visualmente, pero permite buscar por número y mantiene IDs y rutas.
+
+## Offline Learning 2.1
+
+### Uso
+
+1. Abre la aplicación compilada (HTTPS o localhost con `npm run preview:local`).
+2. Ve a Herramientas → Contenido offline (`/offline`, `/en/offline`).
+3. Selecciona español, inglés o ambos y los bloques/herramientas deseados.
+4. Revisa el tamaño estimado y pulsa Descargar contenido. Mantén abierta la pantalla hasta confirmar la finalización.
+5. Activa modo avión y comprueba que puedes reabrir la PWA y acceder al material descargado.
+6. Al detectar una versión nueva, usa la selección guardada y actualiza manualmente. Puedes cancelar antes de activar el nuevo paquete o eliminarlo sin borrar los datos de estudio.
+
+El tamaño es la suma de bytes de los archivos seleccionados, no el uso exacto de almacenamiento. El CI #151 midió 666 recursos y 37.463.151 bytes para el inventario bilingüe; puede variar en compilaciones posteriores. La cuota y el permiso de persistencia dependen del navegador. No se garantiza almacenamiento indefinido ni ejecución de descargas en segundo plano.
+
+### Arquitectura
+
+El build genera `offline-manifest.json` con rutas emitidas, grupos, tamaños y SHA-256. El Service Worker verifica respuestas públicas del mismo origen, prepara un paquete temporal y activa su puntero después de completar todos los recursos. Conserva el paquete anterior ante fallo o cancelación antes del commit. Los chunks de JavaScript compartidos pueden incluir material adicional al seleccionado. Se conserva la caché runtime y localStorage; eliminar una descarga explícita no borra estos datos.
+
+El gestor separa modelo, cliente MessageChannel, estado React, almacenamiento, traducciones y presentación. El indicador de conexión usa navigator.onLine como señal, no como garantía de acceso al servidor. Las pantallas fallback ES/EN explican cuándo no hay contenido disponible. Las actualizaciones son manuales por hash de inventario, no automáticas ni por número de release.
+
+### Calidad y límites
+
+CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupción del origen HTTP aislado, apertura de una lección no visitada, Flashcards y persistencia tras eliminar paquete. Esto no equivale a validar modo avión, reinicio de PWA, cancelación, actualización entre despliegues o cuota real en móvil. Ver [checklist manual](migration/OFFLINE-QA-CHECKLIST.md) y [roadmap](migration/OFFLINE-LEARNING-2.1.md). El preview Vercel del SHA probado alcanzó el límite de compilaciones; no se confirma despliegue en producción. La traducción de títulos individuales y explicaciones de las 69 lecciones queda pendiente editorial independiente.

@@ -96,7 +96,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
           <p className="learning-kicker">{translate({id:"flashcards.kicker",message:"Práctica ELP"})}</p>
           <h1>Flashcards</h1>
           <p>{translate({id:"flashcards.intro",message:"Recuerda la respuesta antes de mostrarla. Estudia en sesiones cortas y vuelve a repasar lo que te cueste."})}</p>
-          <p><strong>{translate({id:"flashcards.total",message:"{count} tarjetas"}, {count:total})}</strong> · {translate({id:"flashcards.learnedCount",message:"{count} marcadas como aprendidas en este dispositivo"}, {count:known})}</p>
+          <p><strong>{total === 1 ? translate({id:"flashcards.total.one",message:"{count} tarjeta"}, {count:total}) : translate({id:"flashcards.total.other",message:"{count} tarjetas"}, {count:total})}</strong> · {known === 1 ? translate({id:"flashcards.learnedCount.one",message:"{count} marcada como aprendida en este dispositivo"}, {count:known}) : translate({id:"flashcards.learnedCount.other",message:"{count} marcadas como aprendidas en este dispositivo"}, {count:known})}</p>
           <progress max={Math.max(total, 1)} value={known} aria-label={translate({id:"flashcards.learned",message:"Tarjetas aprendidas"})} />
         </header>
         {session.length === 0 ? (
@@ -113,13 +113,13 @@ export default function Flashcards({decks}: {decks: Decks}) {
             <label className={styles.check}><input type="checkbox" checked={random} onChange={e => setRandom(e.target.checked)} /> {translate({id:"flashcards.random",message:"Orden aleatorio"})}</label>
             <label className={styles.check}><input type="checkbox" checked={onlyReview} onChange={e => setOnlyReview(e.target.checked)} /> {translate({id:"flashcards.onlyReview",message:"Solo tarjetas marcadas para repasar"})}</label>
             <label className={styles.check}><input type="checkbox" checked={onlyFavorites} onChange={e => setOnlyFavorites(e.target.checked)} /> {translate({id:"flashcards.onlyFavorites",message:"Solo favoritos"})}</label>
-            <p>{translate({id:"flashcards.available",message:"{count} tarjetas disponibles"}, {count:pool.length})}</p>
+            <p>{pool.length === 1 ? translate({id:"flashcards.available.one",message:"{count} tarjeta disponible"}, {count:pool.length}) : translate({id:"flashcards.available.other",message:"{count} tarjetas disponibles"}, {count:pool.length})}</p>
             <button type="button" className="button button--primary" data-testid="flashcard-start" disabled={!ready || !pool.length} onClick={() => start()}>{translate({id:"flashcards.start",message:"Comenzar sesión"})}</button>
           </section>
         ) : finished ? (
           <section className={styles.panel}>
             <h2 ref={resultRef} tabIndex={-1}>{translate({id:"flashcards.finished",message:"¡Sesión completada!"})}</h2>
-            <p><strong>{translate({id:"flashcards.score",message:"{known} de {total}"}, {known:sessionKnown,total:session.length})}</strong> {translate({id:"flashcards.remembered",message:"tarjetas recordadas."})}</p>
+            <p><strong>{translate({id:"flashcards.score",message:"{known} de {total}"}, {known:sessionKnown,total:session.length})}</strong> {sessionKnown===1 ? translate({id:"flashcards.remembered.one",message:"tarjeta recordada."}) : translate({id:"flashcards.remembered.other",message:"tarjetas recordadas."})}</p>
             <p>{translate({id:"flashcards.reviewCount",message:"{count} para repasar."}, {count:session.length-sessionKnown})}</p>
             <div className={styles.actions}><button type="button" className="button button--primary" onClick={() => start(session)}>{translate({id:"flashcards.repeat",message:"Repetir sesión"})}</button><button type="button" className="button button--secondary" onClick={reset}>{translate({id:"flashcards.otherDeck",message:"Elegir otro mazo"})}</button></div>
           </section>

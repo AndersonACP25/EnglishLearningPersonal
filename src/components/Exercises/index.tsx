@@ -69,7 +69,7 @@ export default function Exercises() {
           <p className="learning-kicker">{translate({id:"exercises.kicker",message:"Práctica ELP"})}</p>
           <h1>{translate({id:"exercises.title",message:"Ejercicios interactivos"})}</h1>
           <p>{translate({id:"exercises.intro",message:"Practica gramática, vocabulario y traducción. Aprende de cada respuesta."})}</p>
-          <strong>{translate({id:"exercises.count",message:"{count} ejercicios disponibles"}, {count:questions.length})}</strong>
+          <strong>{questions.length === 1 ? translate({id:"exercises.count.one",message:"{count} ejercicio disponible"}, {count:questions.length}) : translate({id:"exercises.count.other",message:"{count} ejercicios disponibles"}, {count:questions.length})}</strong>
         </header>
         {session.length === 0 ? (
           <section className={styles.panel}>
@@ -79,14 +79,14 @@ export default function Exercises() {
               <label>{translate({id:"exercises.type",message:"Tipo"})}<select data-testid="exercise-type" disabled={!ready} value={kind} onChange={e => setKind(e.target.value)}><option value="">{translate({id:"exercises.all",message:"Todos"})}</option><option value="choice" disabled={!types.has("choice")}>{translate({id:"exercises.choice",message:"Selección múltiple"})}</option><option value="fill" disabled={!types.has("fill")}>{translate({id:"exercises.fill",message:"Completar"})}</option><option value="translation" disabled={!types.has("translation")}>{translate({id:"exercises.translation",message:"Traducción"})}</option></select></label>
               <label>{translate({id:"exercises.questions",message:"Preguntas"})}<select disabled={!ready} value={size} onChange={e => setSize(Number(e.target.value))}><option value={5}>5</option><option value={10}>10</option><option value={20}>20</option><option value={1000}>{translate({id:"exercises.allQuestions",message:"Todas"})}</option></select></label>
             </div>
-            <p>{translate({id:"exercises.available",message:"{count} preguntas disponibles · {size} en esta sesión"}, {count:pool.length,size:Math.min(size,pool.length)})}</p>
+            <p>{pool.length === 1 ? translate({id:"exercises.available.one",message:"{count} pregunta disponible · {size} en esta sesión"}, {count:pool.length,size:Math.min(size,pool.length)}) : translate({id:"exercises.available.other",message:"{count} preguntas disponibles · {size} en esta sesión"}, {count:pool.length,size:Math.min(size,pool.length)})}</p>
             <button type="button" className="button button--primary" disabled={!ready || !pool.length} onClick={() => start(pool)}>{translate({id:"exercises.start",message:"Comenzar práctica"})}</button>
           </section>
         ) : finished ? (
           <section className={styles.panel}>
             <h2 ref={resultRef} tabIndex={-1}>{translate({id:"exercises.finished",message:"¡Práctica completada!"})}</h2>
             <p className={styles.score}>{stats.percentage}%</p>
-            <p>{translate({id:"exercises.score",message:"{correct} de {total} respuestas coinciden con las soluciones."}, {correct:stats.correct,total:stats.total})}</p>
+            <p>{stats.total===1 ? translate({id:"exercises.score.one",message:"{correct} de {total} respuesta coincide con la solución."}, {correct:stats.correct,total:stats.total}) : translate({id:"exercises.score.other",message:"{correct} de {total} respuestas coinciden con las soluciones."}, {correct:stats.correct,total:stats.total})}</p>
             {attempts.some(a => !a.correct) && <div><h3>{translate({id:"exercises.review",message:"Revisa tus respuestas"})}</h3>{attempts.filter(a => !a.correct).map(a => <article key={a.question.id} className={styles.review}><strong>{a.question.prompt}</strong><p>{translate({id:"exercises.reviewAnswer",message:"Tu respuesta: {answer}"}, {answer:a.answer})}</p><p>{translate({id:"exercises.reviewModel",message:"Respuesta modelo: {answer}"}, {answer:a.question.answers[0]})}</p><p>{a.question.explanation}</p><Link to={a.question.lesson}>{translate({id:"exercises.reviewLessonLink",message:"Repasar lección →"})}</Link></article>)}</div>}
             <div className={styles.actions}>
               <button type="button" className="button button--primary" onClick={() => start(session)}>{translate({id:"exercises.repeat",message:"Repetir práctica"})}</button>

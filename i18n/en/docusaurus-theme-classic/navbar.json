@@ -37,5 +37,8 @@
   },
   "item.label.Buscar": {
     "message": "Search"
+  },
+  "item.label.Contenido offline": {
+    "message": "Offline content"
   }
 }

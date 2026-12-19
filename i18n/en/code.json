@@ -59,9 +59,6 @@
   "search.more": {
     "message": "Show more results"
   },
-  "search.suggestions": {
-    "message": "Explore {count} documents or try a search:"
-  },
   "search.count.one": {
     "message": "1 result"
   },
@@ -569,9 +566,6 @@
   "conjugation.tense": {
     "message": "Tense"
   },
-  "conjugation.count": {
-    "message": "{count} verbs available · Change the options to compare structures."
-  },
   "conjugation.variants": {
     "message": "Catalog variants: {variants}. The first form is used for examples."
   },
@@ -707,20 +701,11 @@
   "flashcards.participle": {
     "message": "Participle (V3)"
   },
-  "flashcards.total": {
-    "message": "{count} cards"
-  },
-  "flashcards.learnedCount": {
-    "message": "{count} marked as learned on this device"
-  },
   "flashcards.words": {
     "message": "Vocabulary ({count})"
   },
   "flashcards.verbs": {
     "message": "Irregular verbs ({count})"
-  },
-  "flashcards.available": {
-    "message": "{count} cards available"
   },
   "flashcards.score": {
     "message": "{known} of {total}"
@@ -730,9 +715,6 @@
   },
   "flashcards.approx": {
     "message": "Approximate pronunciation: {value}"
-  },
-  "flashcards.remembered": {
-    "message": "cards remembered."
   },
   "flashcards.listenExample": {
     "message": "Listen to example"
@@ -875,15 +857,6 @@
   "exercises.next": {
     "message": "Next question"
   },
-  "exercises.count": {
-    "message": "{count} exercises available"
-  },
-  "exercises.available": {
-    "message": "{count} questions available · {size} in this session"
-  },
-  "exercises.score": {
-    "message": "{correct} of {total} answers match the solutions."
-  },
   "exercises.reviewAnswer": {
     "message": "Your answer: {answer}"
   },
@@ -1001,10 +974,247 @@
   "highlight.missing": {
     "message": "Text not found in this version."
   },
-  "highlight.count": {
-    "message": "{count} highlights"
-  },
   "elp.lastUpdated": {
     "message": "Last updated"
+  },
+  "offline.title": {
+    "message": "Offline content"
+  },
+  "offline.intro": {
+    "message": "Download lessons and practice without an Internet connection."
+  },
+  "offline.languages": {
+    "message": "Languages"
+  },
+  "offline.blocks": {
+    "message": "Learning sections"
+  },
+  "offline.all": {
+    "message": "Select all"
+  },
+  "offline.none": {
+    "message": "Deselect sections"
+  },
+  "offline.fundamentals": {
+    "message": "Fundamentals"
+  },
+  "offline.present-communication": {
+    "message": "Present tense and communication"
+  },
+  "offline.pronunciation": {
+    "message": "Phonetics and pronunciation"
+  },
+  "offline.verb-tenses": {
+    "message": "Verb tenses"
+  },
+  "offline.grammar": {
+    "message": "Grammar and structures"
+  },
+  "offline.vocabulary": {
+    "message": "Everyday vocabulary"
+  },
+  "offline.professional-english": {
+    "message": "Professional English"
+  },
+  "offline.tools": {
+    "message": "Interactive tools"
+  },
+  "offline.toolsNote": {
+    "message": "The translator requires Internet; audio depends on installed voices."
+  },
+  "offline.estimate": {
+    "message": "Estimated size"
+  },
+  "offline.resources": {
+    "message": "Resources"
+  },
+  "offline.download": {
+    "message": "Download content"
+  },
+  "offline.replace": {
+    "message": "Replace download"
+  },
+  "offline.remove": {
+    "message": "Remove download"
+  },
+  "offline.installed": {
+    "message": "Package available offline"
+  },
+  "offline.empty": {
+    "message": "No downloaded package yet."
+  },
+  "offline.waiting": {
+    "message": "Preparing offline storage…"
+  },
+  "offline.unsupported": {
+    "message": "Offline storage is unavailable in this browser or development mode. Use the production build via HTTPS or localhost."
+  },
+  "offline.network": {
+    "message": "Offline. You can view your package, but downloads and estimates need Internet."
+  },
+  "offline.failed": {
+    "message": "The operation could not be completed. Check your connection and available space, then try again."
+  },
+  "offline.retry": {
+    "message": "Check again"
+  },
+  "offline.progress": {
+    "message": "Downloading resources…"
+  },
+  "offline.done": {
+    "message": "Download complete."
+  },
+  "offline.removed": {
+    "message": "Package removed. Your study data is preserved."
+  },
+  "offline.confirm": {
+    "message": "Remove the downloaded package? Your favorites, highlights and progress will remain."
+  },
+  "offline.confirmReplace": {
+    "message": "The selection will replace your current package after a successful download. Continue?"
+  },
+  "offline.note": {
+    "message": "Shared resources and JavaScript files for selected languages are included. Size is approximate; the browser may reclaim storage. Keep this screen open while downloading."
+  },
+  "offline.choose": {
+    "message": "Select at least one language and one section or the tools."
+  },
+  "offline.estimating": {
+    "message": "Calculating size…"
+  },
+  "offline.unknown": {
+    "message": "Unavailable"
+  },
+  "offline.savedSelection": {
+    "message": "Saved content"
+  },
+  "offline.spanish": {
+    "message": "Spanish"
+  },
+  "offline.english": {
+    "message": "English"
+  },
+  "connection.title": {
+    "message": "Connection status"
+  },
+  "connection.offline": {
+    "message": "Offline. You can view content available on this device."
+  },
+  "connection.manage": {
+    "message": "View downloads"
+  },
+  "connection.translator": {
+    "message": "Translation requires Internet. You can keep your text and try again when connected."
+  },
+  "connection.audio": {
+    "message": "Without Internet, audio depends on installed local voices. Some voices may be unavailable."
+  },
+  "offline.cancel": {
+    "message": "Cancel download"
+  },
+  "offline.cancelling": {
+    "message": "Cancelling…"
+  },
+  "offline.cancelled": {
+    "message": "Download cancelled. The previous package is preserved."
+  },
+  "offline.update": {
+    "message": "A new version is available."
+  },
+  "offline.current": {
+    "message": "Content up to date"
+  },
+  "offline.version": {
+    "message": "Content version"
+  },
+  "offline.storage": {
+    "message": "Browser storage"
+  },
+  "offline.free": {
+    "message": "Estimated available space"
+  },
+  "offline.usage": {
+    "message": "Estimated site usage"
+  },
+  "offline.persist": {
+    "message": "Request persistent storage"
+  },
+  "offline.persisted": {
+    "message": "Persistent storage granted."
+  },
+  "offline.notPersisted": {
+    "message": "The browser did not grant persistent storage. You can keep studying, but it may reclaim cached content."
+  },
+  "offline.lowSpace": {
+    "message": "There may not be enough space to prepare the new package without removing the previous one."
+  },
+  "offline.useSaved": {
+    "message": "Use saved selection"
+  },
+  "offline.date": {
+    "message": "Downloaded"
+  },
+  "offline.updating": {
+    "message": "Update download"
+  },
+  "highlight.count.one": {
+    "message": "{count} highlight"
+  },
+  "highlight.count.other": {
+    "message": "{count} highlights"
+  },
+  "flashcards.total.one": {
+    "message": "{count} card"
+  },
+  "flashcards.total.other": {
+    "message": "{count} cards"
+  },
+  "flashcards.learnedCount.one": {
+    "message": "{count} marked as learned on this device"
+  },
+  "flashcards.learnedCount.other": {
+    "message": "{count} marked as learned on this device"
+  },
+  "flashcards.available.one": {
+    "message": "{count} card available"
+  },
+  "flashcards.available.other": {
+    "message": "{count} cards available"
+  },
+  "flashcards.remembered.one": {
+    "message": "card remembered."
+  },
+  "flashcards.remembered.other": {
+    "message": "cards remembered."
+  },
+  "exercises.count.one": {
+    "message": "{count} exercise available"
+  },
+  "exercises.count.other": {
+    "message": "{count} exercises available"
+  },
+  "exercises.available.one": {
+    "message": "{count} question available · {size} in this session"
+  },
+  "exercises.available.other": {
+    "message": "{count} questions available · {size} in this session"
+  },
+  "exercises.score.one": {
+    "message": "{correct} of {total} answer matches the solution."
+  },
+  "exercises.score.other": {
+    "message": "{correct} of {total} answers match the solutions."
+  },
+  "conjugation.count.one": {
+    "message": "{count} verb available · Change the options to compare structures."
+  },
+  "conjugation.count.other": {
+    "message": "{count} verbs available · Change the options to compare structures."
+  },
+  "search.suggestions.one": {
+    "message": "Explore {count} document or try a search:"
+  },
+  "search.suggestions.other": {
+    "message": "Explore {count} documents or try a search:"
   }
 }
