@@ -10,7 +10,7 @@ Consulta el mapa de doce formas, las estructuras del pasado y del futuro y los 1
 Además de las lecciones, consulta el [cronograma complementario de tiempos verbales](../study-guide.md#cronograma-complementario--tiempos-verbales), con sesiones de 60 minutos de presente, pasado, futuro y repaso mixto.
 
 <div className="elp-lesson-tags">
-  <span>13 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
+  <span>14 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
 </div>
 
 Al completar las tres lecciones de referencia, realiza el [repaso integrador y proyecto final](./32-futuro.md#final-project--yesterday-today-and-tomorrow). Prioriza el dominio práctico de las formas frecuentes antes de memorizar las estructuras avanzadas.
@@ -57,7 +57,8 @@ Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa e
 
 - [59 · Future Simple — Futuro simple a profundidad](./59-future-simple.md)
 - [60 · Future Continuous — Futuro continuo a profundidad](./60-future-continuous.md)
+- [61 · Future Perfect — Futuro perfecto a profundidad](./61-future-perfect.md)
 
 </div>
 
-Las próximas lecciones desarrollarán las dos formas perfectas del futuro.
+La siguiente lección desarrollará el futuro perfecto continuo.
