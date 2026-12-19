@@ -5,8 +5,8 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | Fase | IDs previstos | Tema | Estado |
 | --- | --- | --- | --- |
 | 1 | 50 | Possessive Nouns | CI confirmado en 3e92d50 |
-| 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI final pendiente |
-| 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
+| 2 | 51–54 | Present Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 72a0152; fusionadas |
+| 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | 1/4 publicada; CI pendiente |
 | 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | Pendiente |
 | 5 | 63 | Conjugación y formas verbales | Pendiente |
 | 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | Pendiente |
@@ -29,8 +29,12 @@ Cada lección incluirá teoría bilingüe, reglas, excepciones cuando correspond
 
 - 53 — Present Perfect: definición bilingüe, estructuras, participios regulares e irregulares, pronunciación -ed, marcadores, for/since/ago/during, experiencias y estados, been/gone, contraste con pasado simple y perfecto continuo, have auxiliar/léxico, pasiva, QA, 45 ejercicios y sesión flexible de 30 minutos. Índice, mapa y lecciones 51/52 enlazados. CI confirmado en cf29959; revisión visual/lingüística pendiente.
 
-- 54 — Present Perfect Continuous: teoría bilingüe, estructuras, cadena verbal, duración, actividad reciente/repetida, marcadores, estados, contrastes, pasiva, IPA, QA, 45 ejercicios, 15 actividades integradoras y sesión flexible de 60 minutos que puede sustituir la sesión general de presente. Índice, mapa y lecciones 51–53 enlazados. CI final y revisión visual/lingüística pendientes.
+- 54 — Present Perfect Continuous: teoría bilingüe, estructuras, cadena verbal, duración, actividad reciente/repetida, marcadores, estados, contrastes, pasiva, IPA, QA, 45 ejercicios, 15 actividades integradoras y sesión flexible de 60 minutos que puede sustituir la sesión general de presente. Índice, mapa y lecciones 51–53 enlazados. CI confirmado en 72a0152; revisión visual/lingüística pendiente.
 
 ## Cierre de Present Tenses
 
 Cuatro lecciones especializadas, 180 ejercicios individuales y 15 actividades integradoras. 5/20 nuevas lecciones publicadas (54 en total). Siguiente fase: Past Tenses (55–58). No se modifica el cronograma obligatorio ni la implementación de las herramientas.
+
+## Fase 3 — Past Tenses
+
+- 55 — Past Simple: definición bilingüe, usos, estructuras, V2 regular e irregular, ortografía, did/didn't, was/were, preguntas, hábitos, used to, marcadores, pronunciación -ed, narración, contraste con perfecto y otras formas del pasado, pasiva, QA, 45 ejercicios y sesión flexible de 60 minutos. Índice, mapa y lección 31 enlazados. Las 100 filas de verbos irregulares conservan exactamente sus celdas y orden. CI y revisión visual/lingüística pendientes.
