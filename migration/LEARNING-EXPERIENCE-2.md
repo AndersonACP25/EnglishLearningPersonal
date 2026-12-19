@@ -30,3 +30,7 @@ Cypress 16.5.1 en paquete aislado e2e (Node 22), ocho escenarios CORE y job E2E 
 ### Estabilización CI #120
 
 5/8 E2E aprobados; ejercicios corregidos. Tres fallos persistentes de búsqueda con coincidencias. Se sustituye la clase Unicode de marcas por rango explícito de acentos combinantes para evitar discrepancias de transpilación y se atiende input nativo además de change. Se añade prueba unitaria de normalización y diagnóstico del texto de resultados en Cypress. La causa definitiva requiere nueva ejecución real; no se suprimen casos ni se aumentan timeouts.
+
+### Estabilización CI #121 — revisión del motor
+
+El CI #121 mantiene 5/8 E2E aprobados. Confirmado cero coincidencias con consultas válidas; el propietario reproduce el error en la página. Se preprocesan títulos y texto en el plugin y se versiona el índice; el motor usa un recorrido explícito y las cadenas normalizadas del índice (con compatibilidad para índices antiguos). Se simplifica el estado de búsqueda y se añade prueba de serialización real y escenario E2E de sugerencias. No se declara resuelto hasta comprobar CI y preview. No se modifica la persistencia de favoritos ni se eliminan casos.

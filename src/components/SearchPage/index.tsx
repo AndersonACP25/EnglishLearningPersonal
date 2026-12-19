@@ -27,7 +27,8 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
   const documents = useMemo(() => resolveDocuments(readSearchIndex(loaded), docsData), [loaded, docsData]);
   const [query, setQuery] = useState('');
   const [limit, setLimit] = useState(15);
-  const results = useMemo(() => query.trim() ? searchDocuments(documents, query) : documents.map(doc => ({doc, score: 0, excerpt: doc.text.slice(0, 150)})), [documents, query]);
+  // The query is the single source of truth; calculate from the current corpus.
+  const results = query.trim() ? searchDocuments(documents, query) : documents.map(doc => ({doc, score: 0, excerpt: doc.text.slice(0, 150)}));
   const active = Boolean(query.trim());
   const waiting = Boolean(loaded && typeof (loaded as PromiseLike<unknown>).then === 'function');
   function change(value: string) {setQuery(value); setLimit(15);}
@@ -42,13 +43,13 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
         <div className={styles.searchBar} role="search">
           <label htmlFor="elp-search">Buscar en las lecciones</label>
           <div className={styles.inputRow}>
-            <input id="elp-search" type="search" disabled={!ready || !documents.length} value={query} onInput={event => change(event.currentTarget.value)} onChange={event => change(event.currentTarget.value)} placeholder="Ej. went, pasado, linking…" autoComplete="off" />
+            <input id="elp-search" type="text" inputMode="search" disabled={!ready || !documents.length} value={query} onChange={event => change(event.currentTarget.value)} placeholder="Ej. went, pasado, linking…" autoComplete="off" />
             {query && <button type="button" className="button button--secondary" onClick={() => change('')}>Limpiar</button>}
           </div>
         </div>
         {waiting ? <p role="status">Cargando índice…</p> : loadError || !documents.length ? <p role="alert">No se pudo cargar el índice de búsqueda. Recarga la página con conexión a Internet.</p> : <>
           {!active && <section><p>Explora {documents.length} documentos o prueba una búsqueda:</p><div className={styles.suggestions}>{suggestions.map(item => <button type="button" disabled={!ready} key={item} className="button button--outline button--primary" onClick={() => change(item)}>{item}</button>)}</div></section>}
-          <section aria-label="Resultados">
+          <section aria-label="Resultados" data-index-count={documents.length}>
             <p role="status" aria-live="polite">{results.length} {results.length === 1 ? 'resultado' : 'resultados'}</p>
             {!results.length && <p>No encontramos coincidencias. Prueba otra palabra o una frase más corta.</p>}
             <div className={styles.results}>{results.slice(0, limit).map(({doc, excerpt}) => <article key={doc.id} className={styles.result}>

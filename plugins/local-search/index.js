@@ -24,7 +24,9 @@ function parseDocument(source, relativePath) {
   const defaultRoute = '/' + [dirname === '.' ? '' : dirname, basename === 'index' ? '' : routeName].filter(Boolean).join('/');
   const route = slug ? (slug.startsWith('/') ? slug : '/' + [path.posix.dirname(id) === '.' ? '' : path.posix.dirname(id), slug].filter(Boolean).join('/')) : defaultRoute;
   const text = body.replace(/<[^>]+>/g, ' ').replace(/!?(\[([^\]]+)\])\([^)]+\)/g, '$2').replace(/^\s*:::\w*\s*/gm, '').replace(/\|/g, ' · ').replace(/^[\s#*-]+$/gm, '').replace(/\s+/g, ' ').trim();
-  return {id, title, route, text};
+  // Prepare the search corpus at build time. Keep the display text unchanged.
+  const fold = value => value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
+  return {id, title, route, text, searchTitle: fold(title), searchText: fold(text)};
 }
 
 module.exports = function localSearchPlugin(context) {
@@ -37,7 +39,7 @@ module.exports = function localSearchPlugin(context) {
       return Promise.all(files.map(async file => parseDocument(await fs.readFile(file, 'utf8'), path.relative(root, file).split(path.sep).join('/'))));
     },
     async contentLoaded({content, actions}) {
-      const index = await actions.createData('search-index.json', JSON.stringify({documents: content}));
+      const index = await actions.createData('search-index.json', JSON.stringify({version: 2, documents: content}));
       actions.addRoute({path: '/buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
     }
   };

@@ -3,32 +3,40 @@ export interface SearchDocument {
   title: string;
   route: string;
   text: string;
+  searchTitle?: string;
+  searchText?: string;
 }
 
 export function normalize(value: string): string {
-  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().trim();
+  return value.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase().replace(/\s+/g, ' ').trim();
 }
 
 export function searchDocuments(documents: SearchDocument[], query: string) {
   const phrase = normalize(query);
-  if (phrase.length < 1) return [];
-  const tokens = [...new Set(phrase.split(/\s+/))];
-  return documents.flatMap(doc => {
-    const title = normalize(doc.title);
-    const body = normalize(doc.text);
-    if (!tokens.some(token => title.includes(token) || body.includes(token))) return [];
-    let score = title.includes(phrase) ? 30 : 0;
-    if (body.includes(phrase)) score += 10;
-    for (const token of tokens) {
-      if (title.includes(token)) score += 8;
-      if (body.includes(token)) score += 2;
+  if (!phrase) return [];
+  const terms = phrase.split(' ').filter(Boolean);
+  const results: {doc: SearchDocument; score: number; excerpt: string}[] = [];
+  for (const doc of documents) {
+    const title = typeof doc.searchTitle === 'string' ? doc.searchTitle : normalize(doc.title);
+    const body = typeof doc.searchText === 'string' ? doc.searchText : normalize(doc.text);
+    let score = 0;
+    if (title.indexOf(phrase) !== -1) score += 30;
+    if (body.indexOf(phrase) !== -1) score += 10;
+    let position = body.indexOf(phrase);
+    for (const term of terms) {
+      if (title.indexOf(term) !== -1) score += 8;
+      const found = body.indexOf(term);
+      if (found !== -1) {
+        score += 2;
+        if (position === -1) position = found;
+      }
     }
-    const position = body.indexOf(phrase) >= 0 ? body.indexOf(phrase) : Math.max(0, body.indexOf(tokens[0]));
+    if (score === 0) continue;
     const start = Math.max(0, position - 55);
-    const end = Math.min(doc.text.length, position + 145);
-    const excerpt = (start ? '…' : '') + doc.text.slice(start, end) + (end < doc.text.length ? '…' : '');
-    return [{doc, score, excerpt}];
-  }).sort((a, b) => b.score - a.score || a.doc.title.localeCompare(b.doc.title, 'es'));
+    const end = Math.min(doc.text.length, start + 200);
+    results.push({doc, score, excerpt: (start ? '…' : '') + doc.text.slice(start, end) + (end < doc.text.length ? '…' : '')});
+  }
+  return results.sort((a, b) => b.score - a.score || a.doc.title.localeCompare(b.doc.title, 'es'));
 }
 
 /** Accept JSON, default exports, arrays and nested module wrappers. */

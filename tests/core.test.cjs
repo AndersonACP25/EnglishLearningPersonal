@@ -172,3 +172,18 @@ test('normalization preserves letters and strips only combining accents',()=>{
   assert.equal(normalize('went'),'went');
   assert.equal(normalize('  QA Automation  '),'qa automation');
 });
+
+test('generated search corpus contains normalized title and content after JSON serialization',async()=>{
+  const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
+  const corpus=readSearchIndex(JSON.parse(JSON.stringify({version:2,documents:await plugin.loadContent()})));
+  assert.ok(corpus.length>=69);
+  for(const d of corpus){
+    assert.equal(d.searchTitle, normalizeForTest(d.title));
+    assert.equal(d.searchText, normalizeForTest(d.text));
+  }
+  const present=searchDocuments(corpus,'  PRESENT   SIMPLE  ');
+  assert.ok(present.some(r=>r.doc.id.endsWith('51-present-simple')));
+  assert.ok(searchDocuments(corpus,'pronunciacion').some(r=>r.doc.searchTitle.includes('pronunciacion')||r.doc.searchText.includes('pronunciacion')));
+  assert.deepEqual(searchDocuments(corpus,'zzzzelpnoresultzzzz'),[]);
+  function normalizeForTest(value){return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();}
+});

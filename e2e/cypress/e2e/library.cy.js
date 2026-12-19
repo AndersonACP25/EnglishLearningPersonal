@@ -17,6 +17,13 @@ describe('Biblioteca y búsqueda', () => {
     });
     cy.get('.markdown').should('be.visible');
   });
+  it('busca con sugerencias sin depender de eventos del campo de texto', () => {
+    cy.visit('/buscar');
+    cy.contains('button', 'Present Simple').should('be.enabled').click();
+    cy.get('#elp-search').should('have.value', 'Present Simple');
+    cy.get('section[aria-label="Resultados"] article').should('have.length.at.least', 1);
+    cy.get('section[aria-label="Resultados"]').should('contain.text', 'Present Simple');
+  });
   it('muestra estado vacío y permite limpiar la consulta', () => {
     cy.visit('/buscar');
     cy.get('#elp-search').should('be.enabled').type('zzzzelpnoresultzzzz').should('have.value', 'zzzzelpnoresultzzzz');
