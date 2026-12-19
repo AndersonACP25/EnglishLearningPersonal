@@ -9,7 +9,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
-| Vocabulario | 7 | 4 |
+| Vocabulario | 7 | 5 |
 | Inglés profesional | 3 | 0 |
 
 ## Registro
@@ -128,4 +128,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 42 — Colores, ropa y accesorios: definición bilingüe, IPA, tonalidades, color nominal/adjetival, orden de adjetivos, prendas cotidianas/formales, calzado, accesorios, materiales, estampados, contabilidad, verbos y phrasal verbs, fit/match/suit, tallas, compra/cambio, vestimenta, cuidado, e-commerce/QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en 223d473; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 43 — La casa: definición bilingüe, tipos de vivienda, habitaciones, construcción, mobiliario y electrodomésticos por espacios con IPA, there is/are, preposiciones, descripción, tareas domésticas, phrasal verbs, mantenimiento, alquiler, conversaciones, oficina en casa y QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 43 — La casa: definición bilingüe, tipos de vivienda, habitaciones, construcción, mobiliario y electrodomésticos por espacios con IPA, there is/are, preposiciones, descripción, tareas domésticas, phrasal verbs, mantenimiento, alquiler, conversaciones, oficina en casa y QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en c345e49; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 44 — El aula y materiales de estudio: definición bilingüe, materiales con IPA, mobiliario y tecnología, personas y espacios, asignaturas, instrucciones y aclaraciones, borrow/lend, verbos y patrones académicos, universidad, evaluaciones, plazos, exposiciones, trabajo grupal, clases virtuales, Informática/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
