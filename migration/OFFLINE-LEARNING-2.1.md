@@ -6,8 +6,8 @@
 | 2. Gestor de descargas | CI #148 aprobado |
 | 3. Experiencia offline | CI #149 aprobado |
 | 4. Actualización, cancelación y almacenamiento | CI #150 aprobado |
-| 5. QA CORE, Cypress y móvil | Automatización publicada; CI y dispositivo pendientes |
-| 6. Documentación y release | Pendiente |
+| 5. QA CORE, Cypress y móvil | CI #151 aprobado; smoke móvil y rollback pendientes |
+| 6. Documentación y release | Documentación preparada; CI final, aprobación y publicación pendientes |
 
 Decisión: inventario posterior a build completo ES/EN; hashes SHA-256 del contenido; descarga explícita y activación por puntero tras éxito. Se conserva caché runtime v3 y datos locales. Los grupos se derivan de rutas emitidas; assets JS de todo idioma seleccionado para soportar chunks dinámicos. No se promete ahorro proporcional por bloque. La generación falla si faltan rutas CORE de algún idioma. La interfaz se incorpora en fase 2. Pendientes: validar build real, respuesta de hosting sin transformación de bytes, consistencia ante actualización/evicción, uso de espacio real y pruebas offline en navegador/móvil.
 
@@ -30,3 +30,7 @@ CI #149 aprobado. ID de descarga, cancelación por AbortController antes del com
 ### Fase 5
 
 CI #150 aprobado. Nuevo escenario de integración con servidor HTTP de pruebas aislado que sirve el build real; tras descarga por UI, corta respuestas del origen y comprueba fallo de manifest no cacheado, navegación de documento a lección y flashcards, persistencia y eliminación. No modifica red del equipo ni simula solo navigator.onLine. Se mantienen pruebas de conectividad UI. Validación de cancelación/rollback y actualización real pendiente; ver checklist móvil. No afirmar éxito hasta CI.
+
+### Fase 6 — cierre técnico
+
+Evidencia independiente del SHA 8d7e0bed900f2decc10954938f98737336b9d4b1: CI #151 (run 50546653885), ambos jobs success; 30 CORE, 36 Cypress, 7 specs, inventario da0b6e7171e06de1e741d5c7 de 666 recursos / 37.463.151 bytes. El spec offline-pack pasó con interrupción del servidor aislado. Vercel reporta build-rate-limit; no se verificó preview. El nuevo commit de documentación requiere su propio CI. No se crea tag ni release antes de aprobación del propietario. Pendientes: modo avión y reinicio PWA en móvil, cancelación/rollback, actualización entre despliegues, descarga bilingüe offline, almacenamiento y audio local. No confundir implementación con validación.

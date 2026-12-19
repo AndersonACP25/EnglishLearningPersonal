@@ -14,3 +14,5 @@ description: Mantener herramientas de aprendizaje modulares, accesibles y compat
 7. Audio y traductor: proteger SSR, gestionar permisos o APIs ausentes, cancelación y errores de red, límites, voces y fonética no disponible. No inventar IPA.
 8. Probar estados inicial, vacío, carga, éxito y error; PC, móvil, teclado y modo oscuro. Mantener datos privados fuera de servicios externos.
 9. Actualizar README y aplicar project-quality. No confundir el navegador simulado con prueba de voz o PWA real.
+
+10. Offline: regenerar inventario desde build bilingüe, verificar selección y hashes, conservar paquete previo ante error/cancelación y datos locales al eliminar. Usar servidor aislado en Cypress para verificar fallos reales de red del origen; no sustituir modo avión y reinicio de PWA en dispositivo. No afirmar disponibilidad de audio o traducción sin comprobar requisitos externos.

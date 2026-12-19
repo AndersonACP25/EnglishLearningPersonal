@@ -172,14 +172,15 @@ Una **Progressive Web App** es un sitio que puede instalarse desde navegadores c
 
 - Android/Chrome: menú → Instalar aplicación o Agregar a pantalla de inicio.
 - iOS/Safari: Compartir → Agregar a pantalla de inicio.
-- El service worker se registra en producción. Para probar: npm run build, npm run serve, abrir y recargar tras tomar control el worker, visitar una lección y probar una recarga sin Internet.
-- El offline es parcial: depende de páginas y recursos previamente almacenados. No garantiza todas las rutas, navegación interna ni traducción. Algunas voces necesitan Internet.
+- El service worker se registra en la aplicación compilada, mediante HTTPS o localhost. Para probar ambos idiomas y la PWA, ejecutar `npm run preview:local`.
+- Desde Herramientas → Contenido offline, seleccionar idiomas y bloques, consultar tamaño y descargar. Esperar confirmación antes de desconectar. La caché de navegación previa sigue disponible como complemento.
+- El paquete incluye las páginas seleccionadas y recursos compartidos. El traductor requiere Internet y algunas voces también. El navegador puede liberar almacenamiento; instalar la PWA no equivale a descargar el paquete.
 
 localStorage conserva favoritos, estado de flashcards y preferencias de estudio por navegador y origen. No sincroniza PC y celular ni previews con producción; puede perderse al borrar datos del navegador. No almacena cuentas ni ofrece copia de seguridad todavía.
 
 ## CI/CD, seguridad y publicación
 
-GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, pruebas CORE, typecheck y build. Se mantiene la detección de enlaces rotos. No se imponen suites E2E, cobertura mínima ni commitlint.
+GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, pruebas CORE, typecheck y build. Se mantiene la detección de enlaces rotos. El job Cypress E2E se ejecuta después de CORE, TypeScript y build. No se imponen umbrales de cobertura ni commitlint.
 
 Vercel: proyecto estático, preset Docusaurus, raíz del repositorio, instalación npm ci, build npm run build, salida build, Node.js 22 recomendado. Los previews pueden ejecutarse en paralelo al CI y por cada actualización de rama.
 
@@ -216,7 +217,7 @@ chore(ai): actualizar instrucciones de agentes
 | 3 Agentes y skills | Implementada, con actualización de reglas |
 | 4 Migración | 49 lecciones incorporadas; cotejo integral pendiente |
 | 5 CI/CD | Implementada |
-| 6 PWA | Implementada; instalación comprobada por el propietario, offline limitado |
+| 6 PWA | Implementada; gestor de paquetes offline y validación de integración CI #151; smoke móvil pendiente |
 | 7 Herramientas de aprendizaje | Implementada; estabilización y smoke funcional pendientes |
 | 8 Seguimiento e IA | Pendiente de definición e implementación |
 
@@ -252,18 +253,25 @@ Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de l
 
 `npm start` ejecuta Docusaurus en modo desarrollo para un único idioma. Para probar el selector ES/EN y evitar 404 al navegar entre idiomas, usar `npm run preview:local`, que compila y sirve ambos idiomas en http://localhost:3000/. Para hot reload en inglés, usar `npm run start -- --locale en`. El componente LastUpdated conserva las fechas reales de Git en producción y muestra 19/12/2026 como fecha de referencia en desarrollo, sin el texto de simulación. El sidebar oculta los prefijos numéricos visualmente, pero permite buscar por número y mantiene IDs y rutas.
 
-## Offline Learning 2.1 — infraestructura (fase 1)
+## Offline Learning 2.1
 
-El build genera `build/offline-manifest.json` con rutas reales, recursos estáticos, tamaño y SHA-256 por archivo para ES/EN. El service worker admite mensajes ELP_OFFLINE_STATUS, ELP_OFFLINE_DOWNLOAD y ELP_OFFLINE_REMOVE mediante MessageChannel. Las descargas se preparan en una caché temporal y se activan mediante un puntero únicamente al completarse; una descarga fallida mantiene el paquete anterior. No se borran datos de estudio ni caché de navegación. Se incluyen todos los chunks JS del idioma seleccionado y recursos compartidos; elegir bloques reduce HTML, no necesariamente JS. La interfaz de descarga, medición en dispositivo, cancelación y pruebas de modo avión quedan pendientes. No usar npm start para probar PWA; usar npm run preview:local. El navegador puede eliminar cachés por presión de almacenamiento.
+### Uso
 
-### Gestor de descargas (fase 2)
+1. Abre la aplicación compilada (HTTPS o localhost con `npm run preview:local`).
+2. Ve a Herramientas → Contenido offline (`/offline`, `/en/offline`).
+3. Selecciona español, inglés o ambos y los bloques/herramientas deseados.
+4. Revisa el tamaño estimado y pulsa Descargar contenido. Mantén abierta la pantalla hasta confirmar la finalización.
+5. Activa modo avión y comprueba que puedes reabrir la PWA y acceder al material descargado.
+6. Al detectar una versión nueva, usa la selección guardada y actualiza manualmente. Puedes cancelar antes de activar el nuevo paquete o eliminarlo sin borrar los datos de estudio.
 
-Abrir Herramientas → Contenido offline (`/offline`, `/en/offline`) desde la versión compilada. Elegir idiomas y bloques, consultar la estimación del mismo motor que descarga, y descargar o reemplazar el paquete. La eliminación solo afecta el paquete explícito; conserva caché runtime y preferencias de estudio. La estimación suma bytes del inventario, no el coste de alias ni sobrecarga de almacenamiento. Mantener la pantalla abierta; no se promete descarga en segundo plano. Cancelación y actualización automática pendientes de fase 4. Pruebas reales sin red pendientes de fase 5.
+El tamaño es la suma de bytes de los archivos seleccionados, no el uso exacto de almacenamiento. El CI #151 midió 666 recursos y 37.463.151 bytes para el inventario bilingüe; puede variar en compilaciones posteriores. La cuota y el permiso de persistencia dependen del navegador. No se garantiza almacenamiento indefinido ni ejecución de descargas en segundo plano.
 
-### Experiencia sin conexión (fase 3)
+### Arquitectura
 
-Indicador global debajo de navbar cuando navigator.onLine es false; enlace al gestor localizado, fallback ES/EN para navegación sin recursos, traductor deshabilitado sin conexión conservando texto, aviso de voces locales. navigator.onLine es una señal de conectividad, no garantía de acceso al servidor; errores de red siguen gestionados. No se restringe la navegación cliente por grupos: los chunks compartidos pueden permitir abrir rutas adicionales. El paquete garantiza únicamente los recursos seleccionados y verificados. Pendiente editorial independiente: traducción de títulos individuales y explicaciones de las 69 lecciones.
+El build genera `offline-manifest.json` con rutas emitidas, grupos, tamaños y SHA-256. El Service Worker verifica respuestas públicas del mismo origen, prepara un paquete temporal y activa su puntero después de completar todos los recursos. Conserva el paquete anterior ante fallo o cancelación antes del commit. Los chunks de JavaScript compartidos pueden incluir material adicional al seleccionado. Se conserva la caché runtime y localStorage; eliminar una descarga explícita no borra estos datos.
 
-### Versiones y almacenamiento (fase 4)
+El gestor separa modelo, cliente MessageChannel, estado React, almacenamiento, traducciones y presentación. El indicador de conexión usa navigator.onLine como señal, no como garantía de acceso al servidor. Las pantallas fallback ES/EN explican cuándo no hay contenido disponible. Las actualizaciones son manuales por hash de inventario, no automáticas ni por número de release.
 
-El gestor compara el hash del paquete instalado con el inventario online; la actualización es explícita, no automática. Usar selección guardada permite actualizar los mismos bloques. Se exige la versión estimada al iniciar para evitar descargar una compilación distinta. Cada descarga tiene ID y AbortController; cancelar descarta staging y conserva el paquete previo, salvo que la activación ya haya comenzado. Se limpia staging abandonado antes de preparar otro paquete. La estimación de cuota/uso corresponde al origen completo, no solo al paquete; solicitar persistencia depende del navegador y no garantiza conservación indefinida. El usuario debe permanecer en el gestor durante la descarga. No se toca localStorage. Pruebas reales de descargas y actualización quedan pendientes de fase 5.
+### Calidad y límites
+
+CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupción del origen HTTP aislado, apertura de una lección no visitada, Flashcards y persistencia tras eliminar paquete. Esto no equivale a validar modo avión, reinicio de PWA, cancelación, actualización entre despliegues o cuota real en móvil. Ver [checklist manual](migration/OFFLINE-QA-CHECKLIST.md) y [roadmap](migration/OFFLINE-LEARNING-2.1.md). El preview Vercel del SHA probado alcanzó el límite de compilaciones; no se confirma despliegue en producción. La traducción de títulos individuales y explicaciones de las 69 lecciones queda pendiente editorial independiente.
