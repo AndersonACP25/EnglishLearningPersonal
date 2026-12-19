@@ -8,7 +8,9 @@
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/*.test.cjs"
+    "test": "node --test tests/*.test.cjs",
+    "e2e:open": "npm --prefix e2e run open",
+    "e2e:run": "npm --prefix e2e run test"
   },
   "engines": {
     "node": ">=20"

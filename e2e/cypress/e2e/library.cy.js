@@ -1,0 +1,54 @@
+describe('Biblioteca y búsqueda', () => {
+  it('muestra el catálogo actualizado y abre el buscador desde la navegación', () => {
+    cy.visit('/');
+    cy.contains('strong', /^69$/).should('be.visible');
+    cy.get('a[href="/buscar"]').filter(':visible').first().click();
+    cy.location('pathname').should('match', /^\/buscar\/?$/);
+    cy.get('#elp-search').should('be.visible');
+    cy.get('section[aria-label="Resultados"] article').should('have.length.at.least', 1);
+  });
+  it('encuentra resultados sin tildes y abre una lección', () => {
+    cy.searchLessons('pronunciacion');
+    cy.get('section[aria-label="Resultados"] article').first().within(() => {
+      cy.get('h2').should('not.be.empty');
+      cy.contains('a', 'Ver lección').then(link => {
+        const href = link.attr('href');
+        cy.wrap(link).click();
+        cy.location('pathname').should('eq', new URL(href, 'http://localhost:3000').pathname);
+      });
+    });
+    cy.get('.markdown').should('be.visible');
+  });
+  it('muestra estado vacío y permite limpiar la consulta', () => {
+    cy.visit('/buscar');
+    cy.get('#elp-search').type('zzzzelpnoresultzzzz');
+    cy.contains('No encontramos coincidencias').should('be.visible');
+    cy.contains('button', 'Limpiar').click();
+    cy.get('#elp-search').should('have.value', '');
+    cy.get('section[aria-label="Resultados"] article').should('have.length.at.least', 1);
+  });
+  it('guarda un resultado y conserva el favorito tras recarga', () => {
+    cy.searchLessons('Present Simple');
+    cy.get('section[aria-label="Resultados"] article').first().within(() => {
+      cy.get('button[aria-label^="Guardar en favoritos:"]').should('be.enabled').click();
+      cy.get('button[aria-pressed="true"]').should('be.visible');
+    });
+    cy.reload();
+    cy.get('#elp-search').type('Present Simple');
+    cy.get('section[aria-label="Resultados"] article').first().within(() => {
+      cy.get('button[aria-pressed="true"]').should('be.visible').click();
+      cy.get('button[aria-pressed="false"]').should('be.visible');
+    });
+  });
+  it('permite buscar y abrir una lección en móvil', () => {
+    cy.viewport(375, 812);
+    cy.searchLessons('Present Simple');
+    cy.get('section[aria-label="Resultados"] article').first().within(() => {
+      cy.contains('a', 'Ver lección').should('be.visible');
+      cy.get('button[aria-label^="Guardar en favoritos:"]').should('be.visible');
+    });
+    cy.document().then(doc => {
+      expect(doc.documentElement.scrollWidth).to.be.lte(doc.documentElement.clientWidth + 1);
+    });
+  });
+});

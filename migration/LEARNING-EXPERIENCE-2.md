@@ -4,8 +4,8 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 
 | Fase | Alcance | Estado |
 | --- | --- | --- |
-| 1 | Buscador y acciones Guardar/Ver lección | Implementada; CI y smoke pendientes |
-| 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | Pendiente |
+| 1 | Buscador y acciones Guardar/Ver lección | CI #118 exitoso; smoke E2E pendiente |
+| 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | Configuración y 8 casos implementados; lockfile y ejecución pendientes |
 | 3 | Tags nativos, categorías y filtros combinados | Pendiente |
 | 4 | Tabs, última actualización y SEO | Pendiente |
 | 5 | Acerca del proyecto, autor y novedades | Pendiente |
@@ -18,3 +18,7 @@ Cypress reemplaza la propuesta de Playwright para E2E, no las pruebas unitarias 
 ## Fase 1
 
 El plugin de búsqueda entregaba el índice mediante importación dinámica; se sustituye por el módulo JSON síncrono de addRoute, igual que el plugin de flashcards. Es una hipótesis de integración basada en revisión de código, no una reproducción del fallo en navegador. Se agrega prueba de contrato con índice real, búsqueda de contenido y slug explícito. Guardar se integra a la barra de estudio; acciones de resultados en una fila adaptable. Confirmar búsqueda, recarga directa, navegación, favoritos y móvil en preview. No se cambia almacenamiento.
+
+## Fase 2
+
+Cypress 16.5.1 en paquete aislado e2e (Node 22), ocho escenarios CORE y job E2E separado después del CI original. No utiliza Cypress Cloud ni Playwright. npm no está disponible por red en el entorno de edición; CI genera inicialmente e2e/package-lock.json y conserva el artefacto para versionarlo. Tras recuperar el lockfile, eliminar el paso de generación inicial; npm ci debe ser el único método de instalación en CI. Pendiente confirmar ejecución real y ajustar selectores/rutas si fallan.
