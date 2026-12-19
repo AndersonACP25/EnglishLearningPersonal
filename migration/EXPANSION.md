@@ -8,7 +8,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
-| Gramática y estructuras | 7 | 6 |
+| Gramática y estructuras | 7 | 7 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
 
@@ -112,4 +112,10 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 37 — Modal verbs: definición bilingüe, estructuras, IPA, nueve modales y expresiones relacionadas, capacidad y permiso temporal, obligación/prohibición/ausencia de necesidad, deducción, modales continuos/perfectos/pasivos, hipótesis, cortesía, conversaciones, requisitos QA y 40 ejercicios adicionales. Tablas originales conservadas. CI confirmado en 7789b1f; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 38 — Patrones de vocabulario e intensidad: definición bilingüe, contables/incontables, cuantificadores, intensidad, suficiencia/exceso, comparativos, raíces/bases, derivación/flexión, prefijos y sufijos, familias, cognados, falsos amigos, colocaciones, IPA, método de estudio, conversaciones, QA y 40 ejercicios adicionales. Tablas originales conservadas; la lección 39 profundizará en correspondencias entre idiomas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 38 — Patrones de vocabulario e intensidad: definición bilingüe, contables/incontables, cuantificadores, intensidad, suficiencia/exceso, comparativos, raíces/bases, derivación/flexión, prefijos y sufijos, familias, cognados, falsos amigos, colocaciones, IPA, método de estudio, conversaciones, QA y 40 ejercicios adicionales. Tablas originales conservadas; la lección 39 profundizará en correspondencias entre idiomas. CI confirmado en 5895523; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 39 — Terminaciones: definición bilingüe, correspondencias ampliadas, excepciones y categorías, verbos y adverbios, acentuación e IPA, falsos amigos, método de producción, glosario QA, 40 ejercicios adicionales, 14 actividades integradoras y proyecto oral/escrito con sesión sugerida de 60 minutos. Tablas originales conservadas e índice actualizado. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+
+## Cierre editorial de Gramática y estructuras
+
+7 de 7 lecciones ampliadas; 39 de 49 en total. Se incorpora el repaso integrador de las siete lecciones y un proyecto cotidiano/profesional. Pendientes revisión visual/lingüística y cotejo literal del manual fuente. Siguiente bloque: Vocabulario (7 lecciones).
