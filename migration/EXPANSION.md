@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 2 |
+| Presente y comunicación | 10 | 3 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -56,4 +56,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 18 — Have y has: definición bilingüe, pronunciación, concordancia, posesión y actividades, contraste be, negación y preguntas, have got, have to, introducción a had y have auxiliar, conversaciones, ejemplos QA, 28 ejercicios y resumen. Tablas originales conservadas; se matiza el uso de do/does. CI confirmado en 48914c9; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 19 — Verbos comunes y tercera persona: definición bilingüe, categorías, forma base, 24 verbos adicionales, concordancia, ortografía y pronunciación de -s/-es, contrastes léxicos, patrones de complemento, preposiciones, ejemplos QA, 30 ejercicios y resumen. Se conservan todas las tablas originales y se matizan sus reglas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 19 — Verbos comunes y tercera persona: definición bilingüe, categorías, forma base, 24 verbos adicionales, concordancia, ortografía y pronunciación de -s/-es, contrastes léxicos, patrones de complemento, preposiciones, ejemplos QA, 30 ejercicios y resumen. Se conservan todas las tablas originales y se matizan sus reglas. CI confirmado en 8392d07; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 20 — Imperativo: definición bilingüe, afirmación y negación, pronombres, cortesía, pronunciación, let's/let, señales, instrucciones secuenciales, condiciones, vocabulario técnico, casos de prueba ficticios, conversaciones, 30 ejercicios y resumen. Se conservan los ejemplos y apartados originales, con matices de puntuación y registro. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
