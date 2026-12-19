@@ -650,3 +650,9 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 - [56 · Past Continuous](./56-past-continuous.md)
 - [57 · Past Perfect](./57-past-perfect.md)
 - [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)
+- [59 · Future Simple](./59-future-simple.md)
+- [60 · Future Continuous](./60-future-continuous.md)
+- [61 · Future Perfect](./61-future-perfect.md)
+- [62 · Future Perfect Continuous](./62-future-perfect-continuous.md)
+
+Consulta también el [repaso global de las doce formas](./62-future-perfect-continuous.md#twelve-tenses--comparación-general-de-las-doce-formas).
