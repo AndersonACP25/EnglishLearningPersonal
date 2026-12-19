@@ -1,5 +1,5 @@
 /* ELP: caché ligera de recursos públicos del mismo origen. */
-const CACHE = 'elp-offline-v2';
+const CACHE = 'elp-offline-v3';
 const PREFIX = 'elp-offline-';
 const OFFLINE = '/offline.html';
 
@@ -41,6 +41,15 @@ self.addEventListener('fetch', event => {
   }
 
   if (!['script', 'style', 'image', 'font'].includes(request.destination)) return;
+  // Refresh mutable assets (e.g. logos); fingerprinted build assets remain cache-first.
+  const fingerprinted = /[.-][a-f0-9]{8,}(?:\.[^/]+)+$/i.test(url.pathname);
+  if (!fingerprinted) {
+    event.respondWith((async () => {
+      try { return await remember(request, await fetch(request)); }
+      catch { return (await caches.match(request)) || Response.error(); }
+    })());
+    return;
+  }
   event.respondWith((async () => {
     const cached = await caches.match(request);
     if (cached) return cached;

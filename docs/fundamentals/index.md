@@ -8,7 +8,7 @@ title: Introducción
 Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica en voz alta.
 
 <div className="elp-lesson-tags">
-  <span>18 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
+  <span>19 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
 </div>
 
 Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza el repaso integrador y el proyecto oral de la [lección 17](./17-informacion-personal.md) para identificar los temas que necesitas reforzar. Completar la lectura no equivale a una certificación de nivel.
@@ -19,6 +19,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 
 - [01 · Abecedario y sonidos de las letras](./01-abecedario.md)
 - [02 · Números, cantidades, decimales y porcentajes](./02-numeros.md)
+- [66 · Basic Mathematics — Matemáticas básicas en inglés](./66-matematicas-basicas.md)
 - [03 · Números ordinales](./03-ordinales.md)
 - [04 · Días, meses, años y fechas](./04-fechas.md)
 - [05 · La hora, duración y agenda](./05-hora.md)

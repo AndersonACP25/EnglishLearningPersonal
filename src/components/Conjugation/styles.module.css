@@ -3,7 +3,7 @@
 .intro,.note{color:var(--ifm-color-emphasis-700);font-size:.9rem}
 .controls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,11rem),1fr));gap:.75rem;margin:1rem 0}
 .controls label{font-size:.85rem;font-weight:600;min-width:0}
-.controls select{display:block;width:100%;margin-top:.3rem;padding:.6rem;border:1px solid var(--ifm-color-emphasis-400);border-radius:.5rem;color:var(--ifm-font-color-base);background:var(--ifm-background-surface-color);font:inherit}
+.controls select{display:block;width:100%;min-height:44px;margin-top:.3rem;padding:.6rem;border:1px solid var(--ifm-color-emphasis-400);border-radius:.5rem;color:var(--ifm-font-color-base);background:var(--ifm-background-surface-color);font:inherit}
 .forms{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,5rem),1fr));gap:.5rem;margin:1rem 0}
 .form{display:flex;flex-direction:column;gap:.15rem;text-align:center;border-radius:.65rem;padding:.7rem .35rem;background:var(--ifm-color-emphasis-100);overflow-wrap:anywhere}
 .form small,.result small{color:var(--ifm-color-emphasis-700)}
@@ -16,4 +16,4 @@
 .actions,.footer{display:flex;gap:.4rem;flex-wrap:wrap}
 .footer{margin-top:1rem}
 .panel :is(button,select):focus-visible{outline:2px solid var(--ifm-color-primary);outline-offset:2px}
-@media(max-width:480px){.result{padding:.65rem}.actions{width:100%}.actions button{flex:1}.forms{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.result{padding:.65rem}.actions{width:100%}.actions button{flex:1;min-height:44px}.forms{grid-template-columns:repeat(2,minmax(0,1fr))}}

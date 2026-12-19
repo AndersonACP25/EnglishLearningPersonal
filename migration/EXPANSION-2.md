@@ -9,11 +9,11 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 3 | 55–58 | Past Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en c9e2712; fusionadas |
 | 4 | 59–62 | Future Simple, Continuous, Perfect, Perfect Continuous | 4/4 publicadas; CI confirmado en 78c9b63; fusionadas |
 | 5 | 63 | Conjugación y formas verbales | Publicada; CI confirmado en 2195f40 (#104) |
-| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI final pendiente |
-| 7 | 66 | Matemáticas básicas en inglés | Pendiente |
-| 8 | 67 | Dinero, monedas, compras y devuelta | Pendiente |
-| 9 | 68 | Terminaciones y patrones ortográficos | Pendiente |
-| 10 | 69 | Trabajos y ocupaciones | Pendiente |
+| 6 | 64–65 | Have vs. Have Got; usos de To, Have to y Want to | 2/2 publicadas; CI confirmado en c1d8b95 (#106); fusionadas |
+| 7 | 66 | Matemáticas básicas en inglés | Publicada en rama; CI exitoso en a166557 |
+| 8 | 67 | Dinero, monedas, compras y devuelta | Publicada en rama; CI exitoso en a166557 |
+| 9 | 68 | Terminaciones y patrones ortográficos | Publicada en rama; CI exitoso en a166557 |
+| 10 | 69 | Trabajos y ocupaciones | Publicada en rama; CI exitoso en a166557 |
 
 Objetivo inicial: 20 nuevas lecciones, 69 en total. El desglose sigue el modelo pedagógico de doce formas verbales; no implica que todas tengan la misma estructura morfológica ni frecuencia. Las lecciones 23, 26 y 30–32 se conservan como introducción y consulta; las páginas especializadas profundizarán con enlaces cruzados, evitando duplicación innecesaria.
 
@@ -71,8 +71,50 @@ Las doce lecciones 51–62 están publicadas en sus respectivas ramas: 540 ejerc
 
 - 64 — Have vs. Have Got: teoría bilingüe, posesión, concordancia, preguntas, negaciones, respuestas, contracciones, variantes US/UK, actividades, estados, otros tiempos, perfecto de get, have auxiliar, introducción a obligación, expresiones con be, cuantificadores, IPA, conversación, QA, 20 errores, 45 ejercicios y sesión flexible de 30 minutos. Índice y lecciones 18/63 enlazados. 15/20 nuevas lecciones (64 en total). CI confirmado en 3cd9e27 (#105); revisión visual/lingüística pendiente.
 
-- 65 — To, Have To y Want To: teoría bilingüe, infinitivo y preposición, obligación, deseo, necesidad, modales, negaciones, otros tiempos, patrones verbales, infinitivo sin to, V-ing, to/for, propósito, used to, IPA, QA, 20 errores, 50 ejercicios y sesión flexible de 45 minutos. Índice y lecciones 64/33 enlazados. 16/20 nuevas lecciones (65 en total). CI final y revisión visual/lingüística pendientes.
+- 65 — To, Have To y Want To: teoría bilingüe, infinitivo y preposición, obligación, deseo, necesidad, modales, negaciones, otros tiempos, patrones verbales, infinitivo sin to, V-ing, to/for, propósito, used to, IPA, QA, 20 errores, 50 ejercicios y sesión flexible de 45 minutos. Índice y lecciones 64/33 enlazados. 16/20 nuevas lecciones (65 en total). CI confirmado en c1d8b95 (#106); revisión visual/lingüística pendiente.
 
 ## Cierre de fase 6
 
 Lecciones 64–65 completas editorialmente: 95 ejercicios con soluciones. Siguiente fase: 66, matemáticas básicas en inglés.
+
+## Fase 7 — Matemáticas básicas
+
+- 66 — Basic Mathematics: teoría bilingüe, símbolos, cuatro operaciones, vocabulario de operandos y resultados, números negativos, tipos de números, desigualdades, fracciones, decimales, porcentajes y puntos porcentuales, razones, potencias, raíces, orden de operaciones, álgebra, redondeo, geometría, estadística, IPA, conversación cotidiana, métricas de QA con denominadores explícitos, 20 errores, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de fundamentos y lección 02 enlazados. 17/20 nuevas lecciones (66 en total). CI y revisión visual/lingüística pendientes. PR #17 fusionado y CI final #106 exitoso.
+
+## Fase 8 — Dinero y compras
+
+- 67 — Money and Shopping: teoría bilingüe, divisas, monedas, billetes, lectura de precios, tiendas, descuentos, métodos de pago, devuelta, facturas, recibos, reembolsos, IPA, cuatro conversaciones, QA, 20 errores, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de vocabulario y lecciones 41/66 enlazados. 18/20 nuevas lecciones (67 en total). CI final y revisión visual/lingüística pendientes. Siguiente fase: 68, terminaciones y patrones ortográficos.
+
+## Fase 9 — Terminaciones y patrones ortográficos
+
+- 68 — Word Formation and Spelling: 29 correspondencias español-inglés con límites, familias y categorías, prefijos y sufijos, nueve grupos de reglas ortográficas, variantes US/UK, IPA y acento, falsos amigos, método de aprendizaje, conversación, QA, 20 errores frecuentes, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de gramática y lecciones 38/39 enlazados. 19/20 nuevas lecciones (68 en total). CI final y revisión visual/lingüística pendientes. Siguiente fase: 69, trabajos y ocupaciones.
+
+## Fase 10 — Trabajos y ocupaciones
+
+- 69 — Jobs and Occupations: 96 entradas de ocupaciones en nueve sectores, teoría bilingüe, artículos y preposiciones, departamentos, horarios, modalidades, salarios, búsqueda de empleo, entrevistas y STAR, cuatro conversaciones, QA, IPA, 20 errores frecuentes, 50 ejercicios con soluciones, sesión flexible de 45 minutos y reto integrador. Índice de vocabulario y lecciones 17/47 enlazados. 20/20 nuevas lecciones (69 en total). CI y revisión visual/lingüística pendientes.
+
+## Cierre editorial de la segunda ampliación
+
+Se completó el contenido previsto de las lecciones 50–69 en sus ramas correspondientes: 20 lecciones nuevas y 69 en total. Las fases 7–10 permanecen en el PR #18, pendientes de validación final y fusión por el propietario. No se modifica el cronograma obligatorio, los parsers de flashcards, las herramientas ni las dependencias. La finalización editorial no equivale a validación funcional, despliegue en producción ni certificación de nivel.
+
+## Consolidación previa a la fusión — PR #18
+
+El CI del SHA a166557 terminó correctamente (ejecución 50519121026) y Vercel informó Ready para su preview. Estas comprobaciones corresponden a ese SHA, no a los cambios posteriores.
+
+| Fase de consolidación | Estado |
+| --- | --- |
+| 1. Editorial y navegación | CI exitoso en 64a84d1 (50519842378) |
+| 2. Pruebas CORE | CI exitoso en 0cbd4a5 (#113) |
+| 3. Revisión pedagógica | Primera revisión focalizada aplicada; cotejo integral pendiente |
+| 4. UX/UI y mantenibilidad | CI #115 exitoso; smoke visual pendiente |
+| 5. Validación y cierre | Revisión técnica completada; aceptación manual pendiente |
+
+Fase 1: portada y contadores por bloque actualizados, acceso al comparador desde portada, navbar y footer, guía con las 20 ampliaciones y herramientas, distinción entre práctica escrita e interactiva, README actualizado. No se modifica la numeración ni las rutas existentes, el cronograma obligatorio, los datos de flashcards o favoritos ni el banco interactivo. Pendientes comprobaciones de compilación y navegador del nuevo SHA.
+
+Fase 2: 16 pruebas CORE mediante node:test y TypeScript existente, sin dependencias nuevas. Catálogo real de flashcards, conjugaciones, búsqueda, evaluación, puntuación, persistencia y favoritos. Se corrige cut → cutting y se conserva puntuación decimal interna al evaluar respuestas. CI incluye npm test; ejecución final pendiente. No se modifican identificadores, claves de almacenamiento ni tablas originales.
+
+Fase 3: revisión focalizada de estructura de las 20 ampliaciones, numeración de prácticas en los bloques consultados, correcciones lingüísticas y terminológicas en 66–69 y guía para evitar duplicación pedagógica. No se elimina contenido ni se alteran ejercicios de los mazos originales. El cotejo lingüístico línea por línea de las 69 lecciones, IPA y respuestas abiertas permanece pendiente; no se declara auditoría exhaustiva. CI del nuevo SHA pendiente.
+
+Fase 4: CI #114 exitoso en d44d212. Consolidación de CSS de portada y listas, foco visible y reducción de movimiento, controles móviles del comparador/traductor, foco programático al avanzar/revelar en ejercicios y flashcards. Repetir sesión de flashcards reutiliza las tarjetas de la sesión finalizada en vez de recalcular un filtro que puede quedar vacío tras valorar. PWA v3: recursos sin huella usan red primero y caché offline; recursos con huella conservan caché primero. Sin dependencias nuevas ni cambios en datos locales. Verificación de navegador, contraste, teclado, offline y CI del nuevo SHA pendientes.
+
+Fase 5: CI #115 en 2db6293: 16/16 pruebas CORE, typecheck y build exitosos; npm audit informó 0 vulnerabilidades; Vercel success para ese SHA. Los siete índices contienen los 69 IDs únicos, sin omisiones. Informe y matriz de aceptación en [RELEASE-READINESS.md](./RELEASE-READINESS.md). Recomendación GO condicionado a smoke manual y aprobación del propietario, y a CI/preview del commit documental final. No se ejecutaron pruebas de navegador ni cotejo lingüístico integral.

@@ -9,7 +9,7 @@
 .sourcePanel,.targetPanel {display:flex;flex-direction:column;min-width:0;min-height:245px;}
 .targetPanel {background:var(--learning-surface);border-inline-start:1px solid var(--ifm-toc-border-color);}
 .editor {position:relative;flex:1;display:flex;}
-.editor textarea {width:100%;min-height:205px;resize:vertical;border:0;background:transparent;color:var(--ifm-font-color-base);font:inherit;font-size:1.3rem;line-height:1.5;padding:1.2rem 3rem 1rem 1.2rem;}
+.editor textarea {width:100%;min-width:0;min-height:205px;resize:vertical;border:0;background:transparent;color:var(--ifm-font-color-base);font:inherit;font-size:1.3rem;line-height:1.5;padding:1.2rem 3rem 1rem 1.2rem;}
 .editor textarea:focus {outline:none;}
 .editor:focus-within {box-shadow:inset 0 0 0 2px var(--ifm-color-primary);}
 .output {flex:1;min-height:205px;padding:1.2rem;font-size:1.3rem;line-height:1.5;white-space:pre-wrap;overflow-wrap:anywhere;}
@@ -18,7 +18,7 @@
 .panelActions,.footer {display:flex;align-items:center;gap:.5rem;padding:.65rem 1rem;}
 .panelActions .counter,.footer button {margin-inline-start:auto;}
 .footer {border-top:1px solid var(--ifm-toc-border-color);justify-content:space-between;flex-wrap:wrap;}
-.iconButton,.clearButton {width:40px;height:40px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;background:transparent;border:0;border-radius:50%;color:var(--ifm-color-emphasis-800);cursor:pointer;}
+.iconButton,.clearButton {width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;flex-shrink:0;background:transparent;border:0;border-radius:50%;color:var(--ifm-color-emphasis-800);cursor:pointer;}
 .iconButton:hover:not(:disabled),.clearButton:hover {background:var(--ifm-color-emphasis-200);color:var(--ifm-color-primary);}
 .iconButton:focus-visible,.clearButton:focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:2px;}
 .iconButton:disabled {opacity:.35;cursor:not-allowed;}
@@ -31,7 +31,7 @@
 .pronunciation > div:first-child {flex:1 1 220px;min-width:0;}
 .settings {display:flex;align-items:end;gap:.6rem;flex-wrap:wrap;}
 .settings label {display:grid;gap:.25rem;font-size:.75rem;color:var(--ifm-color-emphasis-700);}
-.settings select {font:inherit;font-size:.85rem;color:var(--ifm-font-color-base);background:var(--ifm-background-surface-color);border:1px solid var(--ifm-toc-border-color);border-radius:.45rem;padding:.55rem;}
+.settings select {max-width:100%;font:inherit;font-size:.85rem;color:var(--ifm-font-color-base);background:var(--ifm-background-surface-color);border:1px solid var(--ifm-toc-border-color);border-radius:.45rem;padding:.55rem;}
 .privacy {font-size:.8rem;color:var(--ifm-color-emphasis-700);margin:1rem 0;}
 .srOnly {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
 @media(max-width:650px){.panels{grid-template-columns:1fr;}.targetPanel{border-inline-start:0;border-top:1px solid var(--ifm-toc-border-color);}.sourcePanel,.targetPanel{min-height:170px;}.editor textarea,.output{min-height:135px;font-size:1.1rem;}.footer button{flex:1;}.languages{padding:.4rem;}.pronunciation{align-items:stretch;}}

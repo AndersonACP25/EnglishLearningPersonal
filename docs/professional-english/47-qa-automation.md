@@ -828,3 +828,4 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 - [39 · Terminaciones](../grammar/39-terminaciones.md)
 - [46 · 100 palabras](../vocabulary/46-100-palabras.md)
 - [48 · Survival phrases](./48-survival-phrases.md)
+- [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)

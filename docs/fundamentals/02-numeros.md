@@ -399,3 +399,4 @@ Lee una cantidad pequeña, una grande, un precio, un decimal y una métrica de t
 - [05 · La hora, duración y agenda](./05-hora.md)
 - [41 · Pedir comida, precios y pagos](../vocabulary/41-pedir-comida.md)
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)
+- [66 · Basic Mathematics — Operaciones y vocabulario matemático](./66-matematicas-basicas.md)
