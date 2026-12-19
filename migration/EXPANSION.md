@@ -5,7 +5,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
 | Fundamentos | 17 | 17 |
-| Presente y comunicación | 10 | 8 |
+| Presente y comunicación | 10 | 9 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
 | Gramática y estructuras | 7 | 0 |
@@ -68,4 +68,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 24 — Rutinas: definición bilingüe, actividades diarias, posesivos, horarios, duración, transporte, frecuencia, conectores, pasatiempos, play/go/do, contraste simple/continuo, jornada ficticia y conversaciones, rutina QA, 32 ejercicios y resumen. Tablas y ejemplos originales conservados. CI confirmado en 4ebd096; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 25 — Get y phrasal verbs: definición bilingüe, conjugación y variantes, significados por estructura, get causativo/pasivo, partículas, separación y pronombres, clasificación gramatical, 29 expresiones adicionales en tablas, formas verbales y nominales técnicas, conversaciones, QA, 34 ejercicios y resumen. Tablas y ejemplos originales conservados. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 25 — Get y phrasal verbs: definición bilingüe, conjugación y variantes, significados por estructura, get causativo/pasivo, partículas, separación y pronombres, clasificación gramatical, 29 expresiones adicionales en tablas, formas verbales y nominales técnicas, conversaciones, QA, 34 ejercicios y resumen. Tablas y ejemplos originales conservados. CI confirmado en e4f7903; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 26 — Presente continuo: definición bilingüe, usos, afirmaciones, negaciones, preguntas, concordancia, reglas -ing y variantes, pronunciación, expresiones temporales, verbos de estado, contraste simple/continuo, acuerdos futuros, funciones de -ing, conversaciones, QA y 34 ejercicios. Tabla y ejemplos originales conservados; terminología y reglas matizadas. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
