@@ -45,6 +45,7 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 
 ## Calidad proporcional
 - CI: npm ci, auditoría npm audit --json informativa, npm test, npm run typecheck y npm run build con detección de enlaces rotos activa.
+- Cypress es la herramienta E2E elegida para este proyecto; incorporar una suite pequeña de flujos CORE en una fase dedicada, con lockfile generado por npm y CI reproducible. Mantener node:test para lógica unitaria. No introducir Playwright.
 - No agregar suites E2E extensas, umbrales de cobertura, commitlint, hooks obligatorios ni controles rígidos de contenido sin necesidad y aprobación.
 - Priorizar pruebas específicas de lógica CORE (búsqueda, evaluación, filtros, persistencia y parsing) y smoke manual en PC/móvil.
 - Comprobar compatibilidad de datos existentes en localStorage; versionar claves si cambia el esquema y definir migración o degradación segura.

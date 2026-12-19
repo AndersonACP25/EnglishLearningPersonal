@@ -15,3 +15,7 @@
 .result p { font-size: .95rem; margin-bottom: .5rem; }
 .result span { font-size: .85rem; font-weight: 600; color: var(--ifm-color-primary); }
 @media (max-width: 480px) { .inputRow { flex-wrap: wrap; } .inputRow input { flex-basis: 100%; } .inputRow button { width: 100%; } }
+
+.resultActions { display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:.75rem; border-top:1px solid var(--ifm-toc-border-color); padding-top:.75rem; margin-top:.75rem; }
+.lessonLink { font-weight:650; display:inline-flex; align-items:center; min-height:40px; }
+@media(max-width:480px){.resultActions{gap:.5rem;} .result{padding:.85rem;}}

@@ -9,5 +9,5 @@ import Toolbar from '@site/src/components/StudyMode/Toolbar';
 
 export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {metadata} = useDoc();
-  return <StudyProvider><FavoriteButton item={lessonFavorite(metadata.title, metadata.permalink)}/><Toolbar/><Content {...props}/></StudyProvider>;
+  return <StudyProvider><Toolbar action={<FavoriteButton item={lessonFavorite(metadata.title, metadata.permalink)}/>}/><Content {...props}/></StudyProvider>;
 }

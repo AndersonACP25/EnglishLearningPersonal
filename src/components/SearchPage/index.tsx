@@ -12,11 +12,13 @@ const suggestions = ['Present Simple', 'went', 'pronunciación', 'QA Automation'
 export default function SearchPage({indexData}: {indexData?: unknown}) {
   const docsData = useAllDocsData();
   const [loaded, setLoaded] = useState<unknown>(indexData);
+  const [loadError, setLoadError] = useState(false);
   useEffect(() => {
     let active = true;
     setLoaded(indexData);
+    setLoadError(false);
     if (indexData && typeof (indexData as PromiseLike<unknown>).then === 'function') {
-      Promise.resolve(indexData).then(value => {if (active) setLoaded(value);}, () => {if (active) setLoaded(null);});
+      Promise.resolve(indexData).then(value => {if (active) setLoaded(value);}, () => {if (active) {setLoaded(null); setLoadError(true);}});
     }
     return () => {active = false;};
   }, [indexData]);
@@ -42,14 +44,14 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
             {query && <button type="button" className="button button--secondary" onClick={() => change('')}>Limpiar</button>}
           </div>
         </div>
-        {waiting ? <p role="status">Cargando índice…</p> : !documents.length ? <p role="alert">No se pudo cargar el índice de búsqueda. Recarga la página con conexión a Internet.</p> : <>
+        {waiting ? <p role="status">Cargando índice…</p> : loadError || !documents.length ? <p role="alert">No se pudo cargar el índice de búsqueda. Recarga la página con conexión a Internet.</p> : <>
           {!active && <section><p>Explora {documents.length} documentos o prueba una búsqueda:</p><div className={styles.suggestions}>{suggestions.map(item => <button type="button" key={item} className="button button--outline button--primary" onClick={() => change(item)}>{item}</button>)}</div></section>}
           <section aria-label="Resultados">
             <p role="status" aria-live="polite">{results.length} {results.length === 1 ? 'resultado' : 'resultados'}</p>
             {!results.length && <p>No encontramos coincidencias. Prueba otra palabra o una frase más corta.</p>}
             <div className={styles.results}>{results.slice(0, limit).map(({doc, excerpt}) => <article key={doc.id} className={styles.result}>
               <Link to={doc.route}><h2>{doc.title}</h2></Link><p>{excerpt}</p>
-              <Link to={doc.route}>Ver lección →</Link><FavoriteButton item={lessonFavorite(doc.title, doc.route)}/>
+              <div className={styles.resultActions}><Link className={styles.lessonLink} to={doc.route}>Ver lección →</Link><FavoriteButton item={lessonFavorite(doc.title, doc.route)}/></div>
             </article>)}</div>
             {results.length > limit && <button type="button" className="button button--primary" onClick={() => setLimit(value => value + 15)}>Mostrar más resultados</button>}
           </section>

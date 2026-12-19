@@ -150,3 +150,17 @@ test('favorites canonicalize routes, persist toggles and notify listeners',()=>{
     unsubscribe();
   }finally{if(old)Object.defineProperty(globalThis,'window',old);else delete globalThis.window;}
 });
+
+// Contract between the generated index and the search route; exercise the real plugin.
+test('search plugin supplies a synchronous generated JSON module and indexes real lessons',async()=>{
+  const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
+  const content=await plugin.loadContent();
+  let route, generated;
+  await plugin.contentLoaded({content,actions:{createData:async(name,value)=>{generated=JSON.parse(value);return '/generated/'+name;},addRoute:value=>{route=value;}}});
+  assert.equal(route.modules.indexData,'/generated/search-index.json');
+  const docs=readSearchIndex(generated);
+  assert.ok(docs.length>=69);
+  assert.ok(searchDocuments(docs,'pronunciacion').length>0);
+  assert.ok(searchDocuments(docs,'Present Simple').length>0);
+  assert.ok(docs.some(d=>d.route==='/conjugaciones'));
+});
