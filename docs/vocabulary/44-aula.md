@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, aula]
 title: "44 · El aula y los materiales de estudio"
 sidebar_position: 6
 description: Aprende materiales escolares, vocabulario universitario, instrucciones, evaluaciones, presentaciones y comunicación académica en inglés.

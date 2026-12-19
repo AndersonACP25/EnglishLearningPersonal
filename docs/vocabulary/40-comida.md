@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, comida, cantidades]
 title: "40 · Comida, alimentos y cantidades"
 sidebar_position: 2
 description: Aprende vocabulario de alimentos, comidas, bebidas, cantidades, sabores, preparación y gastronomía dominicana con ejemplos y práctica bilingüe.

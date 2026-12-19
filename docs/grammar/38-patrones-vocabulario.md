@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, adjetivos, formacion-palabras]
 title: "38 · Patrones de vocabulario e intensidad"
 sidebar_position: 7
 description: Aprende cuantificadores, intensidad, comparaciones, familias de palabras, prefijos, sufijos y estrategias para ampliar el vocabulario.

@@ -1,4 +1,5 @@
 ---
+tags: [vocabulario, formacion-palabras, ortografia]
 title: "39 · Terminaciones y patrones de vocabulario entre español e inglés"
 sidebar_position: 8
 description: Reconoce correspondencias entre terminaciones españolas e inglesas, cognados, excepciones, pronunciación y práctica integradora de gramática.
