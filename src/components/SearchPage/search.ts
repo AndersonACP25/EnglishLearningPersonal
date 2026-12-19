@@ -5,6 +5,9 @@ export interface SearchDocument {
   text: string;
   searchTitle?: string;
   searchText?: string;
+  category?: string;
+  categoryLabel?: string;
+  tags?: {key: string; label: string}[];
 }
 
 export function normalize(value: string): string {
@@ -68,4 +71,9 @@ export function resolveDocuments(documents: SearchDocument[], data: unknown): Se
   visit(data);
   const canonical = (id: string) => id.split('/').map(segment => segment.replace(/^\d+[-_]/, '')).join('/');
   return documents.map(doc => ({...doc, route: routes.get(doc.id) ?? routes.get(canonical(doc.id)) ?? doc.route}));
+}
+
+export function filterDocuments(documents: SearchDocument[], category: string, tag: string): SearchDocument[] {
+  return documents.filter(doc => (!category || doc.category === category) &&
+    (!tag || doc.tags?.some(item => item.key === tag)));
 }

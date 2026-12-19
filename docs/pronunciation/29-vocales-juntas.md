@@ -1,4 +1,5 @@
 ---
+tags: [pronunciacion, fonetica, vocales, listening, practica]
 title: "29 · Vocales juntas dentro de una palabra y entre palabras"
 sidebar_position: 3
 description: Aprende combinaciones vocálicas, diptongos, hiatos, patrones ortográficos y excepciones con IPA, práctica auditiva y repaso de pronunciación.

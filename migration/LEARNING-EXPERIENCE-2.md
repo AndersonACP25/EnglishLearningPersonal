@@ -4,9 +4,9 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 
 | Fase | Alcance | Estado |
 | --- | --- | --- |
-| 1 | Buscador y acciones Guardar/Ver lección | CI #118 exitoso; smoke E2E pendiente |
-| 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | Configuración y 8 casos implementados; lockfile y ejecución pendientes |
-| 3 | Tags nativos, categorías y filtros combinados | Pendiente |
+| 1 | Buscador y acciones Guardar/Ver lección | CI #122: smoke E2E exitoso |
+| 2 | Cypress E2E, smoke de búsqueda y favoritos, integración CI | CI #122: 9/9 E2E; lockfile pendiente de versionado |
+| 3 | Tags nativos, categorías y filtros combinados | 3.1 implementada; clasificación nativa restante pendiente |
 | 4 | Tabs, última actualización y SEO | Pendiente |
 | 5 | Acerca del proyecto, autor y novedades | Pendiente |
 | 6 | Internacionalización: interfaz y estrategia de traducción gradual | Pendiente |
@@ -34,3 +34,7 @@ Cypress 16.5.1 en paquete aislado e2e (Node 22), ocho escenarios CORE y job E2E 
 ### Estabilización CI #121 — revisión del motor
 
 El CI #121 mantiene 5/8 E2E aprobados. Confirmado cero coincidencias con consultas válidas; el propietario reproduce el error en la página. Se preprocesan títulos y texto en el plugin y se versiona el índice; el motor usa un recorrido explícito y las cadenas normalizadas del índice (con compatibilidad para índices antiguos). Se simplifica el estado de búsqueda y se añade prueba de serialización real y escenario E2E de sugerencias. No se declara resuelto hasta comprobar CI y preview. No se modifica la persistencia de favoritos ni se eliminan casos.
+
+### Fase 3.1 — categorías y etiquetas piloto
+
+CI #122: 19/19 CORE y 9/9 Cypress. Se agrega taxonomía con claves estables, categorías de todos los documentos, etiquetas nativas en las dos lecciones de pronunciación, catálogo /tags y filtros combinados con consulta. Dos escenarios Cypress y una prueba CORE adicionales. No se asignan niveles MCER ni se cambian rutas de lecciones. El resto de las 69 lecciones se etiquetará en el siguiente lote. Lockfile de Cypress aún pendiente de versionar. Validación del nuevo SHA pendiente.

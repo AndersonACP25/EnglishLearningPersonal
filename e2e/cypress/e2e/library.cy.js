@@ -56,4 +56,27 @@ describe('Biblioteca y búsqueda', () => {
       expect(doc.documentElement.scrollWidth).to.be.lte(doc.documentElement.clientWidth + 1);
     });
   });
+  it('combina filtros de categoría y etiqueta y los restablece', () => {
+    cy.visit('/buscar');
+    cy.get('#elp-category').should('be.enabled').select('pronunciation');
+    cy.get('#elp-tag').select('fonetica');
+    cy.get('section[aria-label="Resultados"] article').should('have.length', 2);
+    cy.get('section[aria-label="Resultados"] article').each(article => {
+      cy.wrap(article).find('[data-category="pronunciation"]').should('exist');
+    });
+    cy.get('#elp-search').type('pronunciacion');
+    cy.get('section[aria-label="Resultados"] article').should('have.length.at.least', 1);
+    cy.get('#elp-category').select('grammar');
+    cy.contains('No encontramos coincidencias').should('be.visible');
+    cy.contains('button', 'Restablecer filtros').click();
+    cy.get('#elp-category').should('have.value', '');
+    cy.get('#elp-tag').should('have.value', '');
+    cy.get('section[aria-label="Resultados"] article').should('have.length.at.least', 1);
+  });
+  it('abre el catálogo nativo de etiquetas de Docusaurus', () => {
+    cy.visit('/buscar');
+    cy.contains('a', 'Explorar etiquetas').click();
+    cy.location('pathname').should('match', /^\/tags\/?$/);
+    cy.contains('a', 'Fonética').should('be.visible');
+  });
 });

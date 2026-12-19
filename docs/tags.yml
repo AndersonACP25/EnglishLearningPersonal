@@ -1,0 +1,55 @@
+pronunciacion:
+  label: "Pronunciación"
+  permalink: /pronunciacion
+
+fonetica:
+  label: "Fonética"
+  permalink: /fonetica
+
+listening:
+  label: "Escucha"
+  permalink: /listening
+
+linking:
+  label: "Linking"
+  permalink: /linking
+
+vocales:
+  label: "Vocales"
+  permalink: /vocales
+
+gramatica:
+  label: "Gramática"
+  permalink: /gramatica
+
+vocabulario:
+  label: "Vocabulario"
+  permalink: /vocabulario
+
+tiempos-verbales:
+  label: "Tiempos verbales"
+  permalink: /tiempos-verbales
+
+conjugacion:
+  label: "Conjugación"
+  permalink: /conjugacion
+
+comunicacion:
+  label: "Comunicación"
+  permalink: /comunicacion
+
+fundamentos:
+  label: "Fundamentos"
+  permalink: /fundamentos
+
+ingles-profesional:
+  label: "Inglés profesional"
+  permalink: /ingles-profesional
+
+qa:
+  label: "QA"
+  permalink: /qa
+
+practica:
+  label: "Práctica"
+  permalink: /practica

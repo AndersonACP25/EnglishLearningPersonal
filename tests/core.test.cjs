@@ -187,3 +187,15 @@ test('generated search corpus contains normalized title and content after JSON s
   assert.deepEqual(searchDocuments(corpus,'zzzzelpnoresultzzzz'),[]);
   function normalizeForTest(value){return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();}
 });
+
+test('category and native tag filters combine with query without mutating corpus',async()=>{
+  const {filterDocuments}=load('src/components/SearchPage/search.ts');
+  const corpus=await require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')}).loadContent();
+  const total=corpus.length;
+  const pronunciation=filterDocuments(corpus,'pronunciation','fonetica');
+  assert.equal(pronunciation.length,2);
+  assert.ok(pronunciation.every(d=>d.category==='pronunciation' && d.tags.some(t=>t.key==='fonetica')));
+  assert.ok(searchDocuments(pronunciation,'pronunciacion').length>0);
+  assert.deepEqual(filterDocuments(corpus,'grammar','fonetica'),[]);
+  assert.equal(filterDocuments(corpus,'','').length,total);
+});
