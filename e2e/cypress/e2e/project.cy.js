@@ -12,7 +12,8 @@ describe('Proyecto y novedades', () => {
     cy.visit('/novedades');
     cy.contains('a', 'De apuntes personales a una plataforma de aprendizaje').click();
     cy.location('pathname').should('include', '/novedades/de-apuntes-a-plataforma');
-    cy.contains('a', 'Acerca del proyecto').filter(':visible').last().click();
+    // Scope to the actual publication, not the hidden navbar dropdown.
+    cy.get('article .markdown').contains('a[href="/acerca"]', 'Acerca del proyecto').should('be.visible').click();
     cy.location('pathname').should('match', /^\/acerca\/?$/);
     cy.contains('a', 'Explorar lecciones').click();
     cy.location('pathname').should('eq', '/');

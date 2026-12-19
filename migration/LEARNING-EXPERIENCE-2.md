@@ -50,3 +50,7 @@ Se usan Tabs y TabItem nativos en la lección 51 como comparación adicional; se
 ## Fase 5
 
 Se incorpora una página Markdown/MDX independiente en src/pages/acerca.mdx y el blog nativo bajo /novedades, con autor centralizado en blog/authors.yml, dos publicaciones iniciales, feeds RSS y Atom, enlaces en navegación y pie de página, y dos escenarios Cypress. No se agrega CMS, backend ni dependencias. Las publicaciones son borradores editoriales del proyecto para aprobación del propietario; no incluyen datos personales adicionales ni afirmaciones de certificación. CI #125 CORE 21/21 aprobado, E2E aún en curso al consultar. Pendiente validar el nuevo SHA y versionar lockfile de Cypress.
+
+### Estabilización CI #126
+
+21/21 CORE y 14/15 E2E aprobados. El escenario del blog localizaba primero el enlace de navegación oculto mediante cy.contains global y luego intentaba filtrarlo por visibilidad. Se acota la búsqueda al cuerpo de la publicación y a la ruta /acerca, manteniendo la comprobación de visibilidad, navegación y retorno a la biblioteca. No se cambia la aplicación, no se omiten pruebas ni se amplían timeouts. Pendiente nuevo CI.
