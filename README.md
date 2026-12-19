@@ -45,6 +45,8 @@ Las funcionalidades del PR de estabilización se documentan según el código de
 
 Se inicia una segunda pasada pedagógica de las 49 lecciones, bloque por bloque. Cada tema ampliado incorpora objetivos, definición bilingüe, teoría, ejemplos, errores frecuentes, práctica y resumen según corresponda, sin perder los apuntes originales. La plantilla y estilos compartidos mantienen consistencia visual. Consultar [seguimiento editorial](migration/EXPANSION.md).
 
+La segunda ampliación añade las lecciones 50–69: posesivos, doce tiempos verbales, conjugaciones, Have y To, matemáticas, dinero y compras, patrones ortográficos y ocupaciones. El contenido previsto suma 69 lecciones (49 originales y 20 nuevas); consultar [segunda ampliación editorial](migration/EXPANSION-2.md) para conocer el estado de CI, revisión y fusión.
+
 ## Fundamentos de aprendizaje
 
 - **Recuperación activa (active recall):** intentar recordar una respuesta antes de verla. Se aplica mediante flashcards, ejercicios y modo de estudio.

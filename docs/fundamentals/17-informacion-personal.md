@@ -669,3 +669,4 @@ Si alguna habilidad necesita más práctica, vuelve a la lección correspondient
 - [12 · Artículos](./12-articulos.md)
 - [16 · Preguntar y describir objetos](./16-describir-objetos.md)
 - [Volver al índice de Fundamentos](./index.md)
+- [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)

@@ -13,7 +13,7 @@ La primera ampliación abarcó las 49 lecciones originales. Esta etapa añade le
 | 7 | 66 | Matemáticas básicas en inglés | Publicada; CI pendiente |
 | 8 | 67 | Dinero, monedas, compras y devuelta | Publicada en rama; CI pendiente |
 | 9 | 68 | Terminaciones y patrones ortográficos | Publicada en rama; CI pendiente |
-| 10 | 69 | Trabajos y ocupaciones | Pendiente |
+| 10 | 69 | Trabajos y ocupaciones | Publicada en rama; CI pendiente |
 
 Objetivo inicial: 20 nuevas lecciones, 69 en total. El desglose sigue el modelo pedagógico de doce formas verbales; no implica que todas tengan la misma estructura morfológica ni frecuencia. Las lecciones 23, 26 y 30–32 se conservan como introducción y consulta; las páginas especializadas profundizarán con enlaces cruzados, evitando duplicación innecesaria.
 
@@ -88,3 +88,11 @@ Lecciones 64–65 completas editorialmente: 95 ejercicios con soluciones. Siguie
 ## Fase 9 — Terminaciones y patrones ortográficos
 
 - 68 — Word Formation and Spelling: 29 correspondencias español-inglés con límites, familias y categorías, prefijos y sufijos, nueve grupos de reglas ortográficas, variantes US/UK, IPA y acento, falsos amigos, método de aprendizaje, conversación, QA, 20 errores frecuentes, 50 ejercicios con soluciones y sesión flexible de 45 minutos. Índice de gramática y lecciones 38/39 enlazados. 19/20 nuevas lecciones (68 en total). CI final y revisión visual/lingüística pendientes. Siguiente fase: 69, trabajos y ocupaciones.
+
+## Fase 10 — Trabajos y ocupaciones
+
+- 69 — Jobs and Occupations: 96 entradas de ocupaciones en nueve sectores, teoría bilingüe, artículos y preposiciones, departamentos, horarios, modalidades, salarios, búsqueda de empleo, entrevistas y STAR, cuatro conversaciones, QA, IPA, 20 errores frecuentes, 50 ejercicios con soluciones, sesión flexible de 45 minutos y reto integrador. Índice de vocabulario y lecciones 17/47 enlazados. 20/20 nuevas lecciones (69 en total). CI y revisión visual/lingüística pendientes.
+
+## Cierre editorial de la segunda ampliación
+
+Se completó el contenido previsto de las lecciones 50–69 en sus ramas correspondientes: 20 lecciones nuevas y 69 en total. Las fases 7–10 permanecen en el PR #18, pendientes de validación final y fusión por el propietario. No se modifica el cronograma obligatorio, los parsers de flashcards, las herramientas ni las dependencias. La finalización editorial no equivale a validación funcional, despliegue en producción ni certificación de nivel.
