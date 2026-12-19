@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 14 |
+| Fundamentos | 17 | 15 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -40,4 +40,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 13 — Determinantes, posesivos y cantidades: definición bilingüe, demostrativos y pronunciación, posesivos, genitivo, whose, cuantificadores, contabilidad, distributivos, orden nominal, ejemplos QA, 27 ejercicios y resumen. Tablas originales conservadas. CI confirmado en f0b539b; lectura visual pendiente. Vercel fuera del alcance actual.
 
-- 14 — Pronombres objeto: definición bilingüe, sujeto/objeto, objetos directos e indirectos, verbos con destinatario, preposiciones, pronunciación clara y reducciones, phrasal verbs separables, contraste con posesivos y reflexivos, singular they, ejemplos QA, 25 ejercicios y resumen. Tabla original y ejemplos conservados; se precisa la definición original. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
+- 14 — Pronombres objeto: definición bilingüe, sujeto/objeto, objetos directos e indirectos, verbos con destinatario, preposiciones, pronunciación clara y reducciones, phrasal verbs separables, contraste con posesivos y reflexivos, singular they, ejemplos QA, 25 ejercicios y resumen. Tabla original y ejemplos conservados; se precisa la definición original. CI confirmado en ba73053; lectura visual pendiente. Vercel fuera del alcance actual.
+
+- 15 — Adjetivos: definición bilingüe, posición atributiva/predicativa, orden, adjetivo/adverbio, intensidad, -ed/-ing, opuestos, comparativos y superlativos regulares/irregulares, igualdad e inferioridad, métricas QA ficticias, 28 ejercicios y resumen. Tablas y práctica originales conservadas; se matiza la invariabilidad por género/número. Pendiente CI y lectura visual; Vercel fuera del alcance actual.
