@@ -8,7 +8,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Presente y comunicación | 10 | 10 |
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
-| Gramática y estructuras | 7 | 1 |
+| Gramática y estructuras | 7 | 2 |
 | Vocabulario | 7 | 0 |
 | Inglés profesional | 3 | 0 |
 
@@ -102,4 +102,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 ## Fase 5 — Gramática y estructuras
 
-- 33 — Preposiciones: definición bilingüe, complementos, lugar/tiempo/movimiento/relación, in/on/at, duración y plazos, transporte, trayectoria, combinaciones dependientes, preguntas, conversaciones, QA, 40 ejercicios y reto oral. Tablas originales conservadas y reglas contextualizadas. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 33 — Preposiciones: definición bilingüe, complementos, lugar/tiempo/movimiento/relación, in/on/at, duración y plazos, transporte, trayectoria, combinaciones dependientes, preguntas, conversaciones, QA, 40 ejercicios y reto oral. Tablas originales conservadas y reglas contextualizadas. CI confirmado en 015ab87; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 34 — Connectors: definición bilingüe, coherencia/cohesión, clasificación, adición, contraste y concesión, causa/resultado, propósito, condición, tiempo, secuencia, ejemplificación, opinión, puntuación, paralelismo, registro, IPA, párrafos, conversaciones, QA y criterios de aceptación, 40 ejercicios adicionales y reto oral/escrito. Tablas y ejemplos originales conservados. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
