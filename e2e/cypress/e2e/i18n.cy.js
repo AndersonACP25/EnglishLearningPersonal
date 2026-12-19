@@ -138,7 +138,8 @@ describe('Internacionalización inicial', () => {
     cy.visit('/en/flashcards');
     flashcards.rateKnown('en');
     cy.visit('/flashcards');
-    cy.contains('p', '1 marcadas como aprendidas en este dispositivo').should('be.visible');
+    cy.contains('p', '1 marcada como aprendida en este dispositivo').should('be.visible');
+    cy.contains('p', '1 marcada como aprendida en este dispositivo').should('not.contain.text', '1 marcadas como aprendidas');
     cy.visit('/en/fundamentals/numeros');
     cy.get('section[aria-label="Study mode"]').contains('button', 'Enable study mode').should('be.enabled').click();
     cy.visit('/fundamentals/numeros');
