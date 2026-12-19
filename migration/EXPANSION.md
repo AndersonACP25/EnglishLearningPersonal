@@ -9,7 +9,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 | Pronunciación | 2 | 2 |
 | Tiempos verbales | 3 | 3 |
 | Gramática y estructuras | 7 | 7 |
-| Vocabulario | 7 | 5 |
+| Vocabulario | 7 | 6 |
 | Inglés profesional | 3 | 0 |
 
 ## Registro
@@ -130,4 +130,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 43 — La casa: definición bilingüe, tipos de vivienda, habitaciones, construcción, mobiliario y electrodomésticos por espacios con IPA, there is/are, preposiciones, descripción, tareas domésticas, phrasal verbs, mantenimiento, alquiler, conversaciones, oficina en casa y QA, 40 ejercicios adicionales y reto oral/escrito. Tablas originales conservadas. CI confirmado en c345e49; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
 
-- 44 — El aula y materiales de estudio: definición bilingüe, materiales con IPA, mobiliario y tecnología, personas y espacios, asignaturas, instrucciones y aclaraciones, borrow/lend, verbos y patrones académicos, universidad, evaluaciones, plazos, exposiciones, trabajo grupal, clases virtuales, Informática/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
+- 44 — El aula y materiales de estudio: definición bilingüe, materiales con IPA, mobiliario y tecnología, personas y espacios, asignaturas, instrucciones y aclaraciones, borrow/lend, verbos y patrones académicos, universidad, evaluaciones, plazos, exposiciones, trabajo grupal, clases virtuales, Informática/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. CI confirmado en 4d16dae; lectura visual/lingüística pendiente. Vercel fuera del alcance actual.
+
+- 45 — Lugares y direcciones: definición bilingüe, comercios y servicios con IPA, entorno urbano, calles, indicaciones, preposiciones, plano ficticio, transporte y vocabulario dominicano, infraestructura, verbos, distancias y duración, conversaciones, diligencias, localización/QA, 40 ejercicios adicionales y reto oral/escrito. Tabla original conservada. Pendiente CI y lectura visual/lingüística; Vercel fuera del alcance actual.
