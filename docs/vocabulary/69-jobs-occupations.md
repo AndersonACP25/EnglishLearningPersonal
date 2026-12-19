@@ -646,16 +646,16 @@ No confundas un fallo de ejecución con un defecto confirmado del producto. Cons
 
 | Inglés | IPA orientativo US | Aproximación en español |
 | --- | --- | --- |
-| job | /dʒɑb/ | yab (inicio aproximado) |
+| job | /dʒɑb/ | djab (aproximado) |
 | work | /wɜrk/ | uérk |
 | career | /kəˈrɪr/ | ka-rír |
 | occupation | /ˌɑkjəˈpeɪʃən/ | a-kiu-péi-shon |
-| engineer | /ˌɛndʒəˈnɪr/ | en-ya-nír |
+| engineer | /ˌɛndʒəˈnɪr/ | en-dja-nír |
 | developer | /dɪˈvɛləpər/ | di-vé-la-per |
 | teacher | /ˈtiːtʃər/ | tí-cher |
 | nurse | /nɜrs/ | nérs |
 | accountant | /əˈkaʊntənt/ | a-káun-tant |
-| manager | /ˈmænɪdʒər/ | má-ni-yer |
+| manager | /ˈmænɪdʒər/ | má-ni-djer |
 | salary | /ˈsæləri/ | sá-la-ri |
 | colleague | /ˈkɑliːɡ/ | ká-lig |
 | interview | /ˈɪntərvjuː/ | ín-ter-viu |
@@ -680,14 +680,14 @@ Las aproximaciones no sustituyen los sonidos ingleses. En job y engineer, /dʒ/ 
 | I am responsible of testing. | I am responsible for testing. | Preposición. |
 | I am responsible for test the app. | I am responsible for testing the app. | Forma -ing. |
 | I assist to meetings. | I attend meetings. | Falso amigo. |
-| I applied to the position. | I applied for the position. | Modelo preferente para puesto. |
+| I applied the position. | I applied for the position. | Apply for + puesto; apply to + organización es un modelo habitual. |
 | I search a job. | I'm looking for a job. | Look for. |
 | I have experience in Playwright since two years. | I've worked with Playwright for two years. | Duración con for. |
 | I worked yesterday in the report. | I worked on the report yesterday. | Work on. |
 | I am agree with the offer. | I agree with the offer. | Agree es verbo. |
 | She work as a nurse. | She works as a nurse. | Concordancia. |
 | I have 25 years old. | I am 25 years old. | Edad con be. |
-| I want that you hire me. | I'd like to work with your team. | Construcción natural para entrevista. |
+| I want that you hire me. | I want you to hire me. | Want + objeto + to-infinitive. En entrevista, I'd like to work with your team es una alternativa más cortés. |
 
 ## Practice — 50 ejercicios
 

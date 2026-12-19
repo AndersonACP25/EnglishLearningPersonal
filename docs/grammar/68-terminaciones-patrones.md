@@ -40,7 +40,7 @@ Esta lección convierte las correspondencias de la [lección 39](./39-terminacio
 | -ismo | -ism | turismo → tourism; idealismo → idealism; realismo → realism | cambia el acento |
 | -ista | -ist | artista → artist; ciclista → cyclist; pianista → pianist | periodista → journalist |
 | -mento | -ment | documento → document; argumento → argument; instrumento → instrument | alimento → food |
-| -miento | -ment | movimiento → movement; tratamiento → treatment; entrenamiento → training | no es una conversión fija |
+| -miento | -ment | movimiento → movement; tratamiento → treatment | entrenamiento → training |
 | -ura | -ure | cultura → culture; estructura → structure; temperatura → temperature | pintura → painting |
 | -aje | -age | garaje → garage; porcentaje → percentage; voltaje → voltage | viaje → trip / journey |
 | -ario | -ary | necesario → necessary; voluntario → voluntary; ordinario → ordinary | horario → schedule |
@@ -50,17 +50,17 @@ Esta lección convierte las correspondencias de la [lección 39](./39-terminacio
 | -ico / -ica | -ic / -ical | básico → basic; automático → automatic; lógico → logical | médico → doctor (persona) |
 | -al | -al | natural → natural; cultural → cultural; digital → digital | señal → sign / signal |
 | -able | -able | aceptable → acceptable; considerable → considerable; adaptable → adaptable | amable → kind / friendly |
-| -ible | -ible / -able | posible → possible; visible → visible; flexible → flexible | entendible → understandable |
+| -ible | -ible / -able | posible → possible; visible → visible; flexible → flexible; entendible → understandable | increíble → unbelievable / incredible, según contexto |
 | -ente | -ent | diferente → different; urgente → urgent; excelente → excellent | gerente → manager |
 | -ante | -ant | importante → important; constante → constant; relevante → relevant | cantante → singer |
-| -mente | -ly | normalmente → normally; claramente → clearly; finalmente → finally | actualmente → currently |
+| -mente | -ly | normalmente → normally; claramente → clearly; finalmente → finally | bien → well (adverbio irregular) |
 | -izar | -ize / -ise | organizar → organize; modernizar → modernize; digitalizar → digitize | realizar → do / carry out |
 | -ificar | -ify | identificar → identify; clasificar → classify; simplificar → simplify | verificar → verify (cambia la raíz) |
 | -logía | -logy | biología → biology; tecnología → technology; psicología → psychology | estudia el acento |
 | -grafía | -graphy | geografía → geography; fotografía → photography; cartografía → cartography | una foto → photograph |
 | -fobia | -phobia | claustrofobia → claustrophobia; xenofobia → xenophobia | ph suele sonar /f/ |
 
-Las filas representan correspondencias léxicas, no algoritmos de traducción. Algunas palabras inglesas se parecen al español porque comparten un origen; otras requieren una raíz distinta. En -ante, por ejemplo, relevante termina en -ant en inglés, aunque en español su terminación gráfica es -ante.
+Las filas representan correspondencias léxicas, no algoritmos de traducción. Algunas palabras inglesas se parecen al español porque comparten un origen; otras requieren una raíz distinta. Por ejemplo, relevante → relevant conserva una correspondencia frecuente de -ante con -ant.
 
 ## Word classes — Categorías gramaticales
 
@@ -242,7 +242,7 @@ Con muchas terminaciones, una y después de consonante cambia a i.
 
 | Base | Resultado | Regla |
 | --- | --- | --- |
-| study | studies | plural verbal de tercera persona: -ies |
+| study | studies | tercera persona del singular del presente: -ies |
 | study | studied | pasado: -ied |
 | city | cities | plural: -ies |
 | happy | happier | comparativo: -ier |

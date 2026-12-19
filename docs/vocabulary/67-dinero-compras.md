@@ -194,7 +194,7 @@ How much se utiliza para preguntar por importes; how many para cantidades contab
 | tax included | impuesto incluido |
 | tax excluded | impuesto no incluido |
 
-On sale y for sale no son equivalentes: un producto puede estar a la venta sin descuento.
+En inglés estadounidense, on sale suele indicar un descuento, pero también puede significar disponible para comprar (Tickets go on sale tomorrow). For sale indica que algo se ofrece a la venta, sin implicar descuento.
 
 ### Calculating a discount — Calcular un descuento
 
@@ -504,7 +504,7 @@ Authorized, captured, settled y refunded pueden describir etapas diferentes de u
 | Ten dollar. | Ten dollars. | Plural de unidad. |
 | A ten-dollars bill. | A ten-dollar bill. | Compuesto adjetival singular. |
 | I have many money. | I have a lot of money. | No contable. |
-| I pay with cash. | I pay in cash. | Modelo idiomático preferente; with cash también es posible. |
+| I pay in card. | I pay by card / with a card. | Preposición habitual del método de pago. |
 | I paid ten dollars in the shirt. | I paid ten dollars for the shirt. | Pay for. |
 | I spent ten dollars in food. | I spent ten dollars on food. | Spend on. |
 | I want my return. (devuelta) | I'd like my change. | Change es devuelta. |
@@ -513,9 +513,9 @@ Authorized, captured, settled y refunded pueden describir etapas diferentes de u
 | Can I prove the shirt? | Can I try on the shirt? | Try on para ropa. |
 | It has a twenty percent of discount. | It's twenty percent off. | Expresión natural. |
 | Can you borrow me five dollars? | Can you lend me five dollars? | Lend desde quien presta. |
-| The product is on sale. (solo a la venta) | The product is for sale. | Diferencia de significado. |
+| The product is for sale. (si quieres destacar un descuento) | The product is on sale / discounted. | For sale no indica descuento por sí solo. |
 | I want to refund this shirt. | I'd like to return this shirt. | Return desde el cliente que devuelve el artículo. |
-| I was charged two times. | I was charged twice. | Twice es una alternativa más idiomática. |
+| I was charge twice. | I was charged twice. | Participio después de was; two times también es gramatical. |
 
 ## Practice — 50 ejercicios
 
@@ -611,7 +611,7 @@ Authorized, captured, settled y refunded pueden describir etapas diferentes de u
 27. Your change is seven dollars and twenty-five cents.
 28. The sale price is eight hundred pesos.
 29. The discount is twenty dollars.
-30. For sale significa a la venta; on sale, en oferta.
+30. For sale significa a la venta; on sale suele significar en oferta en US, aunque también puede indicar disponibilidad para comprar.
 31. I'm just looking, thanks.
 32. Can I try it on?
 33. I'll take it.
@@ -654,7 +654,7 @@ La sesión es opcional y no altera el cronograma obligatorio.
 - Pay by card, pay in cash, pay for y spend on son expresiones frecuentes.
 - Change significa devuelta; refund, reembolso; return, devolución del artículo.
 - Receipt, invoice y bill cumplen funciones diferentes.
-- On sale significa en oferta; for sale, a la venta.
+- For sale indica que algo está a la venta; on sale suele indicar oferta en US, según contexto.
 - Identifica la divisa, el importe y los cargos antes de comunicar un total.
 
 ## Temas relacionados

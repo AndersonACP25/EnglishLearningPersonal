@@ -32,6 +32,21 @@ La biblioteca contiene 69 lecciones: 49 originales y 20 adicionales. Los número
 | Compras | [41 · Pedir comida y pagar](./vocabulary/41-pedir-comida.md) | [67 · Dinero y compras](./vocabulary/67-dinero-compras.md) |
 | Trabajo | [17 · Información personal](./fundamentals/17-informacion-personal.md), [47 · QA Automation](./professional-english/47-qa-automation.md) | [69 · Jobs and Occupations](./vocabulary/69-jobs-occupations.md) |
 
+### Cómo evitar estudiar dos veces el mismo tema
+
+Las lecciones de referencia conservan el contenido original y sirven para una primera lectura o repaso rápido. Las ampliaciones añaden práctica, excepciones y contextos nuevos; no es necesario repetir todas las explicaciones si ya puedes aplicarlas.
+
+| Si ya estudiaste… | En la ampliación, prioriza… |
+| --- | --- |
+| 23 y 26 (presente) | Contrastes, perfectos, auxiliares y práctica de 51–54. |
+| 31 y 32 (pasado y futuro) | Las formas específicas y sus referencias temporales de 55–62. |
+| 18 (have/has) | Have got, posesión frente a actividad y obligación de 64–65. |
+| 38 y 39 (familias y cognados) | Cambios de escritura, excepciones y ejercicios de 68. |
+| 41 (restaurantes) | Compras generales, descuentos, devuelta y reembolsos de 67. |
+| 17 y 47 (presentación y QA) | Sectores, condiciones laborales, búsqueda de empleo y entrevistas de 69. |
+
+Cuando ya domines una regla, intenta los ejercicios sin mirar y vuelve a la explicación solo si detectas errores. Las explicaciones repetidas que sirven de prerrequisito se conservan.
+
 ### Prioridades para estudiar
 
 - Primera pasada: estructuras básicas, presente simple y continuo, pasado simple, futuro habitual y vocabulario cotidiano.

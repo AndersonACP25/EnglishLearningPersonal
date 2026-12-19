@@ -164,9 +164,9 @@ Double significa duplicar o el doble; triple significa triplicar o el triple. Tw
 - Twenty divided by four equals five.
 - Divide twenty by four.
 - The quotient of twenty and four is five.
-- Four goes into twenty, five times.
+- Four goes into twenty five times.
 
-La última expresión puede ser ambigua al leerla sin puntuación; en contexto, four goes into twenty, five times significa que el cuatro cabe cinco veces en veinte.
+La expresión four goes into twenty five times significa que el cuatro cabe cinco veces en veinte. En escritura matemática, Twenty divided by four equals five evita posibles ambigüedades de lectura.
 
 | Operación | Lectura |
 | --- | --- |
@@ -728,7 +728,7 @@ En JavaScript, por ejemplo, 0.1 + 0.2 puede no ser exactamente 0.3 en representa
 | Five more three equals eight. | Five plus three equals eight. | Plus para suma. |
 | Six less two equals four. | Six minus two equals four. | Minus para resta. |
 | Three for four equals twelve. | Three times four equals twelve. | Times para multiplicación. |
-| Divide ten between two. (operación) | Divide ten by two. | Divide by. |
+| Divide ten for two. (operación) | Divide ten by two. | Divide by. |
 | Subtract ten from four. (si se busca 10 − 4) | Subtract four from ten. | Orden de la resta. |
 | Five plus two equal to seven. | Five plus two is equal to seven. | Verbo is. |
 | Five is more that three. | Five is greater than three. | Than en comparación. |

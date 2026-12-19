@@ -104,11 +104,13 @@ El CI del SHA a166557 terminó correctamente (ejecución 50519121026) y Vercel i
 | Fase de consolidación | Estado |
 | --- | --- |
 | 1. Editorial y navegación | CI exitoso en 64a84d1 (50519842378) |
-| 2. Pruebas CORE | Implementadas; CI pendiente |
-| 3. Revisión pedagógica | Pendiente |
+| 2. Pruebas CORE | CI exitoso en 0cbd4a5 (#113) |
+| 3. Revisión pedagógica | Primera revisión focalizada aplicada; cotejo integral pendiente |
 | 4. UX/UI y mantenibilidad | Pendiente |
 | 5. Validación y cierre | Pendiente |
 
 Fase 1: portada y contadores por bloque actualizados, acceso al comparador desde portada, navbar y footer, guía con las 20 ampliaciones y herramientas, distinción entre práctica escrita e interactiva, README actualizado. No se modifica la numeración ni las rutas existentes, el cronograma obligatorio, los datos de flashcards o favoritos ni el banco interactivo. Pendientes comprobaciones de compilación y navegador del nuevo SHA.
 
 Fase 2: 16 pruebas CORE mediante node:test y TypeScript existente, sin dependencias nuevas. Catálogo real de flashcards, conjugaciones, búsqueda, evaluación, puntuación, persistencia y favoritos. Se corrige cut → cutting y se conserva puntuación decimal interna al evaluar respuestas. CI incluye npm test; ejecución final pendiente. No se modifican identificadores, claves de almacenamiento ni tablas originales.
+
+Fase 3: revisión focalizada de estructura de las 20 ampliaciones, numeración de prácticas en los bloques consultados, correcciones lingüísticas y terminológicas en 66–69 y guía para evitar duplicación pedagógica. No se elimina contenido ni se alteran ejercicios de los mazos originales. El cotejo lingüístico línea por línea de las 69 lecciones, IPA y respuestas abiertas permanece pendiente; no se declara auditoría exhaustiva. CI del nuevo SHA pendiente.
