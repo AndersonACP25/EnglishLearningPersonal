@@ -1,4 +1,4 @@
-import React, {useEffect, useState} from 'react';
+import React, {useEffect, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import {useSpeech} from '../Pronunciation/useSpeech';
@@ -21,6 +21,9 @@ export default function Flashcards({decks}: {decks: Decks}) {
   const [revealed, setRevealed] = useState(false);
   const [sessionKnown, setSessionKnown] = useState(0);
   const speech = useSpeech();
+  const cardRef = useRef<HTMLHeadingElement>(null);
+  const answerRef = useRef<HTMLHeadingElement>(null);
+  const resultRef = useRef<HTMLHeadingElement>(null);
   const favorites = useFavorites();
   const [onlyFavorites, setOnlyFavorites] = useState(false);
 
@@ -33,6 +36,12 @@ export default function Flashcards({decks}: {decks: Decks}) {
   const total = decks.words.length + decks.verbs.length;
   const known = [...decks.words, ...decks.verbs].filter(card => ratings[card.id] === 'known').length;
 
+  useEffect(() => {
+    if (finished) resultRef.current?.focus();
+    else if (current && revealed) answerRef.current?.focus();
+    else if (current) cardRef.current?.focus();
+  }, [current, revealed, finished]);
+
   function reset() {
     speech.stop();
     setSession([]);
@@ -40,9 +49,9 @@ export default function Flashcards({decks}: {decks: Decks}) {
     setRevealed(false);
     setSessionKnown(0);
   }
-  function start() {
+  function start(items: Card[] = pool) {
     reset();
-    setSession((random ? shuffle(pool) : pool).slice(0, size));
+    setSession((random ? shuffle(items) : [...items]).slice(0, size));
   }
   function rate(rating: Rating) {
     if (!current || !revealed) return;
@@ -83,14 +92,14 @@ export default function Flashcards({decks}: {decks: Decks}) {
             <label className={styles.check}><input type="checkbox" checked={onlyReview} onChange={e => setOnlyReview(e.target.checked)} /> Solo tarjetas marcadas para repasar</label>
             <label className={styles.check}><input type="checkbox" checked={onlyFavorites} onChange={e => setOnlyFavorites(e.target.checked)} /> Solo favoritos</label>
             <p>{pool.length} tarjetas disponibles</p>
-            <button type="button" className="button button--primary" disabled={!pool.length} onClick={start}>Comenzar sesión</button>
+            <button type="button" className="button button--primary" disabled={!pool.length} onClick={() => start()}>Comenzar sesión</button>
           </section>
         ) : finished ? (
           <section className={styles.panel}>
-            <h2>¡Sesión completada!</h2>
+            <h2 ref={resultRef} tabIndex={-1}>¡Sesión completada!</h2>
             <p><strong>{sessionKnown} de {session.length}</strong> tarjetas recordadas.</p>
             <p>{session.length - sessionKnown} para repasar.</p>
-            <div className={styles.actions}><button type="button" className="button button--primary" onClick={start}>Repetir sesión</button><button type="button" className="button button--secondary" onClick={reset}>Elegir otro mazo</button></div>
+            <div className={styles.actions}><button type="button" className="button button--primary" onClick={() => start(session)}>Repetir sesión</button><button type="button" className="button button--secondary" onClick={reset}>Elegir otro mazo</button></div>
           </section>
         ) : current && (
           <section className={styles.panel}>
@@ -98,13 +107,13 @@ export default function Flashcards({decks}: {decks: Decks}) {
             <progress max={session.length} value={position} aria-label="Progreso de sesión" />
             <div className={styles.card}>
               <small>{direction === 'en-es' ? 'Inglés' : 'Español'}</small>
-              <h2 lang={direction === 'en-es' ? 'en' : 'es'}>{direction === 'en-es' ? current.english : current.spanish}</h2>
+              <h2 ref={cardRef} tabIndex={-1} lang={direction === 'en-es' ? 'en' : 'es'}>{direction === 'en-es' ? current.english : current.spanish}</h2>
               {direction === 'en-es' && <button type="button" className="button button--outline button--primary" disabled={!speech.supported} onClick={() => listen(current.english)}>Escuchar</button>}
               {!revealed ? <button type="button" className="button button--primary" onClick={() => setRevealed(true)}>Mostrar respuesta</button> : (
                 <div className={styles.answer}>
                   <small>{direction === 'en-es' ? 'Español' : 'Inglés'}</small>
                   <FavoriteButton item={{id: 'card:' + current.id, kind: 'word', title: current.english, detail: current.spanish, route: current.forms ? '/verb-tenses/31-pasado' : '/vocabulary/46-100-palabras'}}/>
-                  <h3 lang={direction === 'en-es' ? 'es' : 'en'}>{direction === 'en-es' ? current.spanish : current.english}</h3>
+                  <h3 ref={answerRef} tabIndex={-1} lang={direction === 'en-es' ? 'es' : 'en'}>{direction === 'en-es' ? current.spanish : current.english}</h3>
                   {current.pronunciation && <p>Pronunciación aproximada: {current.pronunciation}</p>}
                   {current.example && <p lang="en">{current.example}</p>}
                   {current.forms && <dl>{current.forms.map((form, i) => <React.Fragment key={i}><dt>{['Base (V1)', 'Pasado (V2)', 'Participio (V3)'][i]}</dt><dd lang="en">{form}</dd></React.Fragment>)}</dl>}

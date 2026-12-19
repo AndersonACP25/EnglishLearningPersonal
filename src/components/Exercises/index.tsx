@@ -1,4 +1,4 @@
-import React, {useState} from 'react';
+import React, {useEffect, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import {questions, type Question} from './questions';
@@ -17,6 +17,9 @@ export default function Exercises() {
   const [answer, setAnswer] = useState('');
   const [submitted, setSubmitted] = useState(false);
   const speech = useSpeech();
+  const promptRef = useRef<HTMLHeadingElement>(null);
+  const feedbackRef = useRef<HTMLHeadingElement>(null);
+  const resultRef = useRef<HTMLHeadingElement>(null);
   const categories = [...new Set(questions.map(q => q.category))];
   const byCategory = questions.filter(q => !category || q.category.normalize('NFC') === category.normalize('NFC'));
   const types = new Set(byCategory.map(q => q.type));
@@ -25,6 +28,11 @@ export default function Exercises() {
   const finished = session.length > 0 && index >= session.length;
   const stats = summarize(attempts);
   const last = submitted ? attempts[attempts.length - 1] : undefined;
+  useEffect(() => {
+    if (finished) resultRef.current?.focus();
+    else if (current && submitted) feedbackRef.current?.focus();
+    else if (current) promptRef.current?.focus();
+  }, [current, submitted, finished]);
   function start(items: Question[]) {
     speech.stop();
     setSession(shuffle(items).slice(0, size));
@@ -64,7 +72,7 @@ export default function Exercises() {
           </section>
         ) : finished ? (
           <section className={styles.panel}>
-            <h2>¡Práctica completada!</h2>
+            <h2 ref={resultRef} tabIndex={-1}>¡Práctica completada!</h2>
             <p className={styles.score}>{stats.percentage}%</p>
             <p>{stats.correct} de {stats.total} respuestas coinciden con las soluciones.</p>
             {attempts.some(a => !a.correct) && <div><h3>Revisa tus respuestas</h3>{attempts.filter(a => !a.correct).map(a => <article key={a.question.id} className={styles.review}><strong>{a.question.prompt}</strong><p>Tu respuesta: {a.answer}</p><p>Respuesta modelo: {a.question.answers[0]}</p><p>{a.question.explanation}</p><Link to={a.question.lesson}>Repasar lección →</Link></article>)}</div>}
@@ -80,13 +88,13 @@ export default function Exercises() {
             <progress max={session.length} value={index + (submitted ? 1 : 0)} aria-label="Progreso de práctica" />
             <form onSubmit={submit}>
               <fieldset disabled={submitted}>
-                <legend>{current.prompt}</legend>
+                <legend><h2 ref={promptRef} tabIndex={-1}>{current.prompt}</h2></legend>
                 {current.type === 'choice' ? <div className={styles.options}>{current.options?.map(option => <label className={styles.option} key={option}><input type="radio" name="exercise-answer" value={option} checked={answer === option} onChange={() => setAnswer(option)} />{option}</label>)}</div> : <label>Tu respuesta<input className={styles.answer} value={answer} onChange={e => setAnswer(e.target.value)} autoComplete="off" maxLength={500} placeholder="Escribe tu respuesta…" /></label>}
               </fieldset>
               {!submitted && <button type="submit" className="button button--primary" disabled={!answer.trim()}>Comprobar respuesta</button>}
             </form>
             {last && <div className={styles.feedback} role="status">
-              <h3>{last.correct ? '¡Correcto!' : 'Revisa tu respuesta'}</h3>
+              <h3 ref={feedbackRef} tabIndex={-1}>{last.correct ? '¡Correcto!' : 'Revisa tu respuesta'}</h3>
               <p><strong>Respuesta modelo:</strong> {current.answers[0]}</p>
               <p>{current.explanation}</p>
               {current.type === 'translation' && <small>Se comparan respuestas predefinidas; otras traducciones correctas pueden no coincidir.</small>}
