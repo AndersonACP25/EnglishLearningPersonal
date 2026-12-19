@@ -4,7 +4,7 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 | Bloque | Lecciones originales | Ampliadas |
 | --- | ---: | ---: |
-| Fundamentos | 17 | 11 |
+| Fundamentos | 17 | 12 |
 | Presente y comunicación | 10 | 0 |
 | Pronunciación | 2 | 0 |
 | Tiempos verbales | 3 | 0 |
@@ -34,4 +34,6 @@ Este seguimiento registra ampliaciones posteriores a la migración original. No 
 
 - 10 — Familia: definición bilingüe, tipos de familia, árbol genealógico ficticio, parentescos directos y extendidos, in-laws, step/half, plurales, be/have/has, posesivos, genitivo sajón, descripción, conversaciones, QA, 20 ejercicios y resumen. Se conserva la tabla original y sus ejemplos. CI confirmado en 5bdc65a; preview limitado por cuota Vercel y lectura visual pendiente.
 
-- 11 — Sustantivos y plurales: definición bilingüe, funciones nominales, clasificación, contabilidad contextual, unidades, cuantificadores, concordancia, plurales regulares/irregulares/compuestos, pronunciación, QA, 22 ejercicios y soluciones del ejercicio original. Tablas originales conservadas. Pendiente CI, preview y lectura visual.
+- 11 — Sustantivos y plurales: definición bilingüe, funciones nominales, clasificación, contabilidad contextual, unidades, cuantificadores, concordancia, plurales regulares/irregulares/compuestos, pronunciación, QA, 22 ejercicios y soluciones del ejercicio original. Tablas originales conservadas. CI confirmado en f427dbc; revisión visual pendiente.
+
+- 12 — Artículos: definición bilingüe, a/an según sonido, the y referencia contextual, artículo cero, nombres geográficos, instituciones, determinantes, selección contextual, pronunciación, ejemplos QA, 24 ejercicios y resumen. Se conservan y matizan las reglas y ejemplos originales. Pendiente CI y lectura visual; no se solicita despliegue en Vercel por indicación del usuario.
