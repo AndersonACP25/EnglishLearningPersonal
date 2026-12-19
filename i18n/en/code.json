@@ -1138,5 +1138,53 @@
   },
   "connection.audio": {
     "message": "Without Internet, audio depends on installed local voices. Some voices may be unavailable."
+  },
+  "offline.cancel": {
+    "message": "Cancel download"
+  },
+  "offline.cancelling": {
+    "message": "Cancelling…"
+  },
+  "offline.cancelled": {
+    "message": "Download cancelled. The previous package is preserved."
+  },
+  "offline.update": {
+    "message": "A new version is available."
+  },
+  "offline.current": {
+    "message": "Content up to date"
+  },
+  "offline.version": {
+    "message": "Content version"
+  },
+  "offline.storage": {
+    "message": "Browser storage"
+  },
+  "offline.free": {
+    "message": "Estimated available space"
+  },
+  "offline.usage": {
+    "message": "Estimated site usage"
+  },
+  "offline.persist": {
+    "message": "Request persistent storage"
+  },
+  "offline.persisted": {
+    "message": "Persistent storage granted."
+  },
+  "offline.notPersisted": {
+    "message": "The browser did not grant persistent storage. You can keep studying, but it may reclaim cached content."
+  },
+  "offline.lowSpace": {
+    "message": "There may not be enough space to prepare the new package without removing the previous one."
+  },
+  "offline.useSaved": {
+    "message": "Use saved selection"
+  },
+  "offline.date": {
+    "message": "Downloaded"
+  },
+  "offline.updating": {
+    "message": "Update download"
   }
 }

@@ -4,8 +4,8 @@
 | --- | --- |
 | 1. Inventario y motor de paquetes | CI #147 aprobado |
 | 2. Gestor de descargas | CI #148 aprobado |
-| 3. Experiencia offline | Implementado, CI pendiente |
-| 4. Actualización, cancelación y almacenamiento | Pendiente |
+| 3. Experiencia offline | CI #149 aprobado |
+| 4. Actualización, cancelación y almacenamiento | Implementado, CI pendiente |
 | 5. QA CORE, Cypress y móvil | Pendiente |
 | 6. Documentación y release | Pendiente |
 
@@ -22,3 +22,7 @@ CI #147: 28 CORE y Cypress aprobados; inventario 666 recursos, 37.337.646 bytes 
 ### Fase 3
 
 CI #148 aprobado en ambos jobs. Indicador localizado, hook de conectividad compartido, fallback ES/EN, aviso y bloqueo de traducción sin conexión, audio condicionado a voces locales. No se promete disponibilidad de rutas no descargadas. Prueba Cypress de eventos de conectividad (simulados, no prueba de red real). Traducción de títulos individuales y contenido de lecciones queda pendiente por decisión del propietario; no pertenece a Offline Learning.
+
+### Fase 4
+
+CI #149 aprobado. ID de descarga, cancelación por AbortController antes del commit, staging abandonado, comparación de versión por hash y actualización manual con selección guardada, fecha de descarga, cuota estimada y solicitud explícita de persistencia. No se garantiza que el navegador conserve datos indefinidamente. Las pruebas reales del ciclo de descarga, cancelación y modo avión siguen pendientes.

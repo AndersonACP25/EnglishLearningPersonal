@@ -8,6 +8,7 @@ const OFFLINE='/offline.html';
 const OFFLINE_EN='/offline-en.html';
 const policy=self.ELPOffline;
 let busy=false;
+let currentDownload=null;
 const cacheable=r=>r.ok&&r.type==='basic'&&!/\b(?:no-store|private)\b/i.test(r.headers.get('cache-control')||'');
 self.addEventListener('install',event=>event.waitUntil(caches.open(RUNTIME).then(c=>c.addAll([OFFLINE,OFFLINE_EN,'/img/elp-logo.svg','/img/icon-192.png','/manifest.webmanifest']))));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
@@ -30,38 +31,52 @@ async function status(){
 async function digest(response){
   return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await response.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('');
 }
-async function download(selection,send){
+async function download(selection,send,id,expectedVersion){
   if(busy)throw Error('Download already running');
   busy=true;
+  const controller=new AbortController();
+  currentDownload={id,controller,committing:false};
+  const signal=controller.signal;
   let staging;
   try{
-    const res=await fetch('/offline-manifest.json',{cache:'no-store',credentials:'same-origin'});
+    const res=await fetch('/offline-manifest.json',{cache:'no-store',credentials:'same-origin',signal});
     if(!res.ok)throw Error('Manifest unavailable');
     const manifest=policy.validate(await res.json());
+    if(expectedVersion&&manifest.version!==expectedVersion)throw Error('Manifest changed; estimate again');
     const entries=policy.select(manifest,selection);
     if(!entries.length)throw Error('Empty download');
     const previous=await active();
+    // Remove abandoned staging caches, never the currently active package.
+    for(const key of await caches.keys())if(key.startsWith(PACK)&&key!==previous?.name)await caches.delete(key);
+    signal.throwIfAborted();
     staging=PACK+manifest.version+'-'+crypto.randomUUID();
     const target=await caches.open(staging);
     let bytes=0,done=0,count=0;
     const totalBytes=entries.reduce((n,e)=>n+e.bytes,0);
     // Sequential requests deliberately limit peak memory and network pressure.
     for(const entry of entries){
-      const response=await fetch(entry.url,{cache:'reload',credentials:'same-origin'});
+      signal.throwIfAborted();
+      const response=await fetch(entry.url,{cache:'reload',credentials:'same-origin',signal});
       if(!cacheable(response)||new URL(response.url).origin!==self.location.origin||await digest(response.clone())!==entry.sha256)throw Error('Invalid resource: '+entry.url);
       const keys=entry.group==='assets'? [entry.url]:policy.aliases(entry.url);
-      for(const key of keys){await target.put(key,response.clone());count++;}
+      for(const key of keys){signal.throwIfAborted();await target.put(key,response.clone());count++;}
       bytes+=entry.bytes;done++;
       send({type:'progress',done,total:entries.length,bytes,totalBytes});
     }
-    const data={name:staging,version:manifest.version,selection,bytes,count,resources:entries.length};
+    signal.throwIfAborted();
+    currentDownload.committing=true;
+    const data={name:staging,version:manifest.version,selection,bytes,count,resources:entries.length,downloadedAt:new Date().toISOString()};
     // The pointer changes only after every response is validated and written.
     await (await caches.open(META)).put(POINTER,new Response(JSON.stringify(data)));
     staging=null;
     if(previous&&previous.name!==data.name)await caches.delete(previous.name).catch(()=>{});
     return data;
+  }catch(error){
+    if(signal.aborted)throw Error('ELP_CANCELLED');
+    throw error;
   }finally{
     if(staging)await caches.delete(staging).catch(()=>{});
+    currentDownload=null;
     busy=false;
   }
 }
@@ -71,7 +86,7 @@ self.addEventListener('message',event=>{
   const send=data=>port.postMessage(data);
   event.waitUntil((async()=>{
     try{
-      const {type,selection}=event.data||{};
+      const {type,selection,id,expectedVersion}=event.data||{};
       if(type==='ELP_OFFLINE_STATUS')send({type:'complete',data:await status()});
       else if(type==='ELP_OFFLINE_ESTIMATE'){
         const response=await fetch('/offline-manifest.json',{cache:'no-store',credentials:'same-origin'});
@@ -80,7 +95,15 @@ self.addEventListener('message',event=>{
         const entries=policy.select(manifest,selection);
         send({type:'complete',data:{version:manifest.version,resources:entries.length,bytes:entries.reduce((n,e)=>n+e.bytes,0)}});
       }
-      else if(type==='ELP_OFFLINE_DOWNLOAD')send({type:'complete',data:await download(selection,send)});
+      else if(type==='ELP_OFFLINE_DOWNLOAD'){
+        if(typeof id!=='string'||!id)throw Error('Missing download ID');
+        send({type:'complete',data:await download(selection,send,id,expectedVersion)});
+      }
+      else if(type==='ELP_OFFLINE_CANCEL'){
+        const cancelled=!!currentDownload&&currentDownload.id===id&&!currentDownload.committing;
+        if(cancelled)currentDownload.controller.abort();
+        send({type:'complete',data:cancelled});
+      }
       else if(type==='ELP_OFFLINE_REMOVE'){
         if(busy)throw Error('Download already running');
         busy=true;

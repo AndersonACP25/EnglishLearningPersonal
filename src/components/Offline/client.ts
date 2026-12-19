@@ -4,6 +4,7 @@ type Operations={
   ELP_OFFLINE_ESTIMATE:Estimate;
   ELP_OFFLINE_DOWNLOAD:Pack;
   ELP_OFFLINE_REMOVE:null;
+  ELP_OFFLINE_CANCEL:boolean;
 };
 export function supported(){return typeof window!=='undefined'&&window.isSecureContext&&'serviceWorker' in navigator&&'caches' in window&&typeof MessageChannel!=='undefined';}
 async function controller():Promise<ServiceWorker>{
@@ -19,7 +20,7 @@ async function controller():Promise<ServiceWorker>{
     change();
   });
 }
-export async function request<K extends keyof Operations>(type:K,selection?:Selection,onProgress?:(value:Progress)=>void):Promise<Operations[K]>{
+export async function request<K extends keyof Operations>(type:K,selection?:Selection,onProgress?:(value:Progress)=>void,options?:{id?:string;expectedVersion?:string}):Promise<Operations[K]>{
   const sw=await controller();
   return new Promise((resolve,reject)=>{
     const channel=new MessageChannel();
@@ -35,6 +36,6 @@ export async function request<K extends keyof Operations>(type:K,selection?:Sele
     };
     channel.port1.onmessageerror=()=>{close();reject(Error('Invalid offline response'));};
     reset();
-    try{sw.postMessage({type,selection},[channel.port2]);}catch(error){close();reject(error);}
+    try{sw.postMessage({type,selection,...options},[channel.port2]);}catch(error){close();reject(error);}
   });
 }
