@@ -1006,5 +1006,122 @@
   },
   "elp.lastUpdated": {
     "message": "Last updated"
+  },
+  "offline.title": {
+    "message": "Offline content"
+  },
+  "offline.intro": {
+    "message": "Download lessons and practice without an Internet connection."
+  },
+  "offline.languages": {
+    "message": "Languages"
+  },
+  "offline.blocks": {
+    "message": "Learning sections"
+  },
+  "offline.all": {
+    "message": "Select all"
+  },
+  "offline.none": {
+    "message": "Deselect sections"
+  },
+  "offline.fundamentals": {
+    "message": "Fundamentals"
+  },
+  "offline.present-communication": {
+    "message": "Present tense and communication"
+  },
+  "offline.pronunciation": {
+    "message": "Phonetics and pronunciation"
+  },
+  "offline.verb-tenses": {
+    "message": "Verb tenses"
+  },
+  "offline.grammar": {
+    "message": "Grammar and structures"
+  },
+  "offline.vocabulary": {
+    "message": "Everyday vocabulary"
+  },
+  "offline.professional-english": {
+    "message": "Professional English"
+  },
+  "offline.tools": {
+    "message": "Interactive tools"
+  },
+  "offline.toolsNote": {
+    "message": "The translator requires Internet; audio depends on installed voices."
+  },
+  "offline.estimate": {
+    "message": "Estimated size"
+  },
+  "offline.resources": {
+    "message": "Resources"
+  },
+  "offline.download": {
+    "message": "Download content"
+  },
+  "offline.replace": {
+    "message": "Replace download"
+  },
+  "offline.remove": {
+    "message": "Remove download"
+  },
+  "offline.installed": {
+    "message": "Package available offline"
+  },
+  "offline.empty": {
+    "message": "No downloaded package yet."
+  },
+  "offline.waiting": {
+    "message": "Preparing offline storage…"
+  },
+  "offline.unsupported": {
+    "message": "Offline storage is unavailable in this browser or development mode. Use the production build via HTTPS or localhost."
+  },
+  "offline.network": {
+    "message": "Offline. You can view your package, but downloads and estimates need Internet."
+  },
+  "offline.failed": {
+    "message": "The operation could not be completed. Check your connection and available space, then try again."
+  },
+  "offline.retry": {
+    "message": "Check again"
+  },
+  "offline.progress": {
+    "message": "Downloading resources…"
+  },
+  "offline.done": {
+    "message": "Download complete."
+  },
+  "offline.removed": {
+    "message": "Package removed. Your study data is preserved."
+  },
+  "offline.confirm": {
+    "message": "Remove the downloaded package? Your favorites, highlights and progress will remain."
+  },
+  "offline.confirmReplace": {
+    "message": "The selection will replace your current package after a successful download. Continue?"
+  },
+  "offline.note": {
+    "message": "Shared resources and JavaScript files for selected languages are included. Size is approximate; the browser may reclaim storage. Keep this screen open while downloading."
+  },
+  "offline.choose": {
+    "message": "Select at least one language and one section or the tools."
+  },
+  "offline.estimating": {
+    "message": "Calculating size…"
+  },
+  "offline.unknown": {
+    "message": "Unavailable"
+  },
+  "offline.savedSelection": {
+    "message": "Saved content"
+  },
+  "offline.spanish": {
+    "message": "Spanish"
+  },
+  "offline.english": {
+    "message": "English"
   }
 }

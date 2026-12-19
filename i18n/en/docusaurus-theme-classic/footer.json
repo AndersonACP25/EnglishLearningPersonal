@@ -52,5 +52,8 @@
   },
   "link.item.label.Recursos": {
     "message": "Resources"
+  },
+  "link.item.label.Contenido offline": {
+    "message": "Offline content"
   }
 }

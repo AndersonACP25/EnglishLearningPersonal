@@ -255,3 +255,7 @@ Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de l
 ## Offline Learning 2.1 — infraestructura (fase 1)
 
 El build genera `build/offline-manifest.json` con rutas reales, recursos estáticos, tamaño y SHA-256 por archivo para ES/EN. El service worker admite mensajes ELP_OFFLINE_STATUS, ELP_OFFLINE_DOWNLOAD y ELP_OFFLINE_REMOVE mediante MessageChannel. Las descargas se preparan en una caché temporal y se activan mediante un puntero únicamente al completarse; una descarga fallida mantiene el paquete anterior. No se borran datos de estudio ni caché de navegación. Se incluyen todos los chunks JS del idioma seleccionado y recursos compartidos; elegir bloques reduce HTML, no necesariamente JS. La interfaz de descarga, medición en dispositivo, cancelación y pruebas de modo avión quedan pendientes. No usar npm start para probar PWA; usar npm run preview:local. El navegador puede eliminar cachés por presión de almacenamiento.
+
+### Gestor de descargas (fase 2)
+
+Abrir Herramientas → Contenido offline (`/offline`, `/en/offline`) desde la versión compilada. Elegir idiomas y bloques, consultar la estimación del mismo motor que descarga, y descargar o reemplazar el paquete. La eliminación solo afecta el paquete explícito; conserva caché runtime y preferencias de estudio. La estimación suma bytes del inventario, no el coste de alias ni sobrecarga de almacenamiento. Mantener la pantalla abierta; no se promete descarga en segundo plano. Cancelación y actualización automática pendientes de fase 4. Pruebas reales sin red pendientes de fase 5.

@@ -43,6 +43,7 @@ async function download(selection,send){
     staging=PACK+manifest.version+'-'+crypto.randomUUID();
     const target=await caches.open(staging);
     let bytes=0,done=0,count=0;
+    const totalBytes=entries.reduce((n,e)=>n+e.bytes,0);
     // Sequential requests deliberately limit peak memory and network pressure.
     for(const entry of entries){
       const response=await fetch(entry.url,{cache:'reload',credentials:'same-origin'});
@@ -50,7 +51,7 @@ async function download(selection,send){
       const keys=entry.group==='assets'? [entry.url]:policy.aliases(entry.url);
       for(const key of keys){await target.put(key,response.clone());count++;}
       bytes+=entry.bytes;done++;
-      send({type:'progress',done,total:entries.length,bytes,totalBytes:entries.reduce((n,e)=>n+e.bytes,0)});
+      send({type:'progress',done,total:entries.length,bytes,totalBytes});
     }
     const data={name:staging,version:manifest.version,selection,bytes,count,resources:entries.length};
     // The pointer changes only after every response is validated and written.
@@ -71,6 +72,13 @@ self.addEventListener('message',event=>{
     try{
       const {type,selection}=event.data||{};
       if(type==='ELP_OFFLINE_STATUS')send({type:'complete',data:await status()});
+      else if(type==='ELP_OFFLINE_ESTIMATE'){
+        const response=await fetch('/offline-manifest.json',{cache:'no-store',credentials:'same-origin'});
+        if(!response.ok)throw Error('Manifest unavailable');
+        const manifest=policy.validate(await response.json());
+        const entries=policy.select(manifest,selection);
+        send({type:'complete',data:{version:manifest.version,resources:entries.length,bytes:entries.reduce((n,e)=>n+e.bytes,0)}});
+      }
       else if(type==='ELP_OFFLINE_DOWNLOAD')send({type:'complete',data:await download(selection,send)});
       else if(type==='ELP_OFFLINE_REMOVE'){
         if(busy)throw Error('Download already running');

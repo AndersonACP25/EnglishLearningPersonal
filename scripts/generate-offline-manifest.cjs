@@ -43,7 +43,7 @@ async function generate(root){
   }
   for(const lang of ['es','en']){
     const prefix=lang==='en'?'/en':'';
-    for(const route of ['/','/buscar','/flashcards','/conjugaciones','/ejercicios','/favoritos']){
+    for(const route of ['/','/buscar','/flashcards','/conjugaciones','/ejercicios','/favoritos','/offline']){
       if(!entries.some(x=>x.lang===lang&&x.url.replace(/\/$/,'')===(prefix+route).replace(/\/$/,'')))throw new Error('Missing offline route: '+prefix+route);
     }
     for(const group of groups){
