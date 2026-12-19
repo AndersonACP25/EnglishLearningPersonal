@@ -148,8 +148,16 @@ describe('Internacionalización inicial', () => {
     cy.visit('/');
     cy.get('.navbar a[href="/en/"]').first().should('exist');
     cy.get('.navbar a[href="/en/"]').first().click({force:true});
-    cy.location('pathname').should('match', /^\\/en\\/?$/);
+    cy.location('pathname').should('match', /^\/en\/?$/);
     cy.contains('h1', 'Learn English.').should('be.visible');
     cy.get('.navbar a[href="/"]').should('exist');
+  });
+  it('muestra la fotografía del autor en ambos idiomas', () => {
+    for (const route of ['/acerca', '/en/acerca']) {
+      cy.visit(route);
+      cy.get('.elp-author-avatar img[alt="Anderson Castillo"]').scrollIntoView().should('be.visible').and($img => {
+        expect($img[0].naturalWidth).to.be.greaterThan(0);
+      });
+    }
   });
 });
