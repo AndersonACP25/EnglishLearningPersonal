@@ -9,7 +9,7 @@ Alcance acordado: mejoras seleccionadas por el propietario, por fases. Mantener 
 | 3 | Tags nativos, categorías y filtros combinados | 3.2 implementada: 69/69 etiquetadas; CI pendiente |
 | 4 | Tabs, última actualización y SEO | Implementada; CI pendiente |
 | 5 | Acerca del proyecto, autor y novedades | CI #127 exitoso |
-| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.4.1 implementada; CI #133 validó 6.3.3 |
+| 6 | Internacionalización: interfaz y estrategia de traducción gradual | 6.4.2 implementada; CI #135 validó 6.4.1 |
 | 7 | Highlight persistente por lección | Pendiente |
 | 8 | Validación y cierre | Pendiente |
 
@@ -86,3 +86,7 @@ CI #133 exitoso. Se traducen las nueve categorías de navegación lateral, las 5
 ### Estabilización CI #134
 
 La compilación inglesa detectó referencias relativas a la guía de estudio desde nueve documentos de respaldo que permanecen en español. Se corrigen las once referencias con Link nativo a la ruta pública /study-guide, conservando el fragmento original del cronograma mediante un identificador explícito en la guía inglesa. Se mantiene la validación estricta de enlaces; no se cambia contenido educativo. Pendiente CI del nuevo SHA.
+
+## Fase 6.4.2 — auditoría bilingüe
+
+CI #135 exitoso. Se localiza el filtro del sidebar y sus estados accesibles, se corrige el aviso de la presentación inglesa y se documenta la regla de enlaces entre árboles traducidos. Dos pruebas CORE comprueban paridad de 53 tags y favoritos canónicos; dos E2E cubren filtro lateral, ancla del cronograma y persistencia de flashcards y modo de estudio entre idiomas. Se mantienen 69 lecciones originales y sus datos educativos. Cierre de implementación de la interfaz, no de la traducción editorial integral. Pendiente nuevo CI, revisión visual y versionado del lockfile Cypress.

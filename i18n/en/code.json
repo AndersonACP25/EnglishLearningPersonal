@@ -934,5 +934,26 @@
   },
   "study.revealLabel": {
     "message": "Reveal hidden content"
+  },
+  "sidebar.filter": {
+    "message": "Filter lessons"
+  },
+  "sidebar.placeholder": {
+    "message": "e.g. 23, present…"
+  },
+  "sidebar.filterLabel": {
+    "message": "Filter lessons in menu"
+  },
+  "sidebar.match.one": {
+    "message": "1 match"
+  },
+  "sidebar.match.other": {
+    "message": "{count} matches"
+  },
+  "sidebar.clear": {
+    "message": "Clear"
+  },
+  "sidebar.empty": {
+    "message": "No matching lessons."
   }
 }

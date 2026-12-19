@@ -18,7 +18,7 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 - src/css/custom.css: tokens y estilos globales; *.module.css: estilos específicos. Evitar CSS inline y reglas globales innecesarias.
 - static/ y src/client/: recursos públicos, manifest y service worker. No cachear datos privados ni consultas de terceros.
 - Respetar SSR: no acceder a window, localStorage, navigator o speechSynthesis durante renderizado del servidor. Manejar ausencia de API, errores, carga y estados vacíos.
-- Preservar rutas públicas, slugs explícitos e identificadores de tarjetas. Docusaurus puede quitar prefijos numéricos de los nombres de archivos: comprobar permalink real, no deducirlo únicamente del nombre. Preferir enlaces Markdown relativos entre documentos.
+- Preservar rutas públicas, slugs explícitos e identificadores de tarjetas. Docusaurus puede quitar prefijos numéricos de los nombres de archivos: comprobar permalink real, no deducirlo únicamente del nombre. Preferir enlaces Markdown relativos entre documentos del mismo árbol; cuando un documento tenga traducción independiente, utilizar Link de Docusaurus con la ruta pública localizada y conservar los IDs de anclas compartidas. Mantener claves de traducción estáticas y evitar duplicar lógica o contenido educativo.
 - Reutilizar funciones existentes y evitar nuevas dependencias, frameworks, backend o servicios sin justificación y autorización cuando amplíen el alcance.
 - Mantener responsive, modo claro/oscuro, navegación por teclado, etiquetas accesibles y mensajes de error comprensibles.
 

@@ -121,4 +121,27 @@ describe('Internacionalización inicial', () => {
     cy.location('pathname').should('include', '/en/novedades/de-apuntes-a-plataforma');
     cy.contains('h1', 'From personal notes to a learning platform').should('be.visible');
   });
+  it('localiza el filtro lateral y conserva el enlace al cronograma', () => {
+    cy.visit('/en/verb-tenses/');
+    cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('be.visible').type('55');
+    cy.get('.theme-doc-sidebar-container').contains('55 · Past Simple').should('be.visible');
+    cy.get('.theme-doc-sidebar-container').contains('button', 'Clear').click();
+    cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('have.value', '');
+    cy.get('.markdown').contains('a', 'cronograma complementario de tiempos verbales').click();
+    cy.location('pathname').should('match', /^\/en\/study-guide\/?$/);
+    cy.location('hash').should('eq', '#cronograma-complementario--tiempos-verbales');
+    cy.get('#cronograma-complementario--tiempos-verbales').should('exist');
+  });
+  it('comparte el progreso de flashcards y preferencias de estudio entre idiomas', () => {
+    cy.visit('/en/flashcards');
+    cy.contains('button', 'Start session').click();
+    cy.contains('button', 'Reveal answer').click();
+    cy.contains('button', 'I remembered').click();
+    cy.visit('/flashcards');
+    cy.contains('p', '1 marcadas como aprendidas en este dispositivo').should('be.visible');
+    cy.visit('/en/fundamentals/numeros');
+    cy.get('section[aria-label="Study mode"]').contains('button', 'Enable study mode').should('be.enabled').click();
+    cy.visit('/fundamentals/numeros');
+    cy.get('section[aria-label="Modo de estudio"]').contains('button', 'Volver a lectura').should('be.visible');
+  });
 });

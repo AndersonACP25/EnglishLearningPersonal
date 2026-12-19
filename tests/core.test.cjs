@@ -215,3 +215,24 @@ test('all 69 numbered lessons have native taxonomy tags',async()=>{
   assert.equal(present.length,4);
   assert.ok(searchDocuments(present,'perfect').length>=2);
 });
+
+// Translation contract: native tag keys, URLs and search labels must stay aligned.
+test('English taxonomy preserves all native tag keys and permalinks',()=>{
+  const fs=require('node:fs');
+  const read=file=>fs.readFileSync(path.resolve(__dirname,'..',file),'utf8');
+  const parse=source=>Object.fromEntries([...source.matchAll(/^([a-z-]+):\n  label: ("[^"]+")\n  permalink: (\/[^\n]+)$/gm)].map(m=>[m[1],{label:JSON.parse(m[2]),permalink:m[3]}]));
+  const es=parse(read('docs/tags.yml'));
+  const en=parse(read('i18n/en/docusaurus-plugin-content-docs/current/tags.yml'));
+  const messages=JSON.parse(read('i18n/en/code.json'));
+  assert.equal(Object.keys(es).length,53);
+  assert.deepEqual(Object.keys(en).sort(),Object.keys(es).sort());
+  for(const key of Object.keys(es)){
+    assert.equal(en[key].permalink,es[key].permalink,key);
+    assert.equal(en[key].label,messages['taxonomy.tag.'+key].message,key);
+  }
+});
+test('localized lesson favorites share the same canonical identity',()=>{
+  const {lessonFavorite}=load('src/components/Favorites/store.ts');
+  assert.deepEqual(lessonFavorite('Present Simple','/en/verb-tenses/present-simple/?q=1#top'),lessonFavorite('Present Simple','/verb-tenses/present-simple'));
+  assert.equal(lessonFavorite('Home','/en/').id,'lesson:/');
+});
