@@ -1,59 +1,116 @@
-/* ELP: caché ligera de recursos públicos del mismo origen. */
-const CACHE = 'elp-offline-v3';
-const PREFIX = 'elp-offline-';
-const OFFLINE = '/offline.html';
+/* ELP offline packs: explicit downloads, verified immutable resources, atomic activation. */
+importScripts('/offline-policy.js');
+const RUNTIME='elp-offline-v3';
+const META='elp-pack-meta-v1';
+const PACK='elp-pack-v1-';
+const POINTER='/__elp_pack_active__';
+const OFFLINE='/offline.html';
+const policy=self.ELPOffline;
+let busy=false;
+const cacheable=r=>r.ok&&r.type==='basic'&&!/\b(?:no-store|private)\b/i.test(r.headers.get('cache-control')||'');
+self.addEventListener('install',event=>event.waitUntil(caches.open(RUNTIME).then(c=>c.addAll([OFFLINE,'/img/elp-logo.svg','/img/icon-192.png','/manifest.webmanifest']))));
+self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 
-self.addEventListener('install', event => {
-  event.waitUntil(caches.open(CACHE).then(cache => cache.addAll([
-    OFFLINE, '/img/elp-logo.svg', '/img/icon-192.png', '/manifest.webmanifest'
-  ])));
-});
-
-self.addEventListener('activate', event => {
-  event.waitUntil((async () => {
-    const keys = await caches.keys();
-    await Promise.all(keys.filter(key => key.startsWith(PREFIX) && key !== CACHE).map(key => caches.delete(key)));
-    await self.clients.claim();
+async function active(){
+  const value=await (await caches.open(META)).match(POINTER);
+  if(!value)return null;
+  try{
+    const data=await value.json();
+    return typeof data.name==='string'&&data.name.startsWith(PACK)&&await caches.has(data.name)?data:null;
+  }catch{return null;}
+}
+async function status(){
+  const data=await active();
+  if(!data)return null;
+  const cache=await caches.open(data.name);
+  const keys=await cache.keys();
+  return keys.length===data.count?data:null;
+}
+async function digest(response){
+  return Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',await response.arrayBuffer())),b=>b.toString(16).padStart(2,'0')).join('');
+}
+async function download(selection,send){
+  if(busy)throw Error('Download already running');
+  busy=true;
+  let staging;
+  try{
+    const res=await fetch('/offline-manifest.json',{cache:'no-store',credentials:'same-origin'});
+    if(!res.ok)throw Error('Manifest unavailable');
+    const manifest=policy.validate(await res.json());
+    const entries=policy.select(manifest,selection);
+    if(!entries.length)throw Error('Empty download');
+    const previous=await active();
+    staging=PACK+manifest.version+'-'+crypto.randomUUID();
+    const target=await caches.open(staging);
+    let bytes=0,done=0,count=0;
+    // Sequential requests deliberately limit peak memory and network pressure.
+    for(const entry of entries){
+      const response=await fetch(entry.url,{cache:'reload',credentials:'same-origin'});
+      if(!cacheable(response)||new URL(response.url).origin!==self.location.origin||await digest(response.clone())!==entry.sha256)throw Error('Invalid resource: '+entry.url);
+      const keys=entry.group==='assets'? [entry.url]:policy.aliases(entry.url);
+      for(const key of keys){await target.put(key,response.clone());count++;}
+      bytes+=entry.bytes;done++;
+      send({type:'progress',done,total:entries.length,bytes,totalBytes:entries.reduce((n,e)=>n+e.bytes,0)});
+    }
+    const data={name:staging,version:manifest.version,selection,bytes,count,resources:entries.length};
+    // The pointer changes only after every response is validated and written.
+    await (await caches.open(META)).put(POINTER,new Response(JSON.stringify(data)));
+    staging=null;
+    if(previous&&previous.name!==data.name)await caches.delete(previous.name).catch(()=>{});
+    return data;
+  }finally{
+    if(staging)await caches.delete(staging).catch(()=>{});
+    busy=false;
+  }
+}
+self.addEventListener('message',event=>{
+  const port=event.ports[0];
+  if(!port)return;
+  const send=data=>port.postMessage(data);
+  event.waitUntil((async()=>{
+    try{
+      const {type,selection}=event.data||{};
+      if(type==='ELP_OFFLINE_STATUS')send({type:'complete',data:await status()});
+      else if(type==='ELP_OFFLINE_DOWNLOAD')send({type:'complete',data:await download(selection,send)});
+      else if(type==='ELP_OFFLINE_REMOVE'){
+        if(busy)throw Error('Download already running');
+        busy=true;
+        try{
+          await (await caches.open(META)).delete(POINTER);
+          for(const key of await caches.keys())if(key.startsWith(PACK))await caches.delete(key);
+          send({type:'complete',data:null});
+        }finally{busy=false;}
+      }else throw Error('Unknown offline operation');
+    }catch(error){send({type:'error',message:String(error.message||error)});}
   })());
 });
-
-const cacheable = response => response.ok && response.type === 'basic' &&
-  !/\b(?:no-store|private)\b/i.test(response.headers.get('cache-control') || '');
-
-async function remember(request, response) {
-  if (cacheable(response)) {
-    try { await (await caches.open(CACHE)).put(request, response.clone()); } catch {}
-  }
+async function remember(request,response){
+  if(cacheable(response))try{await (await caches.open(RUNTIME)).put(request,response.clone());}catch{}
   return response;
 }
-
-self.addEventListener('fetch', event => {
-  const request = event.request;
-  const url = new URL(request.url);
-  if (request.method !== 'GET' || url.origin !== self.location.origin || url.pathname.startsWith('/api/') || url.pathname === '/sw.js') return;
-
-  if (request.mode === 'navigate') {
-    event.respondWith((async () => {
-      try { return await remember(request, await fetch(request)); }
-      catch { return (await caches.match(request)) || (await caches.match(OFFLINE)) || Response.error(); }
-    })());
-    return;
+async function saved(request){
+  const pack=await active();
+  if(pack){
+    const cache=await caches.open(pack.name);
+    const match=await cache.match(request);
+    if(match)return match;
   }
-
-  if (!['script', 'style', 'image', 'font'].includes(request.destination)) return;
-  // Refresh mutable assets (e.g. logos); fingerprinted build assets remain cache-first.
-  const fingerprinted = /[.-][a-f0-9]{8,}(?:\.[^/]+)+$/i.test(url.pathname);
-  if (!fingerprinted) {
-    event.respondWith((async () => {
-      try { return await remember(request, await fetch(request)); }
-      catch { return (await caches.match(request)) || Response.error(); }
-    })());
-    return;
+  return (await caches.open(RUNTIME)).match(request);
+}
+self.addEventListener('fetch',event=>{
+  const req=event.request,url=new URL(req.url);
+  if(req.method!=='GET'||url.origin!==self.location.origin||url.pathname.startsWith('/api/')||['/sw.js','/offline-manifest.json','/offline-policy.js'].includes(url.pathname))return;
+  if(req.mode==='navigate'){
+    event.respondWith((async()=>{
+      try{return await remember(req,await fetch(req));}
+      catch{return await saved(req)||await (await caches.open(RUNTIME)).match(OFFLINE)||Response.error();}
+    })());return;
   }
-  event.respondWith((async () => {
-    const cached = await caches.match(request);
-    if (cached) return cached;
-    try { return await remember(request, await fetch(request)); }
-    catch { return Response.error(); }
+  if(!['script','style','image','font'].includes(req.destination))return;
+  const fingerprinted=/[.-][a-f0-9]{8,}(?:\.[^/]+)+$/i.test(url.pathname);
+  event.respondWith((async()=>{
+    if(fingerprinted){const cached=await saved(req);if(cached)return cached;}
+    try{return await remember(req,await fetch(req));}
+    catch{return await saved(req)||Response.error();}
   })());
 });

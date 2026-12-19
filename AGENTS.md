@@ -77,3 +77,6 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - Specs por flujo de usuario, con Arrange/Act/Assert y aserciones explícitas en el spec. Reutilizar acciones funcionales de `e2e/cypress/support/actions/` y selectores de `support/selectors.js`; reservar Custom Commands para flujos transversales.
 - No crear clases POM por defecto, ni exponer estado interno de React solo para automatizar. Las acciones de este proyecto operan por UI; los App Actions directos quedan reservados para preparación de estado cuando exista una API estable.
 - Preferir IDs/data-testid para controles, roles/labels y texto para comportamiento visible o i18n. Usar reintentos nativos, no waits fijos, mantener aislamiento y no esconder assertions de negocio en helpers.
+
+## Offline Learning
+- Generar inventario desde el build real, no desde slugs deducidos. Mantener archivos públicos de mismo origen, comprobar respuesta y hash, descargar a caché temporal antes de activar un paquete. Preservar paquete previo ante fallo y no borrar localStorage de estudio. No cachear API externa, secretos ni respuestas privadas. Validar navegación offline real y distinguir caché de descarga explícita.

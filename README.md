@@ -251,3 +251,7 @@ Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de l
 ## Vista previa bilingüe local
 
 `npm start` ejecuta Docusaurus en modo desarrollo para un único idioma. Para probar el selector ES/EN y evitar 404 al navegar entre idiomas, usar `npm run preview:local`, que compila y sirve ambos idiomas en http://localhost:3000/. Para hot reload en inglés, usar `npm run start -- --locale en`. El componente LastUpdated conserva las fechas reales de Git en producción y muestra 19/12/2026 como fecha de referencia en desarrollo, sin el texto de simulación. El sidebar oculta los prefijos numéricos visualmente, pero permite buscar por número y mantiene IDs y rutas.
+
+## Offline Learning 2.1 — infraestructura (fase 1)
+
+El build genera `build/offline-manifest.json` con rutas reales, recursos estáticos, tamaño y SHA-256 por archivo para ES/EN. El service worker admite mensajes ELP_OFFLINE_STATUS, ELP_OFFLINE_DOWNLOAD y ELP_OFFLINE_REMOVE mediante MessageChannel. Las descargas se preparan en una caché temporal y se activan mediante un puntero únicamente al completarse; una descarga fallida mantiene el paquete anterior. No se borran datos de estudio ni caché de navegación. Se incluyen todos los chunks JS del idioma seleccionado y recursos compartidos; elegir bloques reduce HTML, no necesariamente JS. La interfaz de descarga, medición en dispositivo, cancelación y pruebas de modo avión quedan pendientes. No usar npm start para probar PWA; usar npm run preview:local. El navegador puede eliminar cachés por presión de almacenamiento.
