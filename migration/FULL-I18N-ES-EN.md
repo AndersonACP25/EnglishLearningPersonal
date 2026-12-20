@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 14/19 |
+| Fundamentos | 15/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -45,3 +45,5 @@ Lote 9: lección 12, artículos a/an/the y artículo cero; conserva ejemplos bil
 CI #193 aprobado para la lección 12. Lote 10: lección 13, determinantes, posesivos y cantidades; conserva ejemplos bilingües, tablas y 27 ejercicios, con referencias conocidas adaptadas. Total editorial 13/69; nuevo CI y revisión integral pendientes.
 
 Lote 11: lección 14, pronombres objeto, conserva tablas, ejemplos bilingües y 25 ejercicios. Referencias conocidas adaptadas. Total editorial 14/69; CI pendiente.
+
+CI de la lección 14 aprobado según confirmación del usuario. Lote 12: lección 15, adjetivos, comparativos y superlativos; conserva tablas, ejemplos bilingües y 28 ejercicios. Ocho referencias conocidas adaptadas en seis documentos. Total editorial 15/69; nuevo CI y revisión integral pendientes.
