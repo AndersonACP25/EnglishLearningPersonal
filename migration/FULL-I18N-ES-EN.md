@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 12/19 |
+| Fundamentos | 13/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -41,3 +41,5 @@ Lote 7: lección 09, complementos de to be. Se mantienen las filas de tablas, 24
 CI #180 aprobado para lecciones 08–09; CI #183 aprobado con lección 10 (familia, 20 ejercicios). Lote 8: lecciones 10–11, familia y sustantivos/plurales, conserva tablas, ejemplos, IPA y 22 ejercicios más mini ejercicio de la lección 11. Total editorial 11/69. CI final y revisión integral pendientes. Cierre parcial para permitir publicar el fix offline ya fusionado en qa-env; no implica publicar v2.1.0.
 
 Lote 9: lección 12, artículos a/an/the y artículo cero; conserva ejemplos bilingües, tablas y 24 ejercicios. PR #26 fusionado a main; usuario confirma descarga y uso offline en Android. Nuevo CI y revisión de referencias pendientes. Total editorial: 12/69.
+
+CI #193 aprobado para la lección 12. Lote 10: lección 13, determinantes, posesivos y cantidades; conserva ejemplos bilingües, tablas y 27 ejercicios, con referencias conocidas adaptadas. Total editorial 13/69; nuevo CI y revisión integral pendientes.
