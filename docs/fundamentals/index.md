@@ -30,7 +30,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/to-be">To be: identidad, estados y existencia</Link>
 - <Link to="/fundamentals/complementos-to-be">Complementos de to be</Link>
 - <Link to="/fundamentals/familia">La familia</Link>
-- [Sustantivos y plurales](./11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">Sustantivos y plurales</Link>
 - [Artículos a, an y the](./12-articulos.md)
 - [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [Possessive Nouns: genitivo sajón](./50-possessive-nouns.md)
