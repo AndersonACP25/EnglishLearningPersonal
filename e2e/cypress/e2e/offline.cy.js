@@ -17,12 +17,17 @@ describe('Gestor offline',()=>{
     cy.viewport(390,844);
     cy.visit('/offline',{onBeforeLoad(win){
       Object.defineProperty(win.navigator,'onLine',{configurable:true,get:()=>false});
-      cy.stub(win.navigator.storage,'persisted').resolves(false);
-      cy.stub(win.navigator.storage,'persist').resolves(true);
+      Object.defineProperty(win.navigator,'storage',{configurable:true,value:{
+        estimate:()=>Promise.resolve({usage:0,quota:100000000}),
+        persisted:()=>Promise.resolve(false),
+        persist:()=>Promise.resolve(true)
+      }});
     }});
     cy.contains('h1','Contenido offline').should('be.visible');
     cy.contains('button','Solicitar almacenamiento persistente').should('be.enabled').click();
-    cy.get('main .alert').should('have.length.at.least',2).then($alerts=>{
+    cy.contains('main .alert','Almacenamiento persistente concedido.').should('be.visible');
+    cy.get('main .alert').should($alerts=>{
+      expect($alerts.length).to.be.at.least(2);
       const first=$alerts[0].getBoundingClientRect(),second=$alerts[1].getBoundingClientRect();
       expect(second.top-first.bottom).to.be.greaterThan(0);
     });
