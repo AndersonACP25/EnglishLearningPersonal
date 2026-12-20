@@ -17,19 +17,24 @@ describe('Gestor offline',()=>{
     cy.viewport(390,844);
     cy.visit('/offline',{onBeforeLoad(win){
       Object.defineProperty(win.navigator,'onLine',{configurable:true,get:()=>false});
-      Object.defineProperty(win.navigator,'storage',{configurable:true,value:{
-        estimate:()=>Promise.resolve({usage:0,quota:100000000}),
-        persisted:()=>Promise.resolve(false),
-        persist:()=>Promise.resolve(true)
-      }});
+      // Simular únicamente el fallo de comunicación del gestor; no depender
+      // de los permisos de persistencia del navegador de CI.
+      const original=win.ServiceWorker.prototype.postMessage;
+      win.ServiceWorker.prototype.postMessage=function(message,transfer){
+        if(message?.type==='ELP_OFFLINE_STATUS'&&transfer?.[0]){
+          transfer[0].postMessage({type:'error',message:'Simulated offline status failure'});
+          return;
+        }
+        return original.apply(this,arguments);
+      };
     }});
     cy.contains('h1','Contenido offline').should('be.visible');
-    cy.contains('button','Solicitar almacenamiento persistente').should('be.enabled').click();
-    cy.contains('main .alert','Almacenamiento persistente concedido.').should('be.visible');
-    cy.get('main .alert').should($alerts=>{
-      expect($alerts.length).to.be.at.least(2);
-      const first=$alerts[0].getBoundingClientRect(),second=$alerts[1].getBoundingClientRect();
-      expect(second.top-first.bottom).to.be.greaterThan(0);
+    cy.contains('main .alert--warning','Sin conexión').should('be.visible');
+    cy.contains('main .alert--danger','No se pudo completar la operación').should('be.visible');
+    cy.get('main').should($main=>{
+      const warning=$main.find('.alert--warning').first()[0].getBoundingClientRect();
+      const danger=$main.find('.alert--danger').first()[0].getBoundingClientRect();
+      expect(danger.top-warning.bottom,'separación vertical entre avisos').to.be.greaterThan(0);
     });
   });
   it('avisa de la desconexión y protege la traducción sin perder el texto',()=>{
