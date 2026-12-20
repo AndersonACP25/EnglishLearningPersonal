@@ -51,3 +51,5 @@ CI de la lección 14 aprobado según confirmación del usuario. Lote 12: lecció
 CI de la lección 15 aprobado según confirmación del usuario. Lote 13: lección 16, identificación y descripción de objetos; conserva 223 líneas de tablas, ejemplos bilingües y 28 ejercicios. Cinco referencias conocidas adaptadas en cuatro documentos. Total editorial 16/69; nuevo CI pendiente.
 
 CI #215 aprobado para la lección 16. Lote 14: lección 17, información personal, países y profesiones; conserva 291 líneas de tablas, ejemplos bilingües, 28 ejercicios y 17 actividades de repaso integrador. Cuatro referencias adaptadas en dos documentos. Total editorial 17/69; nuevo CI pendiente. Restan las lecciones 50 y 66 de Fundamentos.
+
+CI #218: enlace saliente de lección 17 al índice de Fundamentos, corregido con ruta /fundamentals ya utilizada por intro y guía EN. Mejora preventiva: modo --plan del guard i18n, prueba CORE de simulación de lote y reglas de revisión exhaustiva y commit atómico. CI del nuevo SHA pendiente; no se modifican las validaciones del build.

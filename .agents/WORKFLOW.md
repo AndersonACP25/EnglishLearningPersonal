@@ -32,3 +32,7 @@ En el PR incluir: alcance, decisiones, archivos o módulos afectados, validacion
 ## Ramas
 
 Crear ramas de trabajo desde qa-env y abrir PR hacia qa-env. Promover lotes estables por PR qa-env → main únicamente con autorización del propietario. La migración inicial de infraestructura se revisa contra main y se incorpora a qa-env antes de empezar nuevos lotes. El build de validate se comparte como artefacto de la misma ejecución con Cypress; conservar pruebas CORE, TypeScript, enlaces y offline.
+
+## Preflight editorial ES/EN
+
+Simular todas las lecciones del lote con `npm run check:i18n -- --plan <ruta.md> [otra-ruta.md]`. Resolver tanto enlaces entrantes como salientes, incluyendo índices. Verificar permalinks en el build o referencias públicas previamente comprobadas. En entorno remoto sin checkout, enumerar todos los Markdown/MDX del árbol Git recursivo y revisar el árbol EN efectivo por tandas antes de publicar; agrupar todos los cambios en un único árbol/commit. Ejecutar el guard sin plan y build cuando exista terminal; CI conserva su validación estricta. No avanzar con nuevas lecciones si el último CI del lote sigue fallando.

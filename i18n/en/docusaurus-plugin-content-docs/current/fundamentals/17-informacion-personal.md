@@ -671,5 +671,5 @@ If a skill needs more practice, return to the corresponding lesson before moving
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/articulos">12 · Articles</Link>
 - <Link to="/fundamentals/describir-objetos">16 · Asking about and describing objects</Link>
-- [Return to the Fundamentals index](./index.md)
+- <Link to="/fundamentals">Return to the Fundamentals index</Link>
 - <Link to="/vocabulary/jobs-occupations">69 · Jobs and Occupations</Link>
