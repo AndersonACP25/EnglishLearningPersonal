@@ -365,6 +365,6 @@ Describe cinco objetos de una habitación en singular y plural. Después, mencio
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
-- [10 · La familia](./10-familia.md)
+- <Link to="/fundamentals/familia">10 · La familia</Link>
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
