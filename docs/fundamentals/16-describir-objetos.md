@@ -29,7 +29,7 @@ Describir objetos es una habilidad que combina vocabulario y gramática. Permite
   <div lang="es"><strong>Español</strong><p>Una descripción de un objeto aporta información sobre su identidad, apariencia, ubicación, material, pertenencia o finalidad. En inglés podemos solicitar estos datos mediante preguntas y responder con sustantivos, adjetivos, medidas y otras expresiones.</p></div>
 </div>
 
-Aquí object significa objeto o cosa física o digital. No debe confundirse con object en gramática, que designa una función sintáctica estudiada en [Pronombres objeto](./14-pronombres-objeto.md).
+Aquí object significa objeto o cosa física o digital. No debe confundirse con object en gramática, que designa una función sintáctica estudiada en <Link to="/fundamentals/pronombres-objeto">Pronombres objeto</Link>.
 
 Para preguntar qué es algo, o confirmar de qué se trata, usamos This/That (singular) y These/Those (plural), junto con el verbo To Be.
 
@@ -522,5 +522,5 @@ Elige tres objetos que tengas cerca. Describe cada uno mediante cuatro o cinco f
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/articulos">12 · Artículos a, an y the</Link>
 - <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
-- [14 · Pronombres objeto](./14-pronombres-objeto.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
