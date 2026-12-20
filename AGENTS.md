@@ -38,9 +38,9 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 2. Preparar cambios coherentes completos, revisar el diff, referencias cruzadas, rutas, tipos, estados vacíos y comportamiento móvil.
 3. Cuando haya entorno de ejecución, ejecutar npm ci si corresponde, npm run typecheck y npm run build antes de publicar; ejecutar pruebas CORE existentes si aplican. No afirmar que se ejecutaron comandos no disponibles.
 4. Agrupar cambios relacionados antes de actualizar la rama. Evitar un push por archivo o por cambio parcial. Con Git local, pueden existir varios commits locales y un solo push; con API, preferir un árbol y commit atómicos para un lote. No reescribir historial ni usar force push sin autorización.
-5. Usar la misma rama/PR abierto para cambios del lote; si ya se fusionó, crear rama desde main y PR nuevo. No escribir directamente en main ni fusionar sin autorización.
-6. Revisar CI y Vercel del SHA más reciente; no confundir ejecuciones anteriores con la revisión actual. Si fallan, leer logs, corregir causa y agrupar el fix; no desactivar validaciones para aprobar.
-7. Informar qué se implementó, qué se verificó realmente y qué falta. Recomendar merge solo cuando CI y preview estén correctos y se haya realizado la validación funcional pertinente. Si no hay acceso a logs de Vercel, declarar el límite.
+5. Usar la misma rama/PR abierto para cambios del lote; si ya se fusionó, crear rama desde qa-env y PR nuevo hacia qa-env. Reservar PR qa-env → main para promoción de versión; la migración inicial de infraestructura es una excepción hacia main. No escribir directamente en main ni fusionar sin autorización.
+6. Revisar CI del SHA más reciente y Vercel solo cuando corresponda a producción; no confundir ejecuciones anteriores con la revisión actual. Si fallan, leer logs, corregir causa y agrupar el fix; no desactivar validaciones para aprobar.
+7. Informar qué se implementó, qué se verificó realmente y qué falta. Recomendar merge a qa-env solo con CI correcto y validación funcional pertinente; los previews de Vercel no son requisito. Promover a main mediante PR con regresión y verificar el despliegue después de la fusión. Si no hay acceso a logs de Vercel, declarar el límite.
 8. Actualizar README, skills, reglas y documentación afectada cuando cambien arquitectura, funciones, seguridad o flujo de trabajo.
 
 ## Calidad proporcional
@@ -90,3 +90,8 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - Mantener anclas existentes al traducir encabezados (IDs explícitos cuando cambien), revisar enlaces entre traducciones y documentos todavía no traducidos. Indexar la versión localizada con fallback al original; no duplicar resultados ni fuentes de flashcards. Preservar numeración interna y comprobar modo estudio, offline y navegación ES/EN.
 
 - Antes de publicar traducciones ejecutar `npm run check:i18n` sobre todo el árbol. Usar Link con rutas públicas verificadas en referencias entre documentos localizados y de fallback, en ambos sentidos. El control se ejecuta también antes del build; mantener `onBrokenLinks: 'throw'` como comprobación definitiva. No inventar rutas ni desactivar controles.
+
+## Ramas y despliegues
+- Desarrollo: ramas feat/*, fix/*, docs/* desde qa-env y PR hacia qa-env. Main es producción; promoción explícita por PR qa-env → main, sin fusionar automáticamente. Mantener ambas ramas sincronizadas cuando haya fixes de producción.
+- GitHub Actions valida PR y push a main y qa-env, conserva todas las pruebas y reutiliza el build validado como artefacto del mismo run para Cypress. No descargar builds de otros SHA ni eliminar comprobaciones.
+- Vercel: rama de producción main; deshabilitar despliegues Git de las demás ramas mediante vercel.json. No exigir un check Vercel de preview en QA. Revisar producción tras promover. No crear v2.1.0 hasta completar traducción y QA final.
