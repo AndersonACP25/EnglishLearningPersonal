@@ -525,7 +525,7 @@ Prepara cinco frases sobre tu jornada o una jornada ficticia de QA. Marca los ac
 ## Temas relacionados
 
 - <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
 - [29 · Vocales juntas](./29-vocales-juntas.md)
