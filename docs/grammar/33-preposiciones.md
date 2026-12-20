@@ -496,7 +496,7 @@ Describe tu habitación o una habitación ficticia. Después explica tu horario 
 ## Temas relacionados
 
 - <Link to="/fundamentals/hora">05 · La hora</Link>
-- [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - [24 · Rutinas](../present-communication/24-rutinas.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
 - [32 · El futuro en inglés](../verb-tenses/32-futuro.md)
