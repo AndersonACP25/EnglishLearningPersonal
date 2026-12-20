@@ -184,4 +184,16 @@ describe('Internacionalización inicial', () => {
     cy.visit('/fundamentals/ordinales');
     cy.contains('h1','Números ordinales').should('be.visible');
   });
+  it('localiza las lecciones de fechas y horarios y conserva su navegación',()=>{
+    cy.visit('/en/fundamentals/fechas');
+    cy.contains('h1','Days, months, years and dates').should('be.visible');
+    cy.contains('h2','Days of the week').should('be.visible');
+    cy.get('.markdown').contains('td','Monday').should('exist');
+    cy.get('.markdown').contains('a','Time, duration and schedules').should('have.attr','href','/en/fundamentals/hora').click();
+    cy.location('pathname').should('eq','/en/fundamentals/hora');
+    cy.contains('h1','Time, duration and schedules').should('be.visible');
+    cy.get('.markdown').contains('td','a quarter past three').should('exist');
+    cy.visit('/fundamentals/hora');
+    cy.contains('h1','La hora, duración y agenda').should('be.visible');
+  });
 });

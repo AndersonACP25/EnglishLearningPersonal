@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 3/19 |
+| Fundamentos | 5/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -21,3 +21,5 @@ CI #156: cuatro pruebas CORE fallaron porque el contexto de prueba no incluía i
 CI #157: CORE y typecheck superados; build EN falló al resolver enlaces Markdown entre archivos traducidos y no traducidos. Se reemplazan referencias afectadas por Link de Docusaurus con rutas públicas sin prefijo de idioma (localización nativa). Vercel también reporta fallo, logs internos no disponibles. En próximos lotes revisar enlaces entrantes y salientes antes de publicar. CI pendiente.
 
 CI #158 y Vercel: aprobados para la primera lección y corrección de enlaces. Lote 2: números (02) y ordinales (03), 170 y 118 líneas de tablas respectivamente, conservadas frente al original. Se adaptan referencias conocidas desde nueve documentos a Link localizado. Pendiente confirmar build y Cypress; búsqueda de código no devolvió resultados completos, por lo que no se garantiza haber detectado todas las referencias entrantes.
+
+CI #159 y Vercel aprobados. Lote 3: días, meses, años y fechas (04) y hora, duración y agenda (05), 159 y 170 líneas de tablas respectivamente, con paridad de filas frente a las fuentes. Se adaptan nueve documentos con enlaces conocidos y se añade una prueba de navegación localizada. Pendiente CI del nuevo lote. Correo electrónico (06) se deja para el siguiente lote.

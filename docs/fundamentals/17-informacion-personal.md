@@ -134,7 +134,7 @@ Para el teléfono en inglés, los números se dicen uno por uno: 202-555-0100 �
 
 Para dictar números de teléfono, pronuncia los dígitos individualmente y conserva los ceros iniciales. En algunos acentos se utilizan double y triple para dígitos repetidos, como double five; leerlos uno por uno también es claro. En correos electrónicos, distingue at, dot, dash y underscore.
 
-Repasa <Link to="/fundamentals/abecedario">Abecedario</Link>, <Link to="/fundamentals/numeros">Números</Link>, [Fechas](./04-fechas.md) y [Correo electrónico](./06-correo.md).
+Repasa <Link to="/fundamentals/abecedario">Abecedario</Link>, <Link to="/fundamentals/numeros">Números</Link>, <Link to="/fundamentals/fechas">Fechas</Link> y [Correo electrónico](./06-correo.md).
 
 ## Countries, Nationalities and Languages
 

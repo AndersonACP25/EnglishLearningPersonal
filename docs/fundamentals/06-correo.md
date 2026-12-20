@@ -543,6 +543,6 @@ Inventa una dirección con un punto y otra con un guion bajo. Dilas en inglés, 
 
 - <Link to="/fundamentals/abecedario">01 · Abecedario y sonidos de las letras</Link>
 - <Link to="/fundamentals/numeros">02 · Números, cantidades, decimales y porcentajes</Link>
-- [05 · La hora, duración y agenda](./05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)
 - [48 · Survival phrases para comunicarse](../professional-english/48-survival-phrases.md)

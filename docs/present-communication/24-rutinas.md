@@ -5,6 +5,8 @@ sidebar_position: 8
 description: Describe rutinas diarias, horarios, hábitos, frecuencia, pasatiempos y jornadas profesionales mediante ejemplos y práctica bilingüe.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Comunicación cotidiana</span><span>Inglés profesional</span>
 </div>
@@ -140,7 +142,7 @@ Una daily routine describe acciones habituales; por eso solemos usar Present Sim
 | after class | después de clase | She reviews her notes after class. |
 | during lunch | durante el almuerzo | I read during lunch. |
 
-Usa at con horas concretas, in con partes generales del día y on con días o partes de un día específico. At night es una expresión habitual. Repasa [La hora, duración y agenda](../fundamentals/05-hora.md).
+Usa at con horas concretas, in con partes generales del día y on con días o partes de un día específico. At night es una expresión habitual. Repasa <Link to="/fundamentals/hora">La hora, duración y agenda</Link>.
 
 ### Duración, inicio y final
 
@@ -557,7 +559,7 @@ Describe tu rutina o una rutina ficticia durante uno o dos minutos. Incluye al m
 
 ## Temas relacionados
 
-- [05 · La hora, duración y agenda](../fundamentals/05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - [13 · Determinantes, posesivos y cantidades](../fundamentals/13-determinantes-posesivos.md)
 - [18 · Have y has](./18-have-has.md)
 - [19 · Verbos comunes](./19-verbos-comunes.md)

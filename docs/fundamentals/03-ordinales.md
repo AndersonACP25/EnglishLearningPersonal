@@ -5,6 +5,8 @@ sidebar_position: 4
 description: Aprende a formar y utilizar ordinales en fechas, posiciones, pisos, instrucciones y situaciones profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática y práctica</span>
 </div>
@@ -178,7 +180,7 @@ Al expresar el día de un acontecimiento se suele utilizar on: on July fifth. En
 July 5 y July 5th son formas posibles en contextos distintos; en muchos estilos formales se prefiere July 5. No es obligatorio escribir el sufijo ordinal para que el día se lea como ordinal.
 :::
 
-Amplía este tema en la [lección de días, meses, años y fechas](./04-fechas.md).
+Amplía este tema en la <Link to="/fundamentals/fechas">lección de días, meses, años y fechas</Link>.
 
 ## Pisos, posiciones y clasificaciones
 
@@ -296,6 +298,6 @@ Describe los tres primeros pasos de una tarea habitual, tu fecha de cumpleaños 
 ## Temas relacionados
 
 - [02 · Números, cantidades, decimales y porcentajes](./02-numeros.md)
-- [04 · Días, meses, años y fechas](./04-fechas.md)
-- [05 · La hora, duración y agenda](./05-hora.md)
+- <Link to="/fundamentals/fechas">04 · Días, meses, años y fechas</Link>
+- <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)

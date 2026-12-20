@@ -399,7 +399,7 @@ Lee una cantidad pequeña, una grande, un precio, un decimal y una métrica de t
 
 - <Link to="/fundamentals/abecedario">01 · Abecedario y sonidos de las letras</Link>
 - [03 · Números ordinales](./03-ordinales.md)
-- [05 · La hora, duración y agenda](./05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - [41 · Pedir comida, precios y pagos](../vocabulary/41-pedir-comida.md)
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)
 - [66 · Basic Mathematics — Operaciones y vocabulario matemático](./66-matematicas-basicas.md)

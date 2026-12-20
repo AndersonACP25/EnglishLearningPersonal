@@ -23,8 +23,8 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/numeros">Números, cantidades, decimales y porcentajes</Link>
 - [Basic Mathematics — Matemáticas básicas en inglés](./66-matematicas-basicas.md)
 - <Link to="/fundamentals/ordinales">Números ordinales</Link>
-- [Días, meses, años y fechas](./04-fechas.md)
-- [La hora, duración y agenda](./05-hora.md)
+- <Link to="/fundamentals/fechas">Días, meses, años y fechas</Link>
+- <Link to="/fundamentals/hora">La hora, duración y agenda</Link>
 - [Correo electrónico y caracteres](./06-correo.md)
 - [Pronombres personales e indefinidos](./07-pronombres.md)
 - [To be: identidad, estados y existencia](./08-to-be.md)

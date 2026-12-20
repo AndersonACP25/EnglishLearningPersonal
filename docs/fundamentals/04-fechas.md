@@ -377,6 +377,6 @@ Imagina una agenda de trabajo ficticia para una semana. Di en inglés tres fecha
 
 - <Link to="/fundamentals/numeros">02 · Números, cantidades, decimales y porcentajes</Link>
 - <Link to="/fundamentals/ordinales">03 · Números ordinales</Link>
-- [05 · La hora, duración y agenda](./05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - [33 · Preposiciones de lugar, tiempo y movimiento](../grammar/33-preposiciones.md)
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)
