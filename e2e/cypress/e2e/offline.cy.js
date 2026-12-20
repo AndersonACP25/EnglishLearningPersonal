@@ -13,6 +13,20 @@ describe('Gestor offline',()=>{
     cy.contains('h1','Offline content').should('be.visible');
     offline.estimate();
   });
+  it('separa avisos consecutivos en móvil',()=>{
+    cy.viewport(390,844);
+    cy.visit('/offline',{onBeforeLoad(win){
+      Object.defineProperty(win.navigator,'onLine',{configurable:true,get:()=>false});
+      cy.stub(win.navigator.storage,'persisted').resolves(false);
+      cy.stub(win.navigator.storage,'persist').resolves(true);
+    }});
+    cy.contains('h1','Contenido offline').should('be.visible');
+    cy.contains('button','Solicitar almacenamiento persistente').should('be.enabled').click();
+    cy.get('main .alert').should('have.length.at.least',2).then($alerts=>{
+      const first=$alerts[0].getBoundingClientRect(),second=$alerts[1].getBoundingClientRect();
+      expect(second.top-first.bottom).to.be.greaterThan(0);
+    });
+  });
   it('avisa de la desconexión y protege la traducción sin perder el texto',()=>{
     cy.visit('/traductor',{onBeforeLoad(win){
       Object.defineProperty(win.navigator,'onLine',{configurable:true,get:()=>false});
