@@ -15,3 +15,8 @@
 .panel progress{display:block;width:100%;margin:.5rem 0;accent-color:var(--ifm-color-primary)}
 .panel button{margin-top:.75rem}
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
+
+.alerts{display:flex;flex-direction:column;gap:1rem;margin-block:1rem}
+.alerts:empty{display:none}
+.alerts > *{margin:0}
+.alerts button{display:block;margin-top:.75rem}

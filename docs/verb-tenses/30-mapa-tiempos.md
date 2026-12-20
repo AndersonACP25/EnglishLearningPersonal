@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Guía bilingüe de las doce formas verbales, tiempo y aspecto, auxiliares, estructuras, contrastes y práctica aplicada a QA.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Tiempos verbales</span><span>Teoría bilingüe</span><span>Guía de referencia</span><span>Inglés profesional</span>
 </div>
@@ -632,7 +634,7 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [18 · Have y has](../present-communication/18-have-has.md)
 - [21 · Do y does](../present-communication/21-do-does.md)
 - [23 · Presente simple](../present-communication/23-presente-simple.md)

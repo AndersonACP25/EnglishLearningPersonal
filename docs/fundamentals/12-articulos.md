@@ -5,6 +5,8 @@ sidebar_position: 13
 description: Aprende los artículos definidos e indefinidos, el artículo cero, sus reglas de pronunciación y su uso en contextos cotidianos y profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -79,7 +81,7 @@ Las siglas dependen de cómo se leen. SQL puede pronunciarse letra por letra (an
 A/an no identifica por sí solo un referente concreto para el oyente, aunque el hablante pueda saber exactamente a qué entidad se refiere.
 
 :::caution Restricción fundamental
-No utilices a/an directamente con un plural o un incontable en su sentido habitual: a books, an information. Utiliza books, some books, some information o a piece of information según el contexto. Repasa [Sustantivos y plurales](./11-sustantivos-plurales.md).
+No utilices a/an directamente con un plural o un incontable en su sentido habitual: a books, an information. Utiliza books, some books, some information o a piece of information según el contexto. Repasa <Link to="/fundamentals/sustantivos-plurales">Sustantivos y plurales</Link>.
 :::
 
 ## the — Definite Article
@@ -340,6 +342,6 @@ Describe cinco objetos de tu entorno. Introduce cada objeto con a/an cuando corr
 
 ## Temas relacionados
 
-- [09 · Complementos de to be](./09-complementos-to-be.md)
-- [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)

@@ -202,7 +202,7 @@ Family puede funcionar como sustantivo colectivo. My family is large es habitual
 | She is an only child. | Ella es hija única. |
 | Are they your parents? | ¿Son ellos tus padres? |
 
-Para presentar a varias personas, usa These are my siblings. This is my brother se utiliza para presentar a una sola. Consulta [To be](./08-to-be.md) para repasar la concordancia y las preguntas.
+Para presentar a varias personas, usa These are my siblings. This is my brother se utiliza para presentar a una sola. Consulta <Link to="/fundamentals/to-be">To be</Link> para repasar la concordancia y las preguntas.
 
 ## Have y Has: hablar de familiares
 
@@ -435,8 +435,8 @@ Crea un árbol genealógico ficticio con tres generaciones y describe seis relac
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
-- [08 · To be: identidad, estados y existencia](./08-to-be.md)
-- [09 · Complementos de to be](./09-complementos-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be: identidad, estados y existencia</Link>
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [18 · Have y Has](../present-communication/18-have-has.md)

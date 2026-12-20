@@ -5,6 +5,8 @@ sidebar_position: 2.1
 description: Domina el presente simple con conjugación, auxiliares, preguntas, estados, frecuencia, horarios, pronunciación y ejercicios.
 ---
 
+import Link from '@docusaurus/Link';
+
 import Tabs from '@theme/Tabs';
 import TabItem from '@theme/TabItem';
 
@@ -619,7 +621,7 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [18 · Have y has](../present-communication/18-have-has.md)
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
 - [21 · Do y does](../present-communication/21-do-does.md)

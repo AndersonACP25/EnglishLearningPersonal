@@ -5,6 +5,8 @@ sidebar_position: 2.2
 description: Domina el presente continuo, am/is/are, formación y pronunciación de -ing, acciones temporales, cambios, acuerdos futuros y contrastes.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
@@ -528,7 +530,7 @@ Esta sesión puede sustituir parte del repaso general o distribuirse en varios d
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [23 · Presente simple](../present-communication/23-presente-simple.md)
 - [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)

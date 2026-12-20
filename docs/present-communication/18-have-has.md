@@ -99,7 +99,7 @@ Un grupo nominal singular también utiliza has: The server has enough memory. Un
 | I have a question. | Tengo una pregunta. |
 | I am cold. | Tengo frío. |
 
-No traduzcas automáticamente tener como have. El inglés utiliza be para edad, hambre, sed y muchas sensaciones. Repasa [To be](../fundamentals/08-to-be.md).
+No traduzcas automáticamente tener como have. El inglés utiliza be para edad, hambre, sed y muchas sensaciones. Repasa <Link to="/fundamentals/to-be">To be</Link>.
 
 ## Negación
 
@@ -412,8 +412,8 @@ Describe tres pertenencias, una relación familiar y dos actividades diarias. Lu
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
-- [08 · To be](../fundamentals/08-to-be.md)
-- [10 · La familia](../fundamentals/10-familia.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
+- <Link to="/fundamentals/familia">10 · La familia</Link>
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [21 · Do y does](./21-do-does.md)
 - [23 · Presente simple](./23-presente-simple.md)

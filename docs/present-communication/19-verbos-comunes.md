@@ -212,7 +212,7 @@ Be tiene también am y are en presente. Los auxiliares modales como can no añad
 El sonido final importa más que la ortografía. Writes termina en /s/ porque write acaba en /t/; reads termina en /z/ porque read acaba en /d/ en presente. Does se pronuncia habitualmente /dʌz/ en su forma fuerte, no como do más una terminación regular. Has se pronuncia /hæz/ en su forma clara.
 
 :::tip Práctica de pronunciación
-Escucha y repite work/works, read/reads y watch/watches. Las dos primeras parejas no añaden una sílaba al verbo; watches sí añade una. Repasa también las terminaciones de [Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md).
+Escucha y repite work/works, read/reads y watch/watches. Las dos primeras parejas no añaden una sílaba al verbo; watches sí añade una. Repasa también las terminaciones de <Link to="/fundamentals/sustantivos-plurales">Sustantivos y plurales</Link>.
 :::
 
 ## Construcción de oraciones

@@ -5,6 +5,8 @@ sidebar_position: 5
 description: Aprende vocabulario de viviendas, habitaciones, mobiliario, electrodomésticos, tareas domésticas y descripciones con práctica bilingüe.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Inglés cotidiano</span><span>Preposiciones de lugar</span>
 </div>
@@ -644,8 +646,8 @@ Una estrategia complementaria consiste en colocar etiquetas temporales en objeto
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [16 · Descripción de objetos](../fundamentals/16-describir-objetos.md)
 - [24 · Rutinas](../present-communication/24-rutinas.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)

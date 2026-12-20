@@ -5,6 +5,8 @@ sidebar_position: 10
 description: Aprende el presente continuo, am/is/are, reglas de -ing, acciones en progreso, situaciones temporales y planes futuros.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Tiempos verbales</span><span>Gramática esencial</span>
 </div>
@@ -452,7 +454,7 @@ Explica qué estás haciendo ahora o describe una escena ficticia. Utiliza seis 
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [18 · Have y has](./18-have-has.md)
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [21 · Do y does](./21-do-does.md)

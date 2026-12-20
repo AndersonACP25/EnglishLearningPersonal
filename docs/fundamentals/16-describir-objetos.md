@@ -5,6 +5,8 @@ sidebar_position: 17
 description: Aprende a identificar, describir, comparar y localizar objetos en inglés, con vocabulario visual, preguntas, conversaciones y ejemplos de QA.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Comunicación cotidiana</span><span>Práctica oral</span>
 </div>
@@ -515,9 +517,9 @@ Elige tres objetos que tengas cerca. Describe cada uno mediante cuatro o cinco f
 
 ## Temas relacionados
 
-- [08 · To be](./08-to-be.md)
-- [09 · Complementos de to be](./09-complementos-to-be.md)
-- [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)

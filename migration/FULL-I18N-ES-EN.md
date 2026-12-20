@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 7/19 |
+| Fundamentos | 11/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -33,3 +33,9 @@ CI #162: la prueba del validador superó sus aserciones, pero la limpieza del fi
 CI #163 y Vercel aprobados. Lote 4: correo electrónico y caracteres (06); se restaura una fila del símbolo dólar que contenía una copia duplicada de la primera sección, y se emplea example.com para el ejemplo ficticio. Se preservan 15 tablas (163 líneas) y 16 ejercicios. Se inspeccionaron los 73 documentos de fallback para referencias inline hacia 06-correo.md; tres referencias en dos archivos se convierten a Link localizado. Pendiente ejecutar check:i18n, build y Cypress en CI del nuevo SHA.
 
 CI #164 y Vercel aprobados. Lote 5: pronombres personales e indefinidos (07), 23 tablas (167 líneas), 20 ejercicios y corrección de referencias entrantes en diez documentos tras inspeccionar los 72 documentos de fallback. Pendiente CI del nuevo SHA.
+
+Lote 6: lección 08, To be. Conserva las filas de tablas, 27 ejercicios, respuestas y ejemplos bilingües; adapta referencias localizadas conocidas. CI y revisión de anclas pendientes.
+
+Lote 7: lección 09, complementos de to be. Se mantienen las filas de tablas, 24 ejercicios y respuestas, y se adaptan referencias conocidas. CI y revisión integral de enlaces pendientes.
+
+CI #180 aprobado para lecciones 08–09; CI #183 aprobado con lección 10 (familia, 20 ejercicios). Lote 8: lecciones 10–11, familia y sustantivos/plurales, conserva tablas, ejemplos, IPA y 22 ejercicios más mini ejercicio de la lección 11. Total editorial 11/69. CI final y revisión integral pendientes. Cierre parcial para permitir publicar el fix offline ya fusionado en qa-env; no implica publicar v2.1.0.
