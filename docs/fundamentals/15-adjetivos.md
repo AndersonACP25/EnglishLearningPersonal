@@ -525,7 +525,7 @@ Compara dos computadoras ficticias utilizando cinco adjetivos y tres estructuras
 ## Temas relacionados
 
 - <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
-- [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [16 · Preguntar y describir objetos](./16-describir-objetos.md)
