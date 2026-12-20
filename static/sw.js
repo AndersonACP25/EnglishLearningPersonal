@@ -10,7 +10,7 @@ const policy=self.ELPOffline;
 let busy=false;
 let currentDownload=null;
 const cacheable=r=>r.ok&&r.type==='basic'&&!/\b(?:no-store|private)\b/i.test(r.headers.get('cache-control')||'');
-self.addEventListener('install',event=>event.waitUntil(caches.open(RUNTIME).then(c=>c.addAll([OFFLINE,OFFLINE_EN,'/img/elp-logo.svg','/img/icon-192.png','/manifest.webmanifest']))));
+self.addEventListener('install',event=>event.waitUntil(caches.open(RUNTIME).then(c=>c.addAll([OFFLINE,OFFLINE_EN,'/img/elp-logo.svg','/img/icon-192.png','/manifest.webmanifest'])).then(()=>self.skipWaiting())));
 self.addEventListener('activate',event=>event.waitUntil(self.clients.claim()));
 
 async function active(){
