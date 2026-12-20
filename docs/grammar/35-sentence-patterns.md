@@ -558,7 +558,7 @@ Elige cinco verbos frecuentes y crea una frase para cada uno. Añade un detalle 
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres</Link>
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
 - [27 · Adverbios](../present-communication/27-adverbios-percepcion.md)

@@ -5,6 +5,8 @@ sidebar_position: 2.1
 description: Aprende have, has, have got y has got para posesión, relaciones, salud, disponibilidad, actividades, preguntas, negaciones y diferencias regionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Verbos esenciales</span><span>Práctica</span>
 </div>
@@ -599,7 +601,7 @@ Es una propuesta opcional; no modifica el cronograma obligatorio.
 - [18 · Have y has](./18-have-has.md)
 - [21 · Do y does](./21-do-does.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [50 · Possessive Nouns](../fundamentals/50-possessive-nouns.md)
 - [53 · Present Perfect](../verb-tenses/53-present-perfect.md)
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)

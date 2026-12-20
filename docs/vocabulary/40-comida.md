@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Aprende vocabulario de alimentos, comidas, bebidas, cantidades, sabores, preparación y gastronomía dominicana con ejemplos y práctica bilingüe.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Inglés cotidiano</span><span>Gastronomía dominicana</span>
 </div>
@@ -624,7 +626,7 @@ Selecciona diez alimentos de uso habitual, tres verbos de preparación y tres ex
 
 ## Temas relacionados
 
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [15 · Adjetivos](../fundamentals/15-adjetivos.md)
 - [18 · Have y has](../present-communication/18-have-has.md)
 - [20 · Imperativo](../present-communication/20-imperativo.md)

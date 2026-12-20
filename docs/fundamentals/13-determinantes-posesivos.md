@@ -217,7 +217,7 @@ Whose puede acompañar al sustantivo o aparecer independientemente: Whose is thi
 
 Some es frecuente en afirmaciones y ofrecimientos: I have some questions. Would you like some water? Any es frecuente en preguntas y negaciones: Do you have any questions? I don’t have any. En afirmaciones, any puede significar cualquiera: Choose any file.
 
-How many + plural contable: How many tests are there? How much + incontable: How much time do you need? La existencia con there is y there are se explica en [To be](./08-to-be.md); los cuantificadores se amplían en Patrones de vocabulario.
+How many + plural contable: How many tests are there? How much + incontable: How much time do you need? La existencia con there is y there are se explica en <Link to="/fundamentals/to-be">To be</Link>; los cuantificadores se amplían en Patrones de vocabulario.
 
 ### Cuantificadores por tipo de sustantivo
 
@@ -239,7 +239,7 @@ How many + plural contable: How many tests are there? How much + incontable: How
 | less | — | less time | menos |
 | more | more tests | more time | más |
 
-Consulta [Sustantivos y plurales](./11-sustantivos-plurales.md) para repasar la diferencia entre contables e incontables.
+Consulta <Link to="/fundamentals/sustantivos-plurales">Sustantivos y plurales</Link> para repasar la diferencia entre contables e incontables.
 
 ### Some y Any en contexto
 
@@ -483,8 +483,8 @@ Señala objetos cercanos y lejanos utilizando this, that, these y those. Despué
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
-- [10 · La familia](./10-familia.md)
-- [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
+- <Link to="/fundamentals/familia">10 · La familia</Link>
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
 

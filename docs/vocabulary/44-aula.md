@@ -5,6 +5,8 @@ sidebar_position: 6
 description: Aprende materiales escolares, vocabulario universitario, instrucciones, evaluaciones, presentaciones y comunicación académica en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Inglés académico</span><span>Formación profesional</span>
 </div>
@@ -681,7 +683,7 @@ Identifica diez materiales de estudio, cinco acciones académicas y cinco expres
 
 ## Temas relacionados
 
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [20 · Imperativo](../present-communication/20-imperativo.md)
 - [24 · Rutinas](../present-communication/24-rutinas.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)

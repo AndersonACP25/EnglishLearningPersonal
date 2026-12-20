@@ -5,6 +5,8 @@ sidebar_position: 7
 description: Aprende el presente simple, sus estructuras, usos, concordancia, expresiones de frecuencia y diferencias con el presente continuo.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Tiempos verbales</span><span>Gramática esencial</span>
 </div>
@@ -422,7 +424,7 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [18 · Have y has](./18-have-has.md)
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [20 · El imperativo](./20-imperativo.md)
