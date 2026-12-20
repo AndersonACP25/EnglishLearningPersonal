@@ -27,3 +27,5 @@ CI #159 y Vercel aprobados. Lote 3: días, meses, años y fechas (04) y hora, du
 CI #160: build EN detectó cuatro referencias pendientes en complementos de to be, matemáticas básicas y lugares. Corregidas con Link localizado; no se desactiva la validación. El siguiente lote deberá revisar referencias entrantes de todo el árbol mediante una comprobación automatizada antes del build, en lugar de depender de búsquedas parciales. Nuevo CI pendiente.
 
 CI #161 y Vercel aprobados. Control preventivo: `npm run check:i18n` inspecciona todo el árbol efectivo EN y detecta enlaces Markdown inline relativos entre documentos traducidos y fallback, indicando archivo y línea. Se ejecuta antes del build, con fixture CORE de referencias entrantes/salientes, anclas, código y documentos huérfanos. El build estricto se conserva. No se afirma cobertura de toda sintaxis Markdown ni ejecución local. Próximo lote editorial: correo electrónico (06).
+
+CI #162: la prueba del validador superó sus aserciones, pero la limpieza del fixture llamaba a fs.rm sin callback. Se reemplaza por fs.rmSync, coherente con la creación y lectura síncronas del fixture. Nuevo CI pendiente.

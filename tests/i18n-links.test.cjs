@@ -27,5 +27,5 @@ test('i18n guard identifies incoming and outgoing links across translation trees
     assert.deepEqual(inspect(root),[]);
     put(en+'orphan.md','Missing source');
     assert.match(inspect(root)[0].reason,/no canonical source/);
-  } finally {fs.rm(root,{recursive:true,force:true});}
+  } finally {fs.rmSync(root,{recursive:true,force:true});}
 });
