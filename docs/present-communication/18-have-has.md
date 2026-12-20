@@ -413,7 +413,7 @@ Describe tres pertenencias, una relación familiar y dos actividades diarias. Lu
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [10 · La familia](../fundamentals/10-familia.md)
+- <Link to="/fundamentals/familia">10 · La familia</Link>
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [21 · Do y does](./21-do-does.md)
 - [23 · Presente simple](./23-presente-simple.md)
