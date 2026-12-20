@@ -5,6 +5,8 @@ sidebar_position: 4
 description: Aprende los siete patrones de cláusula, orden de palabras, complementos y estructuras reutilizables para conversar y escribir en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Construcción de oraciones</span><span>Inglés profesional</span>
 </div>
@@ -555,7 +557,7 @@ Elige cinco verbos frecuentes y crea una frase para cada uno. Añade un detalle 
 
 ## Temas relacionados
 
-- [07 · Pronombres](../fundamentals/07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres</Link>
 - [08 · To be](../fundamentals/08-to-be.md)
 - [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)

@@ -402,7 +402,7 @@ Describe tu lugar de estudio utilizando una frase nominal, dos adjetivos y dos e
 
 ## Temas relacionados
 
-- [07 · Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - [08 · To be: identidad, estados y existencia](./08-to-be.md)
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)

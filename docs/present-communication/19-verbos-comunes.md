@@ -5,6 +5,8 @@ sidebar_position: 3
 description: Aprende los verbos comunes, la tercera persona del presente, sus terminaciones, pronunciación, patrones y usos cotidianos y profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Verbos esenciales</span><span>Pronunciación</span>
 </div>
@@ -478,7 +480,7 @@ Selecciona diez verbos de las tablas. Construye una frase con I y otra con she p
 
 ## Temas relacionados
 
-- [07 · Pronombres personales](../fundamentals/07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
 - [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
 - [18 · Have y has](./18-have-has.md)
 - [20 · Imperativo](./20-imperativo.md)

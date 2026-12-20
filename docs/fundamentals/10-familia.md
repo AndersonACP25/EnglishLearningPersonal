@@ -5,6 +5,8 @@ sidebar_position: 11
 description: Aprende el vocabulario familiar, los parentescos, los posesivos y las estructuras para describir relaciones en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Vocabulario cotidiano</span>
 </div>
@@ -238,7 +240,7 @@ Los determinantes posesivos indican una relación con una persona o entidad. Se 
 | we | our | our grandparents | nuestros abuelos |
 | they | their | their children | sus hijos |
 
-His y her dependen de la persona que posee o mantiene la relación, no del género de la persona mencionada después. His sister significa la hermana de él; her brother, el hermano de ella. Repasa [Pronombres](./07-pronombres.md) y [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md).
+His y her dependen de la persona que posee o mantiene la relación, no del género de la persona mencionada después. His sister significa la hermana de él; her brother, el hermano de ella. Repasa <Link to="/fundamentals/pronombres">Pronombres</Link> y [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md).
 
 ## Possessive 's — Genitivo sajón
 
@@ -432,7 +434,7 @@ Crea un árbol genealógico ficticio con tres generaciones y describe seis relac
 
 ## Temas relacionados
 
-- [07 · Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - [08 · To be: identidad, estados y existencia](./08-to-be.md)
 - [09 · Complementos de to be](./09-complementos-to-be.md)
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)

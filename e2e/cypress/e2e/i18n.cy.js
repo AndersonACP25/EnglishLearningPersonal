@@ -207,4 +207,12 @@ describe('Internacionalización inicial', () => {
     cy.visit('/fundamentals/correo');
     cy.contains('h1','Correo electrónico y caracteres').should('be.visible');
   });
+  it('localiza pronombres y conserva ejemplos bilingües',()=>{
+    cy.visit('/en/fundamentals/pronombres');
+    cy.contains('h1','Personal and indefinite pronouns').should('be.visible');
+    cy.get('.markdown').contains('td','Everyone is ready.').should('exist');
+    cy.get('.markdown').contains('td','Todos están listos.').should('exist');
+    cy.visit('/fundamentals/pronombres');
+    cy.contains('h1','Pronombres personales e indefinidos').should('be.visible');
+  });
 });

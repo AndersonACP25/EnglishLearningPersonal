@@ -667,7 +667,7 @@ Si alguna habilidad necesita más práctica, vuelve a la lección correspondient
 
 - <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
 - <Link to="/fundamentals/correo">06 · Correo electrónico y caracteres</Link>
-- [07 · Pronombres personales](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
 - [08 · To be](./08-to-be.md)
 - [12 · Artículos](./12-articulos.md)
 - [16 · Preguntar y describir objetos](./16-describir-objetos.md)

@@ -26,7 +26,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/fechas">Días, meses, años y fechas</Link>
 - <Link to="/fundamentals/hora">La hora, duración y agenda</Link>
 - <Link to="/fundamentals/correo">Correo electrónico y caracteres</Link>
-- [Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">Pronombres personales e indefinidos</Link>
 - [To be: identidad, estados y existencia](./08-to-be.md)
 - [Complementos de to be](./09-complementos-to-be.md)
 - [La familia](./10-familia.md)

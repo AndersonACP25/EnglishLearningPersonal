@@ -5,6 +5,8 @@ sidebar_position: 15
 description: Aprende los pronombres objeto, objetos directos e indirectos, preposiciones y diferencias con los pronombres sujeto y posesivos.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -223,7 +225,7 @@ Her puede ser objeto en I know her o determinante posesivo en her report. His pu
 
 Cuando sujeto y objeto se refieren a la misma persona, muchos verbos requieren reflexivo: He introduced himself. En He introduced him, normalmente se entiende que presentó a otra persona. No uses reflexivos como sustitutos formales de me o I: Please contact me, no Please contact myself.
 
-Consulta [Pronombres personales](./07-pronombres.md) y [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md) para repasar las formas anteriores.
+Consulta <Link to="/fundamentals/pronombres">Pronombres personales</Link> y [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md) para repasar las formas anteriores.
 
 ## Pronombres en preguntas y respuestas
 
@@ -378,7 +380,7 @@ Elige cinco objetos o personas ficticias. Construye una frase con sus nombres y 
 
 ## Temas relacionados
 
-- [07 · Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - [08 · To be](./08-to-be.md)
 - [09 · Complementos de to be](./09-complementos-to-be.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
