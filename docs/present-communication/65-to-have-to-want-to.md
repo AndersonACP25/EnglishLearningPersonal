@@ -5,6 +5,8 @@ sidebar_position: 2.2
 description: Aprende to como marca de infinitivo y preposición, have to, want to, need to, to frente a for, modales y patrones verbales con práctica bilingüe.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Gramática aplicada</span><span>Práctica</span>
 </div>
@@ -229,7 +231,7 @@ Cuando deseas que otra persona realice una acción, puedes utilizar want + prono
 | We want them to review the report. | Queremos que revisen el informe. |
 | I want the application to display a message. | Quiero que la aplicación muestre un mensaje. |
 
-No uses I want that you help me como traducción literal del patrón habitual español. Emplea you, him, her, us o them en función de objeto, no he, she, we o they. Repasa [Pronombres objeto](../fundamentals/14-pronombres-objeto.md).
+No uses I want that you help me como traducción literal del patrón habitual español. Emplea you, him, her, us o them en función de objeto, no he, she, we o they. Repasa <Link to="/fundamentals/pronombres-objeto">Pronombres objeto</Link>.
 
 Want puede sonar directo al hablar con otra persona. Could you review the report? o I'd like you to review the report suelen ser alternativas adecuadas, según el contexto.
 
