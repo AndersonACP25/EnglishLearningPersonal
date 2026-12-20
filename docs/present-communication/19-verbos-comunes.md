@@ -481,7 +481,7 @@ Selecciona diez verbos de las tablas. Construye una frase con I y otra con she p
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
-- [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - [18 · Have y has](./18-have-has.md)
 - [20 · Imperativo](./20-imperativo.md)
 - [21 · Do y does](./21-do-does.md)
