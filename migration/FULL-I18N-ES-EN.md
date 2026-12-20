@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 8/19 |
+| Fundamentos | 9/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -35,3 +35,5 @@ CI #163 y Vercel aprobados. Lote 4: correo electrónico y caracteres (06); se re
 CI #164 y Vercel aprobados. Lote 5: pronombres personales e indefinidos (07), 23 tablas (167 líneas), 20 ejercicios y corrección de referencias entrantes en diez documentos tras inspeccionar los 72 documentos de fallback. Pendiente CI del nuevo SHA.
 
 Lote 6: lección 08, To be. Conserva las filas de tablas, 27 ejercicios, respuestas y ejemplos bilingües; adapta referencias localizadas conocidas. CI y revisión de anclas pendientes.
+
+Lote 7: lección 09, complementos de to be. Se mantienen las filas de tablas, 24 ejercicios y respuestas, y se adaptan referencias conocidas. CI y revisión integral de enlaces pendientes.
