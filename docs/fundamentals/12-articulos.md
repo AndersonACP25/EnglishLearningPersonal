@@ -5,6 +5,8 @@ sidebar_position: 13
 description: Aprende los artículos definidos e indefinidos, el artículo cero, sus reglas de pronunciación y su uso en contextos cotidianos y profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -340,6 +342,6 @@ Describe cinco objetos de tu entorno. Introduce cada objeto con a/an cuando corr
 
 ## Temas relacionados
 
-- [09 · Complementos de to be](./09-complementos-to-be.md)
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
