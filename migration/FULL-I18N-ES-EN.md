@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 5/19 |
+| Fundamentos | 6/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -29,3 +29,5 @@ CI #160: build EN detectó cuatro referencias pendientes en complementos de to b
 CI #161 y Vercel aprobados. Control preventivo: `npm run check:i18n` inspecciona todo el árbol efectivo EN y detecta enlaces Markdown inline relativos entre documentos traducidos y fallback, indicando archivo y línea. Se ejecuta antes del build, con fixture CORE de referencias entrantes/salientes, anclas, código y documentos huérfanos. El build estricto se conserva. No se afirma cobertura de toda sintaxis Markdown ni ejecución local. Próximo lote editorial: correo electrónico (06).
 
 CI #162: la prueba del validador superó sus aserciones, pero la limpieza del fixture llamaba a fs.rm sin callback. Se reemplaza por fs.rmSync, coherente con la creación y lectura síncronas del fixture. Nuevo CI pendiente.
+
+CI #163 y Vercel aprobados. Lote 4: correo electrónico y caracteres (06); se restaura una fila del símbolo dólar que contenía una copia duplicada de la primera sección, y se emplea example.com para el ejemplo ficticio. Se preservan 15 tablas (163 líneas) y 16 ejercicios. Se inspeccionaron los 73 documentos de fallback para referencias inline hacia 06-correo.md; tres referencias en dos archivos se convierten a Link localizado. Pendiente ejecutar check:i18n, build y Cypress en CI del nuevo SHA.

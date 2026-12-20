@@ -130,126 +130,7 @@ La tabla anterior conserva las aproximaciones del manual original. Son ayudas pa
 | --- | --- | --- |
 | `+` | plus sign | signo más |
 | `=` | equals sign | signo igual |
-| `---
-title: "06 · Correo electrónico y caracteres"
-sidebar_position: 7
-description: Aprende a dictar correos, pronunciar símbolos, leer direcciones web y comunicarte por email en inglés.
----
-
-<div className="elp-lesson-tags">
-  <span>Fundamentos</span><span>Teoría bilingüe</span><span>Comunicación digital</span>
-</div>
-
-Saber decir tu correo electrónico en voz alta (por teléfono, en una entrevista o dictándolo a alguien) es una habilidad muy práctica. Cada símbolo tiene un nombre en inglés que debes memorizar.
-
-## Objetivos de aprendizaje
-
-- Identificar las partes de una dirección de correo electrónico.
-- Pronunciar y distinguir símbolos especiales en inglés.
-- Dictar correos, nombres de usuario y direcciones web con precisión.
-- Comprender el vocabulario de una bandeja de correo.
-- Redactar mensajes breves y profesionales.
-- Comunicar rutas, nombres de archivos y caracteres en situaciones de QA.
-
-## Definition — Definición
-
-<div className="elp-definition-pair">
-  <div lang="en"><strong>English</strong><p>Email is a way of sending and receiving digital messages over a network. An email address identifies a mailbox and usually consists of a local part, an at sign and a domain.</p></div>
-  <div lang="es"><strong>Español</strong><p>El correo electrónico es un medio de comunicación que permite enviar y recibir mensajes digitales a través de una red. Una dirección de correo identifica un buzón y normalmente se compone de una parte local, una arroba y un dominio.</p></div>
-</div>
-
-La palabra email puede referirse al servicio o a un mensaje individual. Email address se refiere específicamente a la dirección. Username identifica al usuario de un sistema y no necesariamente coincide con su correo.
-
-## Vocabulario base
-
-| Inglés | Pronunciación | Español |
-| --- | --- | --- |
-| email / e-mail | ímeil | correo electrónico |
-| email address | ímeil ádres | dirección de correo |
-| username | iúsernéim | nombre de usuario |
-| password | pásuord | contraseña |
-| inbox | ínbaks | bandeja de entrada |
-| to send / to receive | tu send / tu risív | enviar / recibir |
-| attachment | atáchment | archivo adjunto |
-| subject | sábyekt | asunto |
-
-### Elementos de un mensaje
-
-| Inglés | Español | Función |
-| --- | --- | --- |
-| Sender | Remitente | Persona o sistema que envía el mensaje. |
-| Recipient | Destinatario | Persona que recibe el mensaje. |
-| To | Para | Destinatarios principales. |
-| CC / carbon copy | Copia | Destinatarios adicionales visibles. |
-| BCC / blind carbon copy | Copia oculta | Destinatarios cuyas direcciones se ocultan a los demás. |
-| Subject line | Línea de asunto | Describe brevemente el tema. |
-| Message body | Cuerpo del mensaje | Contenido principal. |
-| Greeting | Saludo | Apertura del mensaje. |
-| Closing | Despedida | Cierre del mensaje. |
-| Signature | Firma | Información identificativa al final. |
-| Attachment | Archivo adjunto | Archivo que acompaña al mensaje. |
-| Link | Enlace | Referencia a una página o recurso. |
-
-### Acciones y estados del correo
-
-| Inglés | Español | Ejemplo en inglés |
-| --- | --- | --- |
-| Compose | Redactar | Compose a new email. |
-| Reply | Responder | Reply to the sender. |
-| Reply all | Responder a todos | Check before using Reply all. |
-| Forward | Reenviar | Forward the message to the team. |
-| Attach | Adjuntar | Attach the report. |
-| Download | Descargar | Download the attachment. |
-| Draft | Borrador | Save the message as a draft. |
-| Sent | Enviado | Check your sent messages. |
-| Unread | No leído | Mark the email as unread. |
-| Spam / junk mail | Correo no deseado | Check your spam folder. |
-| Archive | Archivar | Archive the conversation. |
-| Delete | Eliminar | Delete the message. |
-
-## Anatomy of an email address — Partes de una dirección
-
-<div className="learning-example">
-
-**student.name@example.com**
-
-- **student.name** — local part (parte local).
-- **@** — at sign (arroba).
-- **example.com** — domain (dominio).
-- **.com** — top-level domain o TLD (dominio de nivel superior).
-
-</div>
-
-El dominio ayuda a identificar el sistema de correo que recibe los mensajes. La parte local identifica el buzón dentro de ese dominio. No todos los proveedores aplican las mismas reglas de nombres, puntos o alias. No conviene alterar una dirección sin confirmación.
-
-:::note Privacidad
-Todos los ejemplos nuevos utilizan dominios reservados como example.com, example.org o example.net y datos ficticios. Nunca practiques dictando contraseñas reales, códigos de acceso o información privada.
-:::
-
-## Caracteres comunes y su pronunciación
-
-| Símbolo | Se dice | Pronunciación |
-| --- | --- | --- |
-| `@` | at | at |
-| `.` | dot | dat |
-| `-` | dash / hyphen | dash / háifen |
-| `_` | underscore | ánderskor |
-| `/` | slash | slash |
-| `\` | backslash | bákslash |
-| `#` | hashtag / pound sign | háshtag / páund sáin |
-| `&` | ampersand / "and" | ámpersand |
-| `%` | percent sign | persént sáin |
-| `*` | asterisk / star | ásterisk / star |
-| `!` | exclamation point/mark | eksclaméishon póint |
-| `?` | question mark | kuéschon mark |
-| `:` | colon | cólon |
-| `;` | semicolon | sémicolon |
-| `()` | parentheses | parénzesis |
-| `""` | quotation marks | cuotéishon marks |
-| www | double-u, double-u, double-u | dábliu, dábliu, dábliu |
-| .com | dot com | dat com |
-
- | dollar sign | signo de dólar |
+| `$` | dollar sign | signo de dólar |
 | `~` | tilde | virgulilla |
 | `^` | caret | acento circunflejo |
 | `\|` | vertical bar / pipe | barra vertical |
@@ -285,7 +166,7 @@ Un hyphen es un guion corto; dash es un nombre más general que también se empl
 ## Cómo dictar un correo en voz alta
 
 - `english.student25@example.com` → "english dot student two five at example dot com" (ejemplo ficticio).
-- `qa_team-support@company.com` → "q-a underscore team dash support at company dot com".
+- `qa_team-support@example.com` → "q-a underscore team dash support at example dot com".
 
 ### Dictado paso a paso
 

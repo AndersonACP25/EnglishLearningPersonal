@@ -25,7 +25,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/ordinales">Números ordinales</Link>
 - <Link to="/fundamentals/fechas">Días, meses, años y fechas</Link>
 - <Link to="/fundamentals/hora">La hora, duración y agenda</Link>
-- [Correo electrónico y caracteres](./06-correo.md)
+- <Link to="/fundamentals/correo">Correo electrónico y caracteres</Link>
 - [Pronombres personales e indefinidos](./07-pronombres.md)
 - [To be: identidad, estados y existencia](./08-to-be.md)
 - [Complementos de to be](./09-complementos-to-be.md)

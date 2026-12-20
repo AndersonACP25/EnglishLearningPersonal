@@ -196,4 +196,15 @@ describe('Internacionalización inicial', () => {
     cy.visit('/fundamentals/hora');
     cy.contains('h1','La hora, duración y agenda').should('be.visible');
   });
+  it('localiza correo electrónico y conserva los caracteres y la navegación',()=>{
+    cy.visit('/en/fundamentals/correo');
+    cy.contains('h1','Email and special characters').should('be.visible');
+    cy.get('.markdown').contains('td','dollar sign').should('exist');
+    cy.get('.markdown').contains('a','The alphabet and letter sounds').first().should('have.attr','href','/en/fundamentals/abecedario');
+    cy.visit('/en/fundamentals');
+    cy.get('.markdown').contains('a','Correo electrónico y caracteres').should('have.attr','href','/en/fundamentals/correo').click();
+    cy.contains('h1','Email and special characters').should('be.visible');
+    cy.visit('/fundamentals/correo');
+    cy.contains('h1','Correo electrónico y caracteres').should('be.visible');
+  });
 });
