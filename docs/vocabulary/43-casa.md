@@ -648,7 +648,7 @@ Una estrategia complementaria consiste en colocar etiquetas temporales en objeto
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [16 · Descripción de objetos](../fundamentals/16-describir-objetos.md)
+- <Link to="/fundamentals/describir-objetos">16 · Descripción de objetos</Link>
 - [24 · Rutinas](../present-communication/24-rutinas.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
