@@ -239,7 +239,7 @@ How many + plural contable: How many tests are there? How much + incontable: How
 | less | — | less time | menos |
 | more | more tests | more time | más |
 
-Consulta [Sustantivos y plurales](./11-sustantivos-plurales.md) para repasar la diferencia entre contables e incontables.
+Consulta <Link to="/fundamentals/sustantivos-plurales">Sustantivos y plurales</Link> para repasar la diferencia entre contables e incontables.
 
 ### Some y Any en contexto
 
@@ -484,7 +484,7 @@ Señala objetos cercanos y lejanos utilizando this, that, these y those. Despué
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - <Link to="/fundamentals/familia">10 · La familia</Link>
-- [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
 
