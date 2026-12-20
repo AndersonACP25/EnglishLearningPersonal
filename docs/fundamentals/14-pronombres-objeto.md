@@ -381,6 +381,6 @@ Elige cinco objetos o personas ficticias. Construye una frase con sus nombres y 
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
-- [08 · To be](./08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [09 · Complementos de to be](./09-complementos-to-be.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
