@@ -101,7 +101,7 @@ Las respuestas cortas reutilizan el auxiliar y ajustan el pronombre a la perspec
 | We don't have any questions. | No tenemos preguntas. |
 | The browser doesn't display any results. | El navegador no muestra resultados. |
 
-Any es frecuente en negaciones que expresan ausencia total. Never ya tiene sentido negativo: She never works on Sundays, no She doesn't never work on Sundays en inglés estándar general. Repasa [Determinantes y cantidades](../fundamentals/13-determinantes-posesivos.md).
+Any es frecuente en negaciones que expresan ausencia total. Never ya tiene sentido negativo: She never works on Sundays, no She doesn't never work on Sundays en inglés estándar general. Repasa <Link to="/fundamentals/determinantes-posesivos">Determinantes y cantidades</Link>.
 
 ## WH questions — Preguntas informativas
 
