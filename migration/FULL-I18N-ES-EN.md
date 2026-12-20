@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 17/19 |
+| Fundamentos | 18/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -53,3 +53,5 @@ CI de la lección 15 aprobado según confirmación del usuario. Lote 13: lecció
 CI #215 aprobado para la lección 16. Lote 14: lección 17, información personal, países y profesiones; conserva 291 líneas de tablas, ejemplos bilingües, 28 ejercicios y 17 actividades de repaso integrador. Cuatro referencias adaptadas en dos documentos. Total editorial 17/69; nuevo CI pendiente. Restan las lecciones 50 y 66 de Fundamentos.
 
 CI #218: enlace saliente de lección 17 al índice de Fundamentos, corregido con ruta /fundamentals ya utilizada por intro y guía EN. Mejora preventiva: modo --plan del guard i18n, prueba CORE de simulación de lote y reglas de revisión exhaustiva y commit atómico. CI del nuevo SHA pendiente; no se modifican las validaciones del build.
+
+CI #219 aprobado. Lote 15: lección 50, Possessive Nouns, 40 ejercicios, tablas y ejemplos bilingües. Inspección del árbol efectivo EN (81 documentos) por tandas: cuatro referencias entrantes en tres archivos y tres salientes adaptadas. Commit atómico; build y guard completos pendientes de CI. Total editorial 18/69.

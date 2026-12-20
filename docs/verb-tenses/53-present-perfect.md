@@ -5,6 +5,8 @@ sidebar_position: 2.3
 description: Aprende have y has con participio pasado, experiencias, resultados actuales, for, since, already, yet y contrastes con el pasado simple.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Participios</span><span>Práctica</span>
 </div>
@@ -116,7 +118,7 @@ El núcleo del sujeto determina la concordancia. List es singular aunque users o
 | It's been updated. | It has been updated. |
 | Alex's report is ready. | Genitivo: el informe de Alex. |
 
-La contracción 's puede corresponder a is o has; también existe la marca de genitivo 's. Determina su función mediante la estructura y el contexto. Repasa [Possessive Nouns](../fundamentals/50-possessive-nouns.md).
+La contracción 's puede corresponder a is o has; también existe la marca de genitivo 's. Determina su función mediante la estructura y el contexto. Repasa <Link to="/fundamentals/possessive-nouns">Possessive Nouns</Link>.
 
 ## Negative — Negaciones
 

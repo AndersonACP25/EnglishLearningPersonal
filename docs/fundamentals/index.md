@@ -33,7 +33,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/sustantivos-plurales">Sustantivos y plurales</Link>
 - <Link to="/fundamentals/articulos">Artículos a, an y the</Link>
 - <Link to="/fundamentals/determinantes-posesivos">Determinantes, posesivos y cantidades</Link>
-- [Possessive Nouns: genitivo sajón](./50-possessive-nouns.md)
+- <Link to="/fundamentals/possessive-nouns">Possessive Nouns: genitivo sajón</Link>
 - <Link to="/fundamentals/pronombres-objeto">Pronombres objeto</Link>
 - <Link to="/fundamentals/adjetivos">Adjetivos, comparativos y superlativos</Link>
 - <Link to="/fundamentals/describir-objetos">Preguntar y describir objetos</Link>
