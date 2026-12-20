@@ -243,7 +243,7 @@ El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, 
 
 ## Internacionalización progresiva
 
-Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, pie de página, portada, presentación, guía de estudio, novedades y las ocho interfaces interactivas cuentan con traducción inglesa. Se conservan las explicaciones originales de las 69 lecciones y los datos educativos bilingües. El catálogo de etiquetas mantiene sus claves y rutas. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
+Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, pie de página, portada, presentación, guía de estudio, novedades y las ocho interfaces interactivas cuentan con traducción inglesa. Las traducciones completas de las 69 lecciones se incorporan progresivamente; las pendientes conservan las explicaciones originales. Los datos educativos bilingües se conservan. El catálogo de etiquetas mantiene sus claves y rutas. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
 
 ## Resaltados de lectura
 
@@ -274,4 +274,8 @@ El gestor separa modelo, cliente MessageChannel, estado React, almacenamiento, t
 
 ### Calidad y límites
 
-CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupción del origen HTTP aislado, apertura de una lección no visitada, Flashcards y persistencia tras eliminar paquete. Esto no equivale a validar modo avión, reinicio de PWA, cancelación, actualización entre despliegues o cuota real en móvil. Ver [checklist manual](migration/OFFLINE-QA-CHECKLIST.md) y [roadmap](migration/OFFLINE-LEARNING-2.1.md). El preview Vercel del SHA probado alcanzó el límite de compilaciones; no se confirma despliegue en producción. La traducción de títulos individuales y explicaciones de las 69 lecciones queda pendiente editorial independiente.
+CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupción del origen HTTP aislado, apertura de una lección no visitada, Flashcards y persistencia tras eliminar paquete. Esto no equivale a validar modo avión, reinicio de PWA, cancelación, actualización entre despliegues o cuota real en móvil. Ver [checklist manual](migration/OFFLINE-QA-CHECKLIST.md) y [roadmap](migration/OFFLINE-LEARNING-2.1.md). El preview Vercel del SHA probado alcanzó el límite de compilaciones; no se confirma despliegue en producción. La traducción de títulos y explicaciones avanza en el roadmap editorial ES/EN.
+
+### Validación de enlaces i18n
+
+`npm run check:i18n` revisa los enlaces Markdown relativos entre el árbol localizado EN y los documentos de fallback, en ambas direcciones, antes de compilar. Indica archivo, línea y destino; no modifica archivos. Usar `Link` de Docusaurus con la ruta pública verificada para corregirlos. El control es específico de enlaces inline y no sustituye al build estricto, que comprueba rutas y referencias renderizadas.

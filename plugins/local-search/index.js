@@ -38,11 +38,19 @@ function parseDocument(source, relativePath) {
 module.exports = function localSearchPlugin(context) {
   return {
     name: 'elp-local-search',
-    getPathsToWatch() { return [path.join(context.siteDir, 'docs', '**', '*.{md,mdx}')]; },
+    getPathsToWatch() { return [path.join(context.siteDir, 'docs', '**', '*.{md,mdx}'), path.join(context.siteDir, 'i18n', 'en', 'docusaurus-plugin-content-docs', 'current', '**', '*.{md,mdx}')]; },
     async loadContent() {
       const root = path.join(context.siteDir, 'docs');
       const files = await walk(root);
-      return Promise.all(files.map(async file => parseDocument(await fs.readFile(file, 'utf8'), path.relative(root, file).split(path.sep).join('/'))));
+      return Promise.all(files.map(async file => {
+        const relative = path.relative(root, file);
+        let source = await fs.readFile(file, 'utf8');
+        if (context.i18n?.currentLocale === 'en') {
+          try {source = await fs.readFile(path.join(context.siteDir, 'i18n', 'en', 'docusaurus-plugin-content-docs', 'current', relative), 'utf8');}
+          catch (error) {if (error.code !== 'ENOENT') throw error;}
+        }
+        return parseDocument(source, relative.split(path.sep).join('/'));
+      }));
     },
     async contentLoaded({content, actions}) {
       const index = await actions.createData('search-index.json', JSON.stringify({version: 3, documents: content}));

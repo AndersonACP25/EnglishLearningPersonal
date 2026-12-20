@@ -5,6 +5,8 @@ sidebar_position: 10
 description: Aprende a construir oraciones con to be y complementos nominales, adjetivales y expresiones de lugar y tiempo.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -189,7 +191,7 @@ The server is here. / The meeting is tomorrow. / He is upstairs. → adverbio/fr
 | at (tiempo) | The meeting is at nine. | La reunión es a las nueve. |
 | on (tiempo) | The deployment is on Friday. | El despliegue es el viernes. |
 
-La preposición se selecciona según la relación espacial o temporal. Revisa [Días, meses, años y fechas](./04-fechas.md), [La hora, duración y agenda](./05-hora.md) y [Preposiciones](../grammar/33-preposiciones.md).
+La preposición se selecciona según la relación espacial o temporal. Revisa <Link to="/fundamentals/fechas">Días, meses, años y fechas</Link>, <Link to="/fundamentals/hora">La hora, duración y agenda</Link> y [Preposiciones](../grammar/33-preposiciones.md).
 
 ### Adjective vs. adverb — Adjetivo frente a adverbio
 
@@ -400,7 +402,7 @@ Describe tu lugar de estudio utilizando una frase nominal, dos adjetivos y dos e
 
 ## Temas relacionados
 
-- [07 · Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - [08 · To be: identidad, estados y existencia](./08-to-be.md)
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)

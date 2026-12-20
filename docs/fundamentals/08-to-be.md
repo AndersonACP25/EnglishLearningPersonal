@@ -5,6 +5,8 @@ sidebar_position: 9
 description: Aprende las formas del verbo to be, sus contracciones, preguntas, negaciones y expresiones de identidad, estado y existencia.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -62,7 +64,7 @@ No existe una correspondencia automática entre am, is, are y los verbos españo
 | We | are | ar | We are ready. |
 | They | are | ar | They are ready. |
 
-Las aproximaciones de pronunciación no son transcripciones IPA; los sonidos varían con el acento y el habla conectada. Repasa [Pronombres personales e indefinidos](./07-pronombres.md) para identificar correctamente el sujeto.
+Las aproximaciones de pronunciación no son transcripciones IPA; los sonidos varían con el acento y el habla conectada. Repasa <Link to="/fundamentals/pronombres">Pronombres personales e indefinidos</Link> para identificar correctamente el sujeto.
 
 ### Concordancia
 
@@ -498,7 +500,7 @@ Preséntate en inglés utilizando tres oraciones con am. Describe dos objetos o 
 
 ## Temas relacionados
 
-- [07 · Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - [09 · Complementos de to be](./09-complementos-to-be.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)

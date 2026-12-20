@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Aprende las preposiciones de lugar, tiempo, movimiento y relación, sus contrastes y aplicaciones cotidianas y profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Comunicación cotidiana</span><span>Inglés profesional</span>
 </div>
@@ -131,7 +133,7 @@ By car expresa el medio de transporte sin artículo; in the car especifica un ve
 | at | at seven; at noon | a las siete; al mediodía |
 | at | at night; at midnight | por la noche; a medianoche |
 
-En inglés estadounidense es frecuente on the weekend; en británico, at the weekend. Last week, next Monday, this morning y every day normalmente no necesitan una preposición de tiempo delante. Repasa [La hora](../fundamentals/05-hora.md) y [Rutinas](../present-communication/24-rutinas.md).
+En inglés estadounidense es frecuente on the weekend; en británico, at the weekend. Last week, next Monday, this morning y every day normalmente no necesitan una preposición de tiempo delante. Repasa <Link to="/fundamentals/hora">La hora</Link> y [Rutinas](../present-communication/24-rutinas.md).
 
 ### Duración, inicio y plazo
 
@@ -493,7 +495,7 @@ Describe tu habitación o una habitación ficticia. Después explica tu horario 
 
 ## Temas relacionados
 
-- [05 · La hora](../fundamentals/05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora</Link>
 - [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
 - [24 · Rutinas](../present-communication/24-rutinas.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)

@@ -5,6 +5,8 @@ sidebar_position: 14
 description: Aprende demostrativos, determinantes y pronombres posesivos, genitivo sajón y cuantificadores con ejemplos bilingües.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -480,7 +482,7 @@ Señala objetos cercanos y lejanos utilizando this, that, these y those. Despué
 
 ## Temas relacionados
 
-- [07 · Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - [10 · La familia](./10-familia.md)
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)

@@ -161,4 +161,58 @@ describe('Internacionalización inicial', () => {
       });
     }
   });
+  it('localiza una lección completa y conserva sus ejemplos bilingües',()=>{
+    cy.visit('/en/fundamentals/abecedario');
+    cy.contains('h1','The alphabet and letter sounds').should('be.visible');
+    cy.contains('h2','Learning objectives').should('be.visible');
+    cy.get('.markdown').contains('I speak English.').should('exist');
+    cy.get('.markdown').contains('Hablo inglés.').should('exist');
+    cy.visit('/en/buscar');
+    search.type('The alphabet and letter sounds');
+    cy.contains('h2','The alphabet and letter sounds').should('be.visible');
+    cy.visit('/fundamentals/abecedario');
+    cy.contains('h1','Abecedario y sonidos de las letras').should('be.visible');
+  });
+  it('localiza números y ordinales y conserva navegación entre ambos',()=>{
+    cy.visit('/en/fundamentals/numeros');
+    cy.contains('h1','Numbers, quantities, decimals and percentages').should('be.visible');
+    cy.contains('h2','Numbers from 0 to 20').should('be.visible');
+    cy.get('.markdown').contains('a','ordinal numbers lesson').should('have.attr','href','/en/fundamentals/ordinales').click();
+    cy.location('pathname').should('eq','/en/fundamentals/ordinales');
+    cy.contains('h1','Ordinal numbers').should('be.visible');
+    cy.get('.markdown').contains('td','twenty-first').should('exist');
+    cy.visit('/fundamentals/ordinales');
+    cy.contains('h1','Números ordinales').should('be.visible');
+  });
+  it('localiza las lecciones de fechas y horarios y conserva su navegación',()=>{
+    cy.visit('/en/fundamentals/fechas');
+    cy.contains('h1','Days, months, years and dates').should('be.visible');
+    cy.contains('h2','Days of the week').should('be.visible');
+    cy.get('.markdown').contains('td','Monday').should('exist');
+    cy.get('.markdown').contains('a','Time, duration and schedules').should('have.attr','href','/en/fundamentals/hora').click();
+    cy.location('pathname').should('eq','/en/fundamentals/hora');
+    cy.contains('h1','Time, duration and schedules').should('be.visible');
+    cy.get('.markdown').contains('td','a quarter past three').should('exist');
+    cy.visit('/fundamentals/hora');
+    cy.contains('h1','La hora, duración y agenda').should('be.visible');
+  });
+  it('localiza correo electrónico y conserva los caracteres y la navegación',()=>{
+    cy.visit('/en/fundamentals/correo');
+    cy.contains('h1','Email and special characters').should('be.visible');
+    cy.get('.markdown').contains('td','dollar sign').should('exist');
+    cy.get('.markdown').contains('a','The alphabet and letter sounds').first().should('have.attr','href','/en/fundamentals/abecedario');
+    cy.visit('/en/fundamentals');
+    cy.get('.markdown').contains('a','Correo electrónico y caracteres').should('have.attr','href','/en/fundamentals/correo').click();
+    cy.contains('h1','Email and special characters').should('be.visible');
+    cy.visit('/fundamentals/correo');
+    cy.contains('h1','Correo electrónico y caracteres').should('be.visible');
+  });
+  it('localiza pronombres y conserva ejemplos bilingües',()=>{
+    cy.visit('/en/fundamentals/pronombres');
+    cy.contains('h1','Personal and indefinite pronouns').should('be.visible');
+    cy.get('.markdown').contains('td','Everyone is ready.').should('exist');
+    cy.get('.markdown').contains('td','Todos están listos.').should('exist');
+    cy.visit('/fundamentals/pronombres');
+    cy.contains('h1','Pronombres personales e indefinidos').should('be.visible');
+  });
 });

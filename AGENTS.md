@@ -84,3 +84,9 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 ## Consistencia editorial e internacionalización
 - En listas de navegación de lecciones, ocultar prefijos numéricos visibles sin cambiar IDs, rutas, orden pedagógico ni referencias del material. La búsqueda por número y los identificadores originales se conservan.
 - Para contadores dinámicos en ES/EN, utilizar claves estáticas de traducción `.one` y `.other`, con singular cuando el valor sea 1 y plural para 0 y demás enteros. Ajustar sustantivo, adjetivo y verbo de la oración; no concatenar una `s` ni reutilizar cadenas plurales para singular. Si se agregan idiomas con otras reglas, usar su categoría de pluralización correspondiente. Comprobar 0, 1 y múltiples en QA. Mantener etiquetas descriptivas y claves i18n estables.
+
+## Traducción completa ES/EN
+- Mantener español como fuente canónica e inglés en `i18n/en/docusaurus-plugin-content-docs/current/`, mismo nombre de archivo, ID, slug, tags y orden. Traducir títulos, explicaciones, instrucciones, encabezados y textos de interfaz; conservar ejemplos ingleses, equivalencias españolas, pronunciaciones, respuestas, tablas y componentes. No añadir idiomas ni API externa sin aprobación.
+- Mantener anclas existentes al traducir encabezados (IDs explícitos cuando cambien), revisar enlaces entre traducciones y documentos todavía no traducidos. Indexar la versión localizada con fallback al original; no duplicar resultados ni fuentes de flashcards. Preservar numeración interna y comprobar modo estudio, offline y navegación ES/EN.
+
+- Antes de publicar traducciones ejecutar `npm run check:i18n` sobre todo el árbol. Usar Link con rutas públicas verificadas en referencias entre documentos localizados y de fallback, en ambos sentidos. El control se ejecuta también antes del build; mantener `onBrokenLinks: 'throw'` como comprobación definitiva. No inventar rutas ni desactivar controles.

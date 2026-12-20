@@ -3,6 +3,8 @@ title: Guía de estudio
 sidebar_position: 1.5
 ---
 
+import Link from '@docusaurus/Link';
+
 Este manual reúne gramática, vocabulario y comunicación para estudiar de forma gradual y aplicar el inglés en la vida diaria, la universidad y QA Automation. Lee una lección por sesión y termina produciendo ejemplos propios.
 
 ## Ruta de aprendizaje
@@ -21,7 +23,7 @@ La biblioteca contiene 69 lecciones: 49 originales y 20 adicionales. Los número
 
 | Tema | Base o referencia | Profundización |
 | --- | --- | --- |
-| Números y cálculos | [02 · Números](./fundamentals/02-numeros.md) | [66 · Matemáticas básicas](./fundamentals/66-matematicas-basicas.md) |
+| Números y cálculos | <Link to="/fundamentals/numeros">02 · Números</Link> | [66 · Matemáticas básicas](./fundamentals/66-matematicas-basicas.md) |
 | Posesión | [13 · Determinantes y posesivos](./fundamentals/13-determinantes-posesivos.md) | [50 · Possessive Nouns](./fundamentals/50-possessive-nouns.md) |
 | Have y obligación | [18 · Have y has](./present-communication/18-have-has.md) | [64 · Have vs. Have Got](./present-communication/64-have-vs-have-got.md), [65 · To, Have To y Want To](./present-communication/65-to-have-to-want-to.md) |
 | Presente | [23 · Presente simple](./present-communication/23-presente-simple.md), [26 · Presente continuo](./present-communication/26-presente-continuo.md) | [51 · Simple](./verb-tenses/51-present-simple.md), [52 · Continuous](./verb-tenses/52-present-continuous.md), [53 · Perfect](./verb-tenses/53-present-perfect.md), [54 · Perfect Continuous](./verb-tenses/54-present-perfect-continuous.md) |

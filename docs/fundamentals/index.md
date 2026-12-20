@@ -3,6 +3,8 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Fundamentos
 
 Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica en voz alta.
@@ -17,14 +19,14 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 
 <div className="elp-lesson-list">
 
-- [Abecedario y sonidos de las letras](./01-abecedario.md)
-- [Números, cantidades, decimales y porcentajes](./02-numeros.md)
+- <Link to="/fundamentals/abecedario">Abecedario y sonidos de las letras</Link>
+- <Link to="/fundamentals/numeros">Números, cantidades, decimales y porcentajes</Link>
 - [Basic Mathematics — Matemáticas básicas en inglés](./66-matematicas-basicas.md)
-- [Números ordinales](./03-ordinales.md)
-- [Días, meses, años y fechas](./04-fechas.md)
-- [La hora, duración y agenda](./05-hora.md)
-- [Correo electrónico y caracteres](./06-correo.md)
-- [Pronombres personales e indefinidos](./07-pronombres.md)
+- <Link to="/fundamentals/ordinales">Números ordinales</Link>
+- <Link to="/fundamentals/fechas">Días, meses, años y fechas</Link>
+- <Link to="/fundamentals/hora">La hora, duración y agenda</Link>
+- <Link to="/fundamentals/correo">Correo electrónico y caracteres</Link>
+- <Link to="/fundamentals/pronombres">Pronombres personales e indefinidos</Link>
 - [To be: identidad, estados y existencia](./08-to-be.md)
 - [Complementos de to be](./09-complementos-to-be.md)
 - [La familia](./10-familia.md)

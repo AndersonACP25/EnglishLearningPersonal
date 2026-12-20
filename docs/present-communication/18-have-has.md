@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Aprende have y has para expresar posesión, relaciones, estados, actividades y obligaciones, con preguntas, negaciones y práctica bilingüe.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Verbos esenciales</span>
 </div>
@@ -409,7 +411,7 @@ Describe tres pertenencias, una relación familiar y dos actividades diarias. Lu
 
 ## Temas relacionados
 
-- [07 · Pronombres personales](../fundamentals/07-pronombres.md)
+- <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
 - [08 · To be](../fundamentals/08-to-be.md)
 - [10 · La familia](../fundamentals/10-familia.md)
 - [19 · Verbos comunes](./19-verbos-comunes.md)

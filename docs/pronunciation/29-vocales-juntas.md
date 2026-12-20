@@ -5,6 +5,8 @@ sidebar_position: 3
 description: Aprende combinaciones vocálicas, diptongos, hiatos, patrones ortográficos y excepciones con IPA, práctica auditiva y repaso de pronunciación.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Pronunciación</span><span>Teoría bilingüe</span><span>Patrones vocálicos</span><span>Repaso integrador</span>
 </div>
@@ -557,7 +559,7 @@ Esta autoevaluación no es una certificación de nivel ni una evaluación acúst
 
 ## Temas relacionados
 
-- [01 · Abecedario](../fundamentals/01-abecedario.md)
+- <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
 - [28 · Pronunciación y linking](./28-pronunciacion-linking.md)

@@ -5,6 +5,8 @@ sidebar_position: 7
 description: Aprende lugares de la ciudad, servicios, transporte, indicaciones, distancias y conversaciones para orientarte en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Orientación</span><span>Transporte</span>
 </div>
@@ -612,7 +614,7 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 
 ## Temas relacionados
 
-- [05 · La hora](../fundamentals/05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora</Link>
 - [08 · To be](../fundamentals/08-to-be.md)
 - [20 · Imperativo](../present-communication/20-imperativo.md)
 - [24 · Rutinas](../present-communication/24-rutinas.md)

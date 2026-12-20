@@ -1,0 +1,35 @@
+# Full Internationalization ES/EN — v2.1.0
+
+Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API externa ni traducción en tiempo de ejecución. Mantener la totalidad del material educativo y equivalencias españolas útiles para el aprendizaje.
+
+| Bloque | Lecciones traducidas |
+| --- | ---: |
+| Fundamentos | 7/19 |
+| Presente y comunicación | 0/12 |
+| Fonética y pronunciación | 0/2 |
+| Tiempos verbales | 0/16 |
+| Gramática y estructuras | 0/8 |
+| Vocabulario cotidiano | 0/9 |
+| Inglés profesional | 0/3 |
+
+Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
+
+No publicar v2.1.0 antes de completar los 69 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
+
+CI #156: cuatro pruebas CORE fallaron porque el contexto de prueba no incluía i18n. Se aplica acceso opcional con fallback ES y se añade una prueba CORE de índice inglés, paridad de IDs/rutas/tags y fallback mediante fixture temporal. Nuevo CI pendiente.
+
+CI #157: CORE y typecheck superados; build EN falló al resolver enlaces Markdown entre archivos traducidos y no traducidos. Se reemplazan referencias afectadas por Link de Docusaurus con rutas públicas sin prefijo de idioma (localización nativa). Vercel también reporta fallo, logs internos no disponibles. En próximos lotes revisar enlaces entrantes y salientes antes de publicar. CI pendiente.
+
+CI #158 y Vercel: aprobados para la primera lección y corrección de enlaces. Lote 2: números (02) y ordinales (03), 170 y 118 líneas de tablas respectivamente, conservadas frente al original. Se adaptan referencias conocidas desde nueve documentos a Link localizado. Pendiente confirmar build y Cypress; búsqueda de código no devolvió resultados completos, por lo que no se garantiza haber detectado todas las referencias entrantes.
+
+CI #159 y Vercel aprobados. Lote 3: días, meses, años y fechas (04) y hora, duración y agenda (05), 159 y 170 líneas de tablas respectivamente, con paridad de filas frente a las fuentes. Se adaptan nueve documentos con enlaces conocidos y se añade una prueba de navegación localizada. Pendiente CI del nuevo lote. Correo electrónico (06) se deja para el siguiente lote.
+
+CI #160: build EN detectó cuatro referencias pendientes en complementos de to be, matemáticas básicas y lugares. Corregidas con Link localizado; no se desactiva la validación. El siguiente lote deberá revisar referencias entrantes de todo el árbol mediante una comprobación automatizada antes del build, en lugar de depender de búsquedas parciales. Nuevo CI pendiente.
+
+CI #161 y Vercel aprobados. Control preventivo: `npm run check:i18n` inspecciona todo el árbol efectivo EN y detecta enlaces Markdown inline relativos entre documentos traducidos y fallback, indicando archivo y línea. Se ejecuta antes del build, con fixture CORE de referencias entrantes/salientes, anclas, código y documentos huérfanos. El build estricto se conserva. No se afirma cobertura de toda sintaxis Markdown ni ejecución local. Próximo lote editorial: correo electrónico (06).
+
+CI #162: la prueba del validador superó sus aserciones, pero la limpieza del fixture llamaba a fs.rm sin callback. Se reemplaza por fs.rmSync, coherente con la creación y lectura síncronas del fixture. Nuevo CI pendiente.
+
+CI #163 y Vercel aprobados. Lote 4: correo electrónico y caracteres (06); se restaura una fila del símbolo dólar que contenía una copia duplicada de la primera sección, y se emplea example.com para el ejemplo ficticio. Se preservan 15 tablas (163 líneas) y 16 ejercicios. Se inspeccionaron los 73 documentos de fallback para referencias inline hacia 06-correo.md; tres referencias en dos archivos se convierten a Link localizado. Pendiente ejecutar check:i18n, build y Cypress en CI del nuevo SHA.
+
+CI #164 y Vercel aprobados. Lote 5: pronombres personales e indefinidos (07), 23 tablas (167 líneas), 20 ejercicios y corrección de referencias entrantes en diez documentos tras inspeccionar los 72 documentos de fallback. Pendiente CI del nuevo SHA.
