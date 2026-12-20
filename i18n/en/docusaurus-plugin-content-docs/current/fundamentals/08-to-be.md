@@ -229,7 +229,7 @@ Will be uses the same form for all subjects. Will not be can contract to won't b
 | She is at work. | She was at work. | She will be at work. |
 | They are available. | They were available. | They will be available. |
 
-Will be introduces future expression but is not the only possible construction. Read <Link to="/verb-tenses/pasado">The past in English</Link> and <Link to="/verb-tenses/futuro">The future in English</Link> to explore verb tenses further.
+Will be introduces future expression but is not the only possible construction. Read <Link to="/verb-tenses/31-pasado">The past in English</Link> and <Link to="/verb-tenses/futuro">The future in English</Link> to explore verb tenses further.
 
 ### Other forms of the verb {#otras-formas-del-verbo}
 
@@ -504,6 +504,6 @@ Introduce yourself using three sentences with am. Describe two objects or people
 - <Link to="/fundamentals/complementos-to-be">09 · Complements of to be</Link>
 - <Link to="/fundamentals/articulos">12 · Articles a, an and the</Link>
 - <Link to="/present-communication/presente-continuo">26 · Present continuous</Link>
-- <Link to="/verb-tenses/pasado">31 · The past in English</Link>
+- <Link to="/verb-tenses/31-pasado">31 · The past in English</Link>
 - <Link to="/verb-tenses/futuro">32 · The future in English</Link>
 - <Link to="/professional-english/qa-automation">47 · QA Automation vocabulary</Link>
