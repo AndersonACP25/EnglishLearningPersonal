@@ -518,7 +518,7 @@ Elige tres objetos que tengas cerca. Describe cada uno mediante cuatro o cinco f
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [09 · Complementos de to be](./09-complementos-to-be.md)
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
