@@ -483,7 +483,7 @@ Señala objetos cercanos y lejanos utilizando this, that, these y those. Despué
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
-- [10 · La familia](./10-familia.md)
+- <Link to="/fundamentals/familia">10 · La familia</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
