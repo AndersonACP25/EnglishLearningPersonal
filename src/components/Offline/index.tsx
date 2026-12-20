@@ -19,11 +19,13 @@ export default function Offline(){
   return <Layout title={t.title} description={t.intro}>
     <main className={styles.page}>
       <header className="learning-hero"><p className="learning-kicker">Offline Learning · ELP</p><h1>{t.title}</h1><p>{t.intro}</p></header>
+      <div className={styles.alerts}>
       {loading&&<p role="status">{t.waiting}</p>}
       {!loading&&!available&&<p role="status" className="alert alert--warning">{t.unsupported}</p>}
       {!online&&<p role="status" className="alert alert--warning">{t.network}</p>}
-      {error&&<div role="alert" className="alert alert--danger">{t.failed} <button className="button button--secondary button--sm" disabled={busy} onClick={()=>void state.refresh()}>{t.retry}</button></div>}
+      {error&&<div role="alert" className="alert alert--danger">{t.failed} <details><summary>{locale==='en'?'Technical details':'Detalles técnicos'}</summary><p>{error}</p></details> <button className="button button--secondary button--sm" disabled={busy} onClick={()=>void state.refresh()}>{t.retry}</button></div>}
       {notice&&<p role="status" className="alert alert--success">{t[notice]}</p>}
+      </div>
       <div className={styles.grid}>
         <section className={styles.panel}>
           <fieldset disabled={busy||loading||!available}>
