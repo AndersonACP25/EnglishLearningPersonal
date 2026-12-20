@@ -5,6 +5,8 @@ sidebar_position: 16
 description: Aprende a describir, ordenar y comparar adjetivos, formar comparativos y superlativos y expresar igualdad e intensidad en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -97,7 +99,7 @@ Los adjetivos predicativos describen al sujeto después de un verbo de enlace. A
 | The instructions sound clear. | Las instrucciones suenan claras. |
 | The issue remains unresolved. | La incidencia sigue sin resolverse. |
 
-Un mismo verbo puede desempeñar funciones distintas: She looks tired describe a la persona; She looks carefully at the screen describe cómo mira. Consulta [Complementos de to be](./09-complementos-to-be.md).
+Un mismo verbo puede desempeñar funciones distintas: She looks tired describe a la persona; She looks carefully at the screen describe cómo mira. Consulta <Link to="/fundamentals/complementos-to-be">Complementos de to be</Link>.
 
 ### Excepciones de posición
 
@@ -522,7 +524,7 @@ Compara dos computadoras ficticias utilizando cinco adjetivos y tres estructuras
 
 ## Temas relacionados
 
-- [09 · Complementos de to be](./09-complementos-to-be.md)
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
