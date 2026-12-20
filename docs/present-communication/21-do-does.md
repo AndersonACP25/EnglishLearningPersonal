@@ -5,6 +5,8 @@ sidebar_position: 5
 description: Aprende do y does como auxiliares, verbos principales y formas enfáticas, con preguntas, negaciones y ejemplos bilingües.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -422,7 +424,7 @@ Elige cinco verbos de la lección anterior. Formula preguntas con do y does, res
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [18 · Have y has](./18-have-has.md)
 - [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
 - [20 · El imperativo](./20-imperativo.md)
