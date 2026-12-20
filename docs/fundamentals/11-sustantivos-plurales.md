@@ -5,6 +5,8 @@ sidebar_position: 12
 description: Aprende los tipos de sustantivos, la contabilidad, los plurales regulares e irregulares y su pronunciación.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Gramática esencial</span>
 </div>
@@ -361,7 +363,7 @@ Describe cinco objetos de una habitación en singular y plural. Después, mencio
 
 ## Temas relacionados
 
-- [08 · To be](./08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [09 · Complementos de to be](./09-complementos-to-be.md)
 - [10 · La familia](./10-familia.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
