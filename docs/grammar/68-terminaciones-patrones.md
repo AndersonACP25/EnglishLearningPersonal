@@ -5,6 +5,8 @@ sidebar_position: 8.1
 description: Amplía tu vocabulario con correspondencias español-inglés, familias de palabras, prefijos, sufijos, reglas ortográficas y excepciones.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Formación de palabras</span><span>Ortografía y práctica</span>
 </div>
@@ -324,7 +326,7 @@ Lie tiene conjugaciones distintas según el significado: lie, lied, lied (mentir
 | analysis | analyses | plural de origen griego |
 | criterion | criteria | plural de origen griego |
 
-Las palabras acabadas en -o, -f o -fe no comparten una regla universal. Repasa [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md).
+Las palabras acabadas en -o, -f o -fe no comparten una regla universal. Repasa <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>.
 
 ### 6. -able versus -ible
 
@@ -663,7 +665,7 @@ La sesión es opcional y complementa el cronograma existente.
 
 - [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [15 · Adjetivos](../fundamentals/15-adjetivos.md)
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
