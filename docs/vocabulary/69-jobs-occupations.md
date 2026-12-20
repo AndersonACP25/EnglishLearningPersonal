@@ -5,11 +5,13 @@ sidebar_position: 7.1
 description: Aprende profesiones por sectores, vocabulario laboral, responsabilidades, horarios, remuneración, entrevistas y comunicación profesional en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario cotidiano</span><span>Teoría bilingüe</span><span>Inglés laboral</span><span>Práctica y entrevistas</span>
 </div>
 
-Hablar de trabajo exige conocer tanto el nombre de una ocupación como las tareas, el lugar, los horarios y las condiciones de empleo. Esta última lección de la segunda ampliación desarrolla la presentación profesional de la [lección 17](../fundamentals/17-informacion-personal.md) y conecta el vocabulario cotidiano con [QA Automation](../professional-english/47-qa-automation.md).
+Hablar de trabajo exige conocer tanto el nombre de una ocupación como las tareas, el lugar, los horarios y las condiciones de empleo. Esta última lección de la segunda ampliación desarrolla la presentación profesional de la <Link to="/fundamentals/informacion-personal">lección 17</Link> y conecta el vocabulario cotidiano con [QA Automation](../professional-english/47-qa-automation.md).
 
 ## Objetivos de aprendizaje
 
@@ -838,7 +840,7 @@ Usa las lecciones 50–68 como consulta, intenta producir primero sin mirar y ve
 
 ## Temas relacionados
 
-- [17 · Información personal, países y profesiones](../fundamentals/17-informacion-personal.md)
+- <Link to="/fundamentals/informacion-personal">17 · Información personal, países y profesiones</Link>
 - [65 · To, Have To y Want To](../present-communication/65-to-have-to-want-to.md)
 - [67 · Money and Shopping](./67-dinero-compras.md)
 - [68 · Word Formation and Spelling](../grammar/68-terminaciones-patrones.md)
