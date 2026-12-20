@@ -339,7 +339,7 @@ El orden básico de un grupo nominal puede ser determinante + número o cantidad
 | some of our test cases | cuantificador + of + posesivo + sustantivo |
 | a few important reports | cuantificador + adjetivo + sustantivo |
 
-No todos los determinantes pueden combinarse. Evita the my report y a this file. Utiliza my report y this file, o una estructura distinta como a report of mine. Repasa [Artículos a, an y the](./12-articulos.md).
+No todos los determinantes pueden combinarse. Evita the my report y a this file. Utiliza my report y this file, o una estructura distinta como a report of mine. Repasa <Link to="/fundamentals/articulos">Artículos a, an y the</Link>.
 
 ## Concordancia y uso de los posesivos
 
@@ -485,7 +485,7 @@ Señala objetos cercanos y lejanos utilizando this, that, these y those. Despué
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - <Link to="/fundamentals/familia">10 · La familia</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [12 · Artículos a, an y the](./12-articulos.md)
+- <Link to="/fundamentals/articulos">12 · Artículos a, an y the</Link>
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
 
 :::tip Lección complementaria
