@@ -5,6 +5,8 @@ sidebar_position: 5
 description: Aprende preguntas WH, auxiliares, sujeto y objeto, preguntas indirectas, combinaciones de How, contracciones y conversaciones profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Conversación</span><span>Inglés profesional</span>
 </div>
@@ -572,7 +574,7 @@ Simula una conversación de cinco minutos. Prepara ocho preguntas variadas y al 
 
 ## Temas relacionados
 
-- [08 · To be](../fundamentals/08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be</Link>
 - [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
 - [21 · Do y does](../present-communication/21-do-does.md)
 - [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
