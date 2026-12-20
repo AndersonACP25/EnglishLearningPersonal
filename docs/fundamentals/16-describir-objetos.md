@@ -51,7 +51,7 @@ Para preguntar qué es algo, o confirmar de qué se trata, usamos This/That (sin
 | What are those? | Identificar varios objetos más alejados. | They're monitors. |
 | What are they? | Identificar objetos ya mencionados. | They're headphones. |
 
-What's es la contracción de what is. En preguntas de identificación, es natural responder con It's a laptop o They're laptops, sin repetir necesariamente el demostrativo. This y that se utilizan para señalar un referente singular; these y those, uno plural. Repasa [Determinantes y posesivos](./13-determinantes-posesivos.md).
+What's es la contracción de what is. En preguntas de identificación, es natural responder con It's a laptop o They're laptops, sin repetir necesariamente el demostrativo. This y that se utilizan para señalar un referente singular; these y those, uno plural. Repasa <Link to="/fundamentals/determinantes-posesivos">Determinantes y posesivos</Link>.
 
 ### Vocabulario de objetos cotidianos y tecnológicos
 
@@ -521,6 +521,6 @@ Elige tres objetos que tengas cerca. Describe cada uno mediante cuatro o cinco f
 - <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/articulos">12 · Artículos a, an y the</Link>
-- [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
 - [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
