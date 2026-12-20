@@ -35,7 +35,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/determinantes-posesivos">Determinantes, posesivos y cantidades</Link>
 - [Possessive Nouns: genitivo sajón](./50-possessive-nouns.md)
 - <Link to="/fundamentals/pronombres-objeto">Pronombres objeto</Link>
-- [Adjetivos, comparativos y superlativos](./15-adjetivos.md)
+- <Link to="/fundamentals/adjetivos">Adjetivos, comparativos y superlativos</Link>
 - [Preguntar y describir objetos](./16-describir-objetos.md)
 - [Información personal, países y profesiones](./17-informacion-personal.md)
 
