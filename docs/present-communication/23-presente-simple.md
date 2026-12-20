@@ -425,7 +425,7 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](./18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [20 · El imperativo](./20-imperativo.md)
 - [21 · Do y does](./21-do-does.md)

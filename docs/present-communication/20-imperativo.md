@@ -497,7 +497,7 @@ Imagina que enseñas a otra persona a utilizar una aplicación. Explica cinco pa
 
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - <Link to="/fundamentals/describir-objetos">16 · Preguntar y describir objetos</Link>
-- [18 · Have y has](./18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
 - [21 · Do y does](./21-do-does.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)

@@ -3,6 +3,8 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Presente y comunicación
 
 Practica verbos de acción, preguntas, rutinas y acciones en curso después del bloque de fundamentos.
@@ -17,7 +19,7 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 
 <div className="elp-lesson-list">
 
-- [Have y has](./18-have-has.md)
+- <Link to="/present-communication/have-has">Have y has</Link>
 - [Have vs. Have Got — Diferencias y usos](./64-have-vs-have-got.md)
 - [To, Have To y Want To — Infinitivo, obligación y deseo](./65-to-have-to-want-to.md)
 - [Verbos comunes y tercera persona](./19-verbos-comunes.md)

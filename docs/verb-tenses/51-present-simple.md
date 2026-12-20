@@ -622,7 +622,7 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](../present-communication/18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
 - [21 · Do y does](../present-communication/21-do-does.md)
 - [23 · Introducción al presente simple](../present-communication/23-presente-simple.md)

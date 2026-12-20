@@ -5,6 +5,8 @@ sidebar_position: 6
 description: Diferencia make y do mediante colocaciones, estructuras gramaticales, situaciones cotidianas y ejemplos profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Vocabulario esencial</span>
 </div>
@@ -405,7 +407,7 @@ Describe una mañana ficticia utilizando tres colocaciones con make y tres con d
 
 ## Temas relacionados
 
-- [18 · Have y has](./18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [20 · El imperativo](./20-imperativo.md)
 - [21 · Do y does](./21-do-does.md)

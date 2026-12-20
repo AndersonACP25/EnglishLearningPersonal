@@ -732,7 +732,7 @@ La sesión es opcional y puede integrarse en el tiempo de gramática ya previsto
 
 ## Temas relacionados
 
-- [18 · Have y has](./18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [64 · Have vs. Have Got](./64-have-vs-have-got.md)
 - [21 · Do y does](./21-do-does.md)
 - [22 · Make frente a do](./22-make-do.md)

@@ -635,7 +635,7 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](../present-communication/18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [21 · Do y does](../present-communication/21-do-does.md)
 - [23 · Presente simple](../present-communication/23-presente-simple.md)
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
