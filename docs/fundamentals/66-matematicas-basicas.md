@@ -901,7 +901,7 @@ La sesión es opcional. Prioriza la lectura y comunicación oral de cálculos an
 
 - <Link to="/fundamentals/numeros">02 · Números, cantidades, decimales y porcentajes</Link>
 - <Link to="/fundamentals/ordinales">03 · Números ordinales</Link>
-- [05 · La hora, duración y agenda](./05-hora.md)
+- <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
 - [41 · Pedir comida, precios y pagos](../vocabulary/41-pedir-comida.md)
