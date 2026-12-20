@@ -13,7 +13,7 @@ Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica e
   <span>19 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
 </div>
 
-Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza el repaso integrador y el proyecto oral de la [lección 17](./17-informacion-personal.md) para identificar los temas que necesitas reforzar. Completar la lectura no equivale a una certificación de nivel.
+Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza el repaso integrador y el proyecto oral de la <Link to="/fundamentals/informacion-personal">lección 17</Link> para identificar los temas que necesitas reforzar. Completar la lectura no equivale a una certificación de nivel.
 
 ## Lecciones disponibles
 
@@ -37,7 +37,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/pronombres-objeto">Pronombres objeto</Link>
 - <Link to="/fundamentals/adjetivos">Adjetivos, comparativos y superlativos</Link>
 - <Link to="/fundamentals/describir-objetos">Preguntar y describir objetos</Link>
-- [Información personal, países y profesiones](./17-informacion-personal.md)
+- <Link to="/fundamentals/informacion-personal">Información personal, países y profesiones</Link>
 
 </div>
 
