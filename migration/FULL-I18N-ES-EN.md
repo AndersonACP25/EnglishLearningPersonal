@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 18/19 |
+| Fundamentos | 19/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -55,3 +55,5 @@ CI #215 aprobado para la lección 16. Lote 14: lección 17, información persona
 CI #218: enlace saliente de lección 17 al índice de Fundamentos, corregido con ruta /fundamentals ya utilizada por intro y guía EN. Mejora preventiva: modo --plan del guard i18n, prueba CORE de simulación de lote y reglas de revisión exhaustiva y commit atómico. CI del nuevo SHA pendiente; no se modifican las validaciones del build.
 
 CI #219 aprobado. Lote 15: lección 50, Possessive Nouns, 40 ejercicios, tablas y ejemplos bilingües. Inspección del árbol efectivo EN (81 documentos) por tandas: cuatro referencias entrantes en tres archivos y tres salientes adaptadas. Commit atómico; build y guard completos pendientes de CI. Total editorial 18/69.
+
+CI #220 aprobado. Lote 16: lección 66, Basic Mathematics, 50 ejercicios y tablas conservados, más índice EN de Fundamentos con 19 enlaces. Revisión de los 81 documentos efectivos por tandas para referencias a la lección e índice; tres referencias entrantes externas y cuatro salientes de la lección adaptadas; índice localizado. Total editorial 19/69, Fundamentos 19/19. Cierre del alcance del PR #27, pendiente CI y aprobación del propietario. No publicar v2.1.0 todavía.

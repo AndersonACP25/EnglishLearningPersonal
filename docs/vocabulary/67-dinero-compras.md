@@ -209,7 +209,7 @@ Un producto cuesta RD$1,000 y tiene un 20% de descuento:
 | Discount | RD$200 | The discount is two hundred pesos. |
 | Sale price | RD$800 | The sale price is eight hundred pesos. |
 
-Twenty percent off means you pay eighty percent of the original price, before any applicable additional charges. Consulta [66 · Matemáticas básicas](../fundamentals/66-matematicas-basicas.md) para repasar porcentajes.
+Twenty percent off means you pay eighty percent of the original price, before any applicable additional charges. Consulta <Link to="/fundamentals/matematicas-basicas">66 · Matemáticas básicas</Link> para repasar porcentajes.
 
 Si se aplican impuestos o promociones sucesivas, confirma la base y el orden del cálculo. Dos descuentos consecutivos de 10% no equivalen automáticamente a uno de 20%: sobre 100, el resultado es 81.
 
@@ -663,7 +663,7 @@ La sesión es opcional y no altera el cronograma obligatorio.
 ## Temas relacionados
 
 - <Link to="/fundamentals/numeros">02 · Números</Link>
-- [66 · Matemáticas básicas](../fundamentals/66-matematicas-basicas.md)
+- <Link to="/fundamentals/matematicas-basicas">66 · Matemáticas básicas</Link>
 - [41 · Pedir comida, precios y pagos](./41-pedir-comida.md)
 - [42 · Colores, ropa y accesorios](./42-colores-ropa.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
