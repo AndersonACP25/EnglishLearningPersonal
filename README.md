@@ -182,7 +182,7 @@ localStorage conserva favoritos, estado de flashcards y preferencias de estudio 
 
 GitHub Actions valida PR hacia main y pushes a main con Node.js 22, checkout/setup-node v6, npm ci, auditoría informativa, pruebas CORE, typecheck y build. Se mantiene la detección de enlaces rotos. El job Cypress E2E se ejecuta después de CORE, TypeScript y build. No se imponen umbrales de cobertura ni commitlint.
 
-Vercel: proyecto estático, preset Docusaurus, raíz del repositorio, instalación npm ci, build npm run build, salida build, Node.js 22 recomendado. Los previews pueden ejecutarse en paralelo al CI y por cada actualización de rama.
+Vercel: proyecto estático, preset Docusaurus, raíz del repositorio, instalación npm ci, build npm run build, salida build, Node.js 22 recomendado. Los despliegues automáticos se limitan a main mediante vercel.json; confirmar Production Branch main en Settings → Environments → Production → Branch Tracking. Como respaldo, elegir Only build production en Ignored Build Step (los builds cancelados aún pueden consumir cuota).
 
 Para reducir previews parciales:
 
@@ -279,3 +279,11 @@ CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupci�
 ### Validación de enlaces i18n
 
 `npm run check:i18n` revisa los enlaces Markdown relativos entre el árbol localizado EN y los documentos de fallback, en ambas direcciones, antes de compilar. Indica archivo, línea y destino; no modifica archivos. Usar `Link` de Docusaurus con la ruta pública verificada para corregirlos. El control es específico de enlaces inline y no sustituye al build estricto, que comprueba rutas y referencias renderizadas.
+
+## Flujo QA y producción
+
+- Crear ramas de trabajo desde `qa-env`, abrir PR hacia `qa-env` y validar GitHub Actions. No desplegar previews automáticamente.
+- Promover a `main` mediante un PR de versión desde `qa-env` tras validar la regresión. El propietario autoriza la fusión. Verificar Vercel después de la promoción.
+- CI ejecuta CORE, TypeScript, build bilingüe y validación de enlaces en `validate`. Publica `build/` como artefacto de corta duración, recuperado por Cypress en el mismo run, sin repetir la compilación. Las instalaciones reproducibles y evidencias de fallo se conservan.
+- No exigir Vercel como check de PR cuando los previews están deshabilitados; revisar reglas de protección en GitHub. Conservar los checks CORE y Cypress.
+- Para revisar QA localmente: `git checkout qa-env`, `git pull`, `npm ci`, `npm run preview:local`. No crear la release v2.1.0 hasta completar internacionalización y QA final.
