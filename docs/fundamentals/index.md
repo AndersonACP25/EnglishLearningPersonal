@@ -28,7 +28,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/correo">Correo electrónico y caracteres</Link>
 - <Link to="/fundamentals/pronombres">Pronombres personales e indefinidos</Link>
 - <Link to="/fundamentals/to-be">To be: identidad, estados y existencia</Link>
-- [Complementos de to be](./09-complementos-to-be.md)
+- <Link to="/fundamentals/complementos-to-be">Complementos de to be</Link>
 - [La familia](./10-familia.md)
 - [Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [Artículos a, an y the](./12-articulos.md)
