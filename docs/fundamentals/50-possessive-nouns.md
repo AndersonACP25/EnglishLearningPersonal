@@ -5,6 +5,8 @@ sidebar_position: 14.5
 description: Aprende el uso de 's y del apóstrofo final con sustantivos singulares, plurales, irregulares, nombres terminados en s, posesión conjunta y otras relaciones.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Gramática esencial</span><span>Teoría bilingüe</span><span>Práctica</span>
 </div>
@@ -479,7 +481,7 @@ Describe una familia ficticia con cinco relaciones posesivas. Luego transforma t
 
 ## Temas relacionados
 
-- [10 · La familia](./10-familia.md)
+- <Link to="/fundamentals/familia">10 · La familia</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [14 · Pronombres objeto](./14-pronombres-objeto.md)
