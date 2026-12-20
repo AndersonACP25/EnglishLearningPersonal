@@ -5,6 +5,8 @@ sidebar_position: 7
 description: Aprende cuantificadores, intensidad, comparaciones, familias de palabras, prefijos, sufijos y estrategias para ampliar el vocabulario.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Formación de palabras</span><span>Inglés profesional</span>
 </div>
@@ -600,7 +602,7 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 
 ## Temas relacionados
 
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [15 · Adjetivos](../fundamentals/15-adjetivos.md)
 - [22 · Make y do](../present-communication/22-make-do.md)
 - [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
