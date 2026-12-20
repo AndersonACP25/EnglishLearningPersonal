@@ -323,7 +323,7 @@ En presente simple de be, this/that/it utilizan is; these/those/they utilizan ar
 | Both screens are the same size. | Ambas pantallas tienen el mismo tamaño. |
 | This is the most portable device of the three. | Este es el dispositivo más portátil de los tres. |
 
-One y ones pueden sustituir sustantivos contables recuperables por el contexto: I prefer the black one; I prefer the smaller ones. No se utilizan de esta forma para sustituir directamente un sustantivo incontable como water. Revisa [Adjetivos, comparativos y superlativos](./15-adjetivos.md).
+One y ones pueden sustituir sustantivos contables recuperables por el contexto: I prefer the black one; I prefer the smaller ones. No se utilizan de esta forma para sustituir directamente un sustantivo incontable como water. Revisa <Link to="/fundamentals/adjetivos">Adjetivos, comparativos y superlativos</Link>.
 
 ## Conversaciones cotidianas
 
@@ -523,4 +523,4 @@ Elige tres objetos que tengas cerca. Describe cada uno mediante cuatro o cinco f
 - <Link to="/fundamentals/articulos">12 · Artículos a, an y the</Link>
 - <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
-- [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos, comparativos y superlativos</Link>
