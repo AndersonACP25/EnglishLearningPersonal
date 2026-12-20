@@ -29,7 +29,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 - <Link to="/fundamentals/pronombres">Pronombres personales e indefinidos</Link>
 - <Link to="/fundamentals/to-be">To be: identidad, estados y existencia</Link>
 - <Link to="/fundamentals/complementos-to-be">Complementos de to be</Link>
-- [La familia](./10-familia.md)
+- <Link to="/fundamentals/familia">La familia</Link>
 - [Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [Artículos a, an y the](./12-articulos.md)
 - [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
