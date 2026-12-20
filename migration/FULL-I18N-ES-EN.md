@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 16/19 |
+| Fundamentos | 17/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -49,3 +49,5 @@ Lote 11: lección 14, pronombres objeto, conserva tablas, ejemplos bilingües y 
 CI de la lección 14 aprobado según confirmación del usuario. Lote 12: lección 15, adjetivos, comparativos y superlativos; conserva tablas, ejemplos bilingües y 28 ejercicios. Ocho referencias conocidas adaptadas en seis documentos. Total editorial 15/69; nuevo CI y revisión integral pendientes.
 
 CI de la lección 15 aprobado según confirmación del usuario. Lote 13: lección 16, identificación y descripción de objetos; conserva 223 líneas de tablas, ejemplos bilingües y 28 ejercicios. Cinco referencias conocidas adaptadas en cuatro documentos. Total editorial 16/69; nuevo CI pendiente.
+
+CI #215 aprobado para la lección 16. Lote 14: lección 17, información personal, países y profesiones; conserva 291 líneas de tablas, ejemplos bilingües, 28 ejercicios y 17 actividades de repaso integrador. Cuatro referencias adaptadas en dos documentos. Total editorial 17/69; nuevo CI pendiente. Restan las lecciones 50 y 66 de Fundamentos.
