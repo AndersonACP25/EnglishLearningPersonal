@@ -202,9 +202,10 @@ describe('Internacionalización inicial', () => {
     cy.get('.markdown').contains('td','dollar sign').should('exist');
     cy.get('.markdown').contains('a','The alphabet and letter sounds').first().should('have.attr','href','/en/fundamentals/abecedario');
     cy.visit('/en/fundamentals');
-    cy.get('.markdown').contains('a','Correo electrónico y caracteres').should('have.attr','href','/en/fundamentals/correo').click();
+    cy.get('.markdown').find('a[href="/en/fundamentals/correo"]').should('be.visible').and('have.text','Email and characters').click();
     cy.contains('h1','Email and special characters').should('be.visible');
-    cy.visit('/fundamentals/correo');
+    cy.visit('/fundamentals');
+    cy.get('.markdown').find('a[href="/fundamentals/correo"]').should('be.visible').and('have.text','Correo electrónico y caracteres').click();
     cy.contains('h1','Correo electrónico y caracteres').should('be.visible');
   });
   it('localiza pronombres y conserva ejemplos bilingües',()=>{

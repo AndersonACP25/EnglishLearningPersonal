@@ -57,3 +57,5 @@ CI #218: enlace saliente de lección 17 al índice de Fundamentos, corregido con
 CI #219 aprobado. Lote 15: lección 50, Possessive Nouns, 40 ejercicios, tablas y ejemplos bilingües. Inspección del árbol efectivo EN (81 documentos) por tandas: cuatro referencias entrantes en tres archivos y tres salientes adaptadas. Commit atómico; build y guard completos pendientes de CI. Total editorial 18/69.
 
 CI #220 aprobado. Lote 16: lección 66, Basic Mathematics, 50 ejercicios y tablas conservados, más índice EN de Fundamentos con 19 enlaces. Revisión de los 81 documentos efectivos por tandas para referencias a la lección e índice; tres referencias entrantes externas y cuatro salientes de la lección adaptadas; índice localizado. Total editorial 19/69, Fundamentos 19/19. Cierre del alcance del PR #27, pendiente CI y aprobación del propietario. No publicar v2.1.0 todavía.
+
+CI #221: guard i18n, CORE, TypeScript y build aprobados. Cypress i18n 21/22: expectativa anterior en español del enlace de correo dentro del índice EN ya localizado. Corregida usando href estable y aserción explícita de etiqueta en ambos idiomas; regla preventiva agregada a AGENTS.md. Nuevo CI pendiente.
