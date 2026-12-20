@@ -58,7 +58,7 @@ En este tema utilizaremos complemento en un sentido pedagógico amplio para estu
 
 El verbo be como verbo de enlace no expresa una acción que pase a un objeto directo. Compara The tester opened the file (file recibe la acción de abrir) con The tester is ready (ready describe al tester).
 
-Consulta [To be: identidad, estados y existencia](./08-to-be.md) para repasar am, is, are, was, were y will be.
+Consulta <Link to="/fundamentals/to-be">To be: identidad, estados y existencia</Link> para repasar am, is, are, was, were y will be.
 
 ## Patrón 1: Subject + To Be + Noun
 
@@ -403,7 +403,7 @@ Describe tu lugar de estudio utilizando una frase nominal, dos adjetivos y dos e
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
-- [08 · To be: identidad, estados y existencia](./08-to-be.md)
+- <Link to="/fundamentals/to-be">08 · To be: identidad, estados y existencia</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [12 · Artículos a, an y the](./12-articulos.md)
 - [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
