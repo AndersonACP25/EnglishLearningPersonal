@@ -5,6 +5,8 @@ sidebar_position: 4
 description: Aprende colores, tonalidades, prendas, accesorios, materiales, tallas y conversaciones para describir y comprar ropa en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Descripción personal</span><span>Compras</span>
 </div>
@@ -672,7 +674,7 @@ Selecciona diez prendas y cinco colores. Describe tres conjuntos ficticios para 
 
 ## Temas relacionados
 
-- [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
+- <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - [15 · Adjetivos](../fundamentals/15-adjetivos.md)
 - [16 · Descripción de objetos](../fundamentals/16-describir-objetos.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
