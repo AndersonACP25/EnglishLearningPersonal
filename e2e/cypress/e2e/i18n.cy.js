@@ -161,4 +161,16 @@ describe('Internacionalización inicial', () => {
       });
     }
   });
+  it('localiza una lección completa y conserva sus ejemplos bilingües',()=>{
+    cy.visit('/en/fundamentals/abecedario');
+    cy.contains('h1','The alphabet and letter sounds').should('be.visible');
+    cy.contains('h2','Learning objectives').should('be.visible');
+    cy.get('.markdown').contains('I speak English.').should('exist');
+    cy.get('.markdown').contains('Hablo inglés.').should('exist');
+    cy.visit('/en/buscar');
+    search.type('The alphabet and letter sounds');
+    cy.contains('h2','The alphabet and letter sounds').should('be.visible');
+    cy.visit('/fundamentals/abecedario');
+    cy.contains('h1','Abecedario y sonidos de las letras').should('be.visible');
+  });
 });

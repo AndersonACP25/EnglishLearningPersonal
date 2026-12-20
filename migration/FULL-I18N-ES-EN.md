@@ -1,0 +1,17 @@
+# Full Internationalization ES/EN — v2.1.0
+
+Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API externa ni traducción en tiempo de ejecución. Mantener la totalidad del material educativo y equivalencias españolas útiles para el aprendizaje.
+
+| Bloque | Lecciones traducidas |
+| --- | ---: |
+| Fundamentos | 1/19 |
+| Presente y comunicación | 0/12 |
+| Fonética y pronunciación | 0/2 |
+| Tiempos verbales | 0/16 |
+| Gramática y estructuras | 0/8 |
+| Vocabulario cotidiano | 0/9 |
+| Inglés profesional | 0/3 |
+
+Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
+
+No publicar v2.1.0 antes de completar los 69 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
