@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Aprende fonemas, IPA, vocales, consonantes, acentuación, ritmo, entonación y linking con ejercicios de percepción y producción oral.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Pronunciación</span><span>Teoría bilingüe</span><span>Fonética</span><span>Comprensión oral</span>
 </div>
@@ -522,7 +524,7 @@ Prepara cinco frases sobre tu jornada o una jornada ficticia de QA. Marca los ac
 
 ## Temas relacionados
 
-- [01 · Abecedario](../fundamentals/01-abecedario.md)
+- <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
 - [11 · Sustantivos y plurales](../fundamentals/11-sustantivos-plurales.md)
 - [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)

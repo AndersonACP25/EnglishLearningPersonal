@@ -5,6 +5,8 @@ sidebar_position: 3
 description: Aprende a leer cantidades, números grandes, dinero, decimales, fracciones, porcentajes y métricas en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Práctica numérica</span>
 </div>
@@ -395,7 +397,7 @@ Lee una cantidad pequeña, una grande, un precio, un decimal y una métrica de t
 
 ## Temas relacionados
 
-- [01 · Abecedario y sonidos de las letras](./01-abecedario.md)
+- <Link to="/fundamentals/abecedario">01 · Abecedario y sonidos de las letras</Link>
 - [03 · Números ordinales](./03-ordinales.md)
 - [05 · La hora, duración y agenda](./05-hora.md)
 - [41 · Pedir comida, precios y pagos](../vocabulary/41-pedir-comida.md)

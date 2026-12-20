@@ -5,6 +5,8 @@ sidebar_position: 18
 description: Aprende a presentarte, hablar de países, nacionalidades, idiomas, estudios y profesiones, y participar en entrevistas básicas en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Comunicación cotidiana</span><span>Inglés profesional</span>
 </div>
@@ -132,7 +134,7 @@ Para el teléfono en inglés, los números se dicen uno por uno: 202-555-0100 �
 
 Para dictar números de teléfono, pronuncia los dígitos individualmente y conserva los ceros iniciales. En algunos acentos se utilizan double y triple para dígitos repetidos, como double five; leerlos uno por uno también es claro. En correos electrónicos, distingue at, dot, dash y underscore.
 
-Repasa [Abecedario](./01-abecedario.md), [Números](./02-numeros.md), [Fechas](./04-fechas.md) y [Correo electrónico](./06-correo.md).
+Repasa <Link to="/fundamentals/abecedario">Abecedario</Link>, [Números](./02-numeros.md), [Fechas](./04-fechas.md) y [Correo electrónico](./06-correo.md).
 
 ## Countries, Nationalities and Languages
 
@@ -663,7 +665,7 @@ Si alguna habilidad necesita más práctica, vuelve a la lección correspondient
 
 ## Temas relacionados
 
-- [01 · Abecedario](./01-abecedario.md)
+- <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
 - [06 · Correo electrónico y caracteres](./06-correo.md)
 - [07 · Pronombres personales](./07-pronombres.md)
 - [08 · To be](./08-to-be.md)

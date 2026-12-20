@@ -17,3 +17,5 @@ Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura d
 No publicar v2.1.0 antes de completar los 69 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
 
 CI #156: cuatro pruebas CORE fallaron porque el contexto de prueba no incluía i18n. Se aplica acceso opcional con fallback ES y se añade una prueba CORE de índice inglés, paridad de IDs/rutas/tags y fallback mediante fixture temporal. Nuevo CI pendiente.
+
+CI #157: CORE y typecheck superados; build EN falló al resolver enlaces Markdown entre archivos traducidos y no traducidos. Se reemplazan referencias afectadas por Link de Docusaurus con rutas públicas sin prefijo de idioma (localización nativa). Vercel también reporta fallo, logs internos no disponibles. En próximos lotes revisar enlaces entrantes y salientes antes de publicar. CI pendiente.

@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Learn the 26 English letters, their names, spelling, and everyday and professional uses.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentals</span><span>Bilingual theory</span><span>Speaking practice</span>
 </div>
@@ -121,7 +123,7 @@ Learn letter names first so you can spell words. Study letter-sound relationship
 | C / S | si / es | The order of the sounds differs. |
 | Z | zi / zed | American / British name. |
 
-To listen and repeat, use the [pronunciation lab](../practice/pronunciacion.mdx). Enter separate letters or phrases such as The letter A; the speech synthesizer may interpret individual letters as words or acronyms.
+To listen and repeat, use the <Link to="/pronunciacion-audio">pronunciation lab</Link>. Enter separate letters or phrases such as The letter A; the speech synthesizer may interpret individual letters as words or acronyms.
 
 ## Spelling — Deletreo
 
@@ -184,7 +186,7 @@ Spanish translation: A pregunta el nombre, B responde Alex, A pide que lo deletr
 | Is that Q-A or Q-E? | ¿Es Q-A o Q-E? |
 | Please repeat the last two letters. | Por favor, repite las dos últimas letras. |
 
-Usernames, codes and identifiers must be communicated accurately. Do not share real passwords while practising. [Email and special characters](./06-correo.md) extends this topic to symbols.
+Usernames, codes and identifiers must be communicated accurately. Do not share real passwords while practising. <Link to="/fundamentals/correo">Email and special characters</Link> extends this topic to symbols.
 
 ## Common mistakes — Errores frecuentes
 
@@ -236,6 +238,6 @@ Spell your name, an everyday word and a fictional identifier. Then repeat the le
 
 ## Related topics {#temas-relacionados}
 
-- [Numbers, quantities, decimals and percentages](./02-numeros.md)
-- [Email and special characters](./06-correo.md)
-- [Pronunciation and linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/fundamentals/numeros">Numbers, quantities, decimals and percentages</Link>
+- <Link to="/fundamentals/correo">Email and special characters</Link>
+- <Link to="/pronunciation/pronunciacion-linking">Pronunciation and linking</Link>

@@ -5,6 +5,8 @@ sidebar_position: 7
 description: Aprende a dictar correos, pronunciar símbolos, leer direcciones web y comunicarte por email en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Comunicación digital</span>
 </div>
@@ -315,7 +317,7 @@ El último ejemplo conserva los ceros iniciales porque son parte del identificad
 | There is no space. | No hay espacio. |
 | Could you read it back to me? | ¿Podrías repetírmelo para confirmarlo? |
 
-Puedes repasar los nombres de las letras en [Abecedario y sonidos de las letras](./01-abecedario.md).
+Puedes repasar los nombres de las letras en <Link to="/fundamentals/abecedario">Abecedario y sonidos de las letras</Link>.
 
 ## Frases útiles
 
@@ -539,7 +541,7 @@ Inventa una dirección con un punto y otra con un guion bajo. Dilas en inglés, 
 
 ## Temas relacionados
 
-- [01 · Abecedario y sonidos de las letras](./01-abecedario.md)
+- <Link to="/fundamentals/abecedario">01 · Abecedario y sonidos de las letras</Link>
 - [02 · Números, cantidades, decimales y porcentajes](./02-numeros.md)
 - [05 · La hora, duración y agenda](./05-hora.md)
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)

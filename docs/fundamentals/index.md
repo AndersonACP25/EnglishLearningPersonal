@@ -3,6 +3,8 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Fundamentos
 
 Primer bloque de la ruta de aprendizaje. Estudia los temas en orden y practica en voz alta.
@@ -17,7 +19,7 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 
 <div className="elp-lesson-list">
 
-- [Abecedario y sonidos de las letras](./01-abecedario.md)
+- <Link to="/fundamentals/abecedario">Abecedario y sonidos de las letras</Link>
 - [Números, cantidades, decimales y porcentajes](./02-numeros.md)
 - [Basic Mathematics — Matemáticas básicas en inglés](./66-matematicas-basicas.md)
 - [Números ordinales](./03-ordinales.md)
