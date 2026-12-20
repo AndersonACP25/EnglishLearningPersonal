@@ -15,3 +15,5 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
 No publicar v2.1.0 antes de completar los 69 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
+
+CI #156: cuatro pruebas CORE fallaron porque el contexto de prueba no incluía i18n. Se aplica acceso opcional con fallback ES y se añade una prueba CORE de índice inglés, paridad de IDs/rutas/tags y fallback mediante fixture temporal. Nuevo CI pendiente.

@@ -236,3 +236,34 @@ test('localized lesson favorites share the same canonical identity',()=>{
   assert.deepEqual(lessonFavorite('Present Simple','/en/verb-tenses/present-simple/?q=1#top'),lessonFavorite('Present Simple','/verb-tenses/present-simple'));
   assert.equal(lessonFavorite('Home','/en/').id,'lesson:/');
 });
+
+
+test('localized search indexes English translations and falls back to the source without duplicate routes',async()=>{
+  const siteDir=path.resolve(__dirname,'..');
+  const create=require('../plugins/local-search');
+  const [es,en]=await Promise.all([
+    create({siteDir,i18n:{currentLocale:'es'}}).loadContent(),
+    create({siteDir,i18n:{currentLocale:'en'}}).loadContent()
+  ]);
+  const alphabet=docs=>docs.find(d=>d.id==='fundamentals/01-abecedario');
+  assert.match(alphabet(es).title,/Abecedario/);
+  assert.match(alphabet(en).title,/The alphabet and letter sounds/);
+  assert.equal(alphabet(en).route,alphabet(es).route);
+  assert.deepEqual(alphabet(en).tags,alphabet(es).tags);
+  assert.ok(searchDocuments(en,'The alphabet and letter sounds').some(r=>r.doc.id===alphabet(en).id));
+  assert.deepEqual(en.map(d=>d.id),es.map(d=>d.id));
+  assert.equal(new Set(en.map(d=>d.id)).size,en.length);
+  // Fixture: force an absent localized file using a temporary content tree,
+  // so this assertion remains valid as additional real lessons are translated.
+  const fs=require('node:fs/promises');
+  const os=require('node:os');
+  const root=await fs.mkdtemp(path.join(os.tmpdir(),'elp-i18n-'));
+  try{
+    await fs.mkdir(path.join(root,'docs'));
+    await fs.writeFile(path.join(root,'docs','fallback.md'),'---\\ntitle: Original en español\\n---\\nContenido original.\\n'.replaceAll('\\n','\n'));
+    const fallback=await create({siteDir:root,i18n:{currentLocale:'en'}}).loadContent();
+    assert.equal(fallback.length,1);
+    assert.equal(fallback[0].title,'Original en español');
+    assert.equal(fallback[0].text,'Contenido original.');
+  }finally{await fs.rm(root,{recursive:true,force:true});}
+});

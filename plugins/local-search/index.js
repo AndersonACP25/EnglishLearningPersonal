@@ -45,7 +45,7 @@ module.exports = function localSearchPlugin(context) {
       return Promise.all(files.map(async file => {
         const relative = path.relative(root, file);
         let source = await fs.readFile(file, 'utf8');
-        if (context.i18n.currentLocale === 'en') {
+        if (context.i18n?.currentLocale === 'en') {
           try {source = await fs.readFile(path.join(context.siteDir, 'i18n', 'en', 'docusaurus-plugin-content-docs', 'current', relative), 'utf8');}
           catch (error) {if (error.code !== 'ENOENT') throw error;}
         }
