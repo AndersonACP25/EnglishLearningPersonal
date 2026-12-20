@@ -5,6 +5,8 @@ sidebar_position: 3.1
 description: Aprende a leer precios, pagar, pedir cambio, entender descuentos y conversar en tiendas en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario cotidiano</span><span>Teoría bilingüe</span><span>Compras y pagos</span><span>Práctica</span>
 </div>
@@ -660,7 +662,7 @@ La sesión es opcional y no altera el cronograma obligatorio.
 
 ## Temas relacionados
 
-- [02 · Números](../fundamentals/02-numeros.md)
+- <Link to="/fundamentals/numeros">02 · Números</Link>
 - [66 · Matemáticas básicas](../fundamentals/66-matematicas-basicas.md)
 - [41 · Pedir comida, precios y pagos](./41-pedir-comida.md)
 - [42 · Colores, ropa y accesorios](./42-colores-ropa.md)

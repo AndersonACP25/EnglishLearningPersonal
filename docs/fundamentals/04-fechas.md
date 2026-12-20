@@ -5,6 +5,8 @@ sidebar_position: 5
 description: Aprende los días, meses, estaciones, años, formatos de fecha y preposiciones de tiempo en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Comunicación cotidiana</span>
 </div>
@@ -173,7 +175,7 @@ En contextos de trabajo, Q1, Q2, Q3 y Q4 suelen identificar los cuatro trimestre
 
 En los años entre 2000 y 2009 es muy frecuente utilizar two thousand seguido del número correspondiente. Desde 2010 se utiliza ampliamente el patrón twenty ten, twenty eleven, etc. La forma británica puede incorporar and, y existen variaciones entre hablantes.
 
-Cuando un grupo de dos dígitos comienza con cero, oh puede representar ese cero: nineteen oh five. No es una regla para leer todos los números; depende del contexto. Consulta la [lección de números](./02-numeros.md).
+Cuando un grupo de dos dígitos comienza con cero, oh puede representar ese cero: nineteen oh five. No es una regla para leer todos los números; depende del contexto. Consulta la <Link to="/fundamentals/numeros">lección de números</Link>.
 
 ## Cómo decir una fecha completa
 
@@ -201,7 +203,7 @@ La escritura estadounidense suele ordenar mes, día y año (MM/DD/YYYY). La brit
 Para comunicaciones internacionales, escribe el nombre del mes o utiliza YYYY-MM-DD si el sistema admite el formato ISO. No asumas que todos los usuarios interpretan las fechas numéricas de la misma forma.
 :::
 
-Al hablar, el día del mes suele expresarse con un ordinal aunque en la escritura formal no siempre aparezca el sufijo. July 5 se puede leer July fifth. Revisa [Números ordinales](./03-ordinales.md) para las excepciones de formación.
+Al hablar, el día del mes suele expresarse con un ordinal aunque en la escritura formal no siempre aparezca el sufijo. July 5 se puede leer July fifth. Revisa <Link to="/fundamentals/ordinales">Números ordinales</Link> para las excepciones de formación.
 
 ## Meses y años dentro de una oración
 
@@ -373,8 +375,8 @@ Imagina una agenda de trabajo ficticia para una semana. Di en inglés tres fecha
 
 ## Temas relacionados
 
-- [02 · Números, cantidades, decimales y porcentajes](./02-numeros.md)
-- [03 · Números ordinales](./03-ordinales.md)
+- <Link to="/fundamentals/numeros">02 · Números, cantidades, decimales y porcentajes</Link>
+- <Link to="/fundamentals/ordinales">03 · Números ordinales</Link>
 - [05 · La hora, duración y agenda](./05-hora.md)
 - [33 · Preposiciones de lugar, tiempo y movimiento](../grammar/33-preposiciones.md)
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)

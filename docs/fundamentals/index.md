@@ -20,9 +20,9 @@ Cada lección combina explicaciones, ejemplos y práctica. Al terminar, realiza 
 <div className="elp-lesson-list">
 
 - <Link to="/fundamentals/abecedario">Abecedario y sonidos de las letras</Link>
-- [Números, cantidades, decimales y porcentajes](./02-numeros.md)
+- <Link to="/fundamentals/numeros">Números, cantidades, decimales y porcentajes</Link>
 - [Basic Mathematics — Matemáticas básicas en inglés](./66-matematicas-basicas.md)
-- [Números ordinales](./03-ordinales.md)
+- <Link to="/fundamentals/ordinales">Números ordinales</Link>
 - [Días, meses, años y fechas](./04-fechas.md)
 - [La hora, duración y agenda](./05-hora.md)
 - [Correo electrónico y caracteres](./06-correo.md)

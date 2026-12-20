@@ -5,6 +5,8 @@ sidebar_position: 3
 description: Aprende a pedir comida, comprender menús, solicitar modificaciones, expresar precios y resolver situaciones de pago en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Conversación</span><span>Precios y pagos</span>
 </div>
@@ -618,7 +620,7 @@ Crea un menú ficticio con cinco productos, precios en pesos dominicanos y dos a
 
 ## Temas relacionados
 
-- [02 · Números](../fundamentals/02-numeros.md)
+- <Link to="/fundamentals/numeros">02 · Números</Link>
 - [20 · Imperativo](../present-communication/20-imperativo.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [33 · Preposiciones](../grammar/33-preposiciones.md)

@@ -5,6 +5,8 @@ sidebar_position: 6
 description: Aprende a expresar horas, duración, frecuencia, horarios, plazos y reuniones en inglés.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Fundamentos</span><span>Teoría bilingüe</span><span>Práctica oral</span><span>Inglés profesional</span>
 </div>
@@ -431,8 +433,8 @@ Practica en el [laboratorio de pronunciación](../practice/pronunciacion.mdx). E
 
 ## Temas relacionados
 
-- [02 · Números, cantidades, decimales y porcentajes](./02-numeros.md)
-- [03 · Números ordinales](./03-ordinales.md)
+- <Link to="/fundamentals/numeros">02 · Números, cantidades, decimales y porcentajes</Link>
+- <Link to="/fundamentals/ordinales">03 · Números ordinales</Link>
 - [04 · Días, meses, años y fechas](./04-fechas.md)
 - [33 · Preposiciones de lugar, tiempo y movimiento](../grammar/33-preposiciones.md)
 - [47 · Vocabulario de QA Automation](../professional-english/47-qa-automation.md)

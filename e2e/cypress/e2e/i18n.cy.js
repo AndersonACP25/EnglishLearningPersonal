@@ -173,4 +173,15 @@ describe('Internacionalización inicial', () => {
     cy.visit('/fundamentals/abecedario');
     cy.contains('h1','Abecedario y sonidos de las letras').should('be.visible');
   });
+  it('localiza números y ordinales y conserva navegación entre ambos',()=>{
+    cy.visit('/en/fundamentals/numeros');
+    cy.contains('h1','Numbers, quantities, decimals and percentages').should('be.visible');
+    cy.contains('h2','Numbers from 0 to 20').should('be.visible');
+    cy.get('.markdown').contains('a','ordinal numbers lesson').should('have.attr','href','/en/fundamentals/ordinales').click();
+    cy.location('pathname').should('eq','/en/fundamentals/ordinales');
+    cy.contains('h1','Ordinal numbers').should('be.visible');
+    cy.get('.markdown').contains('td','twenty-first').should('exist');
+    cy.visit('/fundamentals/ordinales');
+    cy.contains('h1','Números ordinales').should('be.visible');
+  });
 });
