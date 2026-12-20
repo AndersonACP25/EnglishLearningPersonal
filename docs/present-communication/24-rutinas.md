@@ -103,7 +103,7 @@ Wake up significa despertarse; get up significa levantarse de la cama. Go to bed
 | I wash my face. | He washes his face. | Me lavo la cara. / Él se lava la cara. |
 | I make my bed. | She makes her bed. | Tiendo mi cama. / Ella tiende su cama. |
 
-En inglés es habitual utilizar el posesivo con partes del cuerpo y pertenencias en estas expresiones. El verbo y el posesivo deben corresponder al sujeto y a quien pertenece el objeto. Repasa [Determinantes, posesivos y cantidades](../fundamentals/13-determinantes-posesivos.md).
+En inglés es habitual utilizar el posesivo con partes del cuerpo y pertenencias en estas expresiones. El verbo y el posesivo deben corresponder al sujeto y a quien pertenece el objeto. Repasa <Link to="/fundamentals/determinantes-posesivos">Determinantes, posesivos y cantidades</Link>.
 
 ### Take y have en rutinas
 
@@ -560,7 +560,7 @@ Describe tu rutina o una rutina ficticia durante uno o dos minutos. Incluye al m
 ## Temas relacionados
 
 - <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
-- [13 · Determinantes, posesivos y cantidades](../fundamentals/13-determinantes-posesivos.md)
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
 - [18 · Have y has](./18-have-has.md)
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [22 · Make y do](./22-make-do.md)

@@ -6,7 +6,7 @@ description: Crear o actualizar lecciones de inglés con formato consistente y c
 # lesson-authoring
 
 1. Revisar AGENTS.md, templates/lesson.md y la categoría correspondiente.
-2. Conservar numeración pedagógica, rutas públicas y slugs existentes. Usar enlaces Markdown relativos y comprobar permalinks generados cuando se enlaza desde React.
+2. Conservar numeración pedagógica, rutas públicas, slugs y anclas existentes. Durante ES/EN, preferir `Link` de Docusaurus con permalink verificado para referencias internas nuevas o modificadas; evitar enlaces relativos que crucen traducción/fallback. Antes de traducir, ejecutar `npm run check:i18n -- --plan <ruta-relativa-a-docs>` para anticipar enlaces entrantes y salientes; después ejecutar `npm run check:i18n` y build. Si se trabaja por API sin terminal, revisar el árbol Git recursivo completo del SHA base por tandas, no una selección manual.
 3. Para ampliación, incorporar objetivos, definición bilingüe (inglés sencillo y español), teoría progresiva, ejemplos traducidos, casos cotidianos/profesionales, errores frecuentes, práctica con soluciones y resumen según el tema. Distinguir contenido nuevo del original y conservar lo existente. Reutilizar etiquetas y tarjetas de definición de templates/lesson.md.
 4. Usar encabezados, tablas simples y admonitions; encabezados como Inglés, Español, Pronunciación, Ejemplo y Respuesta facilitan el modo de estudio. No asumir que este oculta texto libre.
 5. Distinguir aproximaciones para hispanohablantes de IPA; no inventar transcripciones ni niveles MCER.

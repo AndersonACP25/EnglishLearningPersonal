@@ -666,6 +666,6 @@ La sesión es opcional y complementa el cronograma existente.
 - [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

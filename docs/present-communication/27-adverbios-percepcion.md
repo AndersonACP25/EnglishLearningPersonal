@@ -5,6 +5,8 @@ sidebar_position: 11
 description: Aprende los adverbios, formación, posición, grado, percepción y diferencias con los adjetivos. Repasa las diez lecciones del bloque.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Gramática esencial</span><span>Repaso integrador</span>
 </div>
@@ -605,7 +607,7 @@ Si alguna habilidad requiere más práctica, vuelve a la lección correspondient
 
 ## Temas relacionados
 
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [20 · El imperativo](./20-imperativo.md)
 - [23 · Presente simple](./23-presente-simple.md)

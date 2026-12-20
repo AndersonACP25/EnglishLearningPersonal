@@ -902,8 +902,8 @@ La sesión es opcional. Prioriza la lectura y comunicación oral de cálculos an
 - <Link to="/fundamentals/numeros">02 · Números, cantidades, decimales y porcentajes</Link>
 - <Link to="/fundamentals/ordinales">03 · Números ordinales</Link>
 - <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
-- [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
-- [15 · Adjetivos, comparativos y superlativos](./15-adjetivos.md)
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos, comparativos y superlativos</Link>
 - [41 · Pedir comida, precios y pagos](../vocabulary/41-pedir-comida.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [67 · Money and Shopping](../vocabulary/67-dinero-compras.md)

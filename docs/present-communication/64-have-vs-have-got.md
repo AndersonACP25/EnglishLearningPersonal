@@ -188,7 +188,7 @@ La contracción 's puede representar is o has, y también existe como marca de g
 | Alex's got a laptop. | Alex has got a laptop. |
 | Alex's laptop is new. | Genitivo: la computadora de Alex. |
 
-La palabra siguiente ayuda a interpretar la estructura, pero no siempre basta. She's finished podría significar que ha terminado o que está acabada, según el contexto. Repasa [Possessive Nouns](../fundamentals/50-possessive-nouns.md).
+La palabra siguiente ayuda a interpretar la estructura, pero no siempre basta. She's finished podría significar que ha terminado o que está acabada, según el contexto. Repasa <Link to="/fundamentals/possessive-nouns">Possessive Nouns</Link>.
 
 ## American and British English — Variantes regionales
 
@@ -602,7 +602,7 @@ Es una propuesta opcional; no modifica el cronograma obligatorio.
 - [21 · Do y does](./21-do-does.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [50 · Possessive Nouns](../fundamentals/50-possessive-nouns.md)
+- <Link to="/fundamentals/possessive-nouns">50 · Possessive Nouns</Link>
 - [53 · Present Perfect](../verb-tenses/53-present-perfect.md)
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

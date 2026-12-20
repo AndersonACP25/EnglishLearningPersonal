@@ -4,7 +4,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 
 | Bloque | Lecciones traducidas |
 | --- | ---: |
-| Fundamentos | 11/19 |
+| Fundamentos | 19/19 |
 | Presente y comunicación | 0/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
@@ -39,3 +39,23 @@ Lote 6: lección 08, To be. Conserva las filas de tablas, 27 ejercicios, respues
 Lote 7: lección 09, complementos de to be. Se mantienen las filas de tablas, 24 ejercicios y respuestas, y se adaptan referencias conocidas. CI y revisión integral de enlaces pendientes.
 
 CI #180 aprobado para lecciones 08–09; CI #183 aprobado con lección 10 (familia, 20 ejercicios). Lote 8: lecciones 10–11, familia y sustantivos/plurales, conserva tablas, ejemplos, IPA y 22 ejercicios más mini ejercicio de la lección 11. Total editorial 11/69. CI final y revisión integral pendientes. Cierre parcial para permitir publicar el fix offline ya fusionado en qa-env; no implica publicar v2.1.0.
+
+Lote 9: lección 12, artículos a/an/the y artículo cero; conserva ejemplos bilingües, tablas y 24 ejercicios. PR #26 fusionado a main; usuario confirma descarga y uso offline en Android. Nuevo CI y revisión de referencias pendientes. Total editorial: 12/69.
+
+CI #193 aprobado para la lección 12. Lote 10: lección 13, determinantes, posesivos y cantidades; conserva ejemplos bilingües, tablas y 27 ejercicios, con referencias conocidas adaptadas. Total editorial 13/69; nuevo CI y revisión integral pendientes.
+
+Lote 11: lección 14, pronombres objeto, conserva tablas, ejemplos bilingües y 25 ejercicios. Referencias conocidas adaptadas. Total editorial 14/69; CI pendiente.
+
+CI de la lección 14 aprobado según confirmación del usuario. Lote 12: lección 15, adjetivos, comparativos y superlativos; conserva tablas, ejemplos bilingües y 28 ejercicios. Ocho referencias conocidas adaptadas en seis documentos. Total editorial 15/69; nuevo CI y revisión integral pendientes.
+
+CI de la lección 15 aprobado según confirmación del usuario. Lote 13: lección 16, identificación y descripción de objetos; conserva 223 líneas de tablas, ejemplos bilingües y 28 ejercicios. Cinco referencias conocidas adaptadas en cuatro documentos. Total editorial 16/69; nuevo CI pendiente.
+
+CI #215 aprobado para la lección 16. Lote 14: lección 17, información personal, países y profesiones; conserva 291 líneas de tablas, ejemplos bilingües, 28 ejercicios y 17 actividades de repaso integrador. Cuatro referencias adaptadas en dos documentos. Total editorial 17/69; nuevo CI pendiente. Restan las lecciones 50 y 66 de Fundamentos.
+
+CI #218: enlace saliente de lección 17 al índice de Fundamentos, corregido con ruta /fundamentals ya utilizada por intro y guía EN. Mejora preventiva: modo --plan del guard i18n, prueba CORE de simulación de lote y reglas de revisión exhaustiva y commit atómico. CI del nuevo SHA pendiente; no se modifican las validaciones del build.
+
+CI #219 aprobado. Lote 15: lección 50, Possessive Nouns, 40 ejercicios, tablas y ejemplos bilingües. Inspección del árbol efectivo EN (81 documentos) por tandas: cuatro referencias entrantes en tres archivos y tres salientes adaptadas. Commit atómico; build y guard completos pendientes de CI. Total editorial 18/69.
+
+CI #220 aprobado. Lote 16: lección 66, Basic Mathematics, 50 ejercicios y tablas conservados, más índice EN de Fundamentos con 19 enlaces. Revisión de los 81 documentos efectivos por tandas para referencias a la lección e índice; tres referencias entrantes externas y cuatro salientes de la lección adaptadas; índice localizado. Total editorial 19/69, Fundamentos 19/19. Cierre del alcance del PR #27, pendiente CI y aprobación del propietario. No publicar v2.1.0 todavía.
+
+CI #221: guard i18n, CORE, TypeScript y build aprobados. Cypress i18n 21/22: expectativa anterior en español del enlace de correo dentro del índice EN ya localizado. Corregida usando href estable y aserción explícita de etiqueta en ambos idiomas; regla preventiva agregada a AGENTS.md. Nuevo CI pendiente.

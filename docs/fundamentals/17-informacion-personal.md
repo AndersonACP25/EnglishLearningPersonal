@@ -230,7 +230,7 @@ Una persona puede hablar varios idiomas y vivir en un país distinto al de su na
 
 El lugar de nacimiento, el origen, la nacionalidad y la residencia pueden ser diferentes. I am from expresa origen; I live in expresa residencia actual.
 
-Usa the con the Dominican Republic, the United States, the United Kingdom y the Netherlands. La mayoría de los nombres de países no lleva artículo: Mexico, Canada, Japan. Repasa [Artículos a, an y the](./12-articulos.md).
+Usa the con the Dominican Republic, the United States, the United Kingdom y the Netherlands. La mayoría de los nombres de países no lleva artículo: Mexico, Canada, Japan. Repasa <Link to="/fundamentals/articulos">Artículos a, an y the</Link>.
 
 ### Hablar de idiomas y aprendizaje
 
@@ -669,7 +669,7 @@ Si alguna habilidad necesita más práctica, vuelve a la lección correspondient
 - <Link to="/fundamentals/correo">06 · Correo electrónico y caracteres</Link>
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [12 · Artículos](./12-articulos.md)
-- [16 · Preguntar y describir objetos](./16-describir-objetos.md)
+- <Link to="/fundamentals/articulos">12 · Artículos</Link>
+- <Link to="/fundamentals/describir-objetos">16 · Preguntar y describir objetos</Link>
 - [Volver al índice de Fundamentos](./index.md)
 - [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)

@@ -5,6 +5,8 @@ sidebar_position: 9
 description: Aprende los significados de get y los phrasal verbs, sus partículas, conjugación, separación, pronombres y aplicaciones cotidianas y profesionales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Vocabulario esencial</span><span>Inglés profesional</span>
 </div>
@@ -532,7 +534,7 @@ Selecciona cinco expresiones con get y cinco phrasal verbs. Construye frases com
 
 ## Temas relacionados
 
-- [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - [19 · Verbos comunes](./19-verbos-comunes.md)
 - [20 · Imperativo](./20-imperativo.md)
 - [22 · Make y do](./22-make-do.md)

@@ -225,7 +225,7 @@ Her puede ser objeto en I know her o determinante posesivo en her report. His pu
 
 Cuando sujeto y objeto se refieren a la misma persona, muchos verbos requieren reflexivo: He introduced himself. En He introduced him, normalmente se entiende que presentó a otra persona. No uses reflexivos como sustitutos formales de me o I: Please contact me, no Please contact myself.
 
-Consulta <Link to="/fundamentals/pronombres">Pronombres personales</Link> y [Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md) para repasar las formas anteriores.
+Consulta <Link to="/fundamentals/pronombres">Pronombres personales</Link> y <Link to="/fundamentals/determinantes-posesivos">Determinantes, posesivos y cantidades</Link> para repasar las formas anteriores.
 
 ## Pronombres en preguntas y respuestas
 
@@ -383,4 +383,4 @@ Elige cinco objetos o personas ficticias. Construye una frase con sus nombres y 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
-- [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>

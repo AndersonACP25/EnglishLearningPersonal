@@ -79,7 +79,7 @@ Un adjetivo atributivo modifica al sustantivo dentro de un grupo nominal.
 | número + adjetivo + sustantivo | two difficult tests | dos pruebas difíciles |
 | demostrativo + adjetivo + sustantivo | those old files | aquellos archivos antiguos |
 
-Si el grupo contiene a/an, el sonido inicial del adjetivo determina la elección: an expensive laptop, a useful laptop. Revisa [Artículos](./12-articulos.md).
+Si el grupo contiene a/an, el sonido inicial del adjetivo determina la elección: an expensive laptop, a useful laptop. Revisa <Link to="/fundamentals/articulos">Artículos</Link>.
 
 ## Con el verbo To Be, el adjetivo va después del verbo
 
@@ -526,6 +526,6 @@ Compara dos computadoras ficticias utilizando cinco adjetivos y tres estructuras
 
 - <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [12 · Artículos a, an y the](./12-articulos.md)
-- [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
+- <Link to="/fundamentals/articulos">12 · Artículos a, an y the</Link>
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
 - [16 · Preguntar y describir objetos](./16-describir-objetos.md)

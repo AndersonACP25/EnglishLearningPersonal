@@ -5,6 +5,8 @@ sidebar_position: 4
 description: Aprende el imperativo afirmativo y negativo, las peticiones corteses, sugerencias con let's e instrucciones técnicas y de QA.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Gramática esencial</span><span>Inglés profesional</span>
 </div>
@@ -85,7 +87,7 @@ El imperativo no describe necesariamente una acción que está ocurriendo; busca
 | Fill it out. | Complétalo. |
 | Log in to the application. | Inicia sesión en la aplicación. |
 
-Con los verbos compuestos separables, el pronombre objeto se coloca normalmente entre el verbo y la partícula: turn it off. Consulta [Pronombres objeto](../fundamentals/14-pronombres-objeto.md).
+Con los verbos compuestos separables, el pronombre objeto se coloca normalmente entre el verbo y la partícula: turn it off. Consulta <Link to="/fundamentals/pronombres-objeto">Pronombres objeto</Link>.
 
 ## Estructura negativa: Don't + Verbo base
 
@@ -493,8 +495,8 @@ Imagina que enseñas a otra persona a utilizar una aplicación. Explica cinco pa
 
 ## Temas relacionados
 
-- [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
-- [16 · Preguntar y describir objetos](../fundamentals/16-describir-objetos.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
+- <Link to="/fundamentals/describir-objetos">16 · Preguntar y describir objetos</Link>
 - [18 · Have y has](./18-have-has.md)
 - [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
 - [21 · Do y does](./21-do-does.md)

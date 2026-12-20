@@ -483,7 +483,7 @@ Describe una familia ficticia con cinco relaciones posesivas. Luego transforma t
 
 - <Link to="/fundamentals/familia">10 · La familia</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
-- [14 · Pronombres objeto](./14-pronombres-objeto.md)
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

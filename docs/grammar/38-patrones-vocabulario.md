@@ -603,7 +603,7 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 ## Temas relacionados
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - [22 · Make y do](../present-communication/22-make-do.md)
 - [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
