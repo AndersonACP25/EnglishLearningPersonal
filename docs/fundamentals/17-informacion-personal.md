@@ -670,6 +670,6 @@ Si alguna habilidad necesita más práctica, vuelve a la lección correspondient
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/articulos">12 · Artículos</Link>
-- [16 · Preguntar y describir objetos](./16-describir-objetos.md)
+- <Link to="/fundamentals/describir-objetos">16 · Preguntar y describir objetos</Link>
 - [Volver al índice de Fundamentos](./index.md)
 - [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)
