@@ -151,7 +151,7 @@ El orden habitual de adjetivos puede incluir opinión, tamaño, edad, forma, col
 | a dark brown leather belt | una correa de cuero marrón oscuro |
 | two comfortable black shoes | dos zapatos negros cómodos |
 
-Repasa <Link to="/fundamentals/adjetivos">Adjetivos</Link> y [Descripción de objetos](../fundamentals/16-describir-objetos.md). En una descripción neutral se suele colocar el color antes del material: a black leather jacket.
+Repasa <Link to="/fundamentals/adjetivos">Adjetivos</Link> y <Link to="/fundamentals/describir-objetos">Descripción de objetos</Link>. En una descripción neutral se suele colocar el color antes del material: a black leather jacket.
 
 ## Clothing and Accessories (ropa y accesorios)
 
@@ -676,7 +676,7 @@ Selecciona diez prendas y cinco colores. Describe tres conjuntos ficticios para 
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
-- [16 · Descripción de objetos](../fundamentals/16-describir-objetos.md)
+- <Link to="/fundamentals/describir-objetos">16 · Descripción de objetos</Link>
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
 - [36 · WH Questions](../grammar/36-wh-questions.md)
