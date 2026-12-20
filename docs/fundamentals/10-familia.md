@@ -436,7 +436,7 @@ Crea un árbol genealógico ficticio con tres generaciones y describe seis relac
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales e indefinidos</Link>
 - <Link to="/fundamentals/to-be">08 · To be: identidad, estados y existencia</Link>
-- [09 · Complementos de to be](./09-complementos-to-be.md)
+- <Link to="/fundamentals/complementos-to-be">09 · Complementos de to be</Link>
 - [11 · Sustantivos y plurales](./11-sustantivos-plurales.md)
 - [13 · Determinantes, posesivos y cantidades](./13-determinantes-posesivos.md)
 - [18 · Have y Has](../present-communication/18-have-has.md)
