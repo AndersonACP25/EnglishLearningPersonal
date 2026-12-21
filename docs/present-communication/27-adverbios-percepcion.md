@@ -608,7 +608,7 @@ Si alguna habilidad requiere más práctica, vuelve a la lección correspondient
 ## Temas relacionados
 
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
-- [19 · Verbos comunes](./19-verbos-comunes.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - [20 · El imperativo](./20-imperativo.md)
 - [23 · Presente simple](./23-presente-simple.md)
 - [24 · Rutinas](./24-rutinas.md)

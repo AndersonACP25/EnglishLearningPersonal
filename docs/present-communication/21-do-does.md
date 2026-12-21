@@ -426,7 +426,7 @@ Elige cinco verbos de la lección anterior. Formula preguntas con do y does, res
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
-- [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes y tercera persona</Link>
 - [20 · El imperativo](./20-imperativo.md)
 - [22 · Make y do](./22-make-do.md)
 - [23 · Presente simple](./23-presente-simple.md)

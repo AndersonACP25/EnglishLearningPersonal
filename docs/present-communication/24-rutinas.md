@@ -562,7 +562,7 @@ Describe tu rutina o una rutina ficticia durante uno o dos minutos. Incluye al m
 - <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
-- [19 · Verbos comunes](./19-verbos-comunes.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - [22 · Make y do](./22-make-do.md)
 - [23 · Presente simple](./23-presente-simple.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)

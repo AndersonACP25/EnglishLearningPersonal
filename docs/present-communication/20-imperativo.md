@@ -72,7 +72,7 @@ El inglés normalmente utiliza la misma forma para dirigirse a una persona o a v
 | Be patient. (Ten paciencia.) | You are patient. (Eres paciente.) |
 | Have a seat. (Toma asiento.) | She has a seat. (Ella tiene un asiento.) |
 
-El imperativo no describe necesariamente una acción que está ocurriendo; busca que el destinatario actúe o considere una recomendación. Repasa [Verbos comunes y tercera persona](./19-verbos-comunes.md).
+El imperativo no describe necesariamente una acción que está ocurriendo; busca que el destinatario actúe o considere una recomendación. Repasa <Link to="/present-communication/verbos-comunes">Verbos comunes y tercera persona</Link>.
 
 ### Instrucciones con pronombres y phrasal verbs
 
@@ -498,6 +498,6 @@ Imagina que enseñas a otra persona a utilizar una aplicación. Explica cinco pa
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - <Link to="/fundamentals/describir-objetos">16 · Preguntar y describir objetos</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
-- [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes y tercera persona</Link>
 - [21 · Do y does](./21-do-does.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)

@@ -408,7 +408,7 @@ Describe una mañana ficticia utilizando tres colocaciones con make y tres con d
 ## Temas relacionados
 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
-- [19 · Verbos comunes](./19-verbos-comunes.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - [20 · El imperativo](./20-imperativo.md)
 - [21 · Do y does](./21-do-does.md)
 - [23 · Presente simple](./23-presente-simple.md)
