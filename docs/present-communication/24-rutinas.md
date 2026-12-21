@@ -107,7 +107,7 @@ En inglés es habitual utilizar el posesivo con partes del cuerpo y pertenencias
 
 ### Take y have en rutinas
 
-Take a shower y have a shower son expresiones naturales; la primera es especialmente habitual en inglés estadounidense y la segunda en británico. También son posibles take a break y have a break. Aprende estas combinaciones junto con [Have y has](./18-have-has.md) y [Make frente a do](./22-make-do.md).
+Take a shower y have a shower son expresiones naturales; la primera es especialmente habitual en inglés estadounidense y la segunda en británico. También son posibles take a break y have a break. Aprende estas combinaciones junto con <Link to="/present-communication/have-has">Have y has</Link> y [Make frente a do](./22-make-do.md).
 
 ## Rutinas: horarios, frecuencia y secuencias
 
@@ -561,8 +561,8 @@ Describe tu rutina o una rutina ficticia durante uno o dos minutos. Incluye al m
 
 - <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
 - <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
-- [18 · Have y has](./18-have-has.md)
-- [19 · Verbos comunes](./19-verbos-comunes.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - [22 · Make y do](./22-make-do.md)
 - [23 · Presente simple](./23-presente-simple.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)

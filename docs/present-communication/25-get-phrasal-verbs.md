@@ -535,7 +535,7 @@ Selecciona cinco expresiones con get y cinco phrasal verbs. Construye frases com
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
-- [19 · Verbos comunes](./19-verbos-comunes.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - [20 · Imperativo](./20-imperativo.md)
 - [22 · Make y do](./22-make-do.md)
 - [23 · Presente simple](./23-presente-simple.md)

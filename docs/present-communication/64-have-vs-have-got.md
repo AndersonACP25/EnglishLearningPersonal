@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Verbos esenciales</span><span>Práctica</span>
 </div>
 
-Have es uno de los verbos más frecuentes del inglés. Puede expresar posesión, relaciones, características, experiencias, actividades y obligación, además de funcionar como auxiliar. Have got comparte algunos de esos usos, pero no todos. Esta lección amplía [Have y has](./18-have-has.md) y explica cómo elegir la construcción adecuada.
+Have es uno de los verbos más frecuentes del inglés. Puede expresar posesión, relaciones, características, experiencias, actividades y obligación, además de funcionar como auxiliar. Have got comparte algunos de esos usos, pero no todos. Esta lección amplía <Link to="/present-communication/have-has">Have y has</Link> y explica cómo elegir la construcción adecuada.
 
 ## Objetivos de aprendizaje
 
@@ -598,7 +598,7 @@ Es una propuesta opcional; no modifica el cronograma obligatorio.
 
 ## Temas relacionados
 
-- [18 · Have y has](./18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [21 · Do y does](./21-do-does.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
 - <Link to="/fundamentals/to-be">08 · To be</Link>

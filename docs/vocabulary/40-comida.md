@@ -628,7 +628,7 @@ Selecciona diez alimentos de uso habitual, tres verbos de preparación y tres ex
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
-- [18 · Have y has](../present-communication/18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [20 · Imperativo](../present-communication/20-imperativo.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [36 · WH Questions](../grammar/36-wh-questions.md)

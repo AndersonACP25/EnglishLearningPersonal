@@ -646,7 +646,7 @@ Esta sesión es flexible y puede sustituir parte del cronograma existente.
 
 ## Temas relacionados
 
-- [18 · Have y has](../present-communication/18-have-has.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)
 - [31 · Pasado y verbos irregulares](./31-pasado.md)
 - [51 · Present Simple](./51-present-simple.md)
