@@ -565,7 +565,7 @@ Esta sesión puede sustituir parte del cronograma existente de pasado; no añade
 
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
 - [55 · Past Simple](./55-past-simple.md)
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

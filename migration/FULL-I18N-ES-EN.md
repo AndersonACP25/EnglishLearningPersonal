@@ -7,7 +7,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fundamentos | 19/19 |
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 0/2 |
-| Tiempos verbales | 6/16 |
+| Tiempos verbales | 7/16 |
 | Gramática y estructuras | 0/8 |
 | Vocabulario cotidiano | 0/9 |
 | Inglés profesional | 0/3 |
@@ -22,7 +22,9 @@ Tiempos verbales — Lección 51: Present Simple. Se conservan las tres pestaña
 
 Tiempos verbales — Lección 52: Present Continuous. Se conservan 45 ejercicios y se adaptan 16 referencias entrantes en nueve documentos. CI #243 aprobado.
 
-Tiempos verbales — Lección 53: Present Perfect. Se conservan 45 ejercicios y se adaptan diez enlaces entrantes en seis documentos. CI pendiente.
+Tiempos verbales — Lección 53: Present Perfect. Se conservan 45 ejercicios y se adaptan diez enlaces entrantes en seis documentos. CI #244 aprobado.
+
+Tiempos verbales — Lección 54: Present Perfect Continuous. Se conservan 45 ejercicios y 15 actividades de repaso. Se adaptan siete enlaces en cinco documentos. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 

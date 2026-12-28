@@ -339,7 +339,7 @@ If I'd been paying attention, I might have noticed the mistake expresa una situa
 | had | /hæd/ | Puede reducirse en habla no acentuada. |
 | hadn't | /ˈhædənt/ | Contracción negativa. |
 | I'd | /aɪd/ | Had o would según contexto. |
-| been | /bɪn/ o /biːn/ | Variación regional y de énfasis. |
+| been | /bɪn/ or /biːn/ | Variación regional y de énfasis. |
 | working | /ˈwɜrkɪŋ/ | Sonido nasal final /ŋ/. |
 | waiting | /ˈweɪtɪŋ/ | Diptongo /eɪ/. |
 | running | /ˈrʌnɪŋ/ | La n doble es ortográfica. |
@@ -635,7 +635,7 @@ Esta propuesta puede sustituir la hora de pasado del <Link to="/study-guide#cron
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
 - [55 · Past Simple](./55-past-simple.md)
 - [56 · Past Continuous](./56-past-continuous.md)
 - [57 · Past Perfect](./57-past-perfect.md)

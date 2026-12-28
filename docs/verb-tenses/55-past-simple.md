@@ -630,7 +630,7 @@ La sesión puede sustituir la hora de pasado ya prevista en el <Link to="/study-
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [56 · Past Continuous](./56-past-continuous.md)
 - [57 · Past Perfect](./57-past-perfect.md)

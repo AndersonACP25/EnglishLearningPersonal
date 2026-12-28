@@ -34,11 +34,11 @@ Al completar las tres lecciones de referencia, realiza el <Link to="/verb-tenses
 - <Link to="/verb-tenses/present-simple">Present Simple — Presente simple a profundidad</Link>
 - <Link to="/verb-tenses/present-continuous">Present Continuous — Presente continuo a profundidad</Link>
 - <Link to="/verb-tenses/present-perfect">Present Perfect — Presente perfecto a profundidad</Link>
-- [Present Perfect Continuous — Presente perfecto continuo a profundidad](./54-present-perfect-continuous.md)
+- <Link to="/verb-tenses/present-perfect-continuous">Present Perfect Continuous — Presente perfecto continuo a profundidad</Link>
 
 </div>
 
-Las cuatro formas del presente ya disponen de lecciones especializadas. Completa el [repaso integrador del presente](./54-present-perfect-continuous.md#present-tenses--repaso-integrador). Las páginas de referencia originales se conservan.
+Las cuatro formas del presente ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/present-perfect-continuous#present-tenses--repaso-integrador">repaso integrador del presente</Link>. Las páginas de referencia originales se conservan.
 
 ## Past Tenses — Lecciones especializadas
 

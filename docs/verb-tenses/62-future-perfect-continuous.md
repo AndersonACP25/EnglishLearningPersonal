@@ -374,7 +374,7 @@ Utiliza la forma que comunica tu intención con precisión. En un correo profesi
 | I'll | /aɪl/ | Contracción. |
 | won't | /woʊnt/ | Negación contraída. |
 | have | /hæv/ | Puede reducirse a /həv/ o /əv/. |
-| been | /bɪn/ o /biːn/ | Variación según acento y énfasis. |
+| been | /bɪn/ or /biːn/ | Variación según acento y énfasis. |
 | working | /ˈwɜrkɪŋ/ | Terminación nasal /ŋ/. |
 | waiting | /ˈweɪtɪŋ/ | Diptongo /eɪ/. |
 | studying | /ˈstʌdiɪŋ/ | Dos vocales sucesivas antes del sonido nasal. |
@@ -676,7 +676,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | <Link to="/verb-tenses/present-simple">Present Simple</Link> | S + V1/V-s | I study every day. | Estudio todos los días. |
 | <Link to="/verb-tenses/present-continuous">Present Continuous</Link> | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
 | <Link to="/verb-tenses/present-perfect">Present Perfect</Link> | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
-| [Present Perfect Continuous](./54-present-perfect-continuous.md) | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
+| <Link to="/verb-tenses/present-perfect-continuous">Present Perfect Continuous</Link> | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
 | [Past Simple](./55-past-simple.md) | S + V2 | I studied yesterday. | Estudié ayer. |
 | [Past Continuous](./56-past-continuous.md) | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
 | [Past Perfect](./57-past-perfect.md) | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
@@ -782,7 +782,7 @@ El checklist orienta la práctica y no certifica un nivel de inglés. Prioriza l
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · Pasado y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
 - [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)
 - [59 · Future Simple](./59-future-simple.md)
 - [60 · Future Continuous](./60-future-continuous.md)
