@@ -457,7 +457,7 @@ Explica qué estás haciendo ahora o describe una escena ficticia. Utiliza seis 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
-- [21 · Do y does](./21-do-does.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [23 · Presente simple](./23-presente-simple.md)
 - [24 · Rutinas](./24-rutinas.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)

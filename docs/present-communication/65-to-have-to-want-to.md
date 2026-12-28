@@ -734,7 +734,7 @@ La sesión es opcional y puede integrarse en el tiempo de gramática ya previsto
 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [64 · Have vs. Have Got](./64-have-vs-have-got.md)
-- [21 · Do y does](./21-do-does.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [22 · Make frente a do](./22-make-do.md)
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)

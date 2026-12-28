@@ -694,7 +694,7 @@ Cuenta qué hiciste ayer durante uno o dos minutos. Incluye cinco verbos irregul
 
 - [55 · Past Simple — Lección especializada](./55-past-simple.md)
 
-- [21 · Do y does](../present-communication/21-do-does.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [23 · Presente simple](../present-communication/23-presente-simple.md)
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)

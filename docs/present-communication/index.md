@@ -24,7 +24,7 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 - [To, Have To y Want To — Infinitivo, obligación y deseo](./65-to-have-to-want-to.md)
 - <Link to="/present-communication/verbos-comunes">Verbos comunes y tercera persona</Link>
 - <Link to="/present-communication/imperativo">El imperativo</Link>
-- [Do y does como auxiliar y como verbo](./21-do-does.md)
+- <Link to="/present-communication/do-does">Do y does como auxiliar y como verbo</Link>
 - [Make frente a do](./22-make-do.md)
 - [Presente simple](./23-presente-simple.md)
 - [Rutinas, actividades y frecuencia](./24-rutinas.md)

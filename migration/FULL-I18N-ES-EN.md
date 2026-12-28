@@ -5,7 +5,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Bloque | Lecciones traducidas |
 | --- | ---: |
 | Fundamentos | 19/19 |
-| Presente y comunicación | 3/12 |
+| Presente y comunicación | 4/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
 | Gramática y estructuras | 0/8 |
@@ -65,3 +65,5 @@ PR #27 fusionado a qa-env. Fase Presente y comunicación, lote 17: lección 18, 
 CI #224 aprobado. Lote 18: lección 19, Common verbs and third person, conserva tablas de vocabulario, pronunciaciones aproximadas, equivalencias españolas y 30 ejercicios. Inspección del árbol efectivo de 81 documentos por tandas; 16 referencias entrantes adaptadas en 13 documentos y enlaces salientes convertidos. Total editorial 21/69. Validación de CI del nuevo SHA pendiente.
 
 CI #225 aprobado. Lote 19: lección 20, The Imperative, conserva tablas, ejemplos bilingües y 30 ejercicios. Inspección de 81 documentos efectivos; 15 referencias entrantes en 12 documentos adaptadas, tres enlaces salientes convertidos. Total editorial 22/69. Nuevo CI pendiente.
+
+CI #226 aprobado. Lote 20: lección 21, Do and Does as auxiliaries and main verbs, conserva tablas, equivalencias españolas y 30 ejercicios. Inspección de 81 documentos efectivos; 13 referencias entrantes en 10 documentos adaptadas y enlaces salientes convertidos. Total editorial 23/69. Nuevo CI pendiente.

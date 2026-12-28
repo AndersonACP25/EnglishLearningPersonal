@@ -576,7 +576,7 @@ Simula una conversación de cinco minutos. Prepara ocho preguntas variadas y al 
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
-- [21 · Do y does](../present-communication/21-do-does.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [30 · Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)

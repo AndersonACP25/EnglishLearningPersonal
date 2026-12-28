@@ -213,7 +213,7 @@ El pronombre de la respuesta puede cambiar según la perspectiva de quien respon
 | She doesn't do her homework. | Ella no hace su tarea. |
 | Does she do her homework? | ¿Ella hace su tarea? |
 
-El primer do o does de la pregunta es auxiliar. El segundo do expresa la acción. Consulta [21 · Do y does](../present-communication/21-do-does.md).
+El primer do o does de la pregunta es auxiliar. El segundo do expresa la acción. Consulta <Link to="/present-communication/do-does">21 · Do y does</Link>.
 
 ## WH questions — Preguntas abiertas
 
@@ -624,7 +624,7 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
-- [21 · Do y does](../present-communication/21-do-does.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [23 · Introducción al presente simple](../present-communication/23-presente-simple.md)
 - [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)

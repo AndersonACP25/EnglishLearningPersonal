@@ -147,7 +147,7 @@ El verbo principal vuelve a la base después de doesn't: She doesn't study, no S
 | How often do you practice? | ¿Con qué frecuencia practicas? |
 | Which browser does he use? | ¿Qué navegador utiliza? |
 
-Cuando who o what es el sujeto de una pregunta afirmativa neutral, no se necesita do-support: Who works here? What causes the error? Consulta [Do y does](./21-do-does.md).
+Cuando who o what es el sujeto de una pregunta afirmativa neutral, no se necesita do-support: Who works here? What causes the error? Consulta <Link to="/present-communication/do-does">Do y does</Link>.
 
 ## Present Simple with Be — Presente simple con To be
 
@@ -428,7 +428,7 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/imperativo">20 · El imperativo</Link>
-- [21 · Do y does](./21-do-does.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [22 · Make y do](./22-make-do.md)
 - [26 · Presente continuo](./26-presente-continuo.md)
 
