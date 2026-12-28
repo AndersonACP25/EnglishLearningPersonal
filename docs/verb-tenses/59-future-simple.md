@@ -661,7 +661,7 @@ Esta sesión puede sustituir la hora de futuro del <Link to="/study-guide#cronog
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [32 · El futuro en inglés](./32-futuro.md)
 - [51 · Present Simple](./51-present-simple.md)
 - [52 · Present Continuous](./52-present-continuous.md)

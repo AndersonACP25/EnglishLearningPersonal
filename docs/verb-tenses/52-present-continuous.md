@@ -534,7 +534,7 @@ Esta sesión puede sustituir parte del repaso general o distribuirse en varios d
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/presente-continuo">26 · Introducción al presente continuo</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [51 · Present Simple](./51-present-simple.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [53 · Present Perfect](./53-present-perfect.md)

@@ -21,7 +21,7 @@ Al completar las tres lecciones de referencia, realiza el [repaso integrador y p
 
 <div className="elp-lesson-list">
 
-- [Mapa de tiempos y aspectos verbales](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos y aspectos verbales</Link>
 - [El pasado en inglés](./31-pasado.md)
 - [El futuro en inglés](./32-futuro.md)
 

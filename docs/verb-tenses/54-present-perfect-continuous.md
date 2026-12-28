@@ -626,7 +626,7 @@ Esta propuesta puede sustituir la sesión general de presente ya definida en el 
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [51 · Present Simple](./51-present-simple.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [53 · Present Perfect](./53-present-perfect.md)

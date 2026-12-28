@@ -346,7 +346,7 @@ Una cláusula simple puede tener un sujeto o predicado compuesto: Alex and Sam r
 | They will call. | They won't call. | Will they call? |
 | You can help. | You can't help. | Can you help? |
 
-En las formas simples con verbos léxicos, do/does/did permite formar preguntas y negaciones. Con be, perfectos y modales se utiliza el auxiliar correspondiente. Repasa el [mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md).
+En las formas simples con verbos léxicos, do/does/did permite formar preguntas y negaciones. Con be, perfectos y modales se utiliza el auxiliar correspondiente. Repasa el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos verbales</Link>.
 
 ### Preguntas informativas y orden
 
@@ -562,7 +562,7 @@ Elige cinco verbos frecuentes y crea una frase para cada uno. Añade un detalle 
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios</Link>
-- [30 · Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
 - [33 · Preposiciones](./33-preposiciones.md)
 - [34 · Conectores](./34-connectors.md)
 - [36 · WH Questions](./36-wh-questions.md)

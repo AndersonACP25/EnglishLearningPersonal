@@ -5,6 +5,8 @@ sidebar_position: 4.2
 description: Aprende will be y -ing, actividades futuras en desarrollo, simultaneidad, preguntas sobre planes, pronunciación y contrastes temporales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
@@ -590,7 +592,7 @@ Esta sesión puede sustituir parte del cronograma de futuro existente, sin añad
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [32 · El futuro en inglés](./32-futuro.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [56 · Past Continuous](./56-past-continuous.md)

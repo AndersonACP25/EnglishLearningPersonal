@@ -280,7 +280,7 @@ Estas construcciones permiten expresar posibilidad, obligación, expectativa o d
 | modal + be + V3 | The report must be reviewed. | El informe debe revisarse. |
 | modal + have been + V3 | The report may have been reviewed. | Puede que el informe haya sido revisado. |
 
-V3 significa participio pasado. En She must be working, be introduce el continuo; en The report must be reviewed, be forma parte de la pasiva. Consulta el [mapa de tiempos](../verb-tenses/30-mapa-tiempos.md) y [Sentence patterns](./35-sentence-patterns.md).
+V3 significa participio pasado. En She must be working, be introduce el continuo; en The report must be reviewed, be forma parte de la pasiva. Consulta el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos</Link> y [Sentence patterns](./35-sentence-patterns.md).
 
 ### Modal perfect — Mirar hacia el pasado
 
@@ -530,7 +530,7 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
-- [30 · Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [31 · Pasado](../verb-tenses/31-pasado.md)
 - [32 · Futuro](../verb-tenses/32-futuro.md)
 - [34 · Conectores](./34-connectors.md)

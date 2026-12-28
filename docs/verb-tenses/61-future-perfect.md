@@ -5,6 +5,8 @@ sidebar_position: 4.3
 description: Aprende will have y el participio pasado, resultados previstos, plazos, by y until, duración, voz pasiva y contrastes temporales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Plazos y resultados</span><span>Práctica</span>
 </div>
@@ -656,7 +658,7 @@ Esta sesión puede sustituir parte del cronograma existente de futuro. No añade
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [31 · El pasado en inglés y 100 verbos irregulares](./31-pasado.md)
 - [32 · El futuro en inglés](./32-futuro.md)
 - [53 · Present Perfect](./53-present-perfect.md)

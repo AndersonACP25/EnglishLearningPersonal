@@ -43,7 +43,7 @@ El inglés expresa el futuro con will, be going to, presente continuo y presente
 | Future Perfect | I'll have finished by nine. | Habré terminado para las nueve. |
 | Future Perfect Continuous | By nine, I'll have been studying for an hour. | Para las nueve llevaré una hora estudiando. |
 
-El futuro no se expresa mediante una única terminación verbal. Will es un auxiliar modal y going to es una construcción diferente. El mapa de doce formas de la [lección 30](./30-mapa-tiempos.md) resulta útil como referencia, pero no agota las maneras de hablar del futuro.
+El futuro no se expresa mediante una única terminación verbal. Will es un auxiliar modal y going to es una construcción diferente. El mapa de doce formas de la <Link to="/verb-tenses/mapa-tiempos">lección 30</Link> resulta útil como referencia, pero no agota las maneras de hablar del futuro.
 
 ## Future Simple con will
 
@@ -595,7 +595,7 @@ La autoevaluación orienta la práctica posterior; no certifica un nivel de ingl
 
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
-- [30 · Mapa de tiempos y aspectos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos y aspectos</Link>
 - [31 · El pasado en inglés](./31-pasado.md)
 - <Link to="/study-guide">Guía de estudio</Link>
 - [Volver al índice de tiempos verbales](./index.md)

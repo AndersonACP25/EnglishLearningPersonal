@@ -5,6 +5,8 @@ sidebar_position: 3.3
 description: Domina had y el participio pasado, secuencias cronológicas, before, after, by the time, estados anteriores y contrastes con otros tiempos.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Secuencia temporal</span><span>Práctica</span>
 </div>
@@ -587,7 +589,7 @@ Puede sustituir parte del cronograma existente de pasado.
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [31 · El pasado en inglés y verbos irregulares](./31-pasado.md)
 - [53 · Present Perfect](./53-present-perfect.md)
 - [55 · Past Simple](./55-past-simple.md)

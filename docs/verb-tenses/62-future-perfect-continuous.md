@@ -706,7 +706,7 @@ Primero identifica la referencia: ahora, un momento pasado o uno futuro. Despué
 - Perfect: relación de una situación anterior con la referencia, incluidos resultados y estados.
 - Perfect Continuous: actividad anterior a la referencia, frecuentemente con énfasis en duración o repetición.
 
-Las categorías no son reglas mecánicas. Consulta el [mapa de tiempos y aspectos](./30-mapa-tiempos.md) para reconocer solapamientos, excepciones y otros medios de expresar el futuro.
+Las categorías no son reglas mecánicas. Consulta el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos y aspectos</Link> para reconocer solapamientos, excepciones y otros medios de expresar el futuro.
 
 ### Reto global — 12 traducciones
 
@@ -779,7 +779,7 @@ El checklist orienta la práctica y no certifica un nivel de inglés. Prioriza l
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [31 · Pasado y 100 verbos irregulares](./31-pasado.md)
 - [32 · El futuro en inglés](./32-futuro.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)

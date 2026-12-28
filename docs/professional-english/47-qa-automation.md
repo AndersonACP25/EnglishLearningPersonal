@@ -823,7 +823,7 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos verbales</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
 - [36 · WH Questions](../grammar/36-wh-questions.md)
