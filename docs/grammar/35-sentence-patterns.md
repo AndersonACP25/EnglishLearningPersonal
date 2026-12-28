@@ -223,7 +223,7 @@ It puede funcionar como sujeto gramatical sin referirse a un objeto concreto. Th
 | Lugar | Después del objeto | I study English at home. |
 | Tiempo | Al final o al comienzo | I study English at night. |
 
-El orden neutro modo + lugar + tiempo puede ser útil cuando varios elementos aparecen al final, pero el énfasis y el contexto permiten otras posiciones. Repasa [Adverbios y percepción](../present-communication/27-adverbios-percepcion.md).
+El orden neutro modo + lugar + tiempo puede ser útil cuando varios elementos aparecen al final, pero el énfasis y el contexto permiten otras posiciones. Repasa <Link to="/present-communication/adverbios-percepcion">Adverbios y percepción</Link>.
 
 ### Construir una oración por capas
 
@@ -561,7 +561,7 @@ Elige cinco verbos frecuentes y crea una frase para cada uno. Añade un detalle 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
-- [27 · Adverbios](../present-communication/27-adverbios-percepcion.md)
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios</Link>
 - [30 · Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
 - [33 · Preposiciones](./33-preposiciones.md)
 - [34 · Conectores](./34-connectors.md)

@@ -13,7 +13,7 @@ Practica verbos de acción, preguntas, rutinas y acciones en curso después del 
   <span>12 lecciones</span><span>Teoría bilingüe</span><span>Práctica y soluciones</span>
 </div>
 
-Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el proyecto de comunicación de la [lección 27](./27-adverbios-percepcion.md) para identificar las habilidades que necesitas reforzar.
+Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el proyecto de comunicación de la <Link to="/present-communication/adverbios-percepcion">lección 27</Link> para identificar las habilidades que necesitas reforzar.
 
 ## Lecciones disponibles
 
@@ -30,6 +30,6 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 - <Link to="/present-communication/rutinas">Rutinas, actividades y frecuencia</Link>
 - <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs de uso frecuente</Link>
 - <Link to="/present-communication/presente-continuo">Presente continuo</Link>
-- [Adverbios y percepción](./27-adverbios-percepcion.md)
+- <Link to="/present-communication/adverbios-percepcion">Adverbios y percepción</Link>
 
 </div>
