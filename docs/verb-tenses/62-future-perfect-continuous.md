@@ -780,7 +780,7 @@ El checklist orienta la práctica y no certifica un nivel de inglés. Prioriza l
 ## Temas relacionados
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [31 · Pasado y 100 verbos irregulares](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · Pasado y 100 verbos irregulares</Link>
 - [32 · El futuro en inglés](./32-futuro.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
 - [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)

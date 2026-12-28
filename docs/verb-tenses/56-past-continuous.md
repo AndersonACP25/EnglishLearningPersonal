@@ -5,11 +5,13 @@ sidebar_position: 3.2
 description: Aprende was y were con -ing, acciones simultáneas, interrupciones, when y while, narración, pronunciación y contrastes temporales.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Narración</span><span>Práctica</span>
 </div>
 
-El pasado continuo permite observar una actividad desde dentro de su desarrollo en un momento pasado. En lugar de contar únicamente qué sucedió, podemos explicar qué estaba pasando alrededor de otro acontecimiento. Esta lección continúa el estudio de [Past Simple](./55-past-simple.md) y amplía la referencia general de [El pasado en inglés](./31-pasado.md).
+El pasado continuo permite observar una actividad desde dentro de su desarrollo en un momento pasado. En lugar de contar únicamente qué sucedió, podemos explicar qué estaba pasando alrededor de otro acontecimiento. Esta lección continúa el estudio de [Past Simple](./55-past-simple.md) y amplía la referencia general de <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -561,7 +563,7 @@ Esta sesión puede sustituir parte del cronograma existente de pasado; no añade
 
 ## Temas relacionados
 
-- [31 · El pasado en inglés y 100 verbos irregulares](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - [52 · Present Continuous](./52-present-continuous.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
 - [55 · Past Simple](./55-past-simple.md)

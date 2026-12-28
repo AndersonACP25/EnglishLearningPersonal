@@ -596,6 +596,6 @@ La autoevaluación orienta la práctica posterior; no certifica un nivel de ingl
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos y aspectos</Link>
-- [31 · El pasado en inglés](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés</Link>
 - <Link to="/study-guide">Guía de estudio</Link>
 - [Volver al índice de tiempos verbales](./index.md)

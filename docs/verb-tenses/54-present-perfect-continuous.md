@@ -630,6 +630,6 @@ Esta propuesta puede sustituir la sesión general de presente ya definida en el 
 - [51 · Present Simple](./51-present-simple.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [53 · Present Perfect](./53-present-perfect.md)
-- [31 · El pasado en inglés](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [Índice de tiempos verbales](./index.md)

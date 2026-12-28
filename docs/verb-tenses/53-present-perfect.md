@@ -206,7 +206,7 @@ Travelled/traveled y cancelled/canceled presentan variantes regionales. No todas
 | come | came | come | venir |
 | get | got | got/gotten | obtener, llegar a estar, según sentido |
 
-Read conserva la misma grafía, pero V1 suele pronunciarse /riːd/ y V2/V3 /rɛd/. Gotten es frecuente en inglés estadounidense en ciertos sentidos de get; got es habitual en británico. Have got como expresión de posesión sigue su propio patrón. Consulta los [100 verbos irregulares de la lección 31](./31-pasado.md).
+Read conserva la misma grafía, pero V1 suele pronunciarse /riːd/ y V2/V3 /rɛd/. Gotten es frecuente en inglés estadounidense en ciertos sentidos de get; got es habitual en británico. Have got como expresión de posesión sigue su propio patrón. Consulta los <Link to="/verb-tenses/31-pasado">100 verbos irregulares de la lección 31</Link>.
 
 ### Grupos útiles de memorización
 
@@ -648,7 +648,7 @@ Esta sesión es flexible y puede sustituir parte del cronograma existente.
 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [31 · Pasado y verbos irregulares](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · Pasado y verbos irregulares</Link>
 - [51 · Present Simple](./51-present-simple.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

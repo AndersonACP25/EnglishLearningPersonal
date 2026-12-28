@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
 
-El pasado simple es esencial para contar qué hiciste ayer, explicar una experiencia, describir una situación anterior y comunicar los resultados de una ejecución de pruebas. Esta página amplía la introducción de [El pasado en inglés](./31-pasado.md), donde también encontrarás los 100 verbos irregulares originales.
+El pasado simple es esencial para contar qué hiciste ayer, explicar una experiencia, describir una situación anterior y comunicar los resultados de una ejecución de pruebas. Esta página amplía la introducción de <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>, donde también encontrarás los 100 verbos irregulares originales.
 
 ## Objetivos de aprendizaje
 
@@ -150,7 +150,7 @@ El pasado de un verbo irregular no se obtiene añadiendo automáticamente -ed. A
 | send | sent | sent | enviar |
 | leave | left | left | salir, dejar |
 
-Read conserva su escritura, pero la base se pronuncia /riːd/ y el pasado /rɛd/. Aprende las formas originales con las [flashcards](/flashcards) y la [tabla de 100 verbos irregulares](./31-pasado.md).
+Read conserva su escritura, pero la base se pronuncia /riːd/ y el pasado /rɛd/. Aprende las formas originales con las [flashcards](/flashcards) y la <Link to="/verb-tenses/31-pasado">tabla de 100 verbos irregulares</Link>.
 
 ### Patrones útiles para memorizar
 
@@ -626,7 +626,7 @@ La sesión puede sustituir la hora de pasado ya prevista en el <Link to="/study-
 
 ## Temas relacionados
 
-- [31 · El pasado en inglés y 100 verbos irregulares](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - [51 · Present Simple](./51-present-simple.md)
 - [53 · Present Perfect](./53-present-perfect.md)

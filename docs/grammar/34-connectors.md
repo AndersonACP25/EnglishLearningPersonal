@@ -540,7 +540,7 @@ Describe una experiencia pasada, una actividad actual y un plan futuro. Utiliza 
 - <Link to="/present-communication/rutinas">24 · Rutinas y secuencias</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [31 · Pasado](../verb-tenses/31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
 - [32 · Futuro](../verb-tenses/32-futuro.md)
 - [33 · Preposiciones](./33-preposiciones.md)
 - [35 · Sentence patterns](./35-sentence-patterns.md)

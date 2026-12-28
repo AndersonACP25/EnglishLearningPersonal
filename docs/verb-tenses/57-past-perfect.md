@@ -185,7 +185,7 @@ La ortografía de V3 regular coincide normalmente con V2: añade -ed, añade -d 
 | leave | left | left | They had left. |
 | get | got | got/gotten | She had gotten better. |
 
-Gotten es frecuente en inglés estadounidense en el sentido de llegar a estar u obtener; got es habitual en británico. Read en V3 se pronuncia normalmente /rɛd/. Consulta las [100 entradas irregulares originales](./31-pasado.md) y sus [flashcards](/flashcards). No confundas la forma de pasado con el participio: had gone, no had went.
+Gotten es frecuente en inglés estadounidense en el sentido de llegar a estar u obtener; got es habitual en británico. Read en V3 se pronuncia normalmente /rɛd/. Consulta las <Link to="/verb-tenses/31-pasado">100 entradas irregulares originales</Link> y sus [flashcards](/flashcards). No confundas la forma de pasado con el participio: had gone, no had went.
 
 ### Had had y had been
 
@@ -590,7 +590,7 @@ Puede sustituir parte del cronograma existente de pasado.
 ## Temas relacionados
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [31 · El pasado en inglés y verbos irregulares](./31-pasado.md)
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y verbos irregulares</Link>
 - [53 · Present Perfect](./53-present-perfect.md)
 - [55 · Past Simple](./55-past-simple.md)
 - [56 · Past Continuous](./56-past-continuous.md)
