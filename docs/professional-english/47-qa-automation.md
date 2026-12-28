@@ -822,7 +822,7 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 ## Temas relacionados
 
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos verbales</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)

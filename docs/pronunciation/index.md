@@ -3,6 +3,8 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Fonética y pronunciación
 
 Puente de pronunciación después de las estructuras básicas. Las lecturas entre corchetes son aproximaciones; no sustituyen el audio ni la transcripción IPA.
@@ -17,7 +19,7 @@ Comienza con los contrastes de sonidos, el acento y el habla continua. Después 
 
 <div className="elp-lesson-list">
 
-- [Pronunciación y linking](./28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>
 - [Vocales juntas dentro de una palabra y entre palabras](./29-vocales-juntas.md)
 
 </div>

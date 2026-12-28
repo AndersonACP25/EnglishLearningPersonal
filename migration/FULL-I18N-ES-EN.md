@@ -6,7 +6,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | --- | ---: |
 | Fundamentos | 19/19 |
 | Presente y comunicación | 12/12 |
-| Fonética y pronunciación | 0/2 |
+| Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 8/16 |
 | Gramática y estructuras | 0/8 |
 | Vocabulario cotidiano | 0/9 |
@@ -99,3 +99,7 @@ CI #232 aprobado. Lote 26: lección 27, Adverbs and perception. Se conservan 34 
 CI #233 aprobado. Lote 27: lección 64, Have vs. Have Got. Se conservan 45 ejercicios con respuestas y 229 líneas de tablas. Se adaptan cinco enlaces entrantes en tres documentos y nueve salientes. Total editorial 30/69. Nuevo CI pendiente.
 
 CI #234 aprobado. Lote 28: lección 65, To, Have To and Want To, e índice de Presente y comunicación. Se conservan 50 ejercicios con respuestas y 316 líneas de tablas. Se adaptan tres referencias externas y nueve enlaces salientes de la lección. Cypress comprueba los doce enlaces del índice y la navegación a la lección 65 en ES y EN. Total editorial 31/69. Nuevo CI pendiente.
+
+Lote 29: lección 28, Pronunciation and linking. Se conservan 34 ejercicios con respuestas, 212 líneas de tablas, ejemplos bilingües y guías de pronunciación. Se revisan 81 documentos efectivos y se adaptan 18 enlaces entrantes en 13 documentos y cuatro salientes. Total editorial 32/69. Nuevo CI pendiente.
+
+CI #237 aprobado. Lote 30: lección 29, Vowel combinations within and across words, e índice de Fonética y pronunciación. Se conservan 36 ejercicios, diez actividades de repaso, el proyecto oral y 221 líneas de tablas. Se adaptan tres referencias externas al bloque y se añade cobertura Cypress para el índice ES/EN. Total editorial 33/69. Nuevo CI pendiente.

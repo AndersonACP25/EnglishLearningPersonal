@@ -533,7 +533,7 @@ Esta sesión puede sustituir parte del repaso general o distribuirse en varios d
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/presente-continuo">26 · Introducción al presente continuo</Link>
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

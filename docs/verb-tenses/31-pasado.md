@@ -267,7 +267,7 @@ La duplicación depende de los sonidos, el acento y la convención ortográfica.
 
 La regla utiliza el último sonido de la base, no la última letra. Change termina fonéticamente en /dʒ/, por eso changed lleva /d/. Practice (US) y practise (UK) forman practiced y practised, ambas con /t/ final. Algunos adjetivos terminados en -ed tienen pronunciaciones lexicalizadas distintas de las formas verbales.
 
-Practica checked /tʃɛkt/, played /pleɪd/ y tested /ˈtɛstɪd/. Las aproximaciones originales entre corchetes se conservan como apoyo, pero no equivalen a IPA. Repasa [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md).
+Practica checked /tʃɛkt/, played /pleɪd/ y tested /ˈtɛstɪd/. Las aproximaciones originales entre corchetes se conservan como apoyo, pero no equivalen a IPA. Repasa <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>.
 
 ## 100 verbos irregulares con pronunciación
 
@@ -451,7 +451,7 @@ Estos grupos son estrategias de memoria, no reglas para inventar formas irregula
 | lie (recostarse) | lay | lain | I lay down. |
 | lay (colocar) | laid | laid | I laid the book on the desk. |
 
-Read requiere especial atención auditiva: /riːd/ en la base y /rɛd/ en pasado y participio. Consulta [Vocales juntas](../pronunciation/29-vocales-juntas.md).
+Read requiere especial atención auditiva: /riːd/ en la base y /rɛd/ en pasado y participio. Consulta <Link to="/pronunciation/vocales-juntas">Vocales juntas</Link>.
 
 ## Used to y would — Hábitos anteriores
 
@@ -697,6 +697,6 @@ Cuenta qué hiciste ayer durante uno o dos minutos. Incluye cinco verbos irregul
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
 - [32 · El futuro en inglés](./32-futuro.md)
