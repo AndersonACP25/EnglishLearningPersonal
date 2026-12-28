@@ -330,7 +330,7 @@ Las columnas son tendencias, no niveles rígidos de formalidad. Because, and y b
 | unless | /ənˈlɛs/ | a menos que |
 | finally | /ˈfaɪnəli/ | finalmente |
 
-Las lecturas originales entre corchetes son aproximaciones para hispanohablantes. Las transcripciones IPA ofrecen un modelo orientativo; existen variantes. Linking words significa conectores de ideas, mientras linking en fonética se refiere al enlace de sonidos. Son conceptos diferentes. Consulta [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md).
+Las lecturas originales entre corchetes son aproximaciones para hispanohablantes. Las transcripciones IPA ofrecen un modelo orientativo; existen variantes. Linking words significa conectores de ideas, mientras linking en fonética se refiere al enlace de sonidos. Son conceptos diferentes. Consulta <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>.
 
 ## Construcción de párrafos
 
@@ -539,7 +539,7 @@ Describe una experiencia pasada, una actividad actual y un plan futuro. Utiliza 
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas y secuencias</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - [31 · Pasado](../verb-tenses/31-pasado.md)
 - [32 · Futuro](../verb-tenses/32-futuro.md)
 - [33 · Preposiciones](./33-preposiciones.md)

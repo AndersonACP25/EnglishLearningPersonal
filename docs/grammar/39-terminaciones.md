@@ -5,6 +5,8 @@ sidebar_position: 8
 description: Reconoce correspondencias entre terminaciones españolas e inglesas, cognados, excepciones, pronunciación y práctica integradora de gramática.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Cognados</span><span>Repaso integrador</span>
 </div>
@@ -259,7 +261,7 @@ Las transcripciones representan modelos orientativos y pueden variar. Existen ex
 | VAlid → valiDAtion | Cambia hacia la sílaba da. |
 | deCIDE → deCIsion | Cambia la vocal acentuada y la consonante posterior. |
 
-Las mayúsculas indican prominencia para estudiar, no escritura correcta. El símbolo IPA ˈ precede al acento principal. La lectura aproximada en español no sustituye el audio ni reproduce todos los sonidos. Repasa [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md) y [Vocales juntas](../pronunciation/29-vocales-juntas.md).
+Las mayúsculas indican prominencia para estudiar, no escritura correcta. El símbolo IPA ˈ precede al acento principal. La lectura aproximada en español no sustituye el audio ni reproduce todos los sonidos. Repasa <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link> y [Vocales juntas](../pronunciation/29-vocales-juntas.md).
 
 ## Falsos amigos que conviene reconocer
 
@@ -598,7 +600,7 @@ Esta autoevaluación orienta tu práctica y no certifica un nivel. Utiliza el [l
 
 ## Temas relacionados
 
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - [33 · Preposiciones](./33-preposiciones.md)
 - [34 · Conectores](./34-connectors.md)
 - [35 · Sentence patterns](./35-sentence-patterns.md)

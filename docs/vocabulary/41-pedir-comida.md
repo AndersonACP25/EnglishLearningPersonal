@@ -622,7 +622,7 @@ Crea un menú ficticio con cinco productos, precios en pesos dominicanos y dos a
 
 - <Link to="/fundamentals/numeros">02 · Números</Link>
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
 - [36 · WH Questions](../grammar/36-wh-questions.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)

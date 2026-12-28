@@ -193,7 +193,7 @@ Algunas transcripciones usan /ɔː/ para el sonido correspondiente en modelos br
 
 Las columnas muestran el patrón vocálico y la r cuando corresponde, no la transcripción completa de cada palabra. Las realizaciones pueden variar, especialmente en acentos británicos contemporáneos.
 
-En un acento rótico, la r se pronuncia en contextos como car y board. En muchos acentos no róticos, no se pronuncia una r posvocálica antes de consonante o pausa, aunque puede aparecer una r de enlace antes de una vocal siguiente. Consulta [Pronunciación y linking](./28-pronunciacion-linking.md).
+En un acento rótico, la r se pronuncia en contextos como car y board. En muchos acentos no róticos, no se pronuncia una r posvocálica antes de consonante o pausa, aunque puede aparecer una r de enlace antes de una vocal siguiente. Consulta <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>.
 
 ## Comparación con vocal + consonante + E final
 
@@ -562,6 +562,6 @@ Esta autoevaluación no es una certificación de nivel ni una evaluación acúst
 - <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
-- [28 · Pronunciación y linking](./28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - [Laboratorio de pronunciación](../practice/pronunciacion.mdx)
 - [Volver al índice de Pronunciación](./index.md)

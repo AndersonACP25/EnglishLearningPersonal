@@ -400,7 +400,7 @@ Una familia de palabras ayuda a identificar formas relacionadas; una colocación
 | automation | /ˌɔtəˈmeɪʃən/ (una variante US) | Acento principal en ma. |
 | validation | /ˌvæləˈdeɪʃən/ | Acento principal en da. |
 
-Las transcripciones ofrecen modelos orientativos y pueden variar por acento. Algunos sufijos cambian la ubicación del acento, otros no. Aprende la palabra completa junto con su audio, sin aplicar automáticamente la pronunciación española. Consulta [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md).
+Las transcripciones ofrecen modelos orientativos y pueden variar por acento. Algunos sufijos cambian la ubicación del acento, otros no. Aprende la palabra completa junto con su audio, sin aplicar automáticamente la pronunciación española. Consulta <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>.
 
 ## Método para ampliar vocabulario
 
@@ -606,7 +606,7 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - <Link to="/present-communication/make-do">22 · Make y do</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - [35 · Sentence patterns](./35-sentence-patterns.md)
 - [36 · WH Questions](./36-wh-questions.md)
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
