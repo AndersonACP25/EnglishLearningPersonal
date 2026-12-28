@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
 </div>
 
-El pasado perfecto continuo permite mirar hacia atrás desde un momento pasado y destacar una actividad que se había estado desarrollando. En español puede traducirse como «había estado trabajando», «llevaba trabajando» o «hacía dos horas que trabajaba». Continúa las lecciones de <Link to="/verb-tenses/past-continuous">Past Continuous</Link> y [Past Perfect](./57-past-perfect.md).
+El pasado perfecto continuo permite mirar hacia atrás desde un momento pasado y destacar una actividad que se había estado desarrollando. En español puede traducirse como «había estado trabajando», «llevaba trabajando» o «hacía dos horas que trabajaba». Continúa las lecciones de <Link to="/verb-tenses/past-continuous">Past Continuous</Link> y <Link to="/verb-tenses/past-perfect">Past Perfect</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -638,6 +638,6 @@ Esta propuesta puede sustituir la hora de pasado del <Link to="/study-guide#cron
 - <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
 - <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
 - <Link to="/verb-tenses/past-continuous">56 · Past Continuous</Link>
-- [57 · Past Perfect](./57-past-perfect.md)
+- <Link to="/verb-tenses/past-perfect">57 · Past Perfect</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [Índice de tiempos verbales](./index.md)
