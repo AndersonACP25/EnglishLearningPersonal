@@ -491,7 +491,7 @@ El objetivo es detectar patrones. Si repites un error, vuelve a la explicación 
 
 - <Link to="/study-guide">Guía de estudio</Link>
 - <Link to="/fundamentals">Fundamentos</Link>
-- [Presente y comunicación](../present-communication/index.md)
+- <Link to="/present-communication">Presente y comunicación</Link>
 - [Pronunciación](../pronunciation/index.md)
 - [Tiempos verbales](../verb-tenses/index.md)
 - [Gramática](../grammar/index.md)

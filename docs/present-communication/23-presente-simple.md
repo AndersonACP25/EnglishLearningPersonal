@@ -30,7 +30,7 @@ El presente simple permite hablar de lo que hacemos habitualmente, lo que sabemo
   <div lang="es"><strong>Español</strong><p>El presente simple es una forma verbal que se utiliza para expresar hábitos, acciones repetidas, hechos, verdades generales, estados y acontecimientos programados. La mayoría de los verbos utiliza la forma base, con una forma especial para sujetos de tercera persona singular.</p></div>
 </div>
 
-Usa el presente simple para hábitos, rutinas, hechos y estados: I study English. He works remotely. They test APIs. En afirmativas, he/she/it lleva s o es; consulta la [tabla de verbos comunes](./19-verbos-comunes.md) para la formación de tercera persona.
+Usa el presente simple para hábitos, rutinas, hechos y estados: I study English. He works remotely. They test APIs. En afirmativas, he/she/it lleva s o es; consulta la <Link to="/present-communication/verbos-comunes">tabla de verbos comunes</Link> para la formación de tercera persona.
 
 - Afirmativa: S + V1, o V1 con s/es en tercera persona.
 - Negativa: S + do/does not + V1.
@@ -66,7 +66,7 @@ El presente simple puede expresar un acontecimiento futuro cuando forma parte de
 
 ### Instrucciones y narración de procesos
 
-En explicaciones, demostraciones y descripciones de funcionamiento es frecuente el presente simple: The user enters an email, and the application validates it. En cambio, Enter your email es un imperativo dirigido al usuario. Repasa [El imperativo](./20-imperativo.md).
+En explicaciones, demostraciones y descripciones de funcionamiento es frecuente el presente simple: The user enters an email, and the application validates it. En cambio, Enter your email es un imperativo dirigido al usuario. Repasa <Link to="/present-communication/imperativo">El imperativo</Link>.
 
 ## Affirmative — Afirmaciones
 
@@ -97,7 +97,7 @@ V1, utilizado en los apuntes originales, representa la forma base del verbo. En 
 | Forma especial | do | does |
 | Irregular | have | has |
 
-Las terminaciones -s y -es pueden pronunciarse /s/, /z/ o /ɪz/ (también /əz/) según el sonido final de la base. Repasa los detalles y las excepciones en [Verbos comunes](./19-verbos-comunes.md).
+Las terminaciones -s y -es pueden pronunciarse /s/, /z/ o /ɪz/ (también /əz/) según el sonido final de la base. Repasa los detalles y las excepciones en <Link to="/present-communication/verbos-comunes">Verbos comunes</Link>.
 
 ### Concordancia con sujetos nominales
 
@@ -147,7 +147,7 @@ El verbo principal vuelve a la base después de doesn't: She doesn't study, no S
 | How often do you practice? | ¿Con qué frecuencia practicas? |
 | Which browser does he use? | ¿Qué navegador utiliza? |
 
-Cuando who o what es el sujeto de una pregunta afirmativa neutral, no se necesita do-support: Who works here? What causes the error? Consulta [Do y does](./21-do-does.md).
+Cuando who o what es el sujeto de una pregunta afirmativa neutral, no se necesita do-support: Who works here? What causes the error? Consulta <Link to="/present-communication/do-does">Do y does</Link>.
 
 ## Present Simple with Be — Presente simple con To be
 
@@ -425,11 +425,11 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](./18-have-has.md)
-- [19 · Verbos comunes](./19-verbos-comunes.md)
-- [20 · El imperativo](./20-imperativo.md)
-- [21 · Do y does](./21-do-does.md)
-- [22 · Make y do](./22-make-do.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/imperativo">20 · El imperativo</Link>
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
+- <Link to="/present-communication/make-do">22 · Make y do</Link>
 - [26 · Presente continuo](./26-presente-continuo.md)
 
 :::tip Profundiza en este tiempo

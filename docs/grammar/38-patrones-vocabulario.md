@@ -203,7 +203,7 @@ Muchos adjetivos cortos utilizan -er y -est; otros emplean more y most. Los adje
 | the + superlative + group | This is the fastest build in the comparison. |
 | much / slightly + comparative | This build is much faster. / This build is slightly faster. |
 
-Las comparaciones requieren un referente comprensible. En QA, si afirmas que una compilación es más rápida, indica la medida y las condiciones de comparación. Repasa [Adverbios](../present-communication/27-adverbios-percepcion.md).
+Las comparaciones requieren un referente comprensible. En QA, si afirmas que una compilación es más rápida, indica la medida y las condiciones de comparación. Repasa <Link to="/present-communication/adverbios-percepcion">Adverbios</Link>.
 
 ## Familias de palabras por terminación y prefijo
 
@@ -384,7 +384,7 @@ Algunos son falsos amigos parciales: realize también puede significar hacer rea
 | time | save time | ahorrar tiempo |
 | quality | improve quality | mejorar la calidad |
 
-Una familia de palabras ayuda a identificar formas relacionadas; una colocación ayuda a seleccionar palabras que suelen aparecer juntas. Son estrategias complementarias. Repasa [Make y do](../present-communication/22-make-do.md).
+Una familia de palabras ayuda a identificar formas relacionadas; una colocación ayuda a seleccionar palabras que suelen aparecer juntas. Son estrategias complementarias. Repasa <Link to="/present-communication/make-do">Make y do</Link>.
 
 ## Pronunciation — Pronunciación y acento
 
@@ -604,8 +604,8 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
-- [22 · Make y do](../present-communication/22-make-do.md)
-- [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
+- <Link to="/present-communication/make-do">22 · Make y do</Link>
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [35 · Sentence patterns](./35-sentence-patterns.md)
 - [36 · WH Questions](./36-wh-questions.md)

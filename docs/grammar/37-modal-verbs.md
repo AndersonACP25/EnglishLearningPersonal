@@ -5,6 +5,8 @@ sidebar_position: 6
 description: Aprende los modales, capacidad, permiso, posibilidad, obligación, deducción, cortesía y estructuras avanzadas con práctica profesional.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Comunicación</span><span>Inglés profesional</span>
 </div>
@@ -526,8 +528,8 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 
 ## Temas relacionados
 
-- [20 · Imperativo](../present-communication/20-imperativo.md)
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - [30 · Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md)
 - [31 · Pasado](../verb-tenses/31-pasado.md)
 - [32 · Futuro](../verb-tenses/32-futuro.md)

@@ -161,7 +161,7 @@ Get to + verbo base puede expresar oportunidad o permiso. Get to + lugar expresa
 
 En el causativo con persona, get utiliza to, mientras que make activo utiliza el verbo base: I got him to help / I made him help. Sus significados tampoco son idénticos. Get + participio puede formar una pasiva frecuente en registros conversacionales, aunque no toda combinación de get con participio constituye una pasiva.
 
-Consulta [Make frente a do](./22-make-do.md) para repasar las estructuras causativas.
+Consulta <Link to="/present-communication/make-do">Make frente a do</Link> para repasar las estructuras causativas.
 
 ## Phrasal verbs y el significado de sus partículas
 
@@ -535,9 +535,9 @@ Selecciona cinco expresiones con get y cinco phrasal verbs. Construye frases com
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
-- [19 · Verbos comunes](./19-verbos-comunes.md)
-- [20 · Imperativo](./20-imperativo.md)
-- [22 · Make y do](./22-make-do.md)
-- [23 · Presente simple](./23-presente-simple.md)
-- [24 · Rutinas](./24-rutinas.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/present-communication/make-do">22 · Make y do</Link>
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - [26 · Presente continuo](./26-presente-continuo.md)

@@ -172,7 +172,7 @@ What pregunta de manera abierta; which selecciona entre un conjunto: What music 
 
 En preguntas que no solicitan el sujeto, el primer auxiliar normalmente precede al sujeto. Los demás auxiliares conservan su orden: How long has she been working? No se añade do a una estructura que ya utiliza be auxiliar, have auxiliar o un modal.
 
-Con have como verbo léxico, Do you have...? es habitual; Have you got...? es otra construcción. Repasa [Have y has](../present-communication/18-have-has.md) y [Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md).
+Con have como verbo léxico, Do you have...? es habitual; Have you got...? es otra construcción. Repasa <Link to="/present-communication/have-has">Have y has</Link> y [Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md).
 
 ### Subject questions vs. object questions
 
@@ -576,8 +576,8 @@ Simula una conversación de cinco minutos. Prepara ocho preguntas variadas y al 
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
-- [21 · Do y does](../present-communication/21-do-does.md)
-- [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [30 · Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
 - [33 · Preposiciones](./33-preposiciones.md)

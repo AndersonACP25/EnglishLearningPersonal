@@ -608,10 +608,10 @@ Si alguna habilidad requiere más práctica, vuelve a la lección correspondient
 ## Temas relacionados
 
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
-- [19 · Verbos comunes](./19-verbos-comunes.md)
-- [20 · El imperativo](./20-imperativo.md)
-- [23 · Presente simple](./23-presente-simple.md)
-- [24 · Rutinas](./24-rutinas.md)
-- [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
-- [26 · Presente continuo](./26-presente-continuo.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/imperativo">20 · El imperativo</Link>
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
+- <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - [Volver al índice de Presente y comunicación](./index.md)

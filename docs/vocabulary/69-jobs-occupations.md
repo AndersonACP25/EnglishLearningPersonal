@@ -841,7 +841,7 @@ Usa las lecciones 50–68 como consulta, intenta producir primero sin mirar y ve
 ## Temas relacionados
 
 - <Link to="/fundamentals/informacion-personal">17 · Información personal, países y profesiones</Link>
-- [65 · To, Have To y Want To](../present-communication/65-to-have-to-want-to.md)
+- <Link to="/present-communication/to-have-to-want-to">65 · To, Have To y Want To</Link>
 - [67 · Money and Shopping](./67-dinero-compras.md)
 - [68 · Word Formation and Spelling](../grammar/68-terminaciones-patrones.md)
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)

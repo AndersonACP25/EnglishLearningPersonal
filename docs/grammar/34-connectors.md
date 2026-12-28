@@ -5,6 +5,8 @@ sidebar_position: 3
 description: Aprende conectores ingleses por función, coordinación, subordinación, puntuación, contraste, causa, condición y comunicación profesional.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Expresión oral y escrita</span><span>Inglés profesional</span>
 </div>
@@ -534,9 +536,9 @@ Describe una experiencia pasada, una actividad actual y un plan futuro. Utiliza 
 
 ## Temas relacionados
 
-- [23 · Presente simple](../present-communication/23-presente-simple.md)
-- [24 · Rutinas y secuencias](../present-communication/24-rutinas.md)
-- [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
+- <Link to="/present-communication/rutinas">24 · Rutinas y secuencias</Link>
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [31 · Pasado](../verb-tenses/31-pasado.md)
 - [32 · Futuro](../verb-tenses/32-futuro.md)

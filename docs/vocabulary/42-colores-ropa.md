@@ -362,7 +362,7 @@ Made of cotton significa hecho de algodón. Made from puede destacar una transfo
 | I usually wear sneakers. | Normalmente uso tenis. |
 | I took off my jacket. | Me quité la chaqueta. |
 
-Wear describe el estado de llevar algo puesto, mientras put on y take off describen acciones. Para un pronombre objeto en phrasal verbs separables, usa put it on, take them off y try it on. Consulta [Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md).
+Wear describe el estado de llevar algo puesto, mientras put on y take off describen acciones. Para un pronombre objeto en phrasal verbs separables, usa put it on, take them off y try it on. Consulta <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs</Link>.
 
 ### Fit, match y suit
 
@@ -677,8 +677,8 @@ Selecciona diez prendas y cinco colores. Describe tres conjuntos ficticios para 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - <Link to="/fundamentals/describir-objetos">16 · Descripción de objetos</Link>
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
-- [26 · Presente continuo](../present-communication/26-presente-continuo.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
+- <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - [36 · WH Questions](../grammar/36-wh-questions.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [41 · Pedir comida, precios y pagos](./41-pedir-comida.md)

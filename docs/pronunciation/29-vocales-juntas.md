@@ -560,8 +560,8 @@ Esta autoevaluación no es una certificación de nivel ni una evaluación acúst
 ## Temas relacionados
 
 - <Link to="/fundamentals/abecedario">01 · Abecedario</Link>
-- [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
-- [26 · Presente continuo](../present-communication/26-presente-continuo.md)
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - [28 · Pronunciación y linking](./28-pronunciacion-linking.md)
 - [Laboratorio de pronunciación](../practice/pronunciacion.mdx)
 - [Volver al índice de Pronunciación](./index.md)

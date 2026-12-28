@@ -14,7 +14,7 @@ import TabItem from '@theme/TabItem';
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
 
-El presente simple es una de las estructuras más útiles para comenzar a comunicarte. Permite explicar quién eres, qué haces habitualmente, cómo funciona un sistema y qué situaciones consideras verdaderas o estables. Esta lección profundiza en la [introducción de la lección 23](../present-communication/23-presente-simple.md).
+El presente simple es una de las estructuras más útiles para comenzar a comunicarte. Permite explicar quién eres, qué haces habitualmente, cómo funciona un sistema y qué situaciones consideras verdaderas o estables. Esta lección profundiza en la <Link to="/present-communication/presente-simple">introducción de la lección 23</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -213,7 +213,7 @@ El pronombre de la respuesta puede cambiar según la perspectiva de quien respon
 | She doesn't do her homework. | Ella no hace su tarea. |
 | Does she do her homework? | ¿Ella hace su tarea? |
 
-El primer do o does de la pregunta es auxiliar. El segundo do expresa la acción. Consulta [21 · Do y does](../present-communication/21-do-does.md).
+El primer do o does de la pregunta es auxiliar. El segundo do expresa la acción. Consulta <Link to="/present-communication/do-does">21 · Do y does</Link>.
 
 ## WH questions — Preguntas abiertas
 
@@ -622,11 +622,11 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](../present-communication/18-have-has.md)
-- [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
-- [21 · Do y does](../present-communication/21-do-does.md)
-- [23 · Introducción al presente simple](../present-communication/23-presente-simple.md)
-- [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
+- <Link to="/present-communication/presente-simple">23 · Introducción al presente simple</Link>
+- <Link to="/present-communication/presente-continuo">26 · Introducción al presente continuo</Link>
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

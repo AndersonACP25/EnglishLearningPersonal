@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Gramática aplicada</span><span>Práctica</span>
 </div>
 
-To no tiene una única traducción. Puede indicar dirección, introducir un infinitivo, expresar finalidad o formar parte de una combinación establecida. Esta lección amplía [Have vs. Have Got](./64-have-vs-have-got.md) y conecta el aprendizaje de los verbos con situaciones cotidianas.
+To no tiene una única traducción. Puede indicar dirección, introducir un infinitivo, expresar finalidad o formar parte de una combinación establecida. Esta lección amplía <Link to="/present-communication/have-vs-have-got">Have vs. Have Got</Link> y conecta el aprendizaje de los verbos con situaciones cotidianas.
 
 ## Objetivos de aprendizaje
 
@@ -157,7 +157,7 @@ Having to puede expresar una necesidad temporal, aunque no siempre se necesita e
 | She's got to finish the report. | Tiene que terminar el informe. |
 | Have you got to leave now? | ¿Tienes que salir ahora? |
 
-Have got to es frecuente en conversación y normalmente expresa necesidad presente. Para otros tiempos, utiliza had to y will have to como modelos generales. Gotta es una reducción coloquial; evita escribirla en documentos formales. Consulta [64 · Have vs. Have Got](./64-have-vs-have-got.md).
+Have got to es frecuente en conversación y normalmente expresa necesidad presente. Para otros tiempos, utiliza had to y will have to como modelos generales. Gotta es una reducción coloquial; evita escribirla en documentos formales. Consulta <Link to="/present-communication/have-vs-have-got">64 · Have vs. Have Got</Link>.
 
 ## Must, have to, need to and should
 
@@ -350,7 +350,7 @@ También se emplea V1 después de do/does/did: Does she work?; I didn't go. Do n
 
 Let y make en activa suelen utilizar objeto + infinitivo sin to. Help admite ambas opciones. Make en pasiva utiliza normalmente to. Had better también utiliza V1 sin to: You'd better leave.
 
-Consulta [Modal verbs](../grammar/37-modal-verbs.md) y [Make frente a do](./22-make-do.md).
+Consulta [Modal verbs](../grammar/37-modal-verbs.md) y <Link to="/present-communication/make-do">Make frente a do</Link>.
 
 ## To-infinitive versus -ing
 
@@ -732,10 +732,10 @@ La sesión es opcional y puede integrarse en el tiempo de gramática ya previsto
 
 ## Temas relacionados
 
-- [18 · Have y has](./18-have-has.md)
-- [64 · Have vs. Have Got](./64-have-vs-have-got.md)
-- [21 · Do y does](./21-do-does.md)
-- [22 · Make frente a do](./22-make-do.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/have-vs-have-got">64 · Have vs. Have Got</Link>
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
+- <Link to="/present-communication/make-do">22 · Make frente a do</Link>
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [55 · Past Simple](../verb-tenses/55-past-simple.md)

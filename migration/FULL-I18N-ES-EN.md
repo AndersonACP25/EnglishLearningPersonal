@@ -5,7 +5,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Bloque | Lecciones traducidas |
 | --- | ---: |
 | Fundamentos | 19/19 |
-| Presente y comunicación | 0/12 |
+| Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
 | Gramática y estructuras | 0/8 |
@@ -59,3 +59,27 @@ CI #219 aprobado. Lote 15: lección 50, Possessive Nouns, 40 ejercicios, tablas 
 CI #220 aprobado. Lote 16: lección 66, Basic Mathematics, 50 ejercicios y tablas conservados, más índice EN de Fundamentos con 19 enlaces. Revisión de los 81 documentos efectivos por tandas para referencias a la lección e índice; tres referencias entrantes externas y cuatro salientes de la lección adaptadas; índice localizado. Total editorial 19/69, Fundamentos 19/19. Cierre del alcance del PR #27, pendiente CI y aprobación del propietario. No publicar v2.1.0 todavía.
 
 CI #221: guard i18n, CORE, TypeScript y build aprobados. Cypress i18n 21/22: expectativa anterior en español del enlace de correo dentro del índice EN ya localizado. Corregida usando href estable y aserción explícita de etiqueta en ambos idiomas; regla preventiva agregada a AGENTS.md. Nuevo CI pendiente.
+
+PR #27 fusionado a qa-env. Fase Presente y comunicación, lote 17: lección 18, Have and Has, 28 ejercicios y tablas conservados. Inspección de 81 documentos efectivos y siete specs E2E; 17 referencias entrantes adaptadas en 15 documentos y enlaces salientes convertidos. Total editorial 20/69. Nuevo CI pendiente.
+
+CI #224 aprobado. Lote 18: lección 19, Common verbs and third person, conserva tablas de vocabulario, pronunciaciones aproximadas, equivalencias españolas y 30 ejercicios. Inspección del árbol efectivo de 81 documentos por tandas; 16 referencias entrantes adaptadas en 13 documentos y enlaces salientes convertidos. Total editorial 21/69. Validación de CI del nuevo SHA pendiente.
+
+CI #225 aprobado. Lote 19: lección 20, The Imperative, conserva tablas, ejemplos bilingües y 30 ejercicios. Inspección de 81 documentos efectivos; 15 referencias entrantes en 12 documentos adaptadas, tres enlaces salientes convertidos. Total editorial 22/69. Nuevo CI pendiente.
+
+CI #226 aprobado. Lote 20: lección 21, Do and Does as auxiliaries and main verbs, conserva tablas, equivalencias españolas y 30 ejercicios. Inspección de 81 documentos efectivos; 13 referencias entrantes en 10 documentos adaptadas y enlaces salientes convertidos. Total editorial 23/69. Nuevo CI pendiente.
+
+CI #227 aprobado. Lote 21: lección 22, Make vs. Do, conserva tablas, ejemplos bilingües y 30 ejercicios. Inspección de 81 documentos efectivos; 10 referencias entrantes en 6 documentos adaptadas y dos enlaces salientes convertidos. Total editorial 24/69. Nuevo CI pendiente.
+
+CI #228 aprobado. Lote 22: lección 23, Present Simple, conserva tablas, ejemplos bilingües y 32 ejercicios. Inspección de referencias entrantes; 15 enlaces en 11 documentos adaptados y tres enlaces salientes convertidos. Total editorial 25/69. Nuevo CI pendiente.
+
+CI #229 aprobado. Lote 23: lección 24, Daily routines, activities and frequency, conserva tablas, pronunciaciones aproximadas para hispanohablantes, ejemplos bilingües y 32 ejercicios. Inspección de 81 documentos efectivos; 11 referencias entrantes en 9 documentos adaptadas y cuatro enlaces salientes convertidos. Total editorial 26/69. Nuevo CI pendiente.
+
+CI #230 aprobado. Lote 24: lección 25, Get and common phrasal verbs. Se conservan las tablas, pronunciaciones, ejemplos bilingües y 34 ejercicios. Se adaptan 14 enlaces entrantes en 10 documentos y dos salientes. Total editorial 27/69. Nuevo CI pendiente.
+
+CI #231 aprobado. Lote 25: lección 26, Present Continuous. Se conservan tablas, ejemplos bilingües, pronunciaciones y 34 ejercicios. Se adaptan 11 enlaces entrantes en 9 documentos y dos salientes. Total editorial 28/69. Nuevo CI pendiente.
+
+CI #232 aprobado. Lote 26: lección 27, Adverbs and perception. Se conservan 34 ejercicios, 10 actividades de repaso con soluciones y el proyecto final. Se adaptan ocho enlaces entrantes en cinco documentos y dos salientes. Total editorial 29/69. Nuevo CI pendiente.
+
+CI #233 aprobado. Lote 27: lección 64, Have vs. Have Got. Se conservan 45 ejercicios con respuestas y 229 líneas de tablas. Se adaptan cinco enlaces entrantes en tres documentos y nueve salientes. Total editorial 30/69. Nuevo CI pendiente.
+
+CI #234 aprobado. Lote 28: lección 65, To, Have To and Want To, e índice de Presente y comunicación. Se conservan 50 ejercicios con respuestas y 316 líneas de tablas. Se adaptan tres referencias externas y nueve enlaces salientes de la lección. Cypress comprueba los doce enlaces del índice y la navegación a la lección 65 en ES y EN. Total editorial 31/69. Nuevo CI pendiente.
