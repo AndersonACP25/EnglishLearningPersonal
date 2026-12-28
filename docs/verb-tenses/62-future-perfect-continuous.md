@@ -205,7 +205,7 @@ No es obligatorio incluir for o since, aunque estas expresiones son especialment
 | fix | fixing | They'll have been fixing the issue. |
 | travel | traveling / travelling | He'll have been traveling. |
 
-Repasa las reglas de e muda, ie, duplicación, acentuación y variantes regionales en [Present Continuous](./52-present-continuous.md). La forma -ing no cambia según el tiempo verbal en el que se utiliza.
+Repasa las reglas de e muda, ie, duplicación, acentuación y variantes regionales en <Link to="/verb-tenses/present-continuous">Present Continuous</Link>. La forma -ing no cambia según el tiempo verbal en el que se utiliza.
 
 ## Time markers — Marcadores temporales
 
@@ -674,7 +674,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | Tiempo | Estructura afirmativa | Ejemplo | Traducción orientativa |
 | --- | --- | --- | --- |
 | <Link to="/verb-tenses/present-simple">Present Simple</Link> | S + V1/V-s | I study every day. | Estudio todos los días. |
-| [Present Continuous](./52-present-continuous.md) | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
+| <Link to="/verb-tenses/present-continuous">Present Continuous</Link> | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
 | [Present Perfect](./53-present-perfect.md) | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
 | [Present Perfect Continuous](./54-present-perfect-continuous.md) | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
 | [Past Simple](./55-past-simple.md) | S + V2 | I studied yesterday. | Estudié ayer. |

@@ -166,7 +166,7 @@ La intención depende de la entonación y el contexto. Para solicitar informaci�
 
 ## Spelling rules — Formación de -ing
 
-La forma -ing no cambia por estar en pasado. Se aplican las mismas reglas de [Present Continuous](./52-present-continuous.md).
+La forma -ing no cambia por estar en pasado. Se aplican las mismas reglas de <Link to="/verb-tenses/present-continuous">Present Continuous</Link>.
 
 | Regla | Base | V-ing | Ejemplo |
 | --- | --- | --- | --- |
@@ -564,7 +564,7 @@ Esta sesión puede sustituir parte del cronograma existente de pasado; no añade
 ## Temas relacionados
 
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
-- [52 · Present Continuous](./52-present-continuous.md)
+- <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
 - [55 · Past Simple](./55-past-simple.md)
 - [34 · Conectores](../grammar/34-connectors.md)

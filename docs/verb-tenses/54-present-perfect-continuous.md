@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
 </div>
 
-El presente perfecto continuo permite explicar cuánto tiempo llevas realizando una actividad, qué has estado haciendo últimamente o por qué una actividad reciente tiene efectos visibles ahora. Integra el aspecto perfecto con el progresivo. Para entenderlo, conviene dominar [Present Continuous](./52-present-continuous.md) y [Present Perfect](./53-present-perfect.md).
+El presente perfecto continuo permite explicar cuánto tiempo llevas realizando una actividad, qué has estado haciendo últimamente o por qué una actividad reciente tiene efectos visibles ahora. Integra el aspecto perfecto con el progresivo. Para entenderlo, conviene dominar <Link to="/verb-tenses/present-continuous">Present Continuous</Link> y [Present Perfect](./53-present-perfect.md).
 
 ## Objetivos de aprendizaje
 
@@ -203,7 +203,7 @@ No es obligatorio expresar la duración. What have you been doing? es una oraci�
 | fix | fixing | She's been fixing the issue. |
 | travel | traveling / travelling | They've been traveling. |
 
-Para las reglas completas, excepciones, acentuación y variantes regionales, vuelve a [Present Continuous](./52-present-continuous.md). La forma -ing es idéntica después de been.
+Para las reglas completas, excepciones, acentuación y variantes regionales, vuelve a <Link to="/verb-tenses/present-continuous">Present Continuous</Link>. La forma -ing es idéntica después de been.
 
 ## Time markers — Marcadores temporales
 
@@ -628,7 +628,7 @@ Esta propuesta puede sustituir la sesión general de presente ya definida en el 
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
-- [52 · Present Continuous](./52-present-continuous.md)
+- <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
 - [53 · Present Perfect](./53-present-perfect.md)
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

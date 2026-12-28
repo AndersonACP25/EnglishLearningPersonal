@@ -195,7 +195,7 @@ La duración explícita no es obligatoria cuando la referencia está clara.
 | panic | panicking | He'd been panicking. |
 | travel | traveling / travelling | They'd been traveling. |
 
-La forma -ing se construye igual que en el presente continuo: e muda, ie, duplicación, final ic y variantes regionales. Consulta las reglas completas en [52 · Present Continuous](./52-present-continuous.md).
+La forma -ing se construye igual que en el presente continuo: e muda, ie, duplicación, final ic y variantes regionales. Consulta las reglas completas en <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>.
 
 ## Time markers — Marcadores temporales
 
