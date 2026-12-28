@@ -27,7 +27,7 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 - <Link to="/present-communication/do-does">Do y does como auxiliar y como verbo</Link>
 - <Link to="/present-communication/make-do">Make frente a do</Link>
 - <Link to="/present-communication/presente-simple">Presente simple</Link>
-- [Rutinas, actividades y frecuencia](./24-rutinas.md)
+- <Link to="/present-communication/rutinas">Rutinas, actividades y frecuencia</Link>
 - [Get y phrasal verbs de uso frecuente](./25-get-phrasal-verbs.md)
 - [Presente continuo](./26-presente-continuo.md)
 - [Adverbios y percepción](./27-adverbios-percepcion.md)

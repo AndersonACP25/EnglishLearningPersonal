@@ -206,7 +206,7 @@ El presente simple describe hábitos, estados y comportamientos habituales. El p
 4. Forma correctamente el verbo en -ing.
 5. Comprueba que la expresión temporal concuerde con el significado.
 
-Repasa <Link to="/present-communication/presente-simple">Presente simple</Link> y [Rutinas](./24-rutinas.md).
+Repasa <Link to="/present-communication/presente-simple">Presente simple</Link> y <Link to="/present-communication/rutinas">Rutinas</Link>.
 
 ## Stative verbs — Verbos de estado
 
@@ -459,7 +459,7 @@ Explica qué estás haciendo ahora o describe una escena ficticia. Utiliza seis 
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
-- [24 · Rutinas](./24-rutinas.md)
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
 
 :::tip Profundiza en este tiempo

@@ -685,7 +685,7 @@ Identifica diez materiales de estudio, cinco acciones académicas y cinco expres
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
-- [24 · Rutinas](../present-communication/24-rutinas.md)
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [34 · Conectores](../grammar/34-connectors.md)
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)

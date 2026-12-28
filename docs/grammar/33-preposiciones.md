@@ -133,7 +133,7 @@ By car expresa el medio de transporte sin artículo; in the car especifica un ve
 | at | at seven; at noon | a las siete; al mediodía |
 | at | at night; at midnight | por la noche; a medianoche |
 
-En inglés estadounidense es frecuente on the weekend; en británico, at the weekend. Last week, next Monday, this morning y every day normalmente no necesitan una preposición de tiempo delante. Repasa <Link to="/fundamentals/hora">La hora</Link> y [Rutinas](../present-communication/24-rutinas.md).
+En inglés estadounidense es frecuente on the weekend; en británico, at the weekend. Last week, next Monday, this morning y every day normalmente no necesitan una preposición de tiempo delante. Repasa <Link to="/fundamentals/hora">La hora</Link> y <Link to="/present-communication/rutinas">Rutinas</Link>.
 
 ### Duración, inicio y plazo
 
@@ -497,7 +497,7 @@ Describe tu habitación o una habitación ficticia. Después explica tu horario 
 
 - <Link to="/fundamentals/hora">05 · La hora</Link>
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
-- [24 · Rutinas](../present-communication/24-rutinas.md)
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
 - [32 · El futuro en inglés](../verb-tenses/32-futuro.md)
 - [34 · Conectores](./34-connectors.md)
