@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Narración</span><span>Práctica</span>
 </div>
 
-El pasado continuo permite observar una actividad desde dentro de su desarrollo en un momento pasado. En lugar de contar únicamente qué sucedió, podemos explicar qué estaba pasando alrededor de otro acontecimiento. Esta lección continúa el estudio de [Past Simple](./55-past-simple.md) y amplía la referencia general de <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>.
+El pasado continuo permite observar una actividad desde dentro de su desarrollo en un momento pasado. En lugar de contar únicamente qué sucedió, podemos explicar qué estaba pasando alrededor de otro acontecimiento. Esta lección continúa el estudio de <Link to="/verb-tenses/past-simple">Past Simple</Link> y amplía la referencia general de <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -566,7 +566,7 @@ Esta sesión puede sustituir parte del cronograma existente de pasado; no añade
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
 - <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
-- [55 · Past Simple](./55-past-simple.md)
+- <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [57 · Past Perfect](./57-past-perfect.md)

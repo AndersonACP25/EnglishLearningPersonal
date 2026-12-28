@@ -38,13 +38,13 @@ Al completar las tres lecciones de referencia, realiza el <Link to="/verb-tenses
 
 </div>
 
-Las cuatro formas del presente ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/present-perfect-continuous#present-tenses--repaso-integrador">repaso integrador del presente</Link>. Las páginas de referencia originales se conservan.
+Las cuatro formas del presente ya disponen de lecciones especializadas. Completa el [repaso integrador del presente](./54-present-perfect-continuous.md#present-tenses--repaso-integrador). Las páginas de referencia originales se conservan.
 
 ## Past Tenses — Lecciones especializadas
 
 <div className="elp-lesson-list">
 
-- [Past Simple — Pasado simple a profundidad](./55-past-simple.md)
+- <Link to="/verb-tenses/past-simple">Past Simple — Pasado simple a profundidad</Link>
 - [Past Continuous — Pasado continuo a profundidad](./56-past-continuous.md)
 - [Past Perfect — Pasado perfecto a profundidad](./57-past-perfect.md)
 - [Past Perfect Continuous — Pasado perfecto continuo a profundidad](./58-past-perfect-continuous.md)

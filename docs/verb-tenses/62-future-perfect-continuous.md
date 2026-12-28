@@ -374,7 +374,7 @@ Utiliza la forma que comunica tu intención con precisión. En un correo profesi
 | I'll | /aɪl/ | Contracción. |
 | won't | /woʊnt/ | Negación contraída. |
 | have | /hæv/ | Puede reducirse a /həv/ o /əv/. |
-| been | /bɪn/ or /biːn/ | Variación según acento y énfasis. |
+| been | /bɪn/ o /biːn/ | Variación según acento y énfasis. |
 | working | /ˈwɜrkɪŋ/ | Terminación nasal /ŋ/. |
 | waiting | /ˈweɪtɪŋ/ | Diptongo /eɪ/. |
 | studying | /ˈstʌdiɪŋ/ | Dos vocales sucesivas antes del sonido nasal. |
@@ -677,7 +677,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | <Link to="/verb-tenses/present-continuous">Present Continuous</Link> | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
 | <Link to="/verb-tenses/present-perfect">Present Perfect</Link> | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
 | <Link to="/verb-tenses/present-perfect-continuous">Present Perfect Continuous</Link> | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
-| [Past Simple](./55-past-simple.md) | S + V2 | I studied yesterday. | Estudié ayer. |
+| <Link to="/verb-tenses/past-simple">Past Simple</Link> | S + V2 | I studied yesterday. | Estudié ayer. |
 | [Past Continuous](./56-past-continuous.md) | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
 | [Past Perfect](./57-past-perfect.md) | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
 | [Past Perfect Continuous](./58-past-perfect-continuous.md) | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |

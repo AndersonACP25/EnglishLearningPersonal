@@ -187,7 +187,7 @@ El futuro perfecto utiliza las mismas formas V3 que el presente perfecto y el pa
 | Acento inicial: no duplicar | open | opened | She'll have opened the store. |
 | Final ic | panic | panicked | He'll have panicked by then, if the prediction is correct. |
 
-Las reglas de formación son independientes del tiempo perfecto. En verbos regulares, V2 y V3 normalmente coinciden. Consulta [Past Simple](./55-past-simple.md) para ampliar la ortografía y las variantes regionales.
+Las reglas de formación son independientes del tiempo perfecto. En verbos regulares, V2 y V3 normalmente coinciden. Consulta <Link to="/verb-tenses/past-simple">Past Simple</Link> para ampliar la ortografía y las variantes regionales.
 
 ### Irregular verbs — Verbos irregulares
 

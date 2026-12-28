@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Secuencia temporal</span><span>Práctica</span>
 </div>
 
-El pasado perfecto permite mirar hacia atrás desde un momento pasado. En lugar de narrar simplemente lo que ocurrió ayer, podemos explicar qué había sucedido antes de un acontecimiento, qué experiencias tenía alguien en aquel momento o qué resultado ya estaba disponible. Continúa las lecciones de [Past Simple](./55-past-simple.md) y [Past Continuous](./56-past-continuous.md).
+El pasado perfecto permite mirar hacia atrás desde un momento pasado. En lugar de narrar simplemente lo que ocurrió ayer, podemos explicar qué había sucedido antes de un acontecimiento, qué experiencias tenía alguien en aquel momento o qué resultado ya estaba disponible. Continúa las lecciones de <Link to="/verb-tenses/past-simple">Past Simple</Link> y [Past Continuous](./56-past-continuous.md).
 
 ## Objetivos de aprendizaje
 
@@ -161,7 +161,7 @@ Repasa la diferencia entre V1, V2 y V3 en <Link to="/verb-tenses/present-perfect
 | plan | planned | planned | They had planned the meeting. |
 | verify | verified | verified | He had verified the result. |
 
-La ortografía de V3 regular coincide normalmente con V2: añade -ed, añade -d si termina en e muda, cambia consonante + y a -ied y duplica la consonante cuando corresponda. Las reglas completas y variantes regionales aparecen en [Past Simple](./55-past-simple.md).
+La ortografía de V3 regular coincide normalmente con V2: añade -ed, añade -d si termina en e muda, cambia consonante + y a -ied y duplica la consonante cuando corresponda. Las reglas completas y variantes regionales aparecen en <Link to="/verb-tenses/past-simple">Past Simple</Link>.
 
 ### Verbos irregulares
 
@@ -592,7 +592,7 @@ Puede sustituir parte del cronograma existente de pasado.
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y verbos irregulares</Link>
 - <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
-- [55 · Past Simple](./55-past-simple.md)
+- <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
 - [56 · Past Continuous](./56-past-continuous.md)
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
