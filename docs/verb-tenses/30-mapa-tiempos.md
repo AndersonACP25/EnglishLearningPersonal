@@ -158,7 +158,7 @@ Uso cotidiano: I study English every day. (Estudio inglés todos los días.)
 
 Uso profesional: The application validates the email field. (La aplicación valida el campo de correo.)
 
-Be tiene formas propias: I am, she is, they are. Repasa [Presente simple](../present-communication/23-presente-simple.md).
+Be tiene formas propias: I am, she is, they are. Repasa <Link to="/present-communication/presente-simple">Presente simple</Link>.
 
 ### 2. Present Continuous — Presente continuo
 
@@ -637,7 +637,7 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
-- [23 · Presente simple](../present-communication/23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
 - [31 · El pasado en inglés](./31-pasado.md)
 - [32 · El futuro en inglés](./32-futuro.md)

@@ -538,6 +538,6 @@ Selecciona cinco expresiones con get y cinco phrasal verbs. Construye frases com
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - <Link to="/present-communication/make-do">22 · Make y do</Link>
-- [23 · Presente simple](./23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [24 · Rutinas](./24-rutinas.md)
 - [26 · Presente continuo](./26-presente-continuo.md)

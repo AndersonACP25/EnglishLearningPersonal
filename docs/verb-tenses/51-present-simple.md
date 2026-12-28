@@ -14,7 +14,7 @@ import TabItem from '@theme/TabItem';
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
 
-El presente simple es una de las estructuras más útiles para comenzar a comunicarte. Permite explicar quién eres, qué haces habitualmente, cómo funciona un sistema y qué situaciones consideras verdaderas o estables. Esta lección profundiza en la [introducción de la lección 23](../present-communication/23-presente-simple.md).
+El presente simple es una de las estructuras más útiles para comenzar a comunicarte. Permite explicar quién eres, qué haces habitualmente, cómo funciona un sistema y qué situaciones consideras verdaderas o estables. Esta lección profundiza en la <Link to="/present-communication/presente-simple">introducción de la lección 23</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -625,7 +625,7 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
-- [23 · Introducción al presente simple](../present-communication/23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Introducción al presente simple</Link>
 - [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)
 - [52 · Present Continuous](./52-present-continuous.md)

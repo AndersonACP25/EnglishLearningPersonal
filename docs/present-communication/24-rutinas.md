@@ -316,7 +316,7 @@ Evita: I listen music. Usa: I listen to music. Listen necesita normalmente la pr
 | We have lunch at noon. | We're having lunch now. |
 | He reads technical documentation. | He's reading a test report at the moment. |
 
-La rutina se expresa normalmente mediante el presente simple. El presente continuo permite describir lo que sucede ahora o una situación temporal. Los verbos de estado conservan sus restricciones según el significado. Consulta [Presente simple](./23-presente-simple.md) y [Presente continuo](./26-presente-continuo.md).
+La rutina se expresa normalmente mediante el presente simple. El presente continuo permite describir lo que sucede ahora o una situación temporal. Los verbos de estado conservan sus restricciones según el significado. Consulta <Link to="/present-communication/presente-simple">Presente simple</Link> y [Presente continuo](./26-presente-continuo.md).
 
 ## A day in my life — Una jornada completa
 
@@ -564,6 +564,6 @@ Describe tu rutina o una rutina ficticia durante uno o dos minutos. Incluye al m
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/make-do">22 · Make y do</Link>
-- [23 · Presente simple](./23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
 - [26 · Presente continuo](./26-presente-continuo.md)

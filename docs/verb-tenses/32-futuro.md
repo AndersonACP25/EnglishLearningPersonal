@@ -593,7 +593,7 @@ La autoevaluación orienta la práctica posterior; no certifica un nivel de ingl
 
 - [59 · Future Simple — Lección especializada](./59-future-simple.md)
 
-- [23 · Presente simple](../present-communication/23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [26 · Presente continuo](../present-communication/26-presente-continuo.md)
 - [30 · Mapa de tiempos y aspectos](./30-mapa-tiempos.md)
 - [31 · El pasado en inglés](./31-pasado.md)

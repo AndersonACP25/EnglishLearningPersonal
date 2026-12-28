@@ -610,7 +610,7 @@ Si alguna habilidad requiere más práctica, vuelve a la lección correspondient
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/imperativo">20 · El imperativo</Link>
-- [23 · Presente simple](./23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [24 · Rutinas](./24-rutinas.md)
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
 - [26 · Presente continuo](./26-presente-continuo.md)

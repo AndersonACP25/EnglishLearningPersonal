@@ -531,7 +531,7 @@ Esta sesión puede sustituir parte del repaso general o distribuirse en varios d
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [23 · Presente simple](../present-communication/23-presente-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)
