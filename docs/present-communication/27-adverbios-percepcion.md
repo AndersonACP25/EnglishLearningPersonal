@@ -613,5 +613,5 @@ Si alguna habilidad requiere más práctica, vuelve a la lección correspondient
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
-- [26 · Presente continuo](./26-presente-continuo.md)
+- <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - [Volver al índice de Presente y comunicación](./index.md)

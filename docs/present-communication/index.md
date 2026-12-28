@@ -29,7 +29,7 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 - <Link to="/present-communication/presente-simple">Presente simple</Link>
 - <Link to="/present-communication/rutinas">Rutinas, actividades y frecuencia</Link>
 - <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs de uso frecuente</Link>
-- [Presente continuo](./26-presente-continuo.md)
+- <Link to="/present-communication/presente-continuo">Presente continuo</Link>
 - [Adverbios y percepción](./27-adverbios-percepcion.md)
 
 </div>

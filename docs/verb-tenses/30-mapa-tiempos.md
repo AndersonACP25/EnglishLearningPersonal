@@ -176,7 +176,7 @@ Uso cotidiano: I'm studying right now. (Estoy estudiando ahora mismo.)
 
 Uso profesional: The pipeline is running the tests. (El pipeline está ejecutando las pruebas.)
 
-Repasa [Presente continuo](../present-communication/26-presente-continuo.md).
+Repasa <Link to="/present-communication/presente-continuo">Presente continuo</Link>.
 
 ### 3. Present Perfect — Presente perfecto
 
@@ -638,7 +638,7 @@ Describe una actividad habitual, una actividad actual, un acontecimiento de ayer
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
-- [26 · Presente continuo](../present-communication/26-presente-continuo.md)
+- <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - [31 · El pasado en inglés](./31-pasado.md)
 - [32 · El futuro en inglés](./32-futuro.md)
 

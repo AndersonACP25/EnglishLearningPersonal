@@ -626,7 +626,7 @@ Esta sesión desarrolla la hora de presente ya prevista en la guía general; no 
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
 - <Link to="/present-communication/presente-simple">23 · Introducción al presente simple</Link>
-- [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
+- <Link to="/present-communication/presente-continuo">26 · Introducción al presente continuo</Link>
 - [30 · Mapa de tiempos](./30-mapa-tiempos.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
