@@ -216,4 +216,18 @@ describe('Internacionalización inicial', () => {
     cy.visit('/fundamentals/pronombres');
     cy.contains('h1','Pronombres personales e indefinidos').should('be.visible');
   });
+  it('conserva las doce lecciones y abre la lección 65 en ambos idiomas', () => {
+    for (const [prefix, label] of [
+      ['', 'To, Have To y Want To — Infinitivo, obligación y deseo'],
+      ['/en', 'To, Have To and Want To — Infinitives, obligations and wishes'],
+    ]) {
+      const section = prefix + '/present-communication';
+      const lesson = section + '/to-have-to-want-to';
+      cy.visit(section);
+      cy.get('.markdown .elp-lesson-list a').should('have.length', 12);
+      cy.get('.markdown .elp-lesson-list').find('a[href="' + lesson + '"]').should('have.text', label).click();
+      cy.location('pathname').should('be.oneOf', [lesson, lesson + '/']);
+      cy.get('article h1').should('contain.text', label);
+    }
+  });
 });
