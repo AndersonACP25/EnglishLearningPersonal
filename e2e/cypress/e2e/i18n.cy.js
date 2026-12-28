@@ -230,4 +230,18 @@ describe('Internacionalización inicial', () => {
       cy.get('article h1').should('contain.text', label);
     }
   });
+  it('abre la lección 29 desde el índice de pronunciación en ambos idiomas', () => {
+    for (const [prefix, label] of [
+      ['', 'Vocales juntas dentro de una palabra y entre palabras'],
+      ['/en', 'Vowel combinations within and across words'],
+    ]) {
+      const section = prefix + '/pronunciation';
+      const lesson = section + '/vocales-juntas';
+      cy.visit(section);
+      cy.get('.markdown .elp-lesson-list a').should('have.length', 2);
+      cy.get('.markdown .elp-lesson-list').find('a[href="' + lesson + '"]').should('have.text', label).click();
+      cy.location('pathname').should('be.oneOf', [lesson, lesson + '/']);
+      cy.get('article h1').should('contain.text', label);
+    }
+  });
 });
