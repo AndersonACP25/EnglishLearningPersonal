@@ -5,6 +5,8 @@ sidebar_position: 2
 description: Inglés técnico para QA manual y automatización, pruebas de interfaz y API, defectos, CI/CD, reuniones, documentación y entrevistas.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Inglés profesional</span><span>Teoría bilingüe</span><span>QA Manual</span><span>QA Automation</span>
 </div>
@@ -819,7 +821,7 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 
 ## Temas relacionados
 
-- [20 · Imperativo](../present-communication/20-imperativo.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - [Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
 - [34 · Conectores](../grammar/34-connectors.md)

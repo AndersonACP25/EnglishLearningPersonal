@@ -66,7 +66,7 @@ El presente simple puede expresar un acontecimiento futuro cuando forma parte de
 
 ### Instrucciones y narración de procesos
 
-En explicaciones, demostraciones y descripciones de funcionamiento es frecuente el presente simple: The user enters an email, and the application validates it. En cambio, Enter your email es un imperativo dirigido al usuario. Repasa [El imperativo](./20-imperativo.md).
+En explicaciones, demostraciones y descripciones de funcionamiento es frecuente el presente simple: The user enters an email, and the application validates it. En cambio, Enter your email es un imperativo dirigido al usuario. Repasa <Link to="/present-communication/imperativo">El imperativo</Link>.
 
 ## Affirmative — Afirmaciones
 
@@ -427,7 +427,7 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
-- [20 · El imperativo](./20-imperativo.md)
+- <Link to="/present-communication/imperativo">20 · El imperativo</Link>
 - [21 · Do y does](./21-do-does.md)
 - [22 · Make y do](./22-make-do.md)
 - [26 · Presente continuo](./26-presente-continuo.md)

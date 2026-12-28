@@ -616,7 +616,7 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 
 - <Link to="/fundamentals/hora">05 · La hora</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [20 · Imperativo](../present-communication/20-imperativo.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - [24 · Rutinas](../present-communication/24-rutinas.md)
 - [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
