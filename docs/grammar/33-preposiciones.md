@@ -42,7 +42,7 @@ Relacionan un sustantivo o pronombre con otra parte de la oración: lugar, tiemp
 | Adjetivo + preposición | interested in testing | interesado en las pruebas |
 | Sustantivo + preposición | a solution to the problem | una solución al problema |
 
-Una preposición puede formar parte de expresiones de varias palabras, como in front of. También existen palabras que funcionan como preposición en un contexto y como adverbio o partícula en otro. Repasa [Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md).
+Una preposición puede formar parte de expresiones de varias palabras, como in front of. También existen palabras que funcionan como preposición en un contexto y como adverbio o partícula en otro. Repasa <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs</Link>.
 
 Cuando el complemento es un pronombre personal, normalmente se usa la forma objeto: with him, for us, between you and me. Cuando una actividad funciona como complemento de una preposición, suele utilizarse -ing: after eating, without checking. El to del infinitivo no es la misma construcción que el to preposicional: I want to learn frente a I look forward to learning.
 
@@ -211,7 +211,7 @@ Put the keys in the drawer y put the book on the shelf también son naturales: i
 | get to the airport | llegar al aeropuerto |
 | get home | llegar a casa |
 
-Arrive suele usar at con puntos e in con ciudades y áreas amplias. Reach admite un objeto directo en este sentido, sin to. Get home no requiere to. Consulta [Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md).
+Arrive suele usar at con puntos e in con ciudades y áreas amplias. Reach admite un objeto directo en este sentido, sin to. Get home no requiere to. Consulta <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs</Link>.
 
 ## Otras preposiciones comunes
 
@@ -498,7 +498,7 @@ Describe tu habitación o una habitación ficticia. Después explica tu horario 
 - <Link to="/fundamentals/hora">05 · La hora</Link>
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - [32 · El futuro en inglés](../verb-tenses/32-futuro.md)
 - [34 · Conectores](./34-connectors.md)
 - [36 · WH Questions](./36-wh-questions.md)

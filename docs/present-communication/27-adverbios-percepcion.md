@@ -612,6 +612,6 @@ Si alguna habilidad requiere más práctica, vuelve a la lección correspondient
 - <Link to="/present-communication/imperativo">20 · El imperativo</Link>
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
-- [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - [26 · Presente continuo](./26-presente-continuo.md)
 - [Volver al índice de Presente y comunicación](./index.md)

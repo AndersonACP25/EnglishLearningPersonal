@@ -5,7 +5,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Bloque | Lecciones traducidas |
 | --- | ---: |
 | Fundamentos | 19/19 |
-| Presente y comunicación | 7/12 |
+| Presente y comunicación | 8/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
 | Gramática y estructuras | 0/8 |
@@ -73,3 +73,5 @@ CI #227 aprobado. Lote 21: lección 22, Make vs. Do, conserva tablas, ejemplos b
 CI #228 aprobado. Lote 22: lección 23, Present Simple, conserva tablas, ejemplos bilingües y 32 ejercicios. Inspección de referencias entrantes; 15 enlaces en 11 documentos adaptados y tres enlaces salientes convertidos. Total editorial 25/69. Nuevo CI pendiente.
 
 CI #229 aprobado. Lote 23: lección 24, Daily routines, activities and frequency, conserva tablas, pronunciaciones aproximadas para hispanohablantes, ejemplos bilingües y 32 ejercicios. Inspección de 81 documentos efectivos; 11 referencias entrantes en 9 documentos adaptadas y cuatro enlaces salientes convertidos. Total editorial 26/69. Nuevo CI pendiente.
+
+CI #230 aprobado. Lote 24: lección 25, Get and common phrasal verbs. Se conservan las tablas, pronunciaciones, ejemplos bilingües y 34 ejercicios. Se adaptan 14 enlaces entrantes en 10 documentos y dos salientes. Total editorial 27/69. Nuevo CI pendiente.

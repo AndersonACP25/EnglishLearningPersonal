@@ -360,7 +360,7 @@ Make the bed y do the laundry son colocaciones que conviene aprender completas. 
 | plug in | Plug in the lamp. | Conecta la lámpara. |
 | unplug | Unplug the device. | Desconecta el aparato. |
 
-Con pronombres en estos phrasal verbs separables, usa turn it off, put them away y pick it up. Los ejemplos enseñan expresiones de uso cotidiano; no son instrucciones para intervenir instalaciones eléctricas ni reparar equipos. Consulta [Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md).
+Con pronombres en estos phrasal verbs separables, usa turn it off, put them away y pick it up. Los ejemplos enseñan expresiones de uso cotidiano; no son instrucciones para intervenir instalaciones eléctricas ni reparar equipos. Consulta <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs</Link>.
 
 ### Rutina doméstica
 
@@ -650,7 +650,7 @@ Una estrategia complementaria consiste en colocar etiquetas temporales en objeto
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/describir-objetos">16 · Descripción de objetos</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
 - [42 · Colores, ropa y accesorios](./42-colores-ropa.md)

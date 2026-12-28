@@ -460,7 +460,7 @@ Explica qué estás haciendo ahora o describe una escena ficticia. Utiliza seis 
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
-- [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 
 :::tip Profundiza en este tiempo
 Consulta [52 · Present Continuous](../verb-tenses/52-present-continuous.md) para estudiar reglas de -ing, excepciones, concordancia, preguntas indirectas, acuerdos futuros, voz pasiva progresiva y práctica especializada.

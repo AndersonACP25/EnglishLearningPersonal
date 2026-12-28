@@ -600,7 +600,7 @@ Es una propuesta opcional; no modifica el cronograma obligatorio.
 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
-- [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
 - <Link to="/fundamentals/possessive-nouns">50 · Possessive Nouns</Link>
 - [53 · Present Perfect](../verb-tenses/53-present-perfect.md)

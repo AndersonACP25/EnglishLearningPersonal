@@ -529,7 +529,7 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 ## Temas relacionados
 
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - [30 · Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md)
 - [31 · Pasado](../verb-tenses/31-pasado.md)
 - [32 · Futuro](../verb-tenses/32-futuro.md)
