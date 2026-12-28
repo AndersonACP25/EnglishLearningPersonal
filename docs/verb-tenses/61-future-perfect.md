@@ -172,7 +172,7 @@ La subordinada conserva el orden declarativo. No inviertas nuevamente will y suj
 
 ## Past participle — Participio pasado
 
-El futuro perfecto utiliza las mismas formas V3 que el presente perfecto y el pasado perfecto. Repasa [Present Perfect](./53-present-perfect.md), [Past Perfect](./57-past-perfect.md) y la tabla de <Link to="/verb-tenses/31-pasado">100 verbos irregulares</Link>.
+El futuro perfecto utiliza las mismas formas V3 que el presente perfecto y el pasado perfecto. Repasa <Link to="/verb-tenses/present-perfect">Present Perfect</Link>, [Past Perfect](./57-past-perfect.md) y la tabla de <Link to="/verb-tenses/31-pasado">100 verbos irregulares</Link>.
 
 ### Regular verbs — Verbos regulares
 
@@ -661,7 +661,7 @@ Esta sesión puede sustituir parte del cronograma existente de futuro. No añade
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
-- [53 · Present Perfect](./53-present-perfect.md)
+- <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
 - [57 · Past Perfect](./57-past-perfect.md)
 - [59 · Future Simple](./59-future-simple.md)
 - [60 · Future Continuous](./60-future-continuous.md)

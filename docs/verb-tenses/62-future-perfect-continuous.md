@@ -675,7 +675,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | --- | --- | --- | --- |
 | <Link to="/verb-tenses/present-simple">Present Simple</Link> | S + V1/V-s | I study every day. | Estudio todos los días. |
 | <Link to="/verb-tenses/present-continuous">Present Continuous</Link> | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
-| [Present Perfect](./53-present-perfect.md) | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
+| <Link to="/verb-tenses/present-perfect">Present Perfect</Link> | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
 | [Present Perfect Continuous](./54-present-perfect-continuous.md) | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
 | [Past Simple](./55-past-simple.md) | S + V2 | I studied yesterday. | Estudié ayer. |
 | [Past Continuous](./56-past-continuous.md) | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |

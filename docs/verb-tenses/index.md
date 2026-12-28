@@ -33,7 +33,7 @@ Al completar las tres lecciones de referencia, realiza el <Link to="/verb-tenses
 
 - <Link to="/verb-tenses/present-simple">Present Simple — Presente simple a profundidad</Link>
 - <Link to="/verb-tenses/present-continuous">Present Continuous — Presente continuo a profundidad</Link>
-- [Present Perfect — Presente perfecto a profundidad](./53-present-perfect.md)
+- <Link to="/verb-tenses/present-perfect">Present Perfect — Presente perfecto a profundidad</Link>
 - [Present Perfect Continuous — Presente perfecto continuo a profundidad](./54-present-perfect-continuous.md)
 
 </div>

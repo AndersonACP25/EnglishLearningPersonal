@@ -148,7 +148,7 @@ Who had written the report? pregunta por el sujeto; Who had you contacted? pregu
 
 ## Past participle — Participio pasado
 
-Repasa la diferencia entre V1, V2 y V3 en [Present Perfect](./53-present-perfect.md). El perfecto pasado utiliza las mismas formas de participio, pero cambia have/has por had.
+Repasa la diferencia entre V1, V2 y V3 en <Link to="/verb-tenses/present-perfect">Present Perfect</Link>. El perfecto pasado utiliza las mismas formas de participio, pero cambia have/has por had.
 
 ### Verbos regulares
 
@@ -591,7 +591,7 @@ Puede sustituir parte del cronograma existente de pasado.
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y verbos irregulares</Link>
-- [53 · Present Perfect](./53-present-perfect.md)
+- <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
 - [55 · Past Simple](./55-past-simple.md)
 - [56 · Past Continuous](./56-past-continuous.md)
 - [34 · Conectores](../grammar/34-connectors.md)

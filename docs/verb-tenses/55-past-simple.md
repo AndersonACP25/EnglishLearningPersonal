@@ -379,7 +379,7 @@ Los conectores ayudan a expresar orden y relación. Porque una cosa ocurrió des
 
 El pasado simple sitúa la situación dentro de un marco pasado. El perfecto establece una relación con el presente. Today y this morning pueden acompañar ambas formas según cómo se presente el período. En inglés estadounidense, I just finished es frecuente; en británico, I've just finished también es muy habitual.
 
-Consulta [Present Perfect](./53-present-perfect.md) para ampliar los usos y las diferencias regionales.
+Consulta <Link to="/verb-tenses/present-perfect">Present Perfect</Link> para ampliar los usos y las diferencias regionales.
 
 ## Contrast with other past forms
 
@@ -629,7 +629,7 @@ La sesión puede sustituir la hora de pasado ya prevista en el <Link to="/study-
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
-- [53 · Present Perfect](./53-present-perfect.md)
+- <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [56 · Past Continuous](./56-past-continuous.md)
