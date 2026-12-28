@@ -45,7 +45,7 @@ Las cuatro formas del presente ya disponen de lecciones especializadas. Completa
 <div className="elp-lesson-list">
 
 - <Link to="/verb-tenses/past-simple">Past Simple — Pasado simple a profundidad</Link>
-- [Past Continuous — Pasado continuo a profundidad](./56-past-continuous.md)
+- <Link to="/verb-tenses/past-continuous">Past Continuous — Pasado continuo a profundidad</Link>
 - [Past Perfect — Pasado perfecto a profundidad](./57-past-perfect.md)
 - [Past Perfect Continuous — Pasado perfecto continuo a profundidad](./58-past-perfect-continuous.md)
 

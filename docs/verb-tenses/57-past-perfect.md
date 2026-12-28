@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Secuencia temporal</span><span>Práctica</span>
 </div>
 
-El pasado perfecto permite mirar hacia atrás desde un momento pasado. En lugar de narrar simplemente lo que ocurrió ayer, podemos explicar qué había sucedido antes de un acontecimiento, qué experiencias tenía alguien en aquel momento o qué resultado ya estaba disponible. Continúa las lecciones de <Link to="/verb-tenses/past-simple">Past Simple</Link> y [Past Continuous](./56-past-continuous.md).
+El pasado perfecto permite mirar hacia atrás desde un momento pasado. En lugar de narrar simplemente lo que ocurrió ayer, podemos explicar qué había sucedido antes de un acontecimiento, qué experiencias tenía alguien en aquel momento o qué resultado ya estaba disponible. Continúa las lecciones de <Link to="/verb-tenses/past-simple">Past Simple</Link> y <Link to="/verb-tenses/past-continuous">Past Continuous</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -593,7 +593,7 @@ Puede sustituir parte del cronograma existente de pasado.
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y verbos irregulares</Link>
 - <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
 - <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
-- [56 · Past Continuous](./56-past-continuous.md)
+- <Link to="/verb-tenses/past-continuous">56 · Past Continuous</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)

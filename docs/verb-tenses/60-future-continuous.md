@@ -179,7 +179,7 @@ Traducción: A pregunta si B estará utilizando la computadora esta tarde-noche.
 
 ## Spelling rules — Formación de -ing
 
-La forma -ing se construye igual que en <Link to="/verb-tenses/present-continuous">Present Continuous</Link> y [Past Continuous](./56-past-continuous.md).
+La forma -ing se construye igual que en <Link to="/verb-tenses/present-continuous">Present Continuous</Link> y <Link to="/verb-tenses/past-continuous">Past Continuous</Link>.
 
 | Regla | Base | V-ing | Ejemplo |
 | --- | --- | --- | --- |
@@ -595,7 +595,7 @@ Esta sesión puede sustituir parte del cronograma de futuro existente, sin añad
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
-- [56 · Past Continuous](./56-past-continuous.md)
+- <Link to="/verb-tenses/past-continuous">56 · Past Continuous</Link>
 - [59 · Future Simple](./59-future-simple.md)
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

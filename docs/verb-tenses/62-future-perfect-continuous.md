@@ -678,7 +678,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | <Link to="/verb-tenses/present-perfect">Present Perfect</Link> | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
 | <Link to="/verb-tenses/present-perfect-continuous">Present Perfect Continuous</Link> | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
 | <Link to="/verb-tenses/past-simple">Past Simple</Link> | S + V2 | I studied yesterday. | Estudié ayer. |
-| [Past Continuous](./56-past-continuous.md) | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
+| <Link to="/verb-tenses/past-continuous">Past Continuous</Link> | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
 | [Past Perfect](./57-past-perfect.md) | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
 | [Past Perfect Continuous](./58-past-perfect-continuous.md) | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |
 | [Future Simple](./59-future-simple.md) | S + will + V1 | I'll study tomorrow. | Estudiaré mañana. |
