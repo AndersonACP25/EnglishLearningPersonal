@@ -673,7 +673,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 
 | Tiempo | Estructura afirmativa | Ejemplo | Traducción orientativa |
 | --- | --- | --- | --- |
-| [Present Simple](./51-present-simple.md) | S + V1/V-s | I study every day. | Estudio todos los días. |
+| <Link to="/verb-tenses/present-simple">Present Simple</Link> | S + V1/V-s | I study every day. | Estudio todos los días. |
 | [Present Continuous](./52-present-continuous.md) | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
 | [Present Perfect](./53-present-perfect.md) | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
 | [Present Perfect Continuous](./54-present-perfect-continuous.md) | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |

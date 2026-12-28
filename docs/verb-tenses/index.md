@@ -31,7 +31,7 @@ Al completar las tres lecciones de referencia, realiza el <Link to="/verb-tenses
 
 <div className="elp-lesson-list">
 
-- [Present Simple — Presente simple a profundidad](./51-present-simple.md)
+- <Link to="/verb-tenses/present-simple">Present Simple — Presente simple a profundidad</Link>
 - [Present Continuous — Presente continuo a profundidad](./52-present-continuous.md)
 - [Present Perfect — Presente perfecto a profundidad](./53-present-perfect.md)
 - [Present Perfect Continuous — Presente perfecto continuo a profundidad](./54-present-perfect-continuous.md)

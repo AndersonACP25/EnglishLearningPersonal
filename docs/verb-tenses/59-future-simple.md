@@ -295,7 +295,7 @@ Estas construcciones no son todas variantes sintácticas de will + V1; son disti
 
 I'm going to meet my tutor next week presenta una intención. I'm meeting my tutor on Monday presenta un acuerdo concreto. The class starts at nine on Monday presenta un horario. Las diferencias pueden solaparse; ninguna estructura garantiza que el acontecimiento se cumpla.
 
-Consulta [Present Simple](./51-present-simple.md) y [Present Continuous](./52-present-continuous.md) para repasar sus usos futuros.
+Consulta <Link to="/verb-tenses/present-simple">Present Simple</Link> y [Present Continuous](./52-present-continuous.md) para repasar sus usos futuros.
 
 ## Future ability, obligation and possibility
 
@@ -663,7 +663,7 @@ Esta sesión puede sustituir la hora de futuro del <Link to="/study-guide#cronog
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
-- [51 · Present Simple](./51-present-simple.md)
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - [52 · Present Continuous](./52-present-continuous.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

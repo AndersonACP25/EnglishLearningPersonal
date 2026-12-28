@@ -628,7 +628,7 @@ La sesión puede sustituir la hora de pasado ya prevista en el <Link to="/study-
 
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [51 · Present Simple](./51-present-simple.md)
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - [53 · Present Perfect](./53-present-perfect.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

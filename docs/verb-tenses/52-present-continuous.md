@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
 
-El presente continuo permite presentar una actividad desde dentro de su desarrollo, en lugar de describirla simplemente como un hábito o hecho. Esta lección amplía la <Link to="/present-communication/presente-continuo">introducción al presente continuo</Link> y continúa el estudio especializado del [Present Simple](./51-present-simple.md).
+El presente continuo permite presentar una actividad desde dentro de su desarrollo, en lugar de describirla simplemente como un hábito o hecho. Esta lección amplía la <Link to="/present-communication/presente-continuo">introducción al presente continuo</Link> y continúa el estudio especializado del <Link to="/verb-tenses/present-simple">Present Simple</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -535,7 +535,7 @@ Esta sesión puede sustituir parte del repaso general o distribuirse en varios d
 - <Link to="/present-communication/presente-continuo">26 · Introducción al presente continuo</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [51 · Present Simple](./51-present-simple.md)
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [53 · Present Perfect](./53-present-perfect.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)

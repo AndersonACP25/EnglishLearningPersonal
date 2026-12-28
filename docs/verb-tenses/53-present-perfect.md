@@ -649,7 +649,7 @@ Esta sesión es flexible y puede sustituir parte del cronograma existente.
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · Pasado y verbos irregulares</Link>
-- [51 · Present Simple](./51-present-simple.md)
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - [52 · Present Continuous](./52-present-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)

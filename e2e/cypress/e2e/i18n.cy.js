@@ -15,6 +15,12 @@ describe('Internacionalización inicial', () => {
     cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'View lesson').click();
     cy.location('pathname').should('match', /^\/en\//);
     cy.get('.markdown').should('be.visible');
+    cy.contains('[role="tab"]', 'Negative').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', "She doesn't work every day.");
+    cy.contains('[role="tab"]', 'Question').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', 'Does she work every day?');
+    cy.contains('[role="tab"]', 'Affirmative').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', 'She works every day.');
   });
   it('conserva la herramienta de flashcards en el segundo idioma', () => {
     cy.visit('/en/flashcards');
