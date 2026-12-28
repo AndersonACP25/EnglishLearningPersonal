@@ -532,7 +532,7 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
-- [32 · Futuro](../verb-tenses/32-futuro.md)
+- <Link to="/verb-tenses/futuro">32 · Futuro</Link>
 - [34 · Conectores](./34-connectors.md)
 - [35 · Sentence patterns](./35-sentence-patterns.md)
 - [36 · WH questions](./36-wh-questions.md)

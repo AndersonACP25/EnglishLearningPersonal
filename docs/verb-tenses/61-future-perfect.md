@@ -660,7 +660,7 @@ Esta sesión puede sustituir parte del cronograma existente de futuro. No añade
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
-- [32 · El futuro en inglés](./32-futuro.md)
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - [53 · Present Perfect](./53-present-perfect.md)
 - [57 · Past Perfect](./57-past-perfect.md)
 - [59 · Future Simple](./59-future-simple.md)

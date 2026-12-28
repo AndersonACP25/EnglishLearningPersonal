@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
 
-El futuro continuo nos ayuda a describir qué estará ocurriendo en un momento futuro. A diferencia de anunciar simplemente una acción futura, presenta la actividad desde dentro de su desarrollo. Continúa el estudio de [Future Simple](./59-future-simple.md) y amplía la referencia general de [El futuro en inglés](./32-futuro.md).
+El futuro continuo nos ayuda a describir qué estará ocurriendo en un momento futuro. A diferencia de anunciar simplemente una acción futura, presenta la actividad desde dentro de su desarrollo. Continúa el estudio de [Future Simple](./59-future-simple.md) y amplía la referencia general de <Link to="/verb-tenses/futuro">El futuro en inglés</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -593,7 +593,7 @@ Esta sesión puede sustituir parte del cronograma de futuro existente, sin añad
 ## Temas relacionados
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [32 · El futuro en inglés](./32-futuro.md)
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - [52 · Present Continuous](./52-present-continuous.md)
 - [56 · Past Continuous](./56-past-continuous.md)
 - [59 · Future Simple](./59-future-simple.md)

@@ -499,7 +499,7 @@ Describe tu habitación o una habitación ficticia. Después explica tu horario 
 - <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
-- [32 · El futuro en inglés](../verb-tenses/32-futuro.md)
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - [34 · Conectores](./34-connectors.md)
 - [36 · WH Questions](./36-wh-questions.md)
 - <Link to="/present-communication/to-have-to-want-to">65 · To, Have To y Want To</Link>

@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Comunicación</span><span>Práctica</span>
 </div>
 
-Hablar del futuro no significa utilizar siempre will. Podemos expresar una decisión, una intención previa, una predicción, un horario o una posibilidad mediante distintas estructuras. Esta lección desarrolla el futuro simple con will y explica sus alternativas, ampliando la [introducción al futuro](./32-futuro.md).
+Hablar del futuro no significa utilizar siempre will. Podemos expresar una decisión, una intención previa, una predicción, un horario o una posibilidad mediante distintas estructuras. Esta lección desarrolla el futuro simple con will y explica sus alternativas, ampliando la <Link to="/verb-tenses/futuro">introducción al futuro</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -662,7 +662,7 @@ Esta sesión puede sustituir la hora de futuro del <Link to="/study-guide#cronog
 ## Temas relacionados
 
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
-- [32 · El futuro en inglés](./32-futuro.md)
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - [51 · Present Simple](./51-present-simple.md)
 - [52 · Present Continuous](./52-present-continuous.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)

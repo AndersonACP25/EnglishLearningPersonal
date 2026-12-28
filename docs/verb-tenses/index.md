@@ -15,7 +15,7 @@ Además de las lecciones, consulta el <Link to="/study-guide#cronograma-compleme
   <span>16 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
 </div>
 
-Al completar las tres lecciones de referencia, realiza el [repaso integrador y proyecto final](./32-futuro.md#final-project--yesterday-today-and-tomorrow). Prioriza el dominio práctico de las formas frecuentes antes de memorizar las estructuras avanzadas.
+Al completar las tres lecciones de referencia, realiza el <Link to="/verb-tenses/futuro#final-project--yesterday-today-and-tomorrow">repaso integrador y proyecto final</Link>. Prioriza el dominio práctico de las formas frecuentes antes de memorizar las estructuras avanzadas.
 
 ## Lecciones disponibles
 
@@ -23,7 +23,7 @@ Al completar las tres lecciones de referencia, realiza el [repaso integrador y p
 
 - <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos y aspectos verbales</Link>
 - <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>
-- [El futuro en inglés](./32-futuro.md)
+- <Link to="/verb-tenses/futuro">El futuro en inglés</Link>
 
 </div>
 

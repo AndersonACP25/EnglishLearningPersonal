@@ -179,7 +179,7 @@ To suele ser suficiente cuando el propósito es claro. So that permite mencionar
 | otherwise | Check the file; otherwise, you may miss an error. | Comprueba el archivo; de lo contrario, podrías pasar por alto un error. |
 | even if | I'll study even if I'm tired. | Estudiaré aunque esté cansado. |
 
-Unless suele equivaler a if...not en condiciones sencillas: Unless you hurry, you'll be late. No introduzcas automáticamente otra negación. As long as también puede expresar duración; provided that es más formal. Repasa las cláusulas de futuro en [la lección 32](../verb-tenses/32-futuro.md).
+Unless suele equivaler a if...not en condiciones sencillas: Unless you hurry, you'll be late. No introduzcas automáticamente otra negación. As long as también puede expresar duración; provided that es más formal. Repasa las cláusulas de futuro en <Link to="/verb-tenses/futuro">la lección 32</Link>.
 
 ## Sequence and time — Secuencia y tiempo
 
@@ -541,6 +541,6 @@ Describe una experiencia pasada, una actividad actual y un plan futuro. Utiliza 
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
 - <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
-- [32 · Futuro](../verb-tenses/32-futuro.md)
+- <Link to="/verb-tenses/futuro">32 · Futuro</Link>
 - [33 · Preposiciones](./33-preposiciones.md)
 - [35 · Sentence patterns](./35-sentence-patterns.md)
