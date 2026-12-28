@@ -5,7 +5,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Bloque | Lecciones traducidas |
 | --- | ---: |
 | Fundamentos | 19/19 |
-| Presente y comunicación | 4/12 |
+| Presente y comunicación | 5/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
 | Gramática y estructuras | 0/8 |
@@ -67,3 +67,5 @@ CI #224 aprobado. Lote 18: lección 19, Common verbs and third person, conserva 
 CI #225 aprobado. Lote 19: lección 20, The Imperative, conserva tablas, ejemplos bilingües y 30 ejercicios. Inspección de 81 documentos efectivos; 15 referencias entrantes en 12 documentos adaptadas, tres enlaces salientes convertidos. Total editorial 22/69. Nuevo CI pendiente.
 
 CI #226 aprobado. Lote 20: lección 21, Do and Does as auxiliaries and main verbs, conserva tablas, equivalencias españolas y 30 ejercicios. Inspección de 81 documentos efectivos; 13 referencias entrantes en 10 documentos adaptadas y enlaces salientes convertidos. Total editorial 23/69. Nuevo CI pendiente.
+
+CI #227 aprobado. Lote 21: lección 22, Make vs. Do, conserva tablas, ejemplos bilingües y 30 ejercicios. Inspección de 81 documentos efectivos; 10 referencias entrantes en 6 documentos adaptadas y dos enlaces salientes convertidos. Total editorial 24/69. Nuevo CI pendiente.

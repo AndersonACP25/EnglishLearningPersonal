@@ -350,7 +350,7 @@ También se emplea V1 después de do/does/did: Does she work?; I didn't go. Do n
 
 Let y make en activa suelen utilizar objeto + infinitivo sin to. Help admite ambas opciones. Make en pasiva utiliza normalmente to. Had better también utiliza V1 sin to: You'd better leave.
 
-Consulta [Modal verbs](../grammar/37-modal-verbs.md) y [Make frente a do](./22-make-do.md).
+Consulta [Modal verbs](../grammar/37-modal-verbs.md) y <Link to="/present-communication/make-do">Make frente a do</Link>.
 
 ## To-infinitive versus -ing
 
@@ -735,7 +735,7 @@ La sesión es opcional y puede integrarse en el tiempo de gramática ya previsto
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [64 · Have vs. Have Got](./64-have-vs-have-got.md)
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
-- [22 · Make frente a do](./22-make-do.md)
+- <Link to="/present-communication/make-do">22 · Make frente a do</Link>
 - [33 · Preposiciones](../grammar/33-preposiciones.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [55 · Past Simple](../verb-tenses/55-past-simple.md)

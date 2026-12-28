@@ -25,7 +25,7 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 - <Link to="/present-communication/verbos-comunes">Verbos comunes y tercera persona</Link>
 - <Link to="/present-communication/imperativo">El imperativo</Link>
 - <Link to="/present-communication/do-does">Do y does como auxiliar y como verbo</Link>
-- [Make frente a do](./22-make-do.md)
+- <Link to="/present-communication/make-do">Make frente a do</Link>
 - [Presente simple](./23-presente-simple.md)
 - [Rutinas, actividades y frecuencia](./24-rutinas.md)
 - [Get y phrasal verbs de uso frecuente](./25-get-phrasal-verbs.md)

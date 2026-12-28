@@ -429,7 +429,7 @@ Describe una jornada cotidiana y una jornada de trabajo ficticia. Utiliza cinco 
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/imperativo">20 · El imperativo</Link>
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
-- [22 · Make y do](./22-make-do.md)
+- <Link to="/present-communication/make-do">22 · Make y do</Link>
 - [26 · Presente continuo](./26-presente-continuo.md)
 
 :::tip Profundiza en este tiempo
