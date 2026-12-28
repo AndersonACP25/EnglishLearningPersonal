@@ -20,7 +20,7 @@ Estudia las lecciones en orden. Al finalizar, realiza el repaso integrador y el 
 <div className="elp-lesson-list">
 
 - <Link to="/present-communication/have-has">Have y has</Link>
-- [Have vs. Have Got — Diferencias y usos](./64-have-vs-have-got.md)
+- <Link to="/present-communication/have-vs-have-got">Have vs. Have Got — Diferencias y usos</Link>
 - [To, Have To y Want To — Infinitivo, obligación y deseo](./65-to-have-to-want-to.md)
 - <Link to="/present-communication/verbos-comunes">Verbos comunes y tercera persona</Link>
 - <Link to="/present-communication/imperativo">El imperativo</Link>

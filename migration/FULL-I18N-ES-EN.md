@@ -5,7 +5,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Bloque | Lecciones traducidas |
 | --- | ---: |
 | Fundamentos | 19/19 |
-| Presente y comunicación | 10/12 |
+| Presente y comunicación | 11/12 |
 | Fonética y pronunciación | 0/2 |
 | Tiempos verbales | 0/16 |
 | Gramática y estructuras | 0/8 |
@@ -79,3 +79,5 @@ CI #230 aprobado. Lote 24: lección 25, Get and common phrasal verbs. Se conserv
 CI #231 aprobado. Lote 25: lección 26, Present Continuous. Se conservan tablas, ejemplos bilingües, pronunciaciones y 34 ejercicios. Se adaptan 11 enlaces entrantes en 9 documentos y dos salientes. Total editorial 28/69. Nuevo CI pendiente.
 
 CI #232 aprobado. Lote 26: lección 27, Adverbs and perception. Se conservan 34 ejercicios, 10 actividades de repaso con soluciones y el proyecto final. Se adaptan ocho enlaces entrantes en cinco documentos y dos salientes. Total editorial 29/69. Nuevo CI pendiente.
+
+CI #233 aprobado. Lote 27: lección 64, Have vs. Have Got. Se conservan 45 ejercicios con respuestas y 229 líneas de tablas. Se adaptan cinco enlaces entrantes en tres documentos y nueve salientes. Total editorial 30/69. Nuevo CI pendiente.
