@@ -261,7 +261,7 @@ Las transcripciones representan modelos orientativos y pueden variar. Existen ex
 | VAlid → valiDAtion | Cambia hacia la sílaba da. |
 | deCIDE → deCIsion | Cambia la vocal acentuada y la consonante posterior. |
 
-Las mayúsculas indican prominencia para estudiar, no escritura correcta. El símbolo IPA ˈ precede al acento principal. La lectura aproximada en español no sustituye el audio ni reproduce todos los sonidos. Repasa <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link> y [Vocales juntas](../pronunciation/29-vocales-juntas.md).
+Las mayúsculas indican prominencia para estudiar, no escritura correcta. El símbolo IPA ˈ precede al acento principal. La lectura aproximada en español no sustituye el audio ni reproduce todos los sonidos. Repasa <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link> y <Link to="/pronunciation/vocales-juntas">Vocales juntas</Link>.
 
 ## Falsos amigos que conviene reconocer
 

@@ -451,7 +451,7 @@ Estos grupos son estrategias de memoria, no reglas para inventar formas irregula
 | lie (recostarse) | lay | lain | I lay down. |
 | lay (colocar) | laid | laid | I laid the book on the desk. |
 
-Read requiere especial atención auditiva: /riːd/ en la base y /rɛd/ en pasado y participio. Consulta [Vocales juntas](../pronunciation/29-vocales-juntas.md).
+Read requiere especial atención auditiva: /riːd/ en la base y /rɛd/ en pasado y participio. Consulta <Link to="/pronunciation/vocales-juntas">Vocales juntas</Link>.
 
 ## Used to y would — Hábitos anteriores
 
