@@ -19,7 +19,7 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 
 <div className="elp-lesson-list">
 
-- [Comida, alimentos y cantidades](./40-comida.md)
+- <Link to="/vocabulary/comida">Comida, alimentos y cantidades</Link>
 - [Pedir comida, precios y pagos](./41-pedir-comida.md)
 - [Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)
 - [Colores, ropa y accesorios](./42-colores-ropa.md)

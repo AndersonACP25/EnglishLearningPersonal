@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Conversación</span><span>Precios y pagos</span>
 </div>
 
-Pedir comida en inglés requiere más que conocer los alimentos. También debemos entender las preguntas del personal, elegir una opción, indicar cantidades y preferencias, confirmar el pedido y solicitar la cuenta. Esta lección continúa el vocabulario de [Comida y alimentos](./40-comida.md) y lo convierte en conversaciones completas.
+Pedir comida en inglés requiere más que conocer los alimentos. También debemos entender las preguntas del personal, elegir una opción, indicar cantidades y preferencias, confirmar el pedido y solicitar la cuenta. Esta lección continúa el vocabulario de <Link to="/vocabulary/comida">Comida y alimentos</Link> y lo convierte en conversaciones completas.
 
 ## Objetivos de aprendizaje
 
@@ -627,6 +627,6 @@ Crea un menú ficticio con cinco productos, precios en pesos dominicanos y dos a
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
 - <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario e intensidad</Link>
-- [40 · Comida, alimentos y cantidades](./40-comida.md)
+- <Link to="/vocabulary/comida">40 · Comida, alimentos y cantidades</Link>
 - [42 · Colores y ropa](./42-colores-ropa.md)
 - [67 · Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)
