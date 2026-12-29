@@ -18,4 +18,10 @@ export const labels = {
   help: translate({id: 'progress.help', message: 'Cambia el estado en cada lección. Solo las completadas cuentan para el porcentaje.'}),
   loading: translate({id: 'progress.loading', message: 'Cargando progreso…'}),
   overview: translate({id: 'progress.overview', message: 'Avance general'}),
+  today: translate({id: 'progress.today', message: 'Hoy'}),
+  totalTime: translate({id: 'progress.totalTime', message: 'Tiempo total'}),
+  recent: translate({id: 'progress.recent', message: 'Últimas lecciones visitadas'}),
+  timing: translate({id: 'progress.timing', message: 'Tiempo estimado en horas, minutos y segundos. Se pausa al salir de la ventana o tras dos minutos sin interacción.'}),
+  none: translate({id: 'progress.none', message: 'Abre una lección para empezar tu historial.'}),
+  lastVisit: translate({id: 'progress.lastVisit', message: 'Última visita'}),
 };

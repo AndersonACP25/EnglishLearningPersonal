@@ -1,4 +1,16 @@
 describe('Mi progreso', () => {
+  it('muestra el historial local sin modificar el estado manual', () => {
+    cy.visit('/progreso', {onBeforeLoad(win) {
+      win.localStorage.setItem('elp-activity-v1:verb-tenses/63-conjugaciones',
+        JSON.stringify({last: Date.now(), total: 75000, day: '2025-1-1', today: 0}));
+    }});
+    cy.get('[data-testid="study-history"]').within(() => {
+      cy.contains('strong', '00:01:15').should('be.visible');
+      cy.get('a[href="/conjugaciones"]').should('contain.text', 'Conjugaciones');
+    });
+    cy.get('[data-testid="progress-count"]').should('have.text', '0 / 70');
+  });
+
   it('comparte el avance entre idiomas y permite volver a pendiente', () => {
     cy.visit('/verb-tenses/present-simple');
     cy.get('[data-testid="lesson-status"]').select('active');

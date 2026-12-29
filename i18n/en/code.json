@@ -1267,5 +1267,23 @@
   },
   "progress.overview": {
     "message": "Overall progress"
+  },
+  "progress.today": {
+    "message": "Today"
+  },
+  "progress.totalTime": {
+    "message": "Total time"
+  },
+  "progress.recent": {
+    "message": "Recently visited lessons"
+  },
+  "progress.timing": {
+    "message": "Estimated time in hours, minutes and seconds. Tracking pauses when you leave the window or after two minutes of inactivity."
+  },
+  "progress.none": {
+    "message": "Open a lesson to start your history."
+  },
+  "progress.lastVisit": {
+    "message": "Last visit"
   }
 }

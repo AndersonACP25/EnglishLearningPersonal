@@ -293,3 +293,9 @@ CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupci�
 En Herramientas → Mi progreso (`/progreso`) puedes consultar el avance general y por categoría. En cada lección elige Pendiente, En curso o Completada. Abrir una página no modifica el avance. Retomar abre la última lección marcada en curso. Solo las completadas cuentan para el porcentaje.
 
 El navegador guarda un estado y una marca de tiempo por ID de lección en localStorage con el prefijo `elp-progress-v1:`. Las versiones ES y EN comparten los datos en el mismo origen y perfil. Volver a Pendiente elimina solo esa entrada. No hay sincronización, cuenta ni respaldo en el servidor. Borrar los datos del sitio elimina el avance.
+
+### Tiempo e historial local
+
+Mi progreso muestra el tiempo estimado de hoy, el acumulado y las cinco últimas lecciones distintas visitadas. Cada lección tiene una entrada `elp-activity-v1:` con su última visita, tiempo total y subtotal del último día local. No se guardan las teclas ni el contenido de las interacciones. El historial es independiente del estado manual.
+
+El contador funciona en la lección visible con foco. Se pausa al salir o tras dos minutos sin interacción y se reanuda al volver, desplazarte, pulsar una tecla o tocar la pantalla. Se guarda cada 15 segundos y al salir. Un cierre inesperado puede perder el último intervalo. Los datos empiezan con esta versión.

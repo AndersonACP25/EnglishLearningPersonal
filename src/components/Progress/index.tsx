@@ -1,3 +1,4 @@
+import History from './History';
 import React, {useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
@@ -32,6 +33,7 @@ export default function ProgressPage() {
           </Link> : <strong>{labels.complete}</strong>}
         </section>
         <p className={styles.note}>{labels.info}</p>
+        <History lessons={lessons}/>
         <div role="group" aria-label={labels.filter} className={styles.filters}>
           {(['all','pending','active','done'] as const).map(key =>
             <button key={key} type="button" aria-pressed={filter === key}
