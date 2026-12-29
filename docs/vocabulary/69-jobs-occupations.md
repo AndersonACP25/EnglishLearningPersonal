@@ -843,7 +843,7 @@ Usa las lecciones 50–68 como consulta, intenta producir primero sin mirar y ve
 - <Link to="/fundamentals/informacion-personal">17 · Información personal, países y profesiones</Link>
 - <Link to="/present-communication/to-have-to-want-to">65 · To, Have To y Want To</Link>
 - [67 · Money and Shopping](./67-dinero-compras.md)
-- [68 · Word Formation and Spelling](../grammar/68-terminaciones-patrones.md)
+- <Link to="/grammar/terminaciones-patrones">68 · Word Formation and Spelling</Link>
 - <Link to="/conjugaciones">63 · Comparador de conjugaciones</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [48 · Survival phrases](../professional-english/48-survival-phrases.md)

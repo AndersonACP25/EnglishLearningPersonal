@@ -8,7 +8,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 16/16 |
-| Gramática y estructuras | 7/8 |
+| Gramática y estructuras | 8/8 |
 | Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
 
@@ -58,7 +58,9 @@ Gramática y estructuras — Lección 37: Modal verbs — Can vs. may. 40 ejerci
 
 Gramática y estructuras — Lección 38: Vocabulary patterns and intensity. 40 ejercicios con respuestas, 26 tablas y ejemplos de comparaciones en QA. Se adaptan 12 enlaces. CI #266 aprobado.
 
-Gramática y estructuras — Lección 39: Spanish and English word endings. 40 ejercicios, 14 actividades de repaso y proyecto final. Se adaptan diez enlaces. CI pendiente.
+Gramática y estructuras — Lección 39: Spanish and English word endings. 40 ejercicios, 14 actividades de repaso y proyecto final. Se adaptan diez enlaces. CI #267 aprobado.
+
+Gramática y estructuras — Lección 68: Word formation and spelling. 50 ejercicios con respuestas, 24 tablas e índice de las ocho lecciones en inglés. Se adaptan cuatro enlaces. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
