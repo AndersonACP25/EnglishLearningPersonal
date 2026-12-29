@@ -202,7 +202,7 @@ Closet suele indicar un espacio de almacenamiento integrado o cerrado, mientras 
 
 Appliance significa aparato doméstico, normalmente eléctrico o mecánico. Utensil significa utensilio. Kitchenware reúne artículos de cocina; cookware se refiere principalmente a recipientes y herramientas para cocinar. Dishes puede referirse a platos físicos, vajilla o preparaciones culinarias según el contexto.
 
-Repasa <Link to="/vocabulary/comida">Comida, alimentos y cantidades</Link> y [Pedir comida](./41-pedir-comida.md).
+Repasa <Link to="/vocabulary/comida">Comida, alimentos y cantidades</Link> y <Link to="/vocabulary/pedir-comida">Pedir comida</Link>.
 
 ## Bathroom and laundry — Baño y área de lavado
 

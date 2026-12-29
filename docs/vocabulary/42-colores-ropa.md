@@ -681,5 +681,5 @@ Selecciona diez prendas y cinco colores. Describe tres conjuntos ficticios para 
 - <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
-- [41 · Pedir comida, precios y pagos](./41-pedir-comida.md)
+- <Link to="/vocabulary/pedir-comida">41 · Pedir comida, precios y pagos</Link>
 - [43 · La casa](./43-casa.md)

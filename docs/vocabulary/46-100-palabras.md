@@ -672,7 +672,7 @@ Simula una conversación en clase, una presentación breve o una actualización 
 ## Temas relacionados
 
 - <Link to="/vocabulary/comida">40 · Comida</Link>
-- [41 · Pedir comida y pagos](./41-pedir-comida.md)
+- <Link to="/vocabulary/pedir-comida">41 · Pedir comida y pagos</Link>
 - [42 · Colores y ropa](./42-colores-ropa.md)
 - [43 · La casa](./43-casa.md)
 - [44 · El aula](./44-aula.md)

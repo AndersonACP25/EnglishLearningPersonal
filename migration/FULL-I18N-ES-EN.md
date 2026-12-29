@@ -9,7 +9,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 16/16 |
 | Gramática y estructuras | 8/8 |
-| Vocabulario cotidiano | 2/10 |
+| Vocabulario cotidiano | 3/10 |
 | Inglés profesional | 0/3 |
 
 Tiempos verbales — Lección 30: A map of English tenses and aspects. Se conservan 38 ejercicios y 194 líneas de tablas. Se adaptan 26 enlaces entrantes en 19 documentos y 17 salientes. CI #239 aprobado.
@@ -62,7 +62,9 @@ Gramática y estructuras — Lección 39: Spanish and English word endings. 40 e
 
 Gramática y estructuras — Lección 68: Word formation and spelling. 50 ejercicios con respuestas, 24 tablas e índice de las ocho lecciones en inglés. Se adaptan cuatro enlaces. CI #268 aprobado. Bloque integrado en qa-env mediante el PR #31.
 
-Vocabulario cotidiano — Lección 40: Food, meals and quantities. 40 ejercicios con respuestas, 23 tablas y 13 ejemplos de gastronomía dominicana. Se adaptan siete enlaces. CI pendiente.
+Vocabulario cotidiano — Lección 40: Food, meals and quantities. 40 ejercicios con respuestas, 23 tablas y 13 ejemplos de gastronomía dominicana. Se adaptan siete enlaces. CI #270 aprobado.
+
+Vocabulario cotidiano — Lección 41: Ordering food, prices and payments. 40 ejercicios con respuestas, 23 tablas y un caso de prueba de punto de venta. Se adaptan diez enlaces. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
