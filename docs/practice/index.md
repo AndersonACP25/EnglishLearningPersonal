@@ -7,7 +7,7 @@ import Link from '@docusaurus/Link';
 
 # Práctica
 
-Consulta la [práctica integrada y rutina de estudio](../professional-english/49-practica-integrada.md), que reúne los ejercicios del manual. 
+Consulta la <Link to="/professional-english/practica-integrada">práctica integrada y rutina de estudio</Link>, que reúne los ejercicios del manual. 
 
 Las actividades escritas de las lecciones incluyen soluciones para la autoevaluación. El banco de 28 ejercicios interactivos y las 200 flashcards originales son recursos independientes; no contienen automáticamente todas las ampliaciones editoriales.
 
