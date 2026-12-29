@@ -496,6 +496,6 @@ El objetivo es detectar patrones. Si repites un error, vuelve a la explicación 
 - <Link to="/verb-tenses">Tiempos verbales</Link>
 - <Link to="/grammar">Gramática</Link>
 - [Vocabulario](../vocabulary/index.md)
-- [47 · QA Automation](./47-qa-automation.md)
+- <Link to="/professional-english/qa-automation">47 · QA Automation</Link>
 - [48 · Survival phrases](./48-survival-phrases.md)
 - [Volver al índice profesional](./index.md)

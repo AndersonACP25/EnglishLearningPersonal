@@ -2,6 +2,9 @@
 sidebar_position: 1
 title: Introducción
 ---
+
+import Link from '@docusaurus/Link';
+
 # Inglés profesional y práctica
 
 <div className="elp-lesson-tags">
@@ -14,7 +17,7 @@ Aplica las estructuras del manual a conversaciones, reuniones y documentación d
 
 <div className="elp-lesson-list">
 
-- [Vocabulario de QA Automation](./47-qa-automation.md)
+- <Link to="/professional-english/qa-automation">Vocabulario de QA Automation</Link>
 - [Survival phrases para comunicarse](./48-survival-phrases.md)
 - [Práctica integrada y rutina de estudio](./49-practica-integrada.md)
 
