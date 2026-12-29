@@ -145,7 +145,8 @@ describe('Internacionalización inicial', () => {
   it('localiza el filtro lateral y conserva el enlace al cronograma', () => {
     cy.visit('/en/verb-tenses/');
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('be.visible').type('55');
-    cy.get('.theme-doc-sidebar-container').contains('Past Simple').should('be.visible');
+    cy.get('.theme-doc-sidebar-container').contains('a', 'Past Simple').should('be.visible')
+      .and('have.attr', 'href').and('match', /^\/en\/verb-tenses\/past-simple\/?$/);
     cy.get('.theme-doc-sidebar-container').contains('button', 'Clear').click();
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('have.value', '');
     cy.get('.markdown').contains('a', 'cronograma complementario de tiempos verbales').click();

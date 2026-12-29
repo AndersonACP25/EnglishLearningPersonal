@@ -155,8 +155,11 @@ test('favorites canonicalize routes, persist toggles and notify listeners',()=>{
 test('search plugin supplies a synchronous generated JSON module and indexes real lessons',async()=>{
   const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
   const content=await plugin.loadContent();
-  let route, generated;
-  await plugin.contentLoaded({content,actions:{createData:async(name,value)=>{generated=JSON.parse(value);return '/generated/'+name;},addRoute:value=>{route=value;}}});
+  let route, generated, sidebar;
+  await plugin.contentLoaded({content,actions:{setGlobalData:data=>{sidebar=data;},createData:async(name,value)=>{generated=JSON.parse(value);return '/generated/'+name;},addRoute:value=>{route=value;}}});
+  assert.equal(sidebar.lessonNumbers['/verb-tenses/past-simple'], '55');
+  assert.equal(sidebar.lessonNumbers['/fundamentals/abecedario'], '01');
+  assert.equal(sidebar.lessonNumbers['/vocabulary/age-groups'], '70');
   assert.equal(route.modules.indexData,'/generated/search-index.json');
   const docs=readSearchIndex(generated);
   assert.ok(docs.length>=70);
