@@ -442,7 +442,7 @@ Selecciona cinco expresiones de cada situación que consideres prioritaria. Prac
 ## Temas relacionados
 
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
-- [37 · Modal verbs](../grammar/37-modal-verbs.md)
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
 - [41 · Pedir comida](../vocabulary/41-pedir-comida.md)
 - [44 · El aula](../vocabulary/44-aula.md)
 - [45 · Lugares](../vocabulary/45-lugares.md)

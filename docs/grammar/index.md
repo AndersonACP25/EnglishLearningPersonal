@@ -23,7 +23,7 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 - <Link to="/grammar/connectors">English connectors y linking words</Link>
 - <Link to="/grammar/sentence-patterns">Sentence patterns y orden de la oración</Link>
 - <Link to="/grammar/wh-questions">WH questions y contracciones</Link>
-- [Modal verbs y can frente a may](./37-modal-verbs.md)
+- <Link to="/grammar/modal-verbs">Modal verbs y can frente a may</Link>
 - [Patrones de vocabulario e intensidad](./38-patrones-vocabulario.md)
 - [Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)
 - [Word Formation and Spelling — Terminaciones y patrones ortográficos](./68-terminaciones-patrones.md)
