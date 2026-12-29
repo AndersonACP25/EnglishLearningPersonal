@@ -675,7 +675,7 @@ Simula una conversación en clase, una presentación breve o una actualización 
 - <Link to="/vocabulary/pedir-comida">41 · Pedir comida y pagos</Link>
 - <Link to="/vocabulary/colores-ropa">42 · Colores y ropa</Link>
 - <Link to="/vocabulary/casa">43 · La casa</Link>
-- [44 · El aula](./44-aula.md)
+- <Link to="/vocabulary/aula">44 · El aula</Link>
 - [45 · Lugares](./45-lugares.md)
 - <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - <Link to="/grammar/terminaciones">39 · Terminaciones</Link>

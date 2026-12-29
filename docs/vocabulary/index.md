@@ -24,7 +24,7 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 - [Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)
 - <Link to="/vocabulary/colores-ropa">Colores, ropa y accesorios</Link>
 - <Link to="/vocabulary/casa">La casa</Link>
-- [El aula y los materiales de estudio](./44-aula.md)
+- <Link to="/vocabulary/aula">El aula y los materiales de estudio</Link>
 - [Lugares y direcciones](./45-lugares.md)
 - [Jobs and Occupations — Trabajos, profesiones y ocupaciones](./69-jobs-occupations.md)
 - <Link to="/vocabulary/age-groups">Categorías de edad en inglés</Link>
