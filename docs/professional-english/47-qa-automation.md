@@ -831,4 +831,4 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 - <Link to="/grammar/terminaciones">39 · Terminaciones</Link>
 - <Link to="/vocabulary/46-100-palabras">46 · 100 palabras</Link>
 - [48 · Survival phrases](./48-survival-phrases.md)
-- [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)
+- <Link to="/vocabulary/jobs-occupations">69 · Jobs and Occupations</Link>

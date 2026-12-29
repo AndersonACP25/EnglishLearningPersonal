@@ -26,7 +26,7 @@ Al terminar el bloque, consulta el <Link to="/vocabulary/46-100-palabras#learnin
 - <Link to="/vocabulary/casa">La casa</Link>
 - <Link to="/vocabulary/aula">El aula y los materiales de estudio</Link>
 - <Link to="/vocabulary/lugares">Lugares y direcciones</Link>
-- [Jobs and Occupations — Trabajos, profesiones y ocupaciones](./69-jobs-occupations.md)
+- <Link to="/vocabulary/jobs-occupations">Jobs and Occupations — Trabajos, profesiones y ocupaciones</Link>
 - <Link to="/vocabulary/age-groups">Categorías de edad en inglés</Link>
 - <Link to="/vocabulary/46-100-palabras">100 palabras de uso cotidiano y profesional</Link>
 
