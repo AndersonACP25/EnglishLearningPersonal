@@ -60,15 +60,15 @@ Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa e
 - <Link to="/verb-tenses/future-simple">Future Simple — Futuro simple a profundidad</Link>
 - <Link to="/verb-tenses/future-continuous">Future Continuous — Futuro continuo a profundidad</Link>
 - <Link to="/verb-tenses/future-perfect">Future Perfect — Futuro perfecto a profundidad</Link>
-- [Future Perfect Continuous — Futuro perfecto continuo a profundidad](./62-future-perfect-continuous.md)
+- <Link to="/verb-tenses/future-perfect-continuous">Future Perfect Continuous — Futuro perfecto continuo a profundidad</Link>
 
 </div>
 
-Las cuatro formas del futuro ya disponen de lecciones especializadas. Completa el [repaso integrador del futuro](./62-future-perfect-continuous.md#future-tenses--repaso-integrador).
+Las cuatro formas del futuro ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/future-perfect-continuous#future-tenses--repaso-integrador">repaso integrador del futuro</Link>.
 
 ## Repaso de los doce tiempos verbales
 
-Las doce lecciones especializadas están disponibles. Consulta la [comparación general de las doce formas y el reto global](./62-future-perfect-continuous.md#twelve-tenses--comparación-general-de-las-doce-formas). Conserva las tres lecciones originales como material de consulta.
+Las doce lecciones especializadas están disponibles. Consulta la <Link to="/verb-tenses/future-perfect-continuous#twelve-tenses--comparación-general-de-las-doce-formas">comparación general de las doce formas y el reto global</Link>. Conserva las tres lecciones originales como material de consulta.
 
 ## Conjugaciones y práctica
 

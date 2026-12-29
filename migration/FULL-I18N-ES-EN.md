@@ -7,7 +7,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fundamentos | 19/19 |
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 2/2 |
-| Tiempos verbales | 14/16 |
+| Tiempos verbales | 15/16 |
 | Gramática y estructuras | 0/8 |
 | Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
@@ -40,7 +40,9 @@ Tiempos verbales — Lección 59: Future Simple. 45 ejercicios y siete referenci
 
 Tiempos verbales — Lección 60: Future Continuous. 45 ejercicios y cinco referencias entrantes en tres documentos. CI #255 aprobado.
 
-Tiempos verbales — Lección 61: Future Perfect. 45 ejercicios y cuatro referencias entrantes en dos documentos. CI pendiente.
+Tiempos verbales — Lección 61: Future Perfect. 45 ejercicios y cuatro referencias entrantes en dos documentos. CI #256 aprobado.
+
+Tiempos verbales — Lección 62: Future Perfect Continuous. 45 ejercicios, 15 actividades de repaso y 12 traducciones. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
