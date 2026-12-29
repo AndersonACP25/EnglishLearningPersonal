@@ -494,7 +494,7 @@ El objetivo es detectar patrones. Si repites un error, vuelve a la explicación 
 - <Link to="/present-communication">Presente y comunicación</Link>
 - <Link to="/pronunciation">Pronunciación</Link>
 - <Link to="/verb-tenses">Tiempos verbales</Link>
-- [Gramática](../grammar/index.md)
+- <Link to="/grammar">Gramática</Link>
 - [Vocabulario](../vocabulary/index.md)
 - [47 · QA Automation](./47-qa-automation.md)
 - [48 · Survival phrases](./48-survival-phrases.md)

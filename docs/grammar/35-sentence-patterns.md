@@ -563,6 +563,6 @@ Elige cinco verbos frecuentes y crea una frase para cada uno. Añade un detalle 
 - <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
-- [33 · Preposiciones](./33-preposiciones.md)
-- [34 · Conectores](./34-connectors.md)
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
 - [36 · WH Questions](./36-wh-questions.md)

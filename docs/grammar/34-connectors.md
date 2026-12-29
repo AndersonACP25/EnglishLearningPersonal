@@ -542,5 +542,5 @@ Describe una experiencia pasada, una actividad actual y un plan futuro. Utiliza 
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
 - <Link to="/verb-tenses/futuro">32 · Futuro</Link>
-- [33 · Preposiciones](./33-preposiciones.md)
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - [35 · Sentence patterns](./35-sentence-patterns.md)

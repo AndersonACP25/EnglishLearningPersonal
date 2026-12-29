@@ -601,11 +601,11 @@ Esta autoevaluación orienta tu práctica y no certifica un nivel. Utiliza el [l
 ## Temas relacionados
 
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [33 · Preposiciones](./33-preposiciones.md)
-- [34 · Conectores](./34-connectors.md)
-- [35 · Sentence patterns](./35-sentence-patterns.md)
-- [36 · WH Questions](./36-wh-questions.md)
-- [37 · Modal verbs](./37-modal-verbs.md)
-- [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - [Volver al índice de gramática](./index.md)
 - [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)

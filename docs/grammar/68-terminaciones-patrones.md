@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Formación de palabras</span><span>Ortografía y práctica</span>
 </div>
 
-Esta lección convierte las correspondencias de la [lección 39](./39-terminaciones.md) en un método práctico para reconocer y construir vocabulario. No existe una sustitución universal de letras que traduzca cualquier palabra española: aprenderemos patrones, límites y ejemplos contrastados.
+Esta lección convierte las correspondencias de la <Link to="/grammar/terminaciones">lección 39</Link> en un método práctico para reconocer y construir vocabulario. No existe una sustitución universal de letras que traduzca cualquier palabra española: aprenderemos patrones, límites y ejemplos contrastados.
 
 ## Objetivos de aprendizaje
 
@@ -663,8 +663,8 @@ La sesión es opcional y complementa el cronograma existente.
 
 ## Temas relacionados
 
-- [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
-- [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
+- <Link to="/grammar/terminaciones">39 · Terminaciones entre español e inglés</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
 - <Link to="/conjugaciones">63 · Comparador de conjugaciones</Link>
