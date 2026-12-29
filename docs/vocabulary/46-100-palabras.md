@@ -387,7 +387,7 @@ Save significa guardar un archivo, ahorrar recursos o salvar algo o a alguien. S
 | compare | comparison | The comparison is useful. |
 | manage | manager, management | Time management is a skill. |
 
-No todas las formas de una familia conservan exactamente el mismo significado. Verifica su categoría y sus colocaciones. Consulta <Link to="/grammar/patrones-vocabulario">Patrones de vocabulario</Link> y [Terminaciones](../grammar/39-terminaciones.md).
+No todas las formas de una familia conservan exactamente el mismo significado. Verifica su categoría y sus colocaciones. Consulta <Link to="/grammar/patrones-vocabulario">Patrones de vocabulario</Link> y <Link to="/grammar/terminaciones">Terminaciones</Link>.
 
 ## Pronunciation clinic — Pronunciación y contrastes
 
@@ -678,6 +678,6 @@ Simula una conversación en clase, una presentación breve o una actualización 
 - [44 · El aula](./44-aula.md)
 - [45 · Lugares](./45-lugares.md)
 - <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
-- [39 · Terminaciones](../grammar/39-terminaciones.md)
+- <Link to="/grammar/terminaciones">39 · Terminaciones</Link>
 - [Flashcards](/flashcards)
 - [Volver al índice de vocabulario](./index.md)

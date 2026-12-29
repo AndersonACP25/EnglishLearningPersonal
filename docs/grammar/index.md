@@ -13,7 +13,7 @@ Amplía los patrones de oración, conectores, preguntas, modales y vocabulario d
   <span>8 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
 </div>
 
-Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa el [repaso integrador y proyecto final de la lección 39](./39-terminaciones.md#final-project--communicate-clearly), que incluye una sesión complementaria de 60 minutos.
+Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa el <Link to="/grammar/terminaciones#final-project--communicate-clearly">repaso integrador y proyecto final de la lección 39</Link>, que incluye una sesión complementaria de 60 minutos.
 
 ## Lecciones disponibles
 
@@ -25,7 +25,7 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 - <Link to="/grammar/wh-questions">WH questions y contracciones</Link>
 - <Link to="/grammar/modal-verbs">Modal verbs y can frente a may</Link>
 - <Link to="/grammar/patrones-vocabulario">Patrones de vocabulario e intensidad</Link>
-- [Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)
+- <Link to="/grammar/terminaciones">Terminaciones y patrones de vocabulario entre español e inglés</Link>
 - [Word Formation and Spelling — Terminaciones y patrones ortográficos](./68-terminaciones-patrones.md)
 
 </div>

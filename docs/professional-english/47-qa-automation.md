@@ -828,7 +828,7 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
-- [39 · Terminaciones](../grammar/39-terminaciones.md)
+- <Link to="/grammar/terminaciones">39 · Terminaciones</Link>
 - [46 · 100 palabras](../vocabulary/46-100-palabras.md)
 - [48 · Survival phrases](./48-survival-phrases.md)
 - [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)
