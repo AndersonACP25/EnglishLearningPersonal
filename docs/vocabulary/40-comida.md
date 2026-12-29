@@ -631,6 +631,6 @@ Selecciona diez alimentos de uso habitual, tres verbos de preparación y tres ex
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [36 · WH Questions](../grammar/36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [38 · Patrones de vocabulario e intensidad](../grammar/38-patrones-vocabulario.md)
 - [41 · Pedir comida](./41-pedir-comida.md)

@@ -604,7 +604,7 @@ Esta autoevaluación orienta tu práctica y no certifica un nivel. Utiliza el [l
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
-- [36 · WH Questions](./36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [37 · Modal verbs](./37-modal-verbs.md)
 - [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
 - [Volver al índice de gramática](./index.md)

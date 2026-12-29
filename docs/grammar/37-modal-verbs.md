@@ -535,4 +535,4 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 - <Link to="/verb-tenses/futuro">32 · Futuro</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
-- [36 · WH questions](./36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH questions</Link>

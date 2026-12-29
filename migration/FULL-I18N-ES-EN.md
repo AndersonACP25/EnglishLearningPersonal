@@ -8,7 +8,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 16/16 |
-| Gramática y estructuras | 3/8 |
+| Gramática y estructuras | 4/8 |
 | Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
 
@@ -50,7 +50,9 @@ Gramática y estructuras — Lección 33: Prepositions of place, time and moveme
 
 Gramática y estructuras — Lección 34: English connectors and linking words. 40 ejercicios con respuestas, 22 tablas y ejemplos de criterios de aceptación y reportes de QA. Se adaptan nueve enlaces. CI #262 aprobado.
 
-Gramática y estructuras — Lección 35: Sentence patterns and word order. Siete patrones, 40 ejercicios con respuestas y ejemplos de QA. Se adaptan 12 enlaces. CI pendiente.
+Gramática y estructuras — Lección 35: Sentence patterns and word order. Siete patrones, 40 ejercicios con respuestas y ejemplos de QA. Se adaptan 12 enlaces. CI #263 aprobado.
+
+Gramática y estructuras — Lección 36: WH questions and contractions. 40 ejercicios con respuestas, 21 tablas y preguntas para reuniones de QA. Se adaptan 13 enlaces. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 

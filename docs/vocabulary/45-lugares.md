@@ -194,7 +194,7 @@ Pavement suele significar acera en Reino Unido y superficie pavimentada en ciert
 | Can I walk there? | ¿Puedo llegar caminando? |
 | Could you show me on the map? | ¿Podría mostrármelo en el mapa? |
 
-How far pregunta por distancia; how long pregunta por duración en este contexto. En una pregunta indirecta, conserva el orden declarativo interno: Could you tell me where the bank is?, no Could you tell me where is the bank? Repasa [WH Questions](../grammar/36-wh-questions.md).
+How far pregunta por distancia; how long pregunta por duración en este contexto. En una pregunta indirecta, conserva el orden declarativo interno: Could you tell me where the bank is?, no Could you tell me where is the bank? Repasa <Link to="/grammar/wh-questions">WH Questions</Link>.
 
 ### Giving directions — Dar indicaciones
 
@@ -621,6 +621,6 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
-- [36 · WH Questions](../grammar/36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [43 · La casa](./43-casa.md)
 - [46 · 100 palabras en inglés](./46-100-palabras.md)

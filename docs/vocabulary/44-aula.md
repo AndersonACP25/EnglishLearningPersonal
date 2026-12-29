@@ -689,7 +689,7 @@ Identifica diez materiales de estudio, cinco acciones académicas y cinco expres
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
-- [36 · WH Questions](../grammar/36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [43 · La casa](./43-casa.md)
 - [45 · Lugares](./45-lugares.md)

@@ -608,6 +608,6 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
-- [36 · WH Questions](./36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
 - [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)

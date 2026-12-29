@@ -22,7 +22,7 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 - <Link to="/grammar/preposiciones">Preposiciones de lugar, tiempo y movimiento</Link>
 - <Link to="/grammar/connectors">English connectors y linking words</Link>
 - <Link to="/grammar/sentence-patterns">Sentence patterns y orden de la oración</Link>
-- [WH questions y contracciones](./36-wh-questions.md)
+- <Link to="/grammar/wh-questions">WH questions y contracciones</Link>
 - [Modal verbs y can frente a may](./37-modal-verbs.md)
 - [Patrones de vocabulario e intensidad](./38-patrones-vocabulario.md)
 - [Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)

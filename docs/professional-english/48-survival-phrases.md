@@ -5,6 +5,8 @@ sidebar_position: 3
 description: Expresiones de supervivencia para conversaciones, viajes, solicitudes, reuniones, aclaraciones, opiniones y comunicación profesional.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Inglés profesional</span><span>Teoría bilingüe</span><span>Conversación</span><span>Inglés cotidiano</span>
 </div>
@@ -439,7 +441,7 @@ Selecciona cinco expresiones de cada situación que consideres prioritaria. Prac
 
 ## Temas relacionados
 
-- [36 · WH Questions](../grammar/36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [41 · Pedir comida](../vocabulary/41-pedir-comida.md)
 - [44 · El aula](../vocabulary/44-aula.md)

@@ -624,7 +624,7 @@ Crea un menú ficticio con cinco productos, precios en pesos dominicanos y dos a
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
-- [36 · WH Questions](../grammar/36-wh-questions.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [38 · Patrones de vocabulario e intensidad](../grammar/38-patrones-vocabulario.md)
 - [40 · Comida, alimentos y cantidades](./40-comida.md)
