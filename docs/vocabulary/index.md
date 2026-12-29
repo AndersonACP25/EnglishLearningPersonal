@@ -13,7 +13,7 @@ Practica el vocabulario del manual en situaciones cotidianas y profesionales.
   <span>10 lecciones</span><span>Vocabulario cotidiano</span><span>Práctica integradora</span>
 </div>
 
-Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabras.md#learning-plan--cronograma-de-diez-sesiones) y completa el [proyecto integrador A day in English](./46-100-palabras.md#final-project--a-day-in-english). Puedes practicar las cien palabras originales mediante las [flashcards](/flashcards).
+Al terminar el bloque, consulta el <Link to="/vocabulary/46-100-palabras#learning-plan--cronograma-de-diez-sesiones">cronograma de diez sesiones</Link> y completa el <Link to="/vocabulary/46-100-palabras#final-project--a-day-in-english">proyecto integrador A day in English</Link>. Puedes practicar las cien palabras originales mediante las [flashcards](/flashcards).
 
 ## Lecciones disponibles
 
@@ -28,6 +28,6 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 - <Link to="/vocabulary/lugares">Lugares y direcciones</Link>
 - [Jobs and Occupations — Trabajos, profesiones y ocupaciones](./69-jobs-occupations.md)
 - <Link to="/vocabulary/age-groups">Categorías de edad en inglés</Link>
-- [100 palabras de uso cotidiano y profesional](./46-100-palabras.md)
+- <Link to="/vocabulary/46-100-palabras">100 palabras de uso cotidiano y profesional</Link>
 
 </div>
