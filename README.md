@@ -287,3 +287,9 @@ CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupci�
 - CI ejecuta CORE, TypeScript, build bilingüe y validación de enlaces en `validate`. Publica `build/` como artefacto de corta duración, recuperado por Cypress en el mismo run, sin repetir la compilación. Las instalaciones reproducibles y evidencias de fallo se conservan.
 - No exigir Vercel como check de PR cuando los previews están deshabilitados; revisar reglas de protección en GitHub. Conservar los checks CORE y Cypress.
 - Para revisar QA localmente: `git checkout qa-env`, `git pull`, `npm ci`, `npm run preview:local`. No crear la release v2.1.0 hasta completar internacionalización y QA final.
+
+## Mi progreso
+
+En Herramientas → Mi progreso (`/progreso`) puedes consultar el avance general y por categoría. En cada lección elige Pendiente, En curso o Completada. Abrir una página no modifica el avance. Retomar abre la última lección marcada en curso. Solo las completadas cuentan para el porcentaje.
+
+El navegador guarda un estado y una marca de tiempo por ID de lección en localStorage con el prefijo `elp-progress-v1:`. Las versiones ES y EN comparten los datos en el mismo origen y perfil. Volver a Pendiente elimina solo esa entrada. No hay sincronización, cuenta ni respaldo en el servidor. Borrar los datos del sitio elimina el avance.

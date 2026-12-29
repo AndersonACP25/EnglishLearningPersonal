@@ -40,5 +40,8 @@
   },
   "item.label.Contenido offline": {
     "message": "Offline content"
+  },
+  "item.label.Mi progreso": {
+    "message": "My progress"
   }
 }

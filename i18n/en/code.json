@@ -1216,5 +1216,56 @@
   },
   "search.suggestions.other": {
     "message": "Explore {count} documents or try a search:"
+  },
+  "progress.title": {
+    "message": "My progress"
+  },
+  "progress.pending": {
+    "message": "Not started"
+  },
+  "progress.active": {
+    "message": "In progress"
+  },
+  "progress.done": {
+    "message": "Completed"
+  },
+  "progress.status": {
+    "message": "Lesson status"
+  },
+  "progress.warning": {
+    "message": "Some progress could not be read or saved in this browser."
+  },
+  "progress.info": {
+    "message": "Progress is stored only in this browser. Clearing browser data will erase it."
+  },
+  "progress.resume": {
+    "message": "Resume"
+  },
+  "progress.start": {
+    "message": "Start"
+  },
+  "progress.next": {
+    "message": "Next up"
+  },
+  "progress.all": {
+    "message": "All"
+  },
+  "progress.filter": {
+    "message": "Filter by status"
+  },
+  "progress.complete": {
+    "message": "You completed every lesson!"
+  },
+  "progress.empty": {
+    "message": "No lessons match this status."
+  },
+  "progress.help": {
+    "message": "Set the status in each lesson. Only completed lessons count toward your percentage."
+  },
+  "progress.loading": {
+    "message": "Loading progress…"
+  },
+  "progress.overview": {
+    "message": "Overall progress"
   }
 }
