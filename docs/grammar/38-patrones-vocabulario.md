@@ -607,7 +607,7 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 - <Link to="/present-communication/make-do">22 · Make y do</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [35 · Sentence patterns](./35-sentence-patterns.md)
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
 - [36 · WH Questions](./36-wh-questions.md)
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
 - [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)

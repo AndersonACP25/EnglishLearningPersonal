@@ -652,6 +652,6 @@ Una estrategia complementaria consiste en colocar etiquetas temporales en objeto
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
-- [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
 - [42 · Colores, ropa y accesorios](./42-colores-ropa.md)
 - [44 · El aula](./44-aula.md)

@@ -293,7 +293,7 @@ En inglés estadounidense, practice es sustantivo y verbo; en inglés británico
 | have trouble + -ing | I have trouble understanding it. | Tengo dificultad para entenderlo. |
 | need to + V1 | I need to review the lesson. | Necesito repasar la lección. |
 
-No traduzcas las preposiciones de manera mecánica. Explain me the rule no es el modelo estándar; utiliza explain the rule to me. Repasa [Sentence patterns](../grammar/35-sentence-patterns.md).
+No traduzcas las preposiciones de manera mecánica. Explain me the rule no es el modelo estándar; utiliza explain the rule to me. Repasa <Link to="/grammar/sentence-patterns">Sentence patterns</Link>.
 
 ## University life — Vida universitaria
 
@@ -688,7 +688,7 @@ Identifica diez materiales de estudio, cinco acciones académicas y cinco expres
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
-- [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
 - [36 · WH Questions](../grammar/36-wh-questions.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [43 · La casa](./43-casa.md)
