@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, estructura-oracion]
-title: "09 · Complements of to be"
+title: "Complements of to be"
 sidebar_position: 10
 description: Learn to build sentences with to be, noun and adjective complements, and expressions of place and time.
 ---

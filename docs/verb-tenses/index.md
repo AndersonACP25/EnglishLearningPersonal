@@ -15,15 +15,15 @@ Además de las lecciones, consulta el <Link to="/study-guide#cronograma-compleme
   <span>16 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
 </div>
 
-Al completar las tres lecciones de referencia, realiza el [repaso integrador y proyecto final](./32-futuro.md#final-project--yesterday-today-and-tomorrow). Prioriza el dominio práctico de las formas frecuentes antes de memorizar las estructuras avanzadas.
+Al completar las tres lecciones de referencia, realiza el <Link to="/verb-tenses/futuro#final-project--yesterday-today-and-tomorrow">repaso integrador y proyecto final</Link>. Prioriza el dominio práctico de las formas frecuentes antes de memorizar las estructuras avanzadas.
 
 ## Lecciones disponibles
 
 <div className="elp-lesson-list">
 
-- [Mapa de tiempos y aspectos verbales](./30-mapa-tiempos.md)
-- [El pasado en inglés](./31-pasado.md)
-- [El futuro en inglés](./32-futuro.md)
+- <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos y aspectos verbales</Link>
+- <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>
+- <Link to="/verb-tenses/futuro">El futuro en inglés</Link>
 
 </div>
 
@@ -31,44 +31,44 @@ Al completar las tres lecciones de referencia, realiza el [repaso integrador y p
 
 <div className="elp-lesson-list">
 
-- [Present Simple — Presente simple a profundidad](./51-present-simple.md)
-- [Present Continuous — Presente continuo a profundidad](./52-present-continuous.md)
-- [Present Perfect — Presente perfecto a profundidad](./53-present-perfect.md)
-- [Present Perfect Continuous — Presente perfecto continuo a profundidad](./54-present-perfect-continuous.md)
+- <Link to="/verb-tenses/present-simple">Present Simple — Presente simple a profundidad</Link>
+- <Link to="/verb-tenses/present-continuous">Present Continuous — Presente continuo a profundidad</Link>
+- <Link to="/verb-tenses/present-perfect">Present Perfect — Presente perfecto a profundidad</Link>
+- <Link to="/verb-tenses/present-perfect-continuous">Present Perfect Continuous — Presente perfecto continuo a profundidad</Link>
 
 </div>
 
-Las cuatro formas del presente ya disponen de lecciones especializadas. Completa el [repaso integrador del presente](./54-present-perfect-continuous.md#present-tenses--repaso-integrador). Las páginas de referencia originales se conservan.
+Las cuatro formas del presente ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/present-perfect-continuous#present-tenses--repaso-integrador">repaso integrador del presente</Link>. Las páginas de referencia originales se conservan.
 
 ## Past Tenses — Lecciones especializadas
 
 <div className="elp-lesson-list">
 
-- [Past Simple — Pasado simple a profundidad](./55-past-simple.md)
-- [Past Continuous — Pasado continuo a profundidad](./56-past-continuous.md)
-- [Past Perfect — Pasado perfecto a profundidad](./57-past-perfect.md)
-- [Past Perfect Continuous — Pasado perfecto continuo a profundidad](./58-past-perfect-continuous.md)
+- <Link to="/verb-tenses/past-simple">Past Simple — Pasado simple a profundidad</Link>
+- <Link to="/verb-tenses/past-continuous">Past Continuous — Pasado continuo a profundidad</Link>
+- <Link to="/verb-tenses/past-perfect">Past Perfect — Pasado perfecto a profundidad</Link>
+- <Link to="/verb-tenses/past-perfect-continuous">Past Perfect Continuous — Pasado perfecto continuo a profundidad</Link>
 
 </div>
 
-Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa el [repaso integrador del pasado](./58-past-perfect-continuous.md#past-tenses--repaso-integrador). Las páginas originales se conservan.
+Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/past-perfect-continuous#past-tenses--repaso-integrador">repaso integrador del pasado</Link>. Las páginas originales se conservan.
 
 ## Future Tenses — Lecciones especializadas
 
 <div className="elp-lesson-list">
 
-- [Future Simple — Futuro simple a profundidad](./59-future-simple.md)
-- [Future Continuous — Futuro continuo a profundidad](./60-future-continuous.md)
-- [Future Perfect — Futuro perfecto a profundidad](./61-future-perfect.md)
-- [Future Perfect Continuous — Futuro perfecto continuo a profundidad](./62-future-perfect-continuous.md)
+- <Link to="/verb-tenses/future-simple">Future Simple — Futuro simple a profundidad</Link>
+- <Link to="/verb-tenses/future-continuous">Future Continuous — Futuro continuo a profundidad</Link>
+- <Link to="/verb-tenses/future-perfect">Future Perfect — Futuro perfecto a profundidad</Link>
+- <Link to="/verb-tenses/future-perfect-continuous">Future Perfect Continuous — Futuro perfecto continuo a profundidad</Link>
 
 </div>
 
-Las cuatro formas del futuro ya disponen de lecciones especializadas. Completa el [repaso integrador del futuro](./62-future-perfect-continuous.md#future-tenses--repaso-integrador).
+Las cuatro formas del futuro ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/future-perfect-continuous#future-tenses--repaso-integrador">repaso integrador del futuro</Link>.
 
 ## Repaso de los doce tiempos verbales
 
-Las doce lecciones especializadas están disponibles. Consulta la [comparación general de las doce formas y el reto global](./62-future-perfect-continuous.md#twelve-tenses--comparación-general-de-las-doce-formas). Conserva las tres lecciones originales como material de consulta.
+Las doce lecciones especializadas están disponibles. Consulta la <Link to="/verb-tenses/future-perfect-continuous#twelve-tenses--comparación-general-de-las-doce-formas">comparación general de las doce formas y el reto global</Link>. Conserva las tres lecciones originales como material de consulta.
 
 ## Conjugaciones y práctica
 

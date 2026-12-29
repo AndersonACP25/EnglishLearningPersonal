@@ -1,15 +1,17 @@
 ---
 tags: [tiempos-verbales, pasado, continuo, conjugacion]
-title: "56 · Past Continuous — Pasado continuo a profundidad"
+title: "Past Continuous — Pasado continuo a profundidad"
 sidebar_position: 3.2
 description: Aprende was y were con -ing, acciones simultáneas, interrupciones, when y while, narración, pronunciación y contrastes temporales.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Narración</span><span>Práctica</span>
 </div>
 
-El pasado continuo permite observar una actividad desde dentro de su desarrollo en un momento pasado. En lugar de contar únicamente qué sucedió, podemos explicar qué estaba pasando alrededor de otro acontecimiento. Esta lección continúa el estudio de [Past Simple](./55-past-simple.md) y amplía la referencia general de [El pasado en inglés](./31-pasado.md).
+El pasado continuo permite observar una actividad desde dentro de su desarrollo en un momento pasado. En lugar de contar únicamente qué sucedió, podemos explicar qué estaba pasando alrededor de otro acontecimiento. Esta lección continúa el estudio de <Link to="/verb-tenses/past-simple">Past Simple</Link> y amplía la referencia general de <Link to="/verb-tenses/31-pasado">El pasado en inglés</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -164,7 +166,7 @@ La intención depende de la entonación y el contexto. Para solicitar informaci�
 
 ## Spelling rules — Formación de -ing
 
-La forma -ing no cambia por estar en pasado. Se aplican las mismas reglas de [Present Continuous](./52-present-continuous.md).
+La forma -ing no cambia por estar en pasado. Se aplican las mismas reglas de <Link to="/verb-tenses/present-continuous">Present Continuous</Link>.
 
 | Regla | Base | V-ing | Ejemplo |
 | --- | --- | --- | --- |
@@ -561,10 +563,10 @@ Esta sesión puede sustituir parte del cronograma existente de pasado; no añade
 
 ## Temas relacionados
 
-- [31 · El pasado en inglés y 100 verbos irregulares](./31-pasado.md)
-- [52 · Present Continuous](./52-present-continuous.md)
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
-- [55 · Past Simple](./55-past-simple.md)
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
+- <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
+- <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [57 · Past Perfect](./57-past-perfect.md)

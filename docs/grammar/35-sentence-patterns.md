@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, estructura-oracion, escritura]
-title: "35 · Sentence patterns y orden de la oración"
+title: "Sentence patterns y orden de la oración"
 sidebar_position: 4
 description: Aprende los siete patrones de cláusula, orden de palabras, complementos y estructuras reutilizables para conversar y escribir en inglés.
 ---
@@ -223,7 +223,7 @@ It puede funcionar como sujeto gramatical sin referirse a un objeto concreto. Th
 | Lugar | Después del objeto | I study English at home. |
 | Tiempo | Al final o al comienzo | I study English at night. |
 
-El orden neutro modo + lugar + tiempo puede ser útil cuando varios elementos aparecen al final, pero el énfasis y el contexto permiten otras posiciones. Repasa [Adverbios y percepción](../present-communication/27-adverbios-percepcion.md).
+El orden neutro modo + lugar + tiempo puede ser útil cuando varios elementos aparecen al final, pero el énfasis y el contexto permiten otras posiciones. Repasa <Link to="/present-communication/adverbios-percepcion">Adverbios y percepción</Link>.
 
 ### Construir una oración por capas
 
@@ -346,7 +346,7 @@ Una cláusula simple puede tener un sujeto o predicado compuesto: Alex and Sam r
 | They will call. | They won't call. | Will they call? |
 | You can help. | You can't help. | Can you help? |
 
-En las formas simples con verbos léxicos, do/does/did permite formar preguntas y negaciones. Con be, perfectos y modales se utiliza el auxiliar correspondiente. Repasa el [mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md).
+En las formas simples con verbos léxicos, do/does/did permite formar preguntas y negaciones. Con be, perfectos y modales se utiliza el auxiliar correspondiente. Repasa el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos verbales</Link>.
 
 ### Preguntas informativas y orden
 
@@ -559,10 +559,10 @@ Elige cinco verbos frecuentes y crea una frase para cada uno. Añade un detalle 
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
-- [19 · Verbos comunes](../present-communication/19-verbos-comunes.md)
-- [27 · Adverbios](../present-communication/27-adverbios-percepcion.md)
-- [30 · Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
-- [33 · Preposiciones](./33-preposiciones.md)
-- [34 · Conectores](./34-connectors.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios</Link>
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
 - [36 · WH Questions](./36-wh-questions.md)

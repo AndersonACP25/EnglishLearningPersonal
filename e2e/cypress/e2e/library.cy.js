@@ -4,7 +4,7 @@ import {selectors} from '../support/selectors';
 describe('Biblioteca y búsqueda', () => {
   it('muestra el catálogo actualizado y abre el buscador desde la navegación', () => {
     cy.visit('/');
-    cy.contains('strong', /^69$/).should('be.visible');
+    cy.contains('strong', /^70$/).should('be.visible');
     cy.get('a[href="/buscar"]').filter(':visible').first().click();
     cy.location('pathname').should('match', /^\/buscar\/?$/);
     cy.get(selectors.search.input).should('be.visible');
@@ -87,13 +87,13 @@ describe('Biblioteca y búsqueda', () => {
     search.category('verb-tenses');
     search.tag('presente');
     search.articles().should('have.length', 4);
-    cy.contains('h2', '51 · Present Simple').should('be.visible');
+    cy.contains('h2', 'Present Simple —').should('be.visible');
     cy.get(selectors.search.input).type('perfect');
-    cy.contains('h2', '53 · Present Perfect').should('be.visible');
+    cy.contains('h2', 'Present Perfect —').should('be.visible');
   });
   it('permite alternar las formas gramaticales en pestañas nativas', () => {
     cy.searchLessons('Present Simple');
-    cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'Ver lección').click();
+    cy.contains('h2', 'Present Simple —').closest('article').contains('a', 'Ver lección').click();
     cy.contains('[role="tab"]', 'Negativa').click().should('have.attr', 'aria-selected', 'true');
     cy.get('[role="tabpanel"]:visible').should('contain.text', "She doesn't work every day.");
     cy.contains('[role="tab"]', 'Interrogativa').click().should('have.attr', 'aria-selected', 'true');

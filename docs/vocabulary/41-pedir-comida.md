@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, comida, compras, comunicacion]
-title: "41 · Pedir comida, precios y pagos"
+title: "Pedir comida, precios y pagos"
 sidebar_position: 3
 description: Aprende a pedir comida, comprender menús, solicitar modificaciones, expresar precios y resolver situaciones de pago en inglés.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Vocabulario</span><span>Teoría bilingüe</span><span>Conversación</span><span>Precios y pagos</span>
 </div>
 
-Pedir comida en inglés requiere más que conocer los alimentos. También debemos entender las preguntas del personal, elegir una opción, indicar cantidades y preferencias, confirmar el pedido y solicitar la cuenta. Esta lección continúa el vocabulario de [Comida y alimentos](./40-comida.md) y lo convierte en conversaciones completas.
+Pedir comida en inglés requiere más que conocer los alimentos. También debemos entender las preguntas del personal, elegir una opción, indicar cantidades y preferencias, confirmar el pedido y solicitar la cuenta. Esta lección continúa el vocabulario de <Link to="/vocabulary/comida">Comida y alimentos</Link> y lo convierte en conversaciones completas.
 
 ## Objetivos de aprendizaje
 
@@ -621,12 +621,12 @@ Crea un menú ficticio con cinco productos, precios en pesos dominicanos y dos a
 ## Temas relacionados
 
 - <Link to="/fundamentals/numeros">02 · Números</Link>
-- [20 · Imperativo](../present-communication/20-imperativo.md)
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [33 · Preposiciones](../grammar/33-preposiciones.md)
-- [36 · WH Questions](../grammar/36-wh-questions.md)
-- [37 · Modal verbs](../grammar/37-modal-verbs.md)
-- [38 · Patrones de vocabulario e intensidad](../grammar/38-patrones-vocabulario.md)
-- [40 · Comida, alimentos y cantidades](./40-comida.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario e intensidad</Link>
+- <Link to="/vocabulary/comida">40 · Comida, alimentos y cantidades</Link>
 - [42 · Colores y ropa](./42-colores-ropa.md)
 - [67 · Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)

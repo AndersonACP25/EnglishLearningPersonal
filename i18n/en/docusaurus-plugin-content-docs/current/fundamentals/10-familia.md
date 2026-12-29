@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, vocabulario, familia]
-title: "10 · Family"
+title: "Family"
 sidebar_position: 11
 description: Learn family vocabulary, kinship, possessives and structures for describing relationships in English.
 ---

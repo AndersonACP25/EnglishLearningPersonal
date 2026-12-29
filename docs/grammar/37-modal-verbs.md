@@ -1,9 +1,11 @@
 ---
 tags: [gramatica, modales, comunicacion]
-title: "37 · Modal verbs y can frente a may"
+title: "Modal verbs y can frente a may"
 sidebar_position: 6
 description: Aprende los modales, capacidad, permiso, posibilidad, obligación, deducción, cortesía y estructuras avanzadas con práctica profesional.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Comunicación</span><span>Inglés profesional</span>
@@ -278,7 +280,7 @@ Estas construcciones permiten expresar posibilidad, obligación, expectativa o d
 | modal + be + V3 | The report must be reviewed. | El informe debe revisarse. |
 | modal + have been + V3 | The report may have been reviewed. | Puede que el informe haya sido revisado. |
 
-V3 significa participio pasado. En She must be working, be introduce el continuo; en The report must be reviewed, be forma parte de la pasiva. Consulta el [mapa de tiempos](../verb-tenses/30-mapa-tiempos.md) y [Sentence patterns](./35-sentence-patterns.md).
+V3 significa participio pasado. En She must be working, be introduce el continuo; en The report must be reviewed, be forma parte de la pasiva. Consulta el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos</Link> y <Link to="/grammar/sentence-patterns">Sentence patterns</Link>.
 
 ### Modal perfect — Mirar hacia el pasado
 
@@ -526,11 +528,11 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 
 ## Temas relacionados
 
-- [20 · Imperativo](../present-communication/20-imperativo.md)
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
-- [30 · Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md)
-- [31 · Pasado](../verb-tenses/31-pasado.md)
-- [32 · Futuro](../verb-tenses/32-futuro.md)
-- [34 · Conectores](./34-connectors.md)
-- [35 · Sentence patterns](./35-sentence-patterns.md)
-- [36 · WH questions](./36-wh-questions.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
+- <Link to="/verb-tenses/futuro">32 · Futuro</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
+- <Link to="/grammar/wh-questions">36 · WH questions</Link>

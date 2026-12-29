@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, formacion-palabras, ortografia, vocabulario]
-title: "68 · Word Formation and Spelling — Terminaciones y patrones ortográficos"
+title: "Word Formation and Spelling — Terminaciones y patrones ortográficos"
 sidebar_position: 8.1
 description: Amplía tu vocabulario con correspondencias español-inglés, familias de palabras, prefijos, sufijos, reglas ortográficas y excepciones.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Formación de palabras</span><span>Ortografía y práctica</span>
 </div>
 
-Esta lección convierte las correspondencias de la [lección 39](./39-terminaciones.md) en un método práctico para reconocer y construir vocabulario. No existe una sustitución universal de letras que traduzca cualquier palabra española: aprenderemos patrones, límites y ejemplos contrastados.
+Esta lección convierte las correspondencias de la <Link to="/grammar/terminaciones">lección 39</Link> en un método práctico para reconocer y construir vocabulario. No existe una sustitución universal de letras que traduzca cualquier palabra española: aprenderemos patrones, límites y ejemplos contrastados.
 
 ## Objetivos de aprendizaje
 
@@ -416,7 +416,7 @@ En muchas palabras en -tion o -ic, el acento principal recae en la sílaba inmed
 | -ed | /d/ después de sonido sonoro distinto de /d/ | played, called |
 | -ed | /ɪd/ después de /t/ o /d/ | wanted, needed |
 
-La regla depende del sonido final de la base, no únicamente de la letra. Practica en el [laboratorio de pronunciación](../practice/pronunciacion.mdx) y repasa [63 · Conjugaciones](../verb-tenses/63-conjugaciones.mdx).
+La regla depende del sonido final de la base, no únicamente de la letra. Practica en el [laboratorio de pronunciación](../practice/pronunciacion.mdx) y repasa <Link to="/conjugaciones">63 · Conjugaciones</Link>.
 
 ## False friends — Falsos amigos y traducciones alternativas
 
@@ -663,9 +663,9 @@ La sesión es opcional y complementa el cronograma existente.
 
 ## Temas relacionados
 
-- [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
-- [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
+- <Link to="/grammar/terminaciones">39 · Terminaciones entre español e inglés</Link>
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
-- [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
+- <Link to="/conjugaciones">63 · Comparador de conjugaciones</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

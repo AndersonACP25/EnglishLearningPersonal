@@ -1,9 +1,11 @@
 ---
 tags: [vocabulario, formacion-palabras, ortografia]
-title: "39 · Terminaciones y patrones de vocabulario entre español e inglés"
+title: "Terminaciones y patrones de vocabulario entre español e inglés"
 sidebar_position: 8
 description: Reconoce correspondencias entre terminaciones españolas e inglesas, cognados, excepciones, pronunciación y práctica integradora de gramática.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Cognados</span><span>Repaso integrador</span>
@@ -259,7 +261,7 @@ Las transcripciones representan modelos orientativos y pueden variar. Existen ex
 | VAlid → valiDAtion | Cambia hacia la sílaba da. |
 | deCIDE → deCIsion | Cambia la vocal acentuada y la consonante posterior. |
 
-Las mayúsculas indican prominencia para estudiar, no escritura correcta. El símbolo IPA ˈ precede al acento principal. La lectura aproximada en español no sustituye el audio ni reproduce todos los sonidos. Repasa [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md) y [Vocales juntas](../pronunciation/29-vocales-juntas.md).
+Las mayúsculas indican prominencia para estudiar, no escritura correcta. El símbolo IPA ˈ precede al acento principal. La lectura aproximada en español no sustituye el audio ni reproduce todos los sonidos. Repasa <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link> y <Link to="/pronunciation/vocales-juntas">Vocales juntas</Link>.
 
 ## Falsos amigos que conviene reconocer
 
@@ -598,12 +600,12 @@ Esta autoevaluación orienta tu práctica y no certifica un nivel. Utiliza el [l
 
 ## Temas relacionados
 
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [33 · Preposiciones](./33-preposiciones.md)
-- [34 · Conectores](./34-connectors.md)
-- [35 · Sentence patterns](./35-sentence-patterns.md)
-- [36 · WH Questions](./36-wh-questions.md)
-- [37 · Modal verbs](./37-modal-verbs.md)
-- [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - [Volver al índice de gramática](./index.md)
 - [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)

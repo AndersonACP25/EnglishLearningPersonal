@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, conjugacion, preguntas, presente]
-title: "21 · Do y does como auxiliar y como verbo"
+title: "Do y does como auxiliar y como verbo"
 sidebar_position: 5
 description: Aprende do y does como auxiliares, verbos principales y formas enfáticas, con preguntas, negaciones y ejemplos bilingües.
 ---
@@ -101,7 +101,7 @@ Las respuestas cortas reutilizan el auxiliar y ajustan el pronombre a la perspec
 | We don't have any questions. | No tenemos preguntas. |
 | The browser doesn't display any results. | El navegador no muestra resultados. |
 
-Any es frecuente en negaciones que expresan ausencia total. Never ya tiene sentido negativo: She never works on Sundays, no She doesn't never work on Sundays en inglés estándar general. Repasa [Determinantes y cantidades](../fundamentals/13-determinantes-posesivos.md).
+Any es frecuente en negaciones que expresan ausencia total. Never ya tiene sentido negativo: She never works on Sundays, no She doesn't never work on Sundays en inglés estándar general. Repasa <Link to="/fundamentals/determinantes-posesivos">Determinantes y cantidades</Link>.
 
 ## WH questions — Preguntas informativas
 
@@ -204,7 +204,7 @@ En afirmaciones, do y does pueden aportar énfasis, especialmente para corregir 
 
 El verbo principal sigue en forma base después de does enfático. En el habla, el auxiliar suele recibir énfasis. No es necesario añadirlo a todas las afirmaciones.
 
-También aparece do enfático en imperativos afirmativos: Do come in. (Entra, por favor.) El efecto puede ser cordial o insistente según el tono. Revisa [El imperativo](./20-imperativo.md).
+También aparece do enfático en imperativos afirmativos: Do come in. (Entra, por favor.) El efecto puede ser cordial o insistente según el tono. Revisa <Link to="/present-communication/imperativo">El imperativo</Link>.
 
 ## Cómo diferenciarlos rápidamente
 
@@ -425,8 +425,8 @@ Elige cinco verbos de la lección anterior. Formula preguntas con do y does, res
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](./18-have-has.md)
-- [19 · Verbos comunes y tercera persona](./19-verbos-comunes.md)
-- [20 · El imperativo](./20-imperativo.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes y tercera persona</Link>
+- <Link to="/present-communication/imperativo">20 · El imperativo</Link>
 - [22 · Make y do](./22-make-do.md)
 - [23 · Presente simple](./23-presente-simple.md)

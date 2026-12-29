@@ -1,9 +1,11 @@
 ---
 tags: [ingles-profesional, comunicacion]
-title: "48 · Survival phrases para comunicarse"
+title: "Survival phrases para comunicarse"
 sidebar_position: 3
 description: Expresiones de supervivencia para conversaciones, viajes, solicitudes, reuniones, aclaraciones, opiniones y comunicación profesional.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Inglés profesional</span><span>Teoría bilingüe</span><span>Conversación</span><span>Inglés cotidiano</span>
@@ -439,10 +441,10 @@ Selecciona cinco expresiones de cada situación que consideres prioritaria. Prac
 
 ## Temas relacionados
 
-- [36 · WH Questions](../grammar/36-wh-questions.md)
-- [37 · Modal verbs](../grammar/37-modal-verbs.md)
-- [41 · Pedir comida](../vocabulary/41-pedir-comida.md)
-- [44 · El aula](../vocabulary/44-aula.md)
-- [45 · Lugares](../vocabulary/45-lugares.md)
-- [47 · QA Automation](./47-qa-automation.md)
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
+- <Link to="/vocabulary/pedir-comida">41 · Pedir comida</Link>
+- <Link to="/vocabulary/aula">44 · El aula</Link>
+- <Link to="/vocabulary/lugares">45 · Lugares</Link>
+- <Link to="/professional-english/qa-automation">47 · QA Automation</Link>
 - [49 · Práctica integrada](./49-practica-integrada.md)

@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, adjetivos, formacion-palabras]
-title: "38 · Patrones de vocabulario e intensidad"
+title: "Patrones de vocabulario e intensidad"
 sidebar_position: 7
 description: Aprende cuantificadores, intensidad, comparaciones, familias de palabras, prefijos, sufijos y estrategias para ampliar el vocabulario.
 ---
@@ -203,7 +203,7 @@ Muchos adjetivos cortos utilizan -er y -est; otros emplean more y most. Los adje
 | the + superlative + group | This is the fastest build in the comparison. |
 | much / slightly + comparative | This build is much faster. / This build is slightly faster. |
 
-Las comparaciones requieren un referente comprensible. En QA, si afirmas que una compilación es más rápida, indica la medida y las condiciones de comparación. Repasa [Adverbios](../present-communication/27-adverbios-percepcion.md).
+Las comparaciones requieren un referente comprensible. En QA, si afirmas que una compilación es más rápida, indica la medida y las condiciones de comparación. Repasa <Link to="/present-communication/adverbios-percepcion">Adverbios</Link>.
 
 ## Familias de palabras por terminación y prefijo
 
@@ -384,7 +384,7 @@ Algunos son falsos amigos parciales: realize también puede significar hacer rea
 | time | save time | ahorrar tiempo |
 | quality | improve quality | mejorar la calidad |
 
-Una familia de palabras ayuda a identificar formas relacionadas; una colocación ayuda a seleccionar palabras que suelen aparecer juntas. Son estrategias complementarias. Repasa [Make y do](../present-communication/22-make-do.md).
+Una familia de palabras ayuda a identificar formas relacionadas; una colocación ayuda a seleccionar palabras que suelen aparecer juntas. Son estrategias complementarias. Repasa <Link to="/present-communication/make-do">Make y do</Link>.
 
 ## Pronunciation — Pronunciación y acento
 
@@ -400,7 +400,7 @@ Una familia de palabras ayuda a identificar formas relacionadas; una colocación
 | automation | /ˌɔtəˈmeɪʃən/ (una variante US) | Acento principal en ma. |
 | validation | /ˌvæləˈdeɪʃən/ | Acento principal en da. |
 
-Las transcripciones ofrecen modelos orientativos y pueden variar por acento. Algunos sufijos cambian la ubicación del acento, otros no. Aprende la palabra completa junto con su audio, sin aplicar automáticamente la pronunciación española. Consulta [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md).
+Las transcripciones ofrecen modelos orientativos y pueden variar por acento. Algunos sufijos cambian la ubicación del acento, otros no. Aprende la palabra completa junto con su audio, sin aplicar automáticamente la pronunciación española. Consulta <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>.
 
 ## Método para ampliar vocabulario
 
@@ -603,11 +603,11 @@ Escoge cinco palabras de tu vocabulario habitual y construye una familia con dos
 ## Temas relacionados
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
-- [22 · Make y do](../present-communication/22-make-do.md)
-- [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [35 · Sentence patterns](./35-sentence-patterns.md)
-- [36 · WH Questions](./36-wh-questions.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
+- <Link to="/present-communication/make-do">22 · Make y do</Link>
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
 - [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)

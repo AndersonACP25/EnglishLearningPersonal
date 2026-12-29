@@ -1,9 +1,11 @@
 ---
 tags: [ingles-profesional, qa, vocabulario]
-title: "47 · Vocabulario de QA Automation"
+title: "Vocabulario de QA Automation"
 sidebar_position: 2
 description: Inglés técnico para QA manual y automatización, pruebas de interfaz y API, defectos, CI/CD, reuniones, documentación y entrevistas.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Inglés profesional</span><span>Teoría bilingüe</span><span>QA Manual</span><span>QA Automation</span>
@@ -604,7 +606,7 @@ Traducción: Se informa de una actualización ficticia de pruebas automatizadas,
 | future with will | I'll retest the fix tomorrow. | Volveré a probar la corrección mañana. |
 | going to | We're going to update the test suite. | Vamos a actualizar la suite. |
 
-No utilices present perfect con yesterday como marcador de un tiempo pasado terminado en el modelo estándar. Repasa las lecciones de [tiempos verbales](../verb-tenses/index.md).
+No utilices present perfect con yesterday como marcador de un tiempo pasado terminado en el modelo estándar. Repasa las lecciones de <Link to="/verb-tenses">tiempos verbales</Link>.
 
 ### Active and passive voice — Voz activa y pasiva
 
@@ -819,14 +821,14 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 
 ## Temas relacionados
 
-- [20 · Imperativo](../present-communication/20-imperativo.md)
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
-- [34 · Conectores](../grammar/34-connectors.md)
-- [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
-- [36 · WH Questions](../grammar/36-wh-questions.md)
-- [37 · Modal verbs](../grammar/37-modal-verbs.md)
-- [39 · Terminaciones](../grammar/39-terminaciones.md)
-- [46 · 100 palabras](../vocabulary/46-100-palabras.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos verbales</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
+- <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
+- <Link to="/grammar/terminaciones">39 · Terminaciones</Link>
+- <Link to="/vocabulary/46-100-palabras">46 · 100 palabras</Link>
 - [48 · Survival phrases](./48-survival-phrases.md)
-- [69 · Jobs and Occupations](../vocabulary/69-jobs-occupations.md)
+- <Link to="/vocabulary/jobs-occupations">69 · Jobs and Occupations</Link>

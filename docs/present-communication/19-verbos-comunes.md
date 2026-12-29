@@ -1,6 +1,6 @@
 ---
 tags: [conjugacion, vocabulario, presente]
-title: "19 · Verbos comunes y tercera persona"
+title: "Verbos comunes y tercera persona"
 sidebar_position: 3
 description: Aprende los verbos comunes, la tercera persona del presente, sus terminaciones, pronunciación, patrones y usos cotidianos y profesionales.
 ---
@@ -481,8 +481,8 @@ Selecciona diez verbos de las tablas. Construye una frase con I y otra con she p
 ## Temas relacionados
 
 - <Link to="/fundamentals/pronombres">07 · Pronombres personales</Link>
-- [14 · Pronombres objeto](../fundamentals/14-pronombres-objeto.md)
-- [18 · Have y has](./18-have-has.md)
+- <Link to="/fundamentals/pronombres-objeto">14 · Pronombres objeto</Link>
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
 - [20 · Imperativo](./20-imperativo.md)
 - [21 · Do y does](./21-do-does.md)
 - [22 · Make y do](./22-make-do.md)

@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, ropa, colores]
-title: "42 · Colores, ropa y accesorios"
+title: "Colores, ropa y accesorios"
 sidebar_position: 4
 description: Aprende colores, tonalidades, prendas, accesorios, materiales, tallas y conversaciones para describir y comprar ropa en inglés.
 ---
@@ -151,7 +151,7 @@ El orden habitual de adjetivos puede incluir opinión, tamaño, edad, forma, col
 | a dark brown leather belt | una correa de cuero marrón oscuro |
 | two comfortable black shoes | dos zapatos negros cómodos |
 
-Repasa [Adjetivos](../fundamentals/15-adjetivos.md) y [Descripción de objetos](../fundamentals/16-describir-objetos.md). En una descripción neutral se suele colocar el color antes del material: a black leather jacket.
+Repasa <Link to="/fundamentals/adjetivos">Adjetivos</Link> y <Link to="/fundamentals/describir-objetos">Descripción de objetos</Link>. En una descripción neutral se suele colocar el color antes del material: a black leather jacket.
 
 ## Clothing and Accessories (ropa y accesorios)
 
@@ -362,7 +362,7 @@ Made of cotton significa hecho de algodón. Made from puede destacar una transfo
 | I usually wear sneakers. | Normalmente uso tenis. |
 | I took off my jacket. | Me quité la chaqueta. |
 
-Wear describe el estado de llevar algo puesto, mientras put on y take off describen acciones. Para un pronombre objeto en phrasal verbs separables, usa put it on, take them off y try it on. Consulta [Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md).
+Wear describe el estado de llevar algo puesto, mientras put on y take off describen acciones. Para un pronombre objeto en phrasal verbs separables, usa put it on, take them off y try it on. Consulta <Link to="/present-communication/get-phrasal-verbs">Get y phrasal verbs</Link>.
 
 ### Fit, match y suit
 
@@ -675,11 +675,11 @@ Selecciona diez prendas y cinco colores. Describe tres conjuntos ficticios para 
 ## Temas relacionados
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
-- [16 · Descripción de objetos](../fundamentals/16-describir-objetos.md)
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
-- [26 · Presente continuo](../present-communication/26-presente-continuo.md)
-- [36 · WH Questions](../grammar/36-wh-questions.md)
-- [37 · Modal verbs](../grammar/37-modal-verbs.md)
-- [41 · Pedir comida, precios y pagos](./41-pedir-comida.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
+- <Link to="/fundamentals/describir-objetos">16 · Descripción de objetos</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
+- <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
+- <Link to="/vocabulary/pedir-comida">41 · Pedir comida, precios y pagos</Link>
 - [43 · La casa](./43-casa.md)

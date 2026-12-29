@@ -1,9 +1,11 @@
 ---
 tags: [vocabulario, conjugacion, comunicacion]
-title: "22 · Make frente a do"
+title: "Make frente a do"
 sidebar_position: 6
 description: Diferencia make y do mediante colocaciones, estructuras gramaticales, situaciones cotidianas y ejemplos profesionales.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Vocabulario esencial</span>
@@ -193,7 +195,7 @@ Does expresa la tercera persona cuando funciona como auxiliar. El verbo principa
 | Pregunta pasada | Did you make a list? | Did you do your homework? |
 | Presente perfecto | I've made a list. | I've done my homework. |
 
-Las formas de perfecto y pasado se presentan como introducción. Después de did se usa la forma base; después de have auxiliar, el participio pasado. Consulta [Do y does](./21-do-does.md).
+Las formas de perfecto y pasado se presentan como introducción. Después de did se usa la forma base; después de have auxiliar, el participio pasado. Consulta <Link to="/present-communication/do-does">Do y does</Link>.
 
 ## Make como verbo causativo
 
@@ -405,8 +407,8 @@ Describe una mañana ficticia utilizando tres colocaciones con make y tres con d
 
 ## Temas relacionados
 
-- [18 · Have y has](./18-have-has.md)
-- [19 · Verbos comunes](./19-verbos-comunes.md)
-- [20 · El imperativo](./20-imperativo.md)
-- [21 · Do y does](./21-do-does.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/imperativo">20 · El imperativo</Link>
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
 - [23 · Presente simple](./23-presente-simple.md)

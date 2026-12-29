@@ -1,6 +1,6 @@
 ---
 tags: [comunicacion, vocabulario, presente, adverbios]
-title: "24 · Rutinas, actividades y frecuencia"
+title: "Rutinas, actividades y frecuencia"
 sidebar_position: 8
 description: Describe rutinas diarias, horarios, hábitos, frecuencia, pasatiempos y jornadas profesionales mediante ejemplos y práctica bilingüe.
 ---
@@ -103,11 +103,11 @@ Wake up significa despertarse; get up significa levantarse de la cama. Go to bed
 | I wash my face. | He washes his face. | Me lavo la cara. / Él se lava la cara. |
 | I make my bed. | She makes her bed. | Tiendo mi cama. / Ella tiende su cama. |
 
-En inglés es habitual utilizar el posesivo con partes del cuerpo y pertenencias en estas expresiones. El verbo y el posesivo deben corresponder al sujeto y a quien pertenece el objeto. Repasa [Determinantes, posesivos y cantidades](../fundamentals/13-determinantes-posesivos.md).
+En inglés es habitual utilizar el posesivo con partes del cuerpo y pertenencias en estas expresiones. El verbo y el posesivo deben corresponder al sujeto y a quien pertenece el objeto. Repasa <Link to="/fundamentals/determinantes-posesivos">Determinantes, posesivos y cantidades</Link>.
 
 ### Take y have en rutinas
 
-Take a shower y have a shower son expresiones naturales; la primera es especialmente habitual en inglés estadounidense y la segunda en británico. También son posibles take a break y have a break. Aprende estas combinaciones junto con [Have y has](./18-have-has.md) y [Make frente a do](./22-make-do.md).
+Take a shower y have a shower son expresiones naturales; la primera es especialmente habitual en inglés estadounidense y la segunda en británico. También son posibles take a break y have a break. Aprende estas combinaciones junto con <Link to="/present-communication/have-has">Have y has</Link> y <Link to="/present-communication/make-do">Make frente a do</Link>.
 
 ## Rutinas: horarios, frecuencia y secuencias
 
@@ -316,7 +316,7 @@ Evita: I listen music. Usa: I listen to music. Listen necesita normalmente la pr
 | We have lunch at noon. | We're having lunch now. |
 | He reads technical documentation. | He's reading a test report at the moment. |
 
-La rutina se expresa normalmente mediante el presente simple. El presente continuo permite describir lo que sucede ahora o una situación temporal. Los verbos de estado conservan sus restricciones según el significado. Consulta [Presente simple](./23-presente-simple.md) y [Presente continuo](./26-presente-continuo.md).
+La rutina se expresa normalmente mediante el presente simple. El presente continuo permite describir lo que sucede ahora o una situación temporal. Los verbos de estado conservan sus restricciones según el significado. Consulta <Link to="/present-communication/presente-simple">Presente simple</Link> y [Presente continuo](./26-presente-continuo.md).
 
 ## A day in my life — Una jornada completa
 
@@ -560,10 +560,10 @@ Describe tu rutina o una rutina ficticia durante uno o dos minutos. Incluye al m
 ## Temas relacionados
 
 - <Link to="/fundamentals/hora">05 · La hora, duración y agenda</Link>
-- [13 · Determinantes, posesivos y cantidades](../fundamentals/13-determinantes-posesivos.md)
-- [18 · Have y has](./18-have-has.md)
-- [19 · Verbos comunes](./19-verbos-comunes.md)
-- [22 · Make y do](./22-make-do.md)
-- [23 · Presente simple](./23-presente-simple.md)
+- <Link to="/fundamentals/determinantes-posesivos">13 · Determinantes, posesivos y cantidades</Link>
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/make-do">22 · Make y do</Link>
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
 - [26 · Presente continuo](./26-presente-continuo.md)

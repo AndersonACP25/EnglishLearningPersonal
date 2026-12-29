@@ -1,6 +1,6 @@
 ---
 tags: [ingles-profesional, qa, practica]
-title: "49 · Práctica integrada y rutina de estudio"
+title: "Práctica integrada y rutina de estudio"
 sidebar_position: 4
 description: Cierre de las 49 lecciones con práctica acumulativa, diagnóstico, proyecto final, planificación flexible y evaluación de cuatro habilidades.
 ---
@@ -490,12 +490,12 @@ El objetivo es detectar patrones. Si repites un error, vuelve a la explicación 
 ## Temas relacionados
 
 - <Link to="/study-guide">Guía de estudio</Link>
-- [Fundamentos](../fundamentals/index.md)
-- [Presente y comunicación](../present-communication/index.md)
-- [Pronunciación](../pronunciation/index.md)
-- [Tiempos verbales](../verb-tenses/index.md)
-- [Gramática](../grammar/index.md)
+- <Link to="/fundamentals">Fundamentos</Link>
+- <Link to="/present-communication">Presente y comunicación</Link>
+- <Link to="/pronunciation">Pronunciación</Link>
+- <Link to="/verb-tenses">Tiempos verbales</Link>
+- <Link to="/grammar">Gramática</Link>
 - [Vocabulario](../vocabulary/index.md)
-- [47 · QA Automation](./47-qa-automation.md)
-- [48 · Survival phrases](./48-survival-phrases.md)
+- <Link to="/professional-english/qa-automation">47 · QA Automation</Link>
+- <Link to="/professional-english/survival-phrases">48 · Survival phrases</Link>
 - [Volver al índice profesional](./index.md)

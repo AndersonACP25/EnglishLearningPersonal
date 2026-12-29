@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, continuo, conjugacion]
-title: "52 · Present Continuous — Presente continuo a profundidad"
+title: "Present Continuous — Presente continuo a profundidad"
 sidebar_position: 2.2
 description: Domina el presente continuo, am/is/are, formación y pronunciación de -ing, acciones temporales, cambios, acuerdos futuros y contrastes.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Present Tenses</span><span>Teoría bilingüe</span><span>Conjugación</span><span>Práctica</span>
 </div>
 
-El presente continuo permite presentar una actividad desde dentro de su desarrollo, en lugar de describirla simplemente como un hábito o hecho. Esta lección amplía la [introducción al presente continuo](../present-communication/26-presente-continuo.md) y continúa el estudio especializado del [Present Simple](./51-present-simple.md).
+El presente continuo permite presentar una actividad desde dentro de su desarrollo, en lugar de describirla simplemente como un hábito o hecho. Esta lección amplía la <Link to="/present-communication/presente-continuo">introducción al presente continuo</Link> y continúa el estudio especializado del <Link to="/verb-tenses/present-simple">Present Simple</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -531,11 +531,11 @@ Esta sesión puede sustituir parte del repaso general o distribuirse en varios d
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [23 · Presente simple](../present-communication/23-presente-simple.md)
-- [26 · Introducción al presente continuo](../present-communication/26-presente-continuo.md)
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [51 · Present Simple](./51-present-simple.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
+- <Link to="/present-communication/presente-continuo">26 · Introducción al presente continuo</Link>
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [53 · Present Perfect](./53-present-perfect.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)

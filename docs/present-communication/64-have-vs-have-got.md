@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, conjugacion, posesivos, comunicacion]
-title: "64 · Have vs. Have Got — Diferencias y usos"
+title: "Have vs. Have Got — Diferencias y usos"
 sidebar_position: 2.1
 description: Aprende have, has, have got y has got para posesión, relaciones, salud, disponibilidad, actividades, preguntas, negaciones y diferencias regionales.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Presente y comunicación</span><span>Teoría bilingüe</span><span>Verbos esenciales</span><span>Práctica</span>
 </div>
 
-Have es uno de los verbos más frecuentes del inglés. Puede expresar posesión, relaciones, características, experiencias, actividades y obligación, además de funcionar como auxiliar. Have got comparte algunos de esos usos, pero no todos. Esta lección amplía [Have y has](./18-have-has.md) y explica cómo elegir la construcción adecuada.
+Have es uno de los verbos más frecuentes del inglés. Puede expresar posesión, relaciones, características, experiencias, actividades y obligación, además de funcionar como auxiliar. Have got comparte algunos de esos usos, pero no todos. Esta lección amplía <Link to="/present-communication/have-has">Have y has</Link> y explica cómo elegir la construcción adecuada.
 
 ## Objetivos de aprendizaje
 
@@ -188,7 +188,7 @@ La contracción 's puede representar is o has, y también existe como marca de g
 | Alex's got a laptop. | Alex has got a laptop. |
 | Alex's laptop is new. | Genitivo: la computadora de Alex. |
 
-La palabra siguiente ayuda a interpretar la estructura, pero no siempre basta. She's finished podría significar que ha terminado o que está acabada, según el contexto. Repasa [Possessive Nouns](../fundamentals/50-possessive-nouns.md).
+La palabra siguiente ayuda a interpretar la estructura, pero no siempre basta. She's finished podría significar que ha terminado o que está acabada, según el contexto. Repasa <Link to="/fundamentals/possessive-nouns">Possessive Nouns</Link>.
 
 ## American and British English — Variantes regionales
 
@@ -598,11 +598,11 @@ Es una propuesta opcional; no modifica el cronograma obligatorio.
 
 ## Temas relacionados
 
-- [18 · Have y has](./18-have-has.md)
-- [21 · Do y does](./21-do-does.md)
-- [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [50 · Possessive Nouns](../fundamentals/50-possessive-nouns.md)
+- <Link to="/fundamentals/possessive-nouns">50 · Possessive Nouns</Link>
 - [53 · Present Perfect](../verb-tenses/53-present-perfect.md)
 - [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

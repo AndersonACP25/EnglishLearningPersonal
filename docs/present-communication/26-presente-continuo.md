@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, tiempos-verbales, presente, continuo]
-title: "26 · Presente continuo"
+title: "Presente continuo"
 sidebar_position: 10
 description: Aprende el presente continuo, am/is/are, reglas de -ing, acciones en progreso, situaciones temporales y planes futuros.
 ---
@@ -206,7 +206,7 @@ El presente simple describe hábitos, estados y comportamientos habituales. El p
 4. Forma correctamente el verbo en -ing.
 5. Comprueba que la expresión temporal concuerde con el significado.
 
-Repasa [Presente simple](./23-presente-simple.md) y [Rutinas](./24-rutinas.md).
+Repasa <Link to="/present-communication/presente-simple">Presente simple</Link> y <Link to="/present-communication/rutinas">Rutinas</Link>.
 
 ## Stative verbs — Verbos de estado
 
@@ -455,12 +455,12 @@ Explica qué estás haciendo ahora o describe una escena ficticia. Utiliza seis 
 ## Temas relacionados
 
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [18 · Have y has](./18-have-has.md)
-- [19 · Verbos comunes](./19-verbos-comunes.md)
-- [21 · Do y does](./21-do-does.md)
-- [23 · Presente simple](./23-presente-simple.md)
-- [24 · Rutinas](./24-rutinas.md)
-- [25 · Get y phrasal verbs](./25-get-phrasal-verbs.md)
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/verbos-comunes">19 · Verbos comunes</Link>
+- <Link to="/present-communication/do-does">21 · Do y does</Link>
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 
 :::tip Profundiza en este tiempo
 Consulta [52 · Present Continuous](../verb-tenses/52-present-continuous.md) para estudiar reglas de -ing, excepciones, concordancia, preguntas indirectas, acuerdos futuros, voz pasiva progresiva y práctica especializada.

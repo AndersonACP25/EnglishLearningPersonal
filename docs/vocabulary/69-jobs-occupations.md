@@ -1,15 +1,17 @@
 ---
 tags: [vocabulario, profesiones, ingles-profesional, comunicacion]
-title: "69 · Jobs and Occupations — Trabajos, profesiones y ocupaciones"
+title: "Jobs and Occupations — Trabajos, profesiones y ocupaciones"
 sidebar_position: 7.1
 description: Aprende profesiones por sectores, vocabulario laboral, responsabilidades, horarios, remuneración, entrevistas y comunicación profesional en inglés.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Vocabulario cotidiano</span><span>Teoría bilingüe</span><span>Inglés laboral</span><span>Práctica y entrevistas</span>
 </div>
 
-Hablar de trabajo exige conocer tanto el nombre de una ocupación como las tareas, el lugar, los horarios y las condiciones de empleo. Esta última lección de la segunda ampliación desarrolla la presentación profesional de la [lección 17](../fundamentals/17-informacion-personal.md) y conecta el vocabulario cotidiano con [QA Automation](../professional-english/47-qa-automation.md).
+Hablar de trabajo exige conocer tanto el nombre de una ocupación como las tareas, el lugar, los horarios y las condiciones de empleo. Esta última lección de la segunda ampliación desarrolla la presentación profesional de la <Link to="/fundamentals/informacion-personal">lección 17</Link> y conecta el vocabulario cotidiano con [QA Automation](../professional-english/47-qa-automation.md).
 
 ## Objetivos de aprendizaje
 
@@ -340,7 +342,7 @@ On time significa puntual; in time, a tiempo antes de que sea demasiado tarde. I
 | Does the company offer benefits? | ¿La empresa ofrece beneficios? |
 | Is overtime paid separately? | ¿Se pagan las horas extra por separado? |
 
-Ejemplo ficticio: The gross monthly salary is fifty thousand Dominican pesos. Net pay depends on applicable deductions. No se presupone ninguna tasa fiscal ni salario de mercado. Para leer importes, consulta [67 · Money and Shopping](./67-dinero-compras.md). Salary y wage pueden solaparse; no infieras derechos ni condiciones de pago únicamente por el término.
+Ejemplo ficticio: The gross monthly salary is fifty thousand Dominican pesos. Net pay depends on applicable deductions. No se presupone ninguna tasa fiscal ni salario de mercado. Para leer importes, consulta <Link to="/vocabulary/dinero-compras">67 · Money and Shopping</Link>. Salary y wage pueden solaparse; no infieras derechos ni condiciones de pago únicamente por el término.
 
 ## Daily duties — Verbos y responsabilidades
 
@@ -465,7 +467,7 @@ I am studying computer science. I am working toward a degree. I completed a trai
 | Present Perfect Continuous | I've been studying English for several months. | Llevo varios meses estudiando inglés. |
 | Future | I'll review the test results tomorrow. | Revisaré los resultados mañana. |
 
-For introduce duración: for two years. Since introduce inicio: since 2025. Si la actividad terminó en un período pasado definido, utiliza el pasado simple según corresponda. Consulta el [comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx).
+For introduce duración: for two years. Since introduce inicio: since 2025. Si la actividad terminó en un período pasado definido, utiliza el pasado simple según corresponda. Consulta el <Link to="/conjugaciones">comparador de conjugaciones</Link>.
 
 ### Describe a responsibility and an achievement
 
@@ -838,10 +840,10 @@ Usa las lecciones 50–68 como consulta, intenta producir primero sin mirar y ve
 
 ## Temas relacionados
 
-- [17 · Información personal, países y profesiones](../fundamentals/17-informacion-personal.md)
-- [65 · To, Have To y Want To](../present-communication/65-to-have-to-want-to.md)
-- [67 · Money and Shopping](./67-dinero-compras.md)
-- [68 · Word Formation and Spelling](../grammar/68-terminaciones-patrones.md)
-- [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
+- <Link to="/fundamentals/informacion-personal">17 · Información personal, países y profesiones</Link>
+- <Link to="/present-communication/to-have-to-want-to">65 · To, Have To y Want To</Link>
+- <Link to="/vocabulary/dinero-compras">67 · Money and Shopping</Link>
+- <Link to="/grammar/terminaciones-patrones">68 · Word Formation and Spelling</Link>
+- <Link to="/conjugaciones">63 · Comparador de conjugaciones</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [48 · Survival phrases](../professional-english/48-survival-phrases.md)

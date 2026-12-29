@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, lugares, comunicacion]
-title: "45 · Lugares y direcciones"
+title: "Lugares y direcciones"
 sidebar_position: 7
 description: Aprende lugares de la ciudad, servicios, transporte, indicaciones, distancias y conversaciones para orientarte en inglés.
 ---
@@ -126,7 +126,7 @@ Library no significa librería comercial. Bookstore es una tienda de libros. En 
 | convention center | centro de convenciones |
 | tourist information center | centro de información turística |
 
-En la lección [41 · Pedir comida](./41-pedir-comida.md) se practican conversaciones completas en restaurantes. Hotel, hostel y guesthouse describen tipos de alojamiento con características que dependen de cada establecimiento.
+En la lección <Link to="/vocabulary/pedir-comida">41 · Pedir comida</Link> se practican conversaciones completas en restaurantes. Hotel, hostel y guesthouse describen tipos de alojamiento con características que dependen de cada establecimiento.
 
 ## City, town and neighborhood — Entorno urbano
 
@@ -194,7 +194,7 @@ Pavement suele significar acera en Reino Unido y superficie pavimentada en ciert
 | Can I walk there? | ¿Puedo llegar caminando? |
 | Could you show me on the map? | ¿Podría mostrármelo en el mapa? |
 
-How far pregunta por distancia; how long pregunta por duración en este contexto. En una pregunta indirecta, conserva el orden declarativo interno: Could you tell me where the bank is?, no Could you tell me where is the bank? Repasa [WH Questions](../grammar/36-wh-questions.md).
+How far pregunta por distancia; how long pregunta por duración en este contexto. En una pregunta indirecta, conserva el orden declarativo interno: Could you tell me where the bank is?, no Could you tell me where is the bank? Repasa <Link to="/grammar/wh-questions">WH Questions</Link>.
 
 ### Giving directions — Dar indicaciones
 
@@ -616,11 +616,11 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 
 - <Link to="/fundamentals/hora">05 · La hora</Link>
 - <Link to="/fundamentals/to-be">08 · To be</Link>
-- [20 · Imperativo](../present-communication/20-imperativo.md)
-- [24 · Rutinas](../present-communication/24-rutinas.md)
-- [25 · Get y phrasal verbs](../present-communication/25-get-phrasal-verbs.md)
-- [33 · Preposiciones](../grammar/33-preposiciones.md)
-- [34 · Conectores](../grammar/34-connectors.md)
-- [36 · WH Questions](../grammar/36-wh-questions.md)
-- [43 · La casa](./43-casa.md)
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/present-communication/rutinas">24 · Rutinas</Link>
+- <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
+- <Link to="/grammar/connectors">34 · Conectores</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/vocabulary/casa">43 · La casa</Link>
 - [46 · 100 palabras en inglés](./46-100-palabras.md)

@@ -3,6 +3,8 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Gramática y estructuras
 
 Amplía los patrones de oración, conectores, preguntas, modales y vocabulario después del bloque de tiempos verbales.
@@ -11,19 +13,19 @@ Amplía los patrones de oración, conectores, preguntas, modales y vocabulario d
   <span>8 lecciones</span><span>Teoría bilingüe</span><span>Práctica integradora</span>
 </div>
 
-Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa el [repaso integrador y proyecto final de la lección 39](./39-terminaciones.md#final-project--communicate-clearly), que incluye una sesión complementaria de 60 minutos.
+Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa el <Link to="/grammar/terminaciones#final-project--communicate-clearly">repaso integrador y proyecto final de la lección 39</Link>, que incluye una sesión complementaria de 60 minutos.
 
 ## Lecciones disponibles
 
 <div className="elp-lesson-list">
 
-- [Preposiciones de lugar, tiempo y movimiento](./33-preposiciones.md)
-- [English connectors y linking words](./34-connectors.md)
-- [Sentence patterns y orden de la oración](./35-sentence-patterns.md)
-- [WH questions y contracciones](./36-wh-questions.md)
-- [Modal verbs y can frente a may](./37-modal-verbs.md)
-- [Patrones de vocabulario e intensidad](./38-patrones-vocabulario.md)
-- [Terminaciones y patrones de vocabulario entre español e inglés](./39-terminaciones.md)
+- <Link to="/grammar/preposiciones">Preposiciones de lugar, tiempo y movimiento</Link>
+- <Link to="/grammar/connectors">English connectors y linking words</Link>
+- <Link to="/grammar/sentence-patterns">Sentence patterns y orden de la oración</Link>
+- <Link to="/grammar/wh-questions">WH questions y contracciones</Link>
+- <Link to="/grammar/modal-verbs">Modal verbs y can frente a may</Link>
+- <Link to="/grammar/patrones-vocabulario">Patrones de vocabulario e intensidad</Link>
+- <Link to="/grammar/terminaciones">Terminaciones y patrones de vocabulario entre español e inglés</Link>
 - [Word Formation and Spelling — Terminaciones y patrones ortográficos](./68-terminaciones-patrones.md)
 
 </div>

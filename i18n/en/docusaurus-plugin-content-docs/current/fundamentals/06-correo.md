@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, comunicacion, escritura]
-title: "06 · Email and special characters"
+title: "Email and special characters"
 sidebar_position: 7
 description: Learn to dictate email addresses, pronounce symbols, read web addresses and communicate by email in English.
 ---

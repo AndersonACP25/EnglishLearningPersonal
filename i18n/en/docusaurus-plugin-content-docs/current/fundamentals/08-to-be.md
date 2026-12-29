@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, conjugacion]
-title: "08 · To be: identity, states and existence"
+title: "To be: identity, states and existence"
 sidebar_position: 9
 description: Learn the forms of to be, contractions, questions, negatives, identity, states and existence.
 ---

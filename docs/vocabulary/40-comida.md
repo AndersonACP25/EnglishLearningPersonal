@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, comida, cantidades]
-title: "40 · Comida, alimentos y cantidades"
+title: "Comida, alimentos y cantidades"
 sidebar_position: 2
 description: Aprende vocabulario de alimentos, comidas, bebidas, cantidades, sabores, preparación y gastronomía dominicana con ejemplos y práctica bilingüe.
 ---
@@ -252,7 +252,7 @@ En inglés británico, coriander puede referirse tanto a hojas como semillas de 
 | serve | servir | Serve the rice. |
 | pour | verter, servir un líquido | Pour the water into the glass. |
 
-Estas frases son ejemplos lingüísticos, no recetas completas ni indicaciones de seguridad alimentaria. El imperativo utiliza la forma base y normalmente omite el sujeto you. Repasa [Imperativo](../present-communication/20-imperativo.md).
+Estas frases son ejemplos lingüísticos, no recetas completas ni indicaciones de seguridad alimentaria. El imperativo utiliza la forma base y normalmente omite el sujeto you. Repasa <Link to="/present-communication/imperativo">Imperativo</Link>.
 
 ### Eat, drink, have, taste y try
 
@@ -350,7 +350,7 @@ El contexto determina qué se está contando. Two coffees es natural al pedir do
 | too much | too much salt | demasiada sal |
 | too many | too many cookies | demasiadas galletas |
 
-Some es habitual en ofrecimientos: Would you like some tea? Any aparece a menudo en preguntas neutrales y negaciones. Much y many no son intercambiables; a lot of puede acompañar ambos tipos de sustantivos. Repasa [Patrones de vocabulario e intensidad](../grammar/38-patrones-vocabulario.md).
+Some es habitual en ofrecimientos: Would you like some tea? Any aparece a menudo en preguntas neutrales y negaciones. Much y many no son intercambiables; a lot of puede acompañar ambos tipos de sustantivos. Repasa <Link to="/grammar/patrones-vocabulario">Patrones de vocabulario e intensidad</Link>.
 
 ## Tastes, textures and temperature — Sabores, texturas y temperatura
 
@@ -627,10 +627,10 @@ Selecciona diez alimentos de uso habitual, tres verbos de preparación y tres ex
 ## Temas relacionados
 
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
-- [15 · Adjetivos](../fundamentals/15-adjetivos.md)
-- [18 · Have y has](../present-communication/18-have-has.md)
-- [20 · Imperativo](../present-communication/20-imperativo.md)
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [36 · WH Questions](../grammar/36-wh-questions.md)
-- [38 · Patrones de vocabulario e intensidad](../grammar/38-patrones-vocabulario.md)
+- <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
+- <Link to="/present-communication/have-has">18 · Have y has</Link>
+- <Link to="/present-communication/imperativo">20 · Imperativo</Link>
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/grammar/wh-questions">36 · WH Questions</Link>
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario e intensidad</Link>
 - [41 · Pedir comida](./41-pedir-comida.md)

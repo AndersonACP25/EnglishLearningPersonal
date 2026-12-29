@@ -1,9 +1,11 @@
 ---
 tags: [gramatica, conectores, escritura]
-title: "34 · English connectors y linking words"
+title: "English connectors y linking words"
 sidebar_position: 3
 description: Aprende conectores ingleses por función, coordinación, subordinación, puntuación, contraste, causa, condición y comunicación profesional.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Gramática y estructuras</span><span>Teoría bilingüe</span><span>Expresión oral y escrita</span><span>Inglés profesional</span>
@@ -177,7 +179,7 @@ To suele ser suficiente cuando el propósito es claro. So that permite mencionar
 | otherwise | Check the file; otherwise, you may miss an error. | Comprueba el archivo; de lo contrario, podrías pasar por alto un error. |
 | even if | I'll study even if I'm tired. | Estudiaré aunque esté cansado. |
 
-Unless suele equivaler a if...not en condiciones sencillas: Unless you hurry, you'll be late. No introduzcas automáticamente otra negación. As long as también puede expresar duración; provided that es más formal. Repasa las cláusulas de futuro en [la lección 32](../verb-tenses/32-futuro.md).
+Unless suele equivaler a if...not en condiciones sencillas: Unless you hurry, you'll be late. No introduzcas automáticamente otra negación. As long as también puede expresar duración; provided that es más formal. Repasa las cláusulas de futuro en <Link to="/verb-tenses/futuro">la lección 32</Link>.
 
 ## Sequence and time — Secuencia y tiempo
 
@@ -328,7 +330,7 @@ Las columnas son tendencias, no niveles rígidos de formalidad. Because, and y b
 | unless | /ənˈlɛs/ | a menos que |
 | finally | /ˈfaɪnəli/ | finalmente |
 
-Las lecturas originales entre corchetes son aproximaciones para hispanohablantes. Las transcripciones IPA ofrecen un modelo orientativo; existen variantes. Linking words significa conectores de ideas, mientras linking en fonética se refiere al enlace de sonidos. Son conceptos diferentes. Consulta [Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md).
+Las lecturas originales entre corchetes son aproximaciones para hispanohablantes. Las transcripciones IPA ofrecen un modelo orientativo; existen variantes. Linking words significa conectores de ideas, mientras linking en fonética se refiere al enlace de sonidos. Son conceptos diferentes. Consulta <Link to="/pronunciation/pronunciacion-linking">Pronunciación y linking</Link>.
 
 ## Construcción de párrafos
 
@@ -534,11 +536,11 @@ Describe una experiencia pasada, una actividad actual y un plan futuro. Utiliza 
 
 ## Temas relacionados
 
-- [23 · Presente simple](../present-communication/23-presente-simple.md)
-- [24 · Rutinas y secuencias](../present-communication/24-rutinas.md)
-- [27 · Adverbios y percepción](../present-communication/27-adverbios-percepcion.md)
-- [28 · Pronunciación y linking](../pronunciation/28-pronunciacion-linking.md)
-- [31 · Pasado](../verb-tenses/31-pasado.md)
-- [32 · Futuro](../verb-tenses/32-futuro.md)
-- [33 · Preposiciones](./33-preposiciones.md)
+- <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
+- <Link to="/present-communication/rutinas">24 · Rutinas y secuencias</Link>
+- <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
+- <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
+- <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
+- <Link to="/verb-tenses/futuro">32 · Futuro</Link>
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - [35 · Sentence patterns](./35-sentence-patterns.md)
