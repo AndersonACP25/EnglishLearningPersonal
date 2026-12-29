@@ -80,7 +80,11 @@ describe('Biblioteca y búsqueda', () => {
     search.open();
     cy.contains('a', 'Explorar etiquetas').click();
     cy.location('pathname').should('match', /^\/tags\/?$/);
-    cy.contains('a', 'Fonética').should('be.visible');
+    cy.contains('main a[rel="tag"]', 'Fonética').should('be.visible').click();
+    cy.location('pathname').should('include', '/tags/');
+    cy.get('main section article > a').first().should('be.visible').and('have.attr', 'href');
+    cy.get('main header > a[href*="/tags"]').click();
+    cy.location('pathname').should('match', /^\/tags\/?$/);
   });
   it('filtra tiempos verbales de presente en todo el catálogo', () => {
     search.open();
