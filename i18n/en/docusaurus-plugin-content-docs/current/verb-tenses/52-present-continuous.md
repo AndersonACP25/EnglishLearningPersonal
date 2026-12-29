@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, continuo, conjugacion]
-title: "52 · Present Continuous — An in-depth guide"
+title: "Present Continuous — An in-depth guide"
 sidebar_position: 2.2
 description: Practice the present continuous with am, is and are. Learn to spell and pronounce -ing forms and describe temporary situations, changes and future arrangements.
 ---

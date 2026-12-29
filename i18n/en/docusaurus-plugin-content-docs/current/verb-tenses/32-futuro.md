@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, futuro, conjugacion]
-title: "32 · The future in English"
+title: "The future in English"
 sidebar_position: 4
 description: Choose between will, going to and present forms. Practice future activities, deadlines and conditions with everyday conversations, QA plans and a mixed tense review.
 ---

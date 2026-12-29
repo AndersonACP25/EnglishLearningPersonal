@@ -17,6 +17,6 @@ describe('Proyecto y novedades', () => {
     cy.location('pathname').should('match', /^\/acerca\/?$/);
     cy.contains('a', 'Explorar lecciones').click();
     cy.location('pathname').should('eq', '/');
-    cy.contains('strong', /^69$/).should('be.visible');
+    cy.contains('strong', /^70$/).should('be.visible');
   });
 });

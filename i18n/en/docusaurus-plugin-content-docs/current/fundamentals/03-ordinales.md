@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, numeros, vocabulario]
-title: "03 · Ordinal numbers"
+title: "Ordinal numbers"
 sidebar_position: 4
 description: Learn to form and use ordinal numbers in dates, positions, floors, instructions and professional situations.
 ---

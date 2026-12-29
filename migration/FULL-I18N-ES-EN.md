@@ -9,7 +9,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 10/16 |
 | Gramática y estructuras | 0/8 |
-| Vocabulario cotidiano | 0/9 |
+| Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
 
 Tiempos verbales — Lección 30: A map of English tenses and aspects. Se conservan 38 ejercicios y 194 líneas de tablas. Se adaptan 26 enlaces entrantes en 19 documentos y 17 salientes. CI #239 aprobado.
@@ -30,11 +30,13 @@ Tiempos verbales — Lección 55: Past Simple. Se conservan 45 ejercicios con re
 
 Tiempos verbales — Lección 56: Past Continuous. 45 ejercicios y ocho referencias entrantes en cinco documentos. CI #249 aprobado.
 
-Tiempos verbales — Lección 57: Past Perfect. 45 ejercicios y seis referencias entrantes en cuatro documentos. CI pendiente.
+Tiempos verbales — Lección 57: Past Perfect. 45 ejercicios y seis referencias entrantes en cuatro documentos. CI #250 aprobado.
+
+Lección 70 disponible en español e inglés. Mantener el número en el archivo y omitirlo en el título visible.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
-No publicar v2.1.0 antes de completar los 69 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
+No publicar v2.1.0 antes de completar los 70 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
 
 CI #156: cuatro pruebas CORE fallaron porque el contexto de prueba no incluía i18n. Se aplica acceso opcional con fallback ES y se añade una prueba CORE de índice inglés, paridad de IDs/rutas/tags y fallback mediante fixture temporal. Nuevo CI pendiente.
 

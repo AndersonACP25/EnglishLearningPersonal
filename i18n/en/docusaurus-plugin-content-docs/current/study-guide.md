@@ -17,9 +17,9 @@ This library brings together grammar, vocabulary and communication for gradual s
 | Expansion | <Link to="/verb-tenses">Verb tenses</Link> and <Link to="/grammar">Grammar</Link>: tenses, connectors, modals and patterns. | Describe events, express plans and explain reasons. |
 | Application | <Link to="/vocabulary">Everyday vocabulary</Link> and <Link to="/professional-english">Professional English</Link>: real-life situations, QA and practice. | Participate in conversations and write short texts. |
 
-## In-depth study — Lessons 50–69
+## In-depth study — Lessons 50–70
 
-The library contains 69 lessons: 49 original and 20 additional lessons. Numbers identify topics rather than a mandatory study order. Follow the sections and use the expanded lessons alongside the introductory material. You do not need to finish every advanced tense before starting to speak.
+The library contains 70 lessons: 49 original and 21 additional lessons. Numbers identify topics rather than a mandatory study order. Follow the sections and use the expanded lessons alongside the introductory material. You do not need to finish every advanced tense before starting to speak.
 
 | Topic | Reference lessons | In-depth lessons |
 | --- | --- | --- |
@@ -33,6 +33,7 @@ The library contains 69 lessons: 49 original and 20 additional lessons. Numbers 
 | Word formation | 38 · Patterns; 39 · Endings | 68 · Endings and spelling |
 | Shopping | 41 · Ordering food and paying | 67 · Money and shopping |
 | Work | 17 · Personal information; 47 · QA Automation | 69 · Jobs and Occupations |
+| Ages | Personal information | <Link to="/vocabulary/age-groups">Age groups in English</Link> |
 
 Use the <Link to="/buscar">lesson search</Link> to find a topic by its number or title. The lessons themselves still retain the original Spanish explanations.
 

@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, perfecto, conjugacion]
-title: "53 · Present Perfect — An in-depth guide"
+title: "Present Perfect — An in-depth guide"
 sidebar_position: 2.3
 description: Practice have and has with past participles. Talk about experiences and present results, use for, since, already and yet, and compare the present perfect with the past simple.
 ---

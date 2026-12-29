@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, perfecto, conjugacion]
-title: "57 · Past Perfect — An in-depth guide"
+title: "Past Perfect — An in-depth guide"
 sidebar_position: 3.3
 description: Use had and a past participle to explain what happened before a past event. Practice timelines, reported speech and QA updates.
 ---

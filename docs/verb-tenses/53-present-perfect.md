@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, perfecto, conjugacion]
-title: "53 · Present Perfect — Presente perfecto a profundidad"
+title: "Present Perfect — Presente perfecto a profundidad"
 sidebar_position: 2.3
 description: Aprende have y has con participio pasado, experiencias, resultados actuales, for, since, already, yet y contrastes con el pasado simple.
 ---

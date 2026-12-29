@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, modales, comunicacion]
-title: "37 · Modal verbs y can frente a may"
+title: "Modal verbs y can frente a may"
 sidebar_position: 6
 description: Aprende los modales, capacidad, permiso, posibilidad, obligación, deducción, cortesía y estructuras avanzadas con práctica profesional.
 ---

@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, continuo, conjugacion]
-title: "56 · Past Continuous — An in-depth guide"
+title: "Past Continuous — An in-depth guide"
 sidebar_position: 3.2
 description: Use was and were with -ing to describe past activities, tell stories with when, while and as, and reconstruct a test incident.
 ---

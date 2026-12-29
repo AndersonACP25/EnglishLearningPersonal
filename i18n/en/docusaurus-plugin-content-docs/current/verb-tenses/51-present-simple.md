@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, simple, conjugacion]
-title: "51 · Present Simple — An in-depth guide"
+title: "Present Simple — An in-depth guide"
 sidebar_position: 2.1
 description: Practice the present simple with habits, states, schedules and software requirements. Learn subject–verb agreement, questions, negatives and the three sounds of third-person endings.
 ---

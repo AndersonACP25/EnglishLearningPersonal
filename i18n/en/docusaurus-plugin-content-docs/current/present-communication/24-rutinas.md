@@ -1,6 +1,6 @@
 ---
 tags: [comunicacion, vocabulario, presente, adverbios]
-title: "24 · Daily routines, activities and frequency"
+title: "Daily routines, activities and frequency"
 sidebar_position: 8
 description: Describe daily routines, schedules, habits, frequency, hobbies and professional workdays through bilingual examples and practice.
 ---

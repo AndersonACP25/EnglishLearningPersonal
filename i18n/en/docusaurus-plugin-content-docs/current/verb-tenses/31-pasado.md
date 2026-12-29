@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, conjugacion, verbos-irregulares]
-title: "31 · The past in English"
+title: "The past in English"
 sidebar_position: 3
 slug: /verb-tenses/31-pasado
 description: Learn four ways to describe the past, practice regular endings and 100 irregular verbs, and write stories and QA test reports.

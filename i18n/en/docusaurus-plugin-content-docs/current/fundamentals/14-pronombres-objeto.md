@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, pronombres]
-title: "14 · Object pronouns"
+title: "Object pronouns"
 sidebar_position: 15
 description: Learn object pronouns, direct and indirect objects, prepositions and differences from subject and possessive pronouns.
 ---

@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, simple, conjugacion]
-title: "55 · Past Simple — An in-depth guide"
+title: "Past Simple — An in-depth guide"
 sidebar_position: 3.1
 description: Learn regular and irregular past forms, ask questions with did, use was and were, pronounce -ed endings and describe past events in everyday life and QA.
 ---

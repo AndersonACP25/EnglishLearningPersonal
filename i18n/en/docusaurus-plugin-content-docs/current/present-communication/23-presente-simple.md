@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, tiempos-verbales, presente, simple]
-title: "23 · Present Simple"
+title: "Present Simple"
 sidebar_position: 7
 description: Learn the simple present, its structures, uses, agreement, frequency expressions and differences from the present continuous.
 ---

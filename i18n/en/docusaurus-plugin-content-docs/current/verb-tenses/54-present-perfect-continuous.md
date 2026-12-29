@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, perfecto, continuo, conjugacion]
-title: "54 · Present Perfect Continuous — An in-depth guide"
+title: "Present Perfect Continuous — An in-depth guide"
 sidebar_position: 2.4
 description: Use have or has with been and an -ing form to describe duration, repeated activities and recent events. Review all four present forms with examples and exercises.
 ---

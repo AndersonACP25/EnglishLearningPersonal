@@ -1,6 +1,6 @@
 ---
 tags: [pronunciacion, fonetica, linking, listening, practica]
-title: "28 · Pronunciation and linking"
+title: "Pronunciation and linking"
 sidebar_position: 2
 description: Practice English vowel and consonant contrasts, word stress, rhythm and linking. Learn to read IPA and recognize connected speech in everyday conversations and QA meetings.
 ---

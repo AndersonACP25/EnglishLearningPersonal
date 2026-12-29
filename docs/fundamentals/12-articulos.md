@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, articulos]
-title: "12 · Artículos a, an y the"
+title: "Artículos a, an y the"
 sidebar_position: 13
 description: Aprende los artículos definidos e indefinidos, el artículo cero, sus reglas de pronunciación y su uso en contextos cotidianos y profesionales.
 ---

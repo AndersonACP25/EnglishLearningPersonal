@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, futuro, perfecto, conjugacion]
-title: "61 · Future Perfect — Futuro perfecto a profundidad"
+title: "Future Perfect — Futuro perfecto a profundidad"
 sidebar_position: 4.3
 description: Aprende will have y el participio pasado, resultados previstos, plazos, by y until, duración, voz pasiva y contrastes temporales.
 ---

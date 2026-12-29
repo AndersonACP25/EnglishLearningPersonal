@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, comunicacion, preguntas, adjetivos]
-title: "16 · Asking about and describing objects"
+title: "Asking about and describing objects"
 sidebar_position: 17
 description: Learn to identify, describe, compare and locate objects in English, with visual vocabulary, questions, conversations and QA examples.
 ---

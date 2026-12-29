@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, modales, comunicacion, infinitivo]
-title: "65 · To, Have To and Want To — Infinitives, obligations and wishes"
+title: "To, Have To and Want To — Infinitives, obligations and wishes"
 sidebar_position: 2.2
 description: Learn when to use to, for, a base verb or an -ing form. Express obligations, needs and wishes in everyday conversations and QA requirements.
 ---

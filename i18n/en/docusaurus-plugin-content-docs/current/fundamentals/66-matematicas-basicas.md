@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, numeros, matematicas, vocabulario]
-title: "66 · Basic Mathematics in English"
+title: "Basic Mathematics in English"
 sidebar_position: 3.1
 description: Learn to read operations, symbols, fractions, decimals, percentages, powers, roots, equations and metrics in English.
 ---

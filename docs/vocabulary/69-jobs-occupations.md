@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, profesiones, ingles-profesional, comunicacion]
-title: "69 · Jobs and Occupations — Trabajos, profesiones y ocupaciones"
+title: "Jobs and Occupations — Trabajos, profesiones y ocupaciones"
 sidebar_position: 7.1
 description: Aprende profesiones por sectores, vocabulario laboral, responsabilidades, horarios, remuneración, entrevistas y comunicación profesional en inglés.
 ---

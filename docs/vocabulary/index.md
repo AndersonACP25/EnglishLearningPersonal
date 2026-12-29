@@ -3,12 +3,14 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Vocabulario cotidiano
 
 Practica el vocabulario del manual en situaciones cotidianas y profesionales.
 
 <div className="elp-lesson-tags">
-  <span>9 lecciones</span><span>Vocabulario cotidiano</span><span>Práctica integradora</span>
+  <span>10 lecciones</span><span>Vocabulario cotidiano</span><span>Práctica integradora</span>
 </div>
 
 Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabras.md#learning-plan--cronograma-de-diez-sesiones) y completa el [proyecto integrador A day in English](./46-100-palabras.md#final-project--a-day-in-english). Puedes practicar las cien palabras originales mediante las [flashcards](/flashcards).
@@ -25,6 +27,7 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 - [El aula y los materiales de estudio](./44-aula.md)
 - [Lugares y direcciones](./45-lugares.md)
 - [Jobs and Occupations — Trabajos, profesiones y ocupaciones](./69-jobs-occupations.md)
+- <Link to="/vocabulary/age-groups">Categorías de edad en inglés</Link>
 - [100 palabras de uso cotidiano y profesional](./46-100-palabras.md)
 
 </div>

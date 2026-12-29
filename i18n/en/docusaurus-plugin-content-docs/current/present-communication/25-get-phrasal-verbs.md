@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, phrasal-verbs, comunicacion]
-title: "25 · Get and common phrasal verbs"
+title: "Get and common phrasal verbs"
 sidebar_position: 9
 description: Learn how to use get and common phrasal verbs in everyday conversations and at work. Practice verb forms, particles, word order and object pronouns.
 ---

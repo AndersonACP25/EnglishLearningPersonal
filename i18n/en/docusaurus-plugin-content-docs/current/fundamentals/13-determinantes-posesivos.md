@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, posesivos, cantidades]
-title: "13 · Determiners, possessives and quantities"
+title: "Determiners, possessives and quantities"
 sidebar_position: 14
 description: Learn demonstratives, possessive determiners and pronouns, possessive apostrophes and quantifiers with bilingual examples.
 ---

@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, estructura-oracion, escritura]
-title: "35 · Sentence patterns y orden de la oración"
+title: "Sentence patterns y orden de la oración"
 sidebar_position: 4
 description: Aprende los siete patrones de cláusula, orden de palabras, complementos y estructuras reutilizables para conversar y escribir en inglés.
 ---

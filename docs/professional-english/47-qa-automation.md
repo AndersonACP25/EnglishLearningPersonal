@@ -1,6 +1,6 @@
 ---
 tags: [ingles-profesional, qa, vocabulario]
-title: "47 · Vocabulario de QA Automation"
+title: "Vocabulario de QA Automation"
 sidebar_position: 2
 description: Inglés técnico para QA manual y automatización, pruebas de interfaz y API, defectos, CI/CD, reuniones, documentación y entrevistas.
 ---

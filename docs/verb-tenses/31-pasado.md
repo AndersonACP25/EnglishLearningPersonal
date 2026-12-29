@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, conjugacion, verbos-irregulares]
-title: "31 · El pasado en inglés"
+title: "El pasado en inglés"
 sidebar_position: 3
 slug: /verb-tenses/31-pasado
 description: Aprende las cuatro formas del pasado, was y were, did, verbos regulares e irregulares, narración y comunicación profesional.

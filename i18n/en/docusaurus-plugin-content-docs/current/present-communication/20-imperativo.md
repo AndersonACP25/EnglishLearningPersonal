@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, comunicacion, imperativo]
-title: "20 · The Imperative"
+title: "The Imperative"
 sidebar_position: 4
 description: Learn affirmative and negative imperatives, polite requests, suggestions with let's, and technical and QA instructions.
 ---

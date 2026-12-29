@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, comida, compras, comunicacion]
-title: "41 · Pedir comida, precios y pagos"
+title: "Pedir comida, precios y pagos"
 sidebar_position: 3
 description: Aprende a pedir comida, comprender menús, solicitar modificaciones, expresar precios y resolver situaciones de pago en inglés.
 ---

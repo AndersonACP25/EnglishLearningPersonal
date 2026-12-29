@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, tiempos-verbales, presente, continuo]
-title: "26 · Presente continuo"
+title: "Presente continuo"
 sidebar_position: 10
 description: Aprende el presente continuo, am/is/are, reglas de -ing, acciones en progreso, situaciones temporales y planes futuros.
 ---

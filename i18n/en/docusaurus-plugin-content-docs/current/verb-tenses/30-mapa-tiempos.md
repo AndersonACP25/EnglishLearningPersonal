@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, tiempos-verbales, conjugacion]
-title: "30 · A map of English tenses and aspects"
+title: "A map of English tenses and aspects"
 sidebar_position: 2
 description: Compare twelve English verb forms, choose auxiliaries and practice time references with everyday situations and QA examples.
 ---

@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, pronunciacion, alfabeto]
-title: "01 · The alphabet and letter sounds"
+title: "The alphabet and letter sounds"
 sidebar_position: 2
 description: Learn the 26 English letters, their names, spelling, and everyday and professional uses.
 ---

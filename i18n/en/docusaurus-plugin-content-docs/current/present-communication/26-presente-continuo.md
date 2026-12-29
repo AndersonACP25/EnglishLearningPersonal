@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, tiempos-verbales, presente, continuo]
-title: "26 · Present Continuous"
+title: "Present Continuous"
 sidebar_position: 10
 description: Learn to use am, is and are with -ing forms to describe actions in progress, temporary situations, changes and future arrangements. Practice with everyday and QA examples.
 ---

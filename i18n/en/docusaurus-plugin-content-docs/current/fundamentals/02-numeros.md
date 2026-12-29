@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, numeros, vocabulario]
-title: "02 · Numbers, quantities, decimals and percentages"
+title: "Numbers, quantities, decimals and percentages"
 sidebar_position: 3
 description: Learn to read quantities, large numbers, money, decimals, fractions, percentages and metrics in English.
 ---
