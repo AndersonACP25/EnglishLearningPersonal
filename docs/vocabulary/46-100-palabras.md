@@ -6,6 +6,8 @@ slug: /vocabulary/46-100-palabras
 description: Estudia 100 palabras cotidianas y profesionales con colocaciones, pronunciación, familias de palabras, recuperación activa y práctica integradora.
 ---
 
+import Link from '@docusaurus/Link';
+
 <div className="elp-lesson-tags">
   <span>Vocabulario</span><span>100 palabras originales</span><span>Teoría bilingüe</span><span>Recuperación activa</span><span>Repaso integrador</span>
 </div>
@@ -385,7 +387,7 @@ Save significa guardar un archivo, ahorrar recursos o salvar algo o a alguien. S
 | compare | comparison | The comparison is useful. |
 | manage | manager, management | Time management is a skill. |
 
-No todas las formas de una familia conservan exactamente el mismo significado. Verifica su categoría y sus colocaciones. Consulta [Patrones de vocabulario](../grammar/38-patrones-vocabulario.md) y [Terminaciones](../grammar/39-terminaciones.md).
+No todas las formas de una familia conservan exactamente el mismo significado. Verifica su categoría y sus colocaciones. Consulta <Link to="/grammar/patrones-vocabulario">Patrones de vocabulario</Link> y [Terminaciones](../grammar/39-terminaciones.md).
 
 ## Pronunciation clinic — Pronunciación y contrastes
 
@@ -675,7 +677,7 @@ Simula una conversación en clase, una presentación breve o una actualización 
 - [43 · La casa](./43-casa.md)
 - [44 · El aula](./44-aula.md)
 - [45 · Lugares](./45-lugares.md)
-- [38 · Patrones de vocabulario](../grammar/38-patrones-vocabulario.md)
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - [39 · Terminaciones](../grammar/39-terminaciones.md)
 - [Flashcards](/flashcards)
 - [Volver al índice de vocabulario](./index.md)

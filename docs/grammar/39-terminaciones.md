@@ -606,6 +606,6 @@ Esta autoevaluación orienta tu práctica y no certifica un nivel. Utiliza el [l
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
-- [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - [Volver al índice de gramática](./index.md)
 - [68 · Word Formation and Spelling](./68-terminaciones-patrones.md)

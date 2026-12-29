@@ -663,7 +663,7 @@ La sesión es opcional y complementa el cronograma existente.
 
 ## Temas relacionados
 
-- [38 · Patrones de vocabulario](./38-patrones-vocabulario.md)
+- <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
