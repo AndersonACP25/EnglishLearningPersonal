@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Plazos y resultados</span><span>Práctica</span>
 </div>
 
-El futuro perfecto nos permite mirar retrospectivamente desde un momento futuro. En vez de indicar solamente qué haremos mañana, podemos expresar qué esperamos haber hecho para cierta hora, qué experiencias habremos acumulado o cuánto tiempo habrá durado un estado. Esta lección amplía [Future Simple](./59-future-simple.md) y [Future Continuous](./60-future-continuous.md).
+El futuro perfecto nos permite mirar retrospectivamente desde un momento futuro. En vez de indicar solamente qué haremos mañana, podemos expresar qué esperamos haber hecho para cierta hora, qué experiencias habremos acumulado o cuánto tiempo habrá durado un estado. Esta lección amplía <Link to="/verb-tenses/future-simple">Future Simple</Link> y [Future Continuous](./60-future-continuous.md).
 
 ## Objetivos de aprendizaje
 
@@ -663,7 +663,7 @@ Esta sesión puede sustituir parte del cronograma existente de futuro. No añade
 - <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
 - <Link to="/verb-tenses/past-perfect">57 · Past Perfect</Link>
-- [59 · Future Simple](./59-future-simple.md)
+- <Link to="/verb-tenses/future-simple">59 · Future Simple</Link>
 - [60 · Future Continuous](./60-future-continuous.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [62 · Future Perfect Continuous](./62-future-perfect-continuous.md)
