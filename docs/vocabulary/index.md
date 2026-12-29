@@ -22,7 +22,7 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 - <Link to="/vocabulary/comida">Comida, alimentos y cantidades</Link>
 - <Link to="/vocabulary/pedir-comida">Pedir comida, precios y pagos</Link>
 - [Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)
-- [Colores, ropa y accesorios](./42-colores-ropa.md)
+- <Link to="/vocabulary/colores-ropa">Colores, ropa y accesorios</Link>
 - [La casa](./43-casa.md)
 - [El aula y los materiales de estudio](./44-aula.md)
 - [Lugares y direcciones](./45-lugares.md)

@@ -665,5 +665,5 @@ La sesión es opcional y no altera el cronograma obligatorio.
 - <Link to="/fundamentals/numeros">02 · Números</Link>
 - <Link to="/fundamentals/matematicas-basicas">66 · Matemáticas básicas</Link>
 - <Link to="/vocabulary/pedir-comida">41 · Pedir comida, precios y pagos</Link>
-- [42 · Colores, ropa y accesorios](./42-colores-ropa.md)
+- <Link to="/vocabulary/colores-ropa">42 · Colores, ropa y accesorios</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
