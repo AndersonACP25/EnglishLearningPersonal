@@ -446,5 +446,5 @@ Selecciona cinco expresiones de cada situación que consideres prioritaria. Prac
 - <Link to="/vocabulary/pedir-comida">41 · Pedir comida</Link>
 - <Link to="/vocabulary/aula">44 · El aula</Link>
 - <Link to="/vocabulary/lugares">45 · Lugares</Link>
-- [47 · QA Automation](./47-qa-automation.md)
+- <Link to="/professional-english/qa-automation">47 · QA Automation</Link>
 - [49 · Práctica integrada](./49-practica-integrada.md)

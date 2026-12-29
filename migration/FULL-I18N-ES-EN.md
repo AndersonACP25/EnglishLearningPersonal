@@ -10,7 +10,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Tiempos verbales | 16/16 |
 | Gramática y estructuras | 8/8 |
 | Vocabulario cotidiano | 10/10 |
-| Inglés profesional | 0/3 |
+| Inglés profesional | 3/3 |
 
 Tiempos verbales — Lección 30: A map of English tenses and aspects. Se conservan 38 ejercicios y 194 líneas de tablas. Se adaptan 26 enlaces entrantes en 19 documentos y 17 salientes. CI #239 aprobado.
 
@@ -78,7 +78,13 @@ Vocabulario cotidiano — Lección 46: 100 words for everyday life and work. 100
 
 Vocabulario cotidiano — Lección 67: Money and shopping. 25 tablas, 50 ejercicios con respuestas y ocho escenarios de QA. Se adaptan cinco enlaces. CI #277 aprobado.
 
-Vocabulario cotidiano — Lección 69: Jobs and occupations. 31 tablas, 50 ejercicios con respuestas, entrevistas y método STAR. Se adaptan siete enlaces. CI pendiente.
+Vocabulario cotidiano — Lección 69: Jobs and occupations. 31 tablas, 50 ejercicios con respuestas, entrevistas y método STAR. Se adaptan siete enlaces. CI #278 aprobado.
+
+Inglés profesional — Lección 47: QA automation vocabulary. 28 tablas, 40 ejercicios, ejemplos de Playwright y SQL. Se adaptan cinco enlaces. CI #280 aprobado.
+
+Inglés profesional — Lección 48: Survival phrases for everyday conversations and work. 15 tablas, 40 ejercicios con respuestas y tres diálogos de práctica. Se adaptan cuatro enlaces. CI #281 aprobado.
+
+Inglés profesional — Lección 49: Integrated practice and study routine. 65 actividades de diagnóstico, proyecto final y rúbrica. Se adaptan nueve enlaces. 70/70 lecciones traducidas. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
