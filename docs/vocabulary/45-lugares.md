@@ -622,5 +622,5 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
-- [43 · La casa](./43-casa.md)
+- <Link to="/vocabulary/casa">43 · La casa</Link>
 - [46 · 100 palabras en inglés](./46-100-palabras.md)
