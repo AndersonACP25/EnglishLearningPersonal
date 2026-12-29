@@ -497,5 +497,5 @@ El objetivo es detectar patrones. Si repites un error, vuelve a la explicación 
 - <Link to="/grammar">Gramática</Link>
 - [Vocabulario](../vocabulary/index.md)
 - <Link to="/professional-english/qa-automation">47 · QA Automation</Link>
-- [48 · Survival phrases](./48-survival-phrases.md)
+- <Link to="/professional-english/survival-phrases">48 · Survival phrases</Link>
 - [Volver al índice profesional](./index.md)

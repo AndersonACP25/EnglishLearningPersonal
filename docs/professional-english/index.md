@@ -18,7 +18,7 @@ Aplica las estructuras del manual a conversaciones, reuniones y documentación d
 <div className="elp-lesson-list">
 
 - <Link to="/professional-english/qa-automation">Vocabulario de QA Automation</Link>
-- [Survival phrases para comunicarse](./48-survival-phrases.md)
+- <Link to="/professional-english/survival-phrases">Survival phrases para comunicarse</Link>
 - [Práctica integrada y rutina de estudio](./49-practica-integrada.md)
 
 </div>
