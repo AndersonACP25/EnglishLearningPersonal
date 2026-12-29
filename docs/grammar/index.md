@@ -3,6 +3,8 @@ sidebar_position: 1
 title: Introducción
 ---
 
+import Link from '@docusaurus/Link';
+
 # Gramática y estructuras
 
 Amplía los patrones de oración, conectores, preguntas, modales y vocabulario después del bloque de tiempos verbales.
@@ -17,7 +19,7 @@ Estudia las relaciones entre palabras, oraciones e ideas. Al finalizar, completa
 
 <div className="elp-lesson-list">
 
-- [Preposiciones de lugar, tiempo y movimiento](./33-preposiciones.md)
+- <Link to="/grammar/preposiciones">Preposiciones de lugar, tiempo y movimiento</Link>
 - [English connectors y linking words](./34-connectors.md)
 - [Sentence patterns y orden de la oración](./35-sentence-patterns.md)
 - [WH questions y contracciones](./36-wh-questions.md)

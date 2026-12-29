@@ -283,7 +283,7 @@ Have destaca posesión, disponibilidad o características; there is/are presenta
 | upstairs | The bedrooms are upstairs. | Los dormitorios están en el piso de arriba. |
 | downstairs | The kitchen is downstairs. | La cocina está en el piso de abajo. |
 
-Upstairs y downstairs funcionan como adverbios en estos ejemplos. On suele implicar contacto o apoyo sobre una superficie; above expresa una posición superior sin exigir contacto. In the house indica interior; at home destaca estar en casa sin precisar una habitación. Repasa [Preposiciones](../grammar/33-preposiciones.md).
+Upstairs y downstairs funcionan como adverbios en estos ejemplos. On suele implicar contacto o apoyo sobre una superficie; above expresa una posición superior sin exigir contacto. In the house indica interior; at home destaca estar en casa sin precisar una habitación. Repasa <Link to="/grammar/preposiciones">Preposiciones</Link>.
 
 ### Lectura de una distribución ficticia
 
@@ -651,7 +651,7 @@ Una estrategia complementaria consiste en colocar etiquetas temporales en objeto
 - <Link to="/fundamentals/describir-objetos">16 · Descripción de objetos</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
-- [33 · Preposiciones](../grammar/33-preposiciones.md)
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
 - [42 · Colores, ropa y accesorios](./42-colores-ropa.md)
 - [44 · El aula](./44-aula.md)

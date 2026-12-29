@@ -580,5 +580,5 @@ Simula una conversación de cinco minutos. Prepara ocho preguntas variadas y al 
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
-- [33 · Preposiciones](./33-preposiciones.md)
+- <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - [35 · Sentence patterns](./35-sentence-patterns.md)
