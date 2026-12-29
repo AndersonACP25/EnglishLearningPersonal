@@ -25,7 +25,7 @@ Al terminar el bloque, consulta el [cronograma de diez sesiones](./46-100-palabr
 - <Link to="/vocabulary/colores-ropa">Colores, ropa y accesorios</Link>
 - <Link to="/vocabulary/casa">La casa</Link>
 - <Link to="/vocabulary/aula">El aula y los materiales de estudio</Link>
-- [Lugares y direcciones](./45-lugares.md)
+- <Link to="/vocabulary/lugares">Lugares y direcciones</Link>
 - [Jobs and Occupations — Trabajos, profesiones y ocupaciones](./69-jobs-occupations.md)
 - <Link to="/vocabulary/age-groups">Categorías de edad en inglés</Link>
 - [100 palabras de uso cotidiano y profesional](./46-100-palabras.md)
