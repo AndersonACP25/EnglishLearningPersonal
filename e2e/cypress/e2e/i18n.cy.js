@@ -95,6 +95,7 @@ describe('Internacionalización inicial', () => {
   });
   it('conserva las conjugaciones y traduce sus controles', () => {
     cy.visit('/en/conjugaciones');
+    cy.contains('h1', 'Conjugation and verb forms').should('be.visible');
     cy.contains('h3', 'Conjugation comparator').should('be.visible');
     conjugation.verb('write');
     conjugation.person('She');
@@ -149,7 +150,7 @@ describe('Internacionalización inicial', () => {
       .and('have.attr', 'href').and('match', /^\/en\/verb-tenses\/past-simple\/?$/);
     cy.get('.theme-doc-sidebar-container').contains('button', 'Clear').click();
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('have.value', '');
-    cy.get('.markdown').contains('a', 'cronograma complementario de tiempos verbales').click();
+    cy.get('.markdown').contains('a', 'supplementary verb tense schedule').click();
     cy.location('pathname').should('match', /^\/en\/study-guide\/?$/);
     cy.location('hash').should('eq', '#cronograma-complementario--tiempos-verbales');
     cy.get('#cronograma-complementario--tiempos-verbales').should('exist');

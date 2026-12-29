@@ -606,7 +606,7 @@ Traducción: Se informa de una actualización ficticia de pruebas automatizadas,
 | future with will | I'll retest the fix tomorrow. | Volveré a probar la corrección mañana. |
 | going to | We're going to update the test suite. | Vamos a actualizar la suite. |
 
-No utilices present perfect con yesterday como marcador de un tiempo pasado terminado en el modelo estándar. Repasa las lecciones de [tiempos verbales](../verb-tenses/index.md).
+No utilices present perfect con yesterday como marcador de un tiempo pasado terminado en el modelo estándar. Repasa las lecciones de <Link to="/verb-tenses">tiempos verbales</Link>.
 
 ### Active and passive voice — Voz activa y pasiva
 

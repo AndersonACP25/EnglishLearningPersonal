@@ -416,7 +416,7 @@ En muchas palabras en -tion o -ic, el acento principal recae en la sílaba inmed
 | -ed | /d/ después de sonido sonoro distinto de /d/ | played, called |
 | -ed | /ɪd/ después de /t/ o /d/ | wanted, needed |
 
-La regla depende del sonido final de la base, no únicamente de la letra. Practica en el [laboratorio de pronunciación](../practice/pronunciacion.mdx) y repasa [63 · Conjugaciones](../verb-tenses/63-conjugaciones.mdx).
+La regla depende del sonido final de la base, no únicamente de la letra. Practica en el [laboratorio de pronunciación](../practice/pronunciacion.mdx) y repasa <Link to="/conjugaciones">63 · Conjugaciones</Link>.
 
 ## False friends — Falsos amigos y traducciones alternativas
 
@@ -667,5 +667,5 @@ La sesión es opcional y complementa el cronograma existente.
 - [39 · Terminaciones entre español e inglés](./39-terminaciones.md)
 - <Link to="/fundamentals/sustantivos-plurales">11 · Sustantivos y plurales</Link>
 - <Link to="/fundamentals/adjetivos">15 · Adjetivos</Link>
-- [63 · Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx)
+- <Link to="/conjugaciones">63 · Comparador de conjugaciones</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
