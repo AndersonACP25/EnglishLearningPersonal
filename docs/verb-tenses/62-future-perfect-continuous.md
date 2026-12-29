@@ -682,7 +682,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | <Link to="/verb-tenses/past-perfect">Past Perfect</Link> | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
 | <Link to="/verb-tenses/past-perfect-continuous">Past Perfect Continuous</Link> | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |
 | <Link to="/verb-tenses/future-simple">Future Simple</Link> | S + will + V1 | I'll study tomorrow. | Estudiaré mañana. |
-| [Future Continuous](./60-future-continuous.md) | S + will + be + V-ing | I'll be studying at nine. | Estaré estudiando a las nueve. |
+| <Link to="/verb-tenses/future-continuous">Future Continuous</Link> | S + will + be + V-ing | I'll be studying at nine. | Estaré estudiando a las nueve. |
 | [Future Perfect](./61-future-perfect.md) | S + will + have + V3 | I'll have completed two lessons by nine. | Habré completado dos lecciones para las nueve. |
 | Future Perfect Continuous | S + will + have + been + V-ing | I'll have been studying for an hour by nine. | Llevaré una hora estudiando para las nueve. |
 
@@ -785,7 +785,7 @@ El checklist orienta la práctica y no certifica un nivel de inglés. Prioriza l
 - <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
 - <Link to="/verb-tenses/past-perfect-continuous">58 · Past Perfect Continuous</Link>
 - <Link to="/verb-tenses/future-simple">59 · Future Simple</Link>
-- [60 · Future Continuous](./60-future-continuous.md)
+- <Link to="/verb-tenses/future-continuous">60 · Future Continuous</Link>
 - [61 · Future Perfect](./61-future-perfect.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [Índice de tiempos verbales](./index.md)

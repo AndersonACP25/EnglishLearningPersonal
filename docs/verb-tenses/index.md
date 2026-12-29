@@ -58,7 +58,7 @@ Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa e
 <div className="elp-lesson-list">
 
 - <Link to="/verb-tenses/future-simple">Future Simple — Futuro simple a profundidad</Link>
-- [Future Continuous — Futuro continuo a profundidad](./60-future-continuous.md)
+- <Link to="/verb-tenses/future-continuous">Future Continuous — Futuro continuo a profundidad</Link>
 - [Future Perfect — Futuro perfecto a profundidad](./61-future-perfect.md)
 - [Future Perfect Continuous — Futuro perfecto continuo a profundidad](./62-future-perfect-continuous.md)
 
