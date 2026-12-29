@@ -9,7 +9,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 16/16 |
 | Gramática y estructuras | 8/8 |
-| Vocabulario cotidiano | 8/10 |
+| Vocabulario cotidiano | 9/10 |
 | Inglés profesional | 0/3 |
 
 Tiempos verbales — Lección 30: A map of English tenses and aspects. Se conservan 38 ejercicios y 194 líneas de tablas. Se adaptan 26 enlaces entrantes en 19 documentos y 17 salientes. CI #239 aprobado.
@@ -74,7 +74,9 @@ Vocabulario cotidiano — Lección 44: The classroom and study materials. 40 eje
 
 Vocabulario cotidiano — Lección 45: Places and directions. 40 ejercicios con respuestas, 21 tablas, plano ficticio y caso de QA para un localizador de tiendas. Se adaptan cinco enlaces. CI #275 aprobado.
 
-Vocabulario cotidiano — Lección 46: 100 words for everyday life and work. 100 entradas y expresiones, 40 ejercicios, 14 actividades de repaso y proyecto final. Se adaptan seis enlaces. CI pendiente.
+Vocabulario cotidiano — Lección 46: 100 words for everyday life and work. 100 entradas y expresiones, 40 ejercicios, 14 actividades de repaso y proyecto final. Se adaptan seis enlaces. CI #276 aprobado.
+
+Vocabulario cotidiano — Lección 67: Money and shopping. 25 tablas, 50 ejercicios con respuestas y ocho escenarios de QA. Se adaptan cinco enlaces. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 

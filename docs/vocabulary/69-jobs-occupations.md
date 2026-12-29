@@ -342,7 +342,7 @@ On time significa puntual; in time, a tiempo antes de que sea demasiado tarde. I
 | Does the company offer benefits? | ¿La empresa ofrece beneficios? |
 | Is overtime paid separately? | ¿Se pagan las horas extra por separado? |
 
-Ejemplo ficticio: The gross monthly salary is fifty thousand Dominican pesos. Net pay depends on applicable deductions. No se presupone ninguna tasa fiscal ni salario de mercado. Para leer importes, consulta [67 · Money and Shopping](./67-dinero-compras.md). Salary y wage pueden solaparse; no infieras derechos ni condiciones de pago únicamente por el término.
+Ejemplo ficticio: The gross monthly salary is fifty thousand Dominican pesos. Net pay depends on applicable deductions. No se presupone ninguna tasa fiscal ni salario de mercado. Para leer importes, consulta <Link to="/vocabulary/dinero-compras">67 · Money and Shopping</Link>. Salary y wage pueden solaparse; no infieras derechos ni condiciones de pago únicamente por el término.
 
 ## Daily duties — Verbos y responsabilidades
 
@@ -842,7 +842,7 @@ Usa las lecciones 50–68 como consulta, intenta producir primero sin mirar y ve
 
 - <Link to="/fundamentals/informacion-personal">17 · Información personal, países y profesiones</Link>
 - <Link to="/present-communication/to-have-to-want-to">65 · To, Have To y Want To</Link>
-- [67 · Money and Shopping](./67-dinero-compras.md)
+- <Link to="/vocabulary/dinero-compras">67 · Money and Shopping</Link>
 - <Link to="/grammar/terminaciones-patrones">68 · Word Formation and Spelling</Link>
 - <Link to="/conjugaciones">63 · Comparador de conjugaciones</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)

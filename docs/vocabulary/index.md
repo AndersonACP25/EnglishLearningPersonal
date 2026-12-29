@@ -21,7 +21,7 @@ Al terminar el bloque, consulta el <Link to="/vocabulary/46-100-palabras#learnin
 
 - <Link to="/vocabulary/comida">Comida, alimentos y cantidades</Link>
 - <Link to="/vocabulary/pedir-comida">Pedir comida, precios y pagos</Link>
-- [Money and Shopping — Dinero, monedas, compras y devuelta](./67-dinero-compras.md)
+- <Link to="/vocabulary/dinero-compras">Money and Shopping — Dinero, monedas, compras y devuelta</Link>
 - <Link to="/vocabulary/colores-ropa">Colores, ropa y accesorios</Link>
 - <Link to="/vocabulary/casa">La casa</Link>
 - <Link to="/vocabulary/aula">El aula y los materiales de estudio</Link>
