@@ -671,12 +671,12 @@ Simula una conversación en clase, una presentación breve o una actualización 
 
 ## Temas relacionados
 
-- [40 · Comida](./40-comida.md)
-- [41 · Pedir comida y pagos](./41-pedir-comida.md)
-- [42 · Colores y ropa](./42-colores-ropa.md)
-- [43 · La casa](./43-casa.md)
-- [44 · El aula](./44-aula.md)
-- [45 · Lugares](./45-lugares.md)
+- <Link to="/vocabulary/comida">40 · Comida</Link>
+- <Link to="/vocabulary/pedir-comida">41 · Pedir comida y pagos</Link>
+- <Link to="/vocabulary/colores-ropa">42 · Colores y ropa</Link>
+- <Link to="/vocabulary/casa">43 · La casa</Link>
+- <Link to="/vocabulary/aula">44 · El aula</Link>
+- <Link to="/vocabulary/lugares">45 · Lugares</Link>
 - <Link to="/grammar/patrones-vocabulario">38 · Patrones de vocabulario</Link>
 - <Link to="/grammar/terminaciones">39 · Terminaciones</Link>
 - [Flashcards](/flashcards)

@@ -9,7 +9,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 16/16 |
 | Gramática y estructuras | 8/8 |
-| Vocabulario cotidiano | 1/10 |
+| Vocabulario cotidiano | 10/10 |
 | Inglés profesional | 0/3 |
 
 Tiempos verbales — Lección 30: A map of English tenses and aspects. Se conservan 38 ejercicios y 194 líneas de tablas. Se adaptan 26 enlaces entrantes en 19 documentos y 17 salientes. CI #239 aprobado.
@@ -60,7 +60,25 @@ Gramática y estructuras — Lección 38: Vocabulary patterns and intensity. 40 
 
 Gramática y estructuras — Lección 39: Spanish and English word endings. 40 ejercicios, 14 actividades de repaso y proyecto final. Se adaptan diez enlaces. CI #267 aprobado.
 
-Gramática y estructuras — Lección 68: Word formation and spelling. 50 ejercicios con respuestas, 24 tablas e índice de las ocho lecciones en inglés. Se adaptan cuatro enlaces. CI pendiente.
+Gramática y estructuras — Lección 68: Word formation and spelling. 50 ejercicios con respuestas, 24 tablas e índice de las ocho lecciones en inglés. Se adaptan cuatro enlaces. CI #268 aprobado. Bloque integrado en qa-env mediante el PR #31.
+
+Vocabulario cotidiano — Lección 40: Food, meals and quantities. 40 ejercicios con respuestas, 23 tablas y 13 ejemplos de gastronomía dominicana. Se adaptan siete enlaces. CI #270 aprobado.
+
+Vocabulario cotidiano — Lección 41: Ordering food, prices and payments. 40 ejercicios con respuestas, 23 tablas y un caso de prueba de punto de venta. Se adaptan diez enlaces. CI #271 aprobado.
+
+Vocabulario cotidiano — Lección 42: Colors, clothes and accessories. 40 ejercicios con respuestas, 26 tablas y un caso de prueba de selección de talla y color. Se adaptan seis enlaces. CI #272 aprobado.
+
+Vocabulario cotidiano — Lección 43: The home, rooms and furniture. 40 ejercicios con respuestas, 22 tablas y un caso de filtros de viviendas. Se adaptan seis enlaces. CI #273 aprobado.
+
+Vocabulario cotidiano — Lección 44: The classroom and study materials. 40 ejercicios con respuestas, 24 tablas y un caso de prueba de entrega de archivos. Se adaptan cinco enlaces. CI #274 aprobado.
+
+Vocabulario cotidiano — Lección 45: Places and directions. 40 ejercicios con respuestas, 21 tablas, plano ficticio y caso de QA para un localizador de tiendas. Se adaptan cinco enlaces. CI #275 aprobado.
+
+Vocabulario cotidiano — Lección 46: 100 words for everyday life and work. 100 entradas y expresiones, 40 ejercicios, 14 actividades de repaso y proyecto final. Se adaptan seis enlaces. CI #276 aprobado.
+
+Vocabulario cotidiano — Lección 67: Money and shopping. 25 tablas, 50 ejercicios con respuestas y ocho escenarios de QA. Se adaptan cinco enlaces. CI #277 aprobado.
+
+Vocabulario cotidiano — Lección 69: Jobs and occupations. 31 tablas, 50 ejercicios con respuestas, entrevistas y método STAR. Se adaptan siete enlaces. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 

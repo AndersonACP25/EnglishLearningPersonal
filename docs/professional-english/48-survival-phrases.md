@@ -443,8 +443,8 @@ Selecciona cinco expresiones de cada situación que consideres prioritaria. Prac
 
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
 - <Link to="/grammar/modal-verbs">37 · Modal verbs</Link>
-- [41 · Pedir comida](../vocabulary/41-pedir-comida.md)
-- [44 · El aula](../vocabulary/44-aula.md)
-- [45 · Lugares](../vocabulary/45-lugares.md)
+- <Link to="/vocabulary/pedir-comida">41 · Pedir comida</Link>
+- <Link to="/vocabulary/aula">44 · El aula</Link>
+- <Link to="/vocabulary/lugares">45 · Lugares</Link>
 - [47 · QA Automation](./47-qa-automation.md)
 - [49 · Práctica integrada](./49-practica-integrada.md)

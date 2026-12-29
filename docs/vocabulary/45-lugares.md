@@ -126,7 +126,7 @@ Library no significa librería comercial. Bookstore es una tienda de libros. En 
 | convention center | centro de convenciones |
 | tourist information center | centro de información turística |
 
-En la lección [41 · Pedir comida](./41-pedir-comida.md) se practican conversaciones completas en restaurantes. Hotel, hostel y guesthouse describen tipos de alojamiento con características que dependen de cada establecimiento.
+En la lección <Link to="/vocabulary/pedir-comida">41 · Pedir comida</Link> se practican conversaciones completas en restaurantes. Hotel, hostel y guesthouse describen tipos de alojamiento con características que dependen de cada establecimiento.
 
 ## City, town and neighborhood — Entorno urbano
 
@@ -622,5 +622,5 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - <Link to="/grammar/connectors">34 · Conectores</Link>
 - <Link to="/grammar/wh-questions">36 · WH Questions</Link>
-- [43 · La casa](./43-casa.md)
+- <Link to="/vocabulary/casa">43 · La casa</Link>
 - [46 · 100 palabras en inglés](./46-100-palabras.md)

@@ -202,7 +202,7 @@ Closet suele indicar un espacio de almacenamiento integrado o cerrado, mientras 
 
 Appliance significa aparato doméstico, normalmente eléctrico o mecánico. Utensil significa utensilio. Kitchenware reúne artículos de cocina; cookware se refiere principalmente a recipientes y herramientas para cocinar. Dishes puede referirse a platos físicos, vajilla o preparaciones culinarias según el contexto.
 
-Repasa [Comida, alimentos y cantidades](./40-comida.md) y [Pedir comida](./41-pedir-comida.md).
+Repasa <Link to="/vocabulary/comida">Comida, alimentos y cantidades</Link> y <Link to="/vocabulary/pedir-comida">Pedir comida</Link>.
 
 ## Bathroom and laundry — Baño y área de lavado
 
@@ -504,14 +504,14 @@ Un problema de conexión local no demuestra por sí solo que exista un fallo del
 
 | Campo | Ejemplo |
 | --- | --- |
-| Preconditions | The catalog contains a two-bedroom apartment with a balcony and a one-bedroom apartment without a balcony. |
+| Preconditions | Use a sample catalog with four apartments. A has two bedrooms and a balcony. B has one bedroom and no balcony. C has two bedrooms and no balcony. D has one bedroom and a balcony. |
 | Step A | Open the property search page. |
-| Step B | Select two bedrooms and the balcony filter. |
+| Step B | Select exactly two bedrooms and require a balcony. |
 | Step C | Review the matching property cards. |
-| Expected result | The results contain properties that satisfy both selected filters, according to the agreed requirements. |
+| Expected result | Only apartment A appears. C lacks a balcony, D has only one bedroom and B meets neither condition. |
 | Observed result | Record the property identifiers and displayed characteristics. |
 
-El escenario es un ejercicio de vocabulario técnico. No presupone el funcionamiento de una aplicación existente.
+Este escenario ficticio permite comprobar los dos filtros juntos. C y D cumplen solo una condición cada uno y ayudan a detectar si el buscador ignora un filtro.
 
 ## Common mistakes — Errores frecuentes
 
@@ -653,5 +653,5 @@ Una estrategia complementaria consiste en colocar etiquetas temporales en objeto
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
 - <Link to="/grammar/sentence-patterns">35 · Sentence patterns</Link>
-- [42 · Colores, ropa y accesorios](./42-colores-ropa.md)
+- <Link to="/vocabulary/colores-ropa">42 · Colores, ropa y accesorios</Link>
 - [44 · El aula](./44-aula.md)
