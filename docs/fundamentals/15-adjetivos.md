@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, adjetivos]
-title: "15 · Adjetivos, comparativos y superlativos"
+title: "Adjetivos, comparativos y superlativos"
 sidebar_position: 16
 description: Aprende a describir, ordenar y comparar adjetivos, formar comparativos y superlativos y expresar igualdad e intensidad en inglés.
 ---

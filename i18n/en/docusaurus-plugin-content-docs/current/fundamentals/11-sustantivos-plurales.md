@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, sustantivos]
-title: "11 · Nouns and plurals"
+title: "Nouns and plurals"
 sidebar_position: 12
 description: Learn noun types, countability, regular and irregular plurals and their pronunciation.
 ---

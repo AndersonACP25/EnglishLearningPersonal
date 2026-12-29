@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, fechas-tiempo, vocabulario]
-title: "04 · Días, meses, años y fechas"
+title: "Días, meses, años y fechas"
 sidebar_position: 5
 description: Aprende los días, meses, estaciones, años, formatos de fecha y preposiciones de tiempo en inglés.
 ---

@@ -1,6 +1,6 @@
 ---
 tags: [ingles-profesional, comunicacion]
-title: "48 · Survival phrases para comunicarse"
+title: "Survival phrases para comunicarse"
 sidebar_position: 3
 description: Expresiones de supervivencia para conversaciones, viajes, solicitudes, reuniones, aclaraciones, opiniones y comunicación profesional.
 ---

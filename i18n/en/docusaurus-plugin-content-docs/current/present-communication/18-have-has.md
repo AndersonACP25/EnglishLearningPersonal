@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, conjugacion, posesivos]
-title: "18 · Have and Has"
+title: "Have and Has"
 sidebar_position: 2
 description: Learn have and has to express possession, relationships, states, activities and obligations, with questions, negation and bilingual practice.
 ---

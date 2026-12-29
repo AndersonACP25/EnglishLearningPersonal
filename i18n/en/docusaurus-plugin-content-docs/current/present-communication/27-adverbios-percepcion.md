@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, adverbios, comunicacion]
-title: "27 · Adverbs and perception"
+title: "Adverbs and perception"
 sidebar_position: 11
 description: Learn how to form and place adverbs, compare actions and use verbs of perception. Practice with everyday conversations, QA reports and a final project.
 ---

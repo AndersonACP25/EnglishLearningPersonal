@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, posesivos, sustantivos]
-title: "50 · Possessive Nouns: the English genitive"
+title: "Possessive Nouns: the English genitive"
 sidebar_position: 14.5
 description: Learn 's and the final apostrophe with singular, regular and irregular plural nouns, names ending in s, joint possession and other relationships.
 ---

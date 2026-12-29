@@ -1,15 +1,17 @@
 ---
 tags: [tiempos-verbales, pasado, perfecto, conjugacion]
-title: "57 · Past Perfect — Pasado perfecto a profundidad"
+title: "Past Perfect — Pasado perfecto a profundidad"
 sidebar_position: 3.3
 description: Domina had y el participio pasado, secuencias cronológicas, before, after, by the time, estados anteriores y contrastes con otros tiempos.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Secuencia temporal</span><span>Práctica</span>
 </div>
 
-El pasado perfecto permite mirar hacia atrás desde un momento pasado. En lugar de narrar simplemente lo que ocurrió ayer, podemos explicar qué había sucedido antes de un acontecimiento, qué experiencias tenía alguien en aquel momento o qué resultado ya estaba disponible. Continúa las lecciones de [Past Simple](./55-past-simple.md) y [Past Continuous](./56-past-continuous.md).
+El pasado perfecto permite mirar hacia atrás desde un momento pasado. En lugar de narrar simplemente lo que ocurrió ayer, podemos explicar qué había sucedido antes de un acontecimiento, qué experiencias tenía alguien en aquel momento o qué resultado ya estaba disponible. Continúa las lecciones de <Link to="/verb-tenses/past-simple">Past Simple</Link> y <Link to="/verb-tenses/past-continuous">Past Continuous</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -146,7 +148,7 @@ Who had written the report? pregunta por el sujeto; Who had you contacted? pregu
 
 ## Past participle — Participio pasado
 
-Repasa la diferencia entre V1, V2 y V3 en [Present Perfect](./53-present-perfect.md). El perfecto pasado utiliza las mismas formas de participio, pero cambia have/has por had.
+Repasa la diferencia entre V1, V2 y V3 en <Link to="/verb-tenses/present-perfect">Present Perfect</Link>. El perfecto pasado utiliza las mismas formas de participio, pero cambia have/has por had.
 
 ### Verbos regulares
 
@@ -159,7 +161,7 @@ Repasa la diferencia entre V1, V2 y V3 en [Present Perfect](./53-present-perfect
 | plan | planned | planned | They had planned the meeting. |
 | verify | verified | verified | He had verified the result. |
 
-La ortografía de V3 regular coincide normalmente con V2: añade -ed, añade -d si termina en e muda, cambia consonante + y a -ied y duplica la consonante cuando corresponda. Las reglas completas y variantes regionales aparecen en [Past Simple](./55-past-simple.md).
+La ortografía de V3 regular coincide normalmente con V2: añade -ed, añade -d si termina en e muda, cambia consonante + y a -ied y duplica la consonante cuando corresponda. Las reglas completas y variantes regionales aparecen en <Link to="/verb-tenses/past-simple">Past Simple</Link>.
 
 ### Verbos irregulares
 
@@ -183,7 +185,7 @@ La ortografía de V3 regular coincide normalmente con V2: añade -ed, añade -d 
 | leave | left | left | They had left. |
 | get | got | got/gotten | She had gotten better. |
 
-Gotten es frecuente en inglés estadounidense en el sentido de llegar a estar u obtener; got es habitual en británico. Read en V3 se pronuncia normalmente /rɛd/. Consulta las [100 entradas irregulares originales](./31-pasado.md) y sus [flashcards](/flashcards). No confundas la forma de pasado con el participio: had gone, no had went.
+Gotten es frecuente en inglés estadounidense en el sentido de llegar a estar u obtener; got es habitual en británico. Read en V3 se pronuncia normalmente /rɛd/. Consulta las <Link to="/verb-tenses/31-pasado">100 entradas irregulares originales</Link> y sus [flashcards](/flashcards). No confundas la forma de pasado con el participio: had gone, no had went.
 
 ### Had had y had been
 
@@ -587,11 +589,11 @@ Puede sustituir parte del cronograma existente de pasado.
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [31 · El pasado en inglés y verbos irregulares](./31-pasado.md)
-- [53 · Present Perfect](./53-present-perfect.md)
-- [55 · Past Simple](./55-past-simple.md)
-- [56 · Past Continuous](./56-past-continuous.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y verbos irregulares</Link>
+- <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
+- <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
+- <Link to="/verb-tenses/past-continuous">56 · Past Continuous</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)

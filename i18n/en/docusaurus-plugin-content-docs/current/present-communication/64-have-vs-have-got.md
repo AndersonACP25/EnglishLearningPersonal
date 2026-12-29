@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, conjugacion, posesivos, comunicacion]
-title: "64 · Have vs. Have Got — Differences and uses"
+title: "Have vs. Have Got — Differences and uses"
 sidebar_position: 2.1
 description: Compare have, has, have got and has got. Practice questions, negatives, contractions and short answers, and learn how to express possession, activities and obligations.
 ---

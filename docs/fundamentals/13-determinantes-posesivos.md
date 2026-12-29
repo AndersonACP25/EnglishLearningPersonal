@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, posesivos, cantidades]
-title: "13 · Determinantes, posesivos y cantidades"
+title: "Determinantes, posesivos y cantidades"
 sidebar_position: 14
 description: Aprende demostrativos, determinantes y pronombres posesivos, genitivo sajón y cuantificadores con ejemplos bilingües.
 ---

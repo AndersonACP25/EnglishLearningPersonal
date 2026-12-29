@@ -17,9 +17,9 @@ Este manual reúne gramática, vocabulario y comunicación para estudiar de form
 | Ampliación | [Tiempos verbales](./verb-tenses/index.md) y [Gramática](./grammar/index.md): tiempos, conectores, modales y patrones. | Narrar hechos, expresar planes y explicar razones. |
 | Aplicación | [Vocabulario cotidiano](./vocabulary/index.md) e [Inglés profesional](./professional-english/index.md): situaciones reales, QA y práctica. | Participar en conversaciones y escribir textos breves. |
 
-## Ruta de profundización — Lecciones 50–69
+## Ruta de profundización — Lecciones 50–70
 
-La biblioteca contiene 69 lecciones: 49 originales y 20 adicionales. Los números identifican temas, no el orden obligatorio de estudio. Sigue los bloques e incorpora las ampliaciones junto al tema de referencia; no es necesario terminar todas las formas avanzadas antes de empezar a conversar.
+La biblioteca contiene 70 lecciones: 49 originales y 21 adicionales. Los números identifican temas, no el orden obligatorio de estudio. Sigue los bloques e incorpora las ampliaciones junto al tema de referencia; no es necesario terminar todas las formas avanzadas antes de empezar a conversar.
 
 | Tema | Base o referencia | Profundización |
 | --- | --- | --- |
@@ -33,6 +33,7 @@ La biblioteca contiene 69 lecciones: 49 originales y 20 adicionales. Los número
 | Formación de palabras | [38 · Patrones](./grammar/38-patrones-vocabulario.md), [39 · Terminaciones](./grammar/39-terminaciones.md) | [68 · Terminaciones y ortografía](./grammar/68-terminaciones-patrones.md) |
 | Compras | [41 · Pedir comida y pagar](./vocabulary/41-pedir-comida.md) | [67 · Dinero y compras](./vocabulary/67-dinero-compras.md) |
 | Trabajo | [17 · Información personal](./fundamentals/17-informacion-personal.md), [47 · QA Automation](./professional-english/47-qa-automation.md) | [69 · Jobs and Occupations](./vocabulary/69-jobs-occupations.md) |
+| Edades | Información personal | <Link to="/vocabulary/age-groups">Categorías de edad en inglés</Link> |
 
 ### Cómo evitar estudiar dos veces el mismo tema
 

@@ -3,6 +3,19 @@ import {search} from '../support/actions/search';
 import {selectors} from '../support/selectors';
 
 describe('Internacionalización inicial', () => {
+  for (const [prefix, alphabet, ages] of [
+    ['', 'Abecedario y sonidos de las letras', 'Categorías de edad en inglés'],
+    ['/en', 'The alphabet and letter sounds', 'Age groups in English'],
+  ]) {
+    it('muestra los títulos sin numeración en ' + (prefix || '/'), () => {
+      for (const [route, title] of [['/fundamentals/abecedario', alphabet], ['/vocabulary/age-groups', ages]]) {
+        cy.visit(prefix + route);
+        cy.get('article h1').should('have.text', title);
+        cy.title().should('include', title).and('not.match', /^\d+\s*·/);
+      }
+      cy.contains('td', 'thirties').should('be.visible');
+    });
+  }
   it('sirve español e inglés sin modificar las rutas originales', () => {
     cy.visit('/');
     cy.get('html').should('have.attr', 'lang', 'es');
@@ -11,10 +24,16 @@ describe('Internacionalización inicial', () => {
     cy.get('a[href="/en/buscar"]').filter(':visible').first().should('contain.text', 'Search').click();
     cy.location('pathname').should('match', /^\/en\/buscar\/?$/);
     cy.get(selectors.search.input).should('be.enabled').type('Present Simple');
-    cy.contains('h2', '51 · Present Simple').should('be.visible');
-    cy.contains('h2', '51 · Present Simple').closest('article').contains('a', 'View lesson').click();
+    cy.contains('h2', 'Present Simple —').should('be.visible');
+    cy.contains('h2', 'Present Simple —').closest('article').contains('a', 'View lesson').click();
     cy.location('pathname').should('match', /^\/en\//);
     cy.get('.markdown').should('be.visible');
+    cy.contains('[role="tab"]', 'Negative').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', "She doesn't work every day.");
+    cy.contains('[role="tab"]', 'Question').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', 'Does she work every day?');
+    cy.contains('[role="tab"]', 'Affirmative').click().should('have.attr', 'aria-selected', 'true');
+    cy.get('[role="tabpanel"]:visible').should('contain.text', 'She works every day.');
   });
   it('conserva la herramienta de flashcards en el segundo idioma', () => {
     cy.visit('/en/flashcards');
@@ -26,7 +45,7 @@ describe('Internacionalización inicial', () => {
     cy.contains('h1', 'Learn English.').should('be.visible');
     cy.contains('h2', 'Learning tools').should('be.visible');
     cy.contains('h2', 'Learning path').should('be.visible');
-    cy.contains('strong', /^69$/).should('be.visible');
+    cy.contains('strong', /^70$/).should('be.visible');
     cy.contains('a', 'Start learning').click();
     cy.location('pathname').should('match', /^\/en\/fundamentals\/?$/);
   });
@@ -55,12 +74,12 @@ describe('Internacionalización inicial', () => {
     search.tag('presente');
     cy.get('#elp-tag option:selected').should('have.text', 'Present');
     search.articles('en').should('have.length', 4);
-    cy.contains('h2', '51 · Present Simple').closest('article').find('button[aria-label^="Save to favorites:"]').should('be.enabled').click();
+    cy.contains('h2', 'Present Simple —').closest('article').find('button[aria-label^="Save to favorites:"]').should('be.enabled').click();
     cy.visit('/favoritos');
-    cy.contains('h2', '51 · Present Simple').should('be.visible');
+    cy.contains('h2', 'Present Simple —').should('be.visible');
     cy.visit('/en/favoritos');
     cy.contains('h1', 'Favorites').should('be.visible');
-    cy.contains('h2', '51 · Present Simple').closest('article').find('button[aria-label^="Remove from favorites:"]').should('be.enabled').click();
+    cy.contains('h2', 'Present Simple —').closest('article').find('button[aria-label^="Remove from favorites:"]').should('be.enabled').click();
     cy.contains('h2', 'No favorites yet').should('be.visible');
   });
   it('traduce las interfaces de traducción y pronunciación', () => {
@@ -76,6 +95,7 @@ describe('Internacionalización inicial', () => {
   });
   it('conserva las conjugaciones y traduce sus controles', () => {
     cy.visit('/en/conjugaciones');
+    cy.contains('h1', 'Conjugation and verb forms').should('be.visible');
     cy.contains('h3', 'Conjugation comparator').should('be.visible');
     conjugation.verb('write');
     conjugation.person('She');
@@ -126,10 +146,11 @@ describe('Internacionalización inicial', () => {
   it('localiza el filtro lateral y conserva el enlace al cronograma', () => {
     cy.visit('/en/verb-tenses/');
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('be.visible').type('55');
-    cy.get('.theme-doc-sidebar-container').contains('Past Simple').should('be.visible');
+    cy.get('.theme-doc-sidebar-container').contains('a', 'Past Simple').should('be.visible')
+      .and('have.attr', 'href').and('match', /^\/en\/verb-tenses\/past-simple\/?$/);
     cy.get('.theme-doc-sidebar-container').contains('button', 'Clear').click();
     cy.get('.theme-doc-sidebar-container input[aria-label="Filter lessons in menu"]').should('have.value', '');
-    cy.get('.markdown').contains('a', 'cronograma complementario de tiempos verbales').click();
+    cy.get('.markdown').contains('a', 'supplementary verb tense schedule').click();
     cy.location('pathname').should('match', /^\/en\/study-guide\/?$/);
     cy.location('hash').should('eq', '#cronograma-complementario--tiempos-verbales');
     cy.get('#cronograma-complementario--tiempos-verbales').should('exist');

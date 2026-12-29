@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, futuro, perfecto, continuo, conjugacion]
-title: "62 · Future Perfect Continuous — Futuro perfecto continuo a profundidad"
+title: "Future Perfect Continuous — Futuro perfecto continuo a profundidad"
 sidebar_position: 4.4
 description: Domina will have been y -ing, duración hasta una referencia futura, contrastes, planificación de QA y repaso de las doce formas verbales.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
 </div>
 
-El futuro perfecto continuo permite mirar retrospectivamente desde un momento futuro y destacar la actividad que se habrá estado desarrollando hasta entonces. En español suele traducirse como llevaré trabajando, habré estado trabajando o, según el contexto, hará cierto tiempo que trabajo. Continúa [Future Perfect](./61-future-perfect.md) y completa el recorrido especializado de las doce formas verbales.
+El futuro perfecto continuo permite mirar retrospectivamente desde un momento futuro y destacar la actividad que se habrá estado desarrollando hasta entonces. En español suele traducirse como llevaré trabajando, habré estado trabajando o, según el contexto, hará cierto tiempo que trabajo. Continúa <Link to="/verb-tenses/future-perfect">Future Perfect</Link> y completa el recorrido especializado de las doce formas verbales.
 
 ## Objetivos de aprendizaje
 
@@ -205,7 +205,7 @@ No es obligatorio incluir for o since, aunque estas expresiones son especialment
 | fix | fixing | They'll have been fixing the issue. |
 | travel | traveling / travelling | He'll have been traveling. |
 
-Repasa las reglas de e muda, ie, duplicación, acentuación y variantes regionales en [Present Continuous](./52-present-continuous.md). La forma -ing no cambia según el tiempo verbal en el que se utiliza.
+Repasa las reglas de e muda, ie, duplicación, acentuación y variantes regionales en <Link to="/verb-tenses/present-continuous">Present Continuous</Link>. La forma -ing no cambia según el tiempo verbal en el que se utiliza.
 
 ## Time markers — Marcadores temporales
 
@@ -673,17 +673,17 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 
 | Tiempo | Estructura afirmativa | Ejemplo | Traducción orientativa |
 | --- | --- | --- | --- |
-| [Present Simple](./51-present-simple.md) | S + V1/V-s | I study every day. | Estudio todos los días. |
-| [Present Continuous](./52-present-continuous.md) | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
-| [Present Perfect](./53-present-perfect.md) | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
-| [Present Perfect Continuous](./54-present-perfect-continuous.md) | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
-| [Past Simple](./55-past-simple.md) | S + V2 | I studied yesterday. | Estudié ayer. |
-| [Past Continuous](./56-past-continuous.md) | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
-| [Past Perfect](./57-past-perfect.md) | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
-| [Past Perfect Continuous](./58-past-perfect-continuous.md) | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |
-| [Future Simple](./59-future-simple.md) | S + will + V1 | I'll study tomorrow. | Estudiaré mañana. |
-| [Future Continuous](./60-future-continuous.md) | S + will + be + V-ing | I'll be studying at nine. | Estaré estudiando a las nueve. |
-| [Future Perfect](./61-future-perfect.md) | S + will + have + V3 | I'll have completed two lessons by nine. | Habré completado dos lecciones para las nueve. |
+| <Link to="/verb-tenses/present-simple">Present Simple</Link> | S + V1/V-s | I study every day. | Estudio todos los días. |
+| <Link to="/verb-tenses/present-continuous">Present Continuous</Link> | S + am/is/are + V-ing | I'm studying now. | Estoy estudiando ahora. |
+| <Link to="/verb-tenses/present-perfect">Present Perfect</Link> | S + have/has + V3 | I've completed two lessons. | He completado dos lecciones. |
+| <Link to="/verb-tenses/present-perfect-continuous">Present Perfect Continuous</Link> | S + have/has + been + V-ing | I've been studying for an hour. | Llevo una hora estudiando. |
+| <Link to="/verb-tenses/past-simple">Past Simple</Link> | S + V2 | I studied yesterday. | Estudié ayer. |
+| <Link to="/verb-tenses/past-continuous">Past Continuous</Link> | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
+| <Link to="/verb-tenses/past-perfect">Past Perfect</Link> | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
+| <Link to="/verb-tenses/past-perfect-continuous">Past Perfect Continuous</Link> | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |
+| <Link to="/verb-tenses/future-simple">Future Simple</Link> | S + will + V1 | I'll study tomorrow. | Estudiaré mañana. |
+| <Link to="/verb-tenses/future-continuous">Future Continuous</Link> | S + will + be + V-ing | I'll be studying at nine. | Estaré estudiando a las nueve. |
+| <Link to="/verb-tenses/future-perfect">Future Perfect</Link> | S + will + have + V3 | I'll have completed two lessons by nine. | Habré completado dos lecciones para las nueve. |
 | Future Perfect Continuous | S + will + have + been + V-ing | I'll have been studying for an hour by nine. | Llevaré una hora estudiando para las nueve. |
 
 ### Mapa de auxiliares
@@ -706,7 +706,7 @@ Primero identifica la referencia: ahora, un momento pasado o uno futuro. Despué
 - Perfect: relación de una situación anterior con la referencia, incluidos resultados y estados.
 - Perfect Continuous: actividad anterior a la referencia, frecuentemente con énfasis en duración o repetición.
 
-Las categorías no son reglas mecánicas. Consulta el [mapa de tiempos y aspectos](./30-mapa-tiempos.md) para reconocer solapamientos, excepciones y otros medios de expresar el futuro.
+Las categorías no son reglas mecánicas. Consulta el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos y aspectos</Link> para reconocer solapamientos, excepciones y otros medios de expresar el futuro.
 
 ### Reto global — 12 traducciones
 
@@ -779,13 +779,13 @@ El checklist orienta la práctica y no certifica un nivel de inglés. Prioriza l
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [31 · Pasado y 100 verbos irregulares](./31-pasado.md)
-- [32 · El futuro en inglés](./32-futuro.md)
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
-- [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)
-- [59 · Future Simple](./59-future-simple.md)
-- [60 · Future Continuous](./60-future-continuous.md)
-- [61 · Future Perfect](./61-future-perfect.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/31-pasado">31 · Pasado y 100 verbos irregulares</Link>
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
+- <Link to="/verb-tenses/past-perfect-continuous">58 · Past Perfect Continuous</Link>
+- <Link to="/verb-tenses/future-simple">59 · Future Simple</Link>
+- <Link to="/verb-tenses/future-continuous">60 · Future Continuous</Link>
+- <Link to="/verb-tenses/future-perfect">61 · Future Perfect</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [Índice de tiempos verbales](./index.md)

@@ -1,6 +1,6 @@
 ---
 tags: [conjugacion, vocabulario, presente]
-title: "19 · Verbos comunes y tercera persona"
+title: "Verbos comunes y tercera persona"
 sidebar_position: 3
 description: Aprende los verbos comunes, la tercera persona del presente, sus terminaciones, pronunciación, patrones y usos cotidianos y profesionales.
 ---

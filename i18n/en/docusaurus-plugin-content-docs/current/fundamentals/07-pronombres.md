@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, gramatica, pronombres]
-title: "07 · Personal and indefinite pronouns"
+title: "Personal and indefinite pronouns"
 sidebar_position: 8
 description: Learn personal and indefinite pronouns, subject-verb agreement and sentence construction in English.
 ---

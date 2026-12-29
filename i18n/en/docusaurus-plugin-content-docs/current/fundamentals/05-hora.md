@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, fechas-tiempo, comunicacion]
-title: "05 · Time, duration and schedules"
+title: "Time, duration and schedules"
 sidebar_position: 6
 description: Learn to express clock times, duration, frequency, schedules, deadlines and meetings in English.
 ---

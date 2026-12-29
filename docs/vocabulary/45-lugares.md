@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, lugares, comunicacion]
-title: "45 · Lugares y direcciones"
+title: "Lugares y direcciones"
 sidebar_position: 7
 description: Aprende lugares de la ciudad, servicios, transporte, indicaciones, distancias y conversaciones para orientarte en inglés.
 ---

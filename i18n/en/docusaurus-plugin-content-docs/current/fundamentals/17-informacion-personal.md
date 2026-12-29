@@ -1,6 +1,6 @@
 ---
 tags: [fundamentos, comunicacion, vocabulario, profesiones]
-title: "17 · Personal information, countries and professions"
+title: "Personal information, countries and professions"
 sidebar_position: 18
 description: Learn to introduce yourself, talk about countries, nationalities, languages, education and occupations, and participate in basic job interviews in English.
 ---

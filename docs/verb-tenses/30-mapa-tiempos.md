@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, tiempos-verbales, conjugacion]
-title: "30 · Mapa de tiempos y aspectos verbales"
+title: "Mapa de tiempos y aspectos verbales"
 sidebar_position: 2
 description: Guía bilingüe de las doce formas verbales, tiempo y aspecto, auxiliares, estructuras, contrastes y práctica aplicada a QA.
 ---

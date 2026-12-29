@@ -7,14 +7,48 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fundamentos | 19/19 |
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 2/2 |
-| Tiempos verbales | 0/16 |
+| Tiempos verbales | 16/16 |
 | Gramática y estructuras | 0/8 |
-| Vocabulario cotidiano | 0/9 |
+| Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
+
+Tiempos verbales — Lección 30: A map of English tenses and aspects. Se conservan 38 ejercicios y 194 líneas de tablas. Se adaptan 26 enlaces entrantes en 19 documentos y 17 salientes. CI #239 aprobado.
+
+Tiempos verbales — Lección 31: The past in English. Se conserva el slug /verb-tenses/31-pasado, la tabla de 100 verbos irregulares, las dos prácticas breves y 40 ejercicios con respuestas. Se adaptan 20 referencias entrantes en 13 documentos. CI #240 aprobado.
+
+Tiempos verbales — Lección 32: The future in English. Se conservan 40 ejercicios, 15 preguntas de repaso, cinco ejercicios breves y el proyecto final. Se adaptan 12 referencias entrantes en ocho documentos. CI #241 aprobado.
+
+Tiempos verbales — Lección 51: Present Simple. Se conservan las tres pestañas, 45 ejercicios con respuestas y 256 líneas de tablas. Se adaptan diez referencias entrantes en ocho documentos. Cypress comprueba las pestañas en inglés desde el buscador. CI #242 aprobado.
+
+Tiempos verbales — Lección 52: Present Continuous. Se conservan 45 ejercicios y se adaptan 16 referencias entrantes en nueve documentos. CI #243 aprobado.
+
+Tiempos verbales — Lección 53: Present Perfect. Se conservan 45 ejercicios y se adaptan diez enlaces entrantes en seis documentos. CI #244 aprobado.
+
+Tiempos verbales — Lección 54: Present Perfect Continuous. Se conservan 45 ejercicios y 15 actividades de repaso. Se adaptan siete enlaces en cinco documentos. CI #245 aprobado.
+
+Tiempos verbales — Lección 55: Past Simple. Se conservan 45 ejercicios con respuestas y se adaptan diez enlaces en siete documentos. CI #248 aprobado.
+
+Tiempos verbales — Lección 56: Past Continuous. 45 ejercicios y ocho referencias entrantes en cinco documentos. CI #249 aprobado.
+
+Tiempos verbales — Lección 57: Past Perfect. 45 ejercicios y seis referencias entrantes en cuatro documentos. CI #250 aprobado.
+
+Lección 70 disponible en español e inglés. Mantener el número en el archivo y omitirlo en el título visible.
+
+Tiempos verbales — Lección 58: Past Perfect Continuous. 45 ejercicios y 15 actividades de repaso. CI #253 aprobado.
+
+Tiempos verbales — Lección 59: Future Simple. 45 ejercicios y siete referencias entrantes en cuatro documentos. CI #254 aprobado.
+
+Tiempos verbales — Lección 60: Future Continuous. 45 ejercicios y cinco referencias entrantes en tres documentos. CI #255 aprobado.
+
+Tiempos verbales — Lección 61: Future Perfect. 45 ejercicios y cuatro referencias entrantes en dos documentos. CI #256 aprobado.
+
+Tiempos verbales — Lección 62: Future Perfect Continuous. 45 ejercicios, 15 actividades de repaso y 12 traducciones. CI #257 aprobado.
+
+Tiempos verbales — Lección 63: Conjugaciones y formas verbales. 50 ejercicios y comparador interactivo. Índice del bloque traducido. 16/16, pendiente de validación en CI.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
-No publicar v2.1.0 antes de completar los 69 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
+No publicar v2.1.0 antes de completar los 70 temas, revisar referencias y validaciones finales. CI de este lote pendiente.
 
 CI #156: cuatro pruebas CORE fallaron porque el contexto de prueba no incluía i18n. Se aplica acceso opcional con fallback ES y se añade una prueba CORE de índice inglés, paridad de IDs/rutas/tags y fallback mediante fixture temporal. Nuevo CI pendiente.
 

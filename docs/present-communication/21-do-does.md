@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, conjugacion, preguntas, presente]
-title: "21 · Do y does como auxiliar y como verbo"
+title: "Do y does como auxiliar y como verbo"
 sidebar_position: 5
 description: Aprende do y does como auxiliares, verbos principales y formas enfáticas, con preguntas, negaciones y ejemplos bilingües.
 ---

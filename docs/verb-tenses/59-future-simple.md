@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, futuro, simple, conjugacion]
-title: "59 · Future Simple — Futuro simple a profundidad"
+title: "Future Simple — Futuro simple a profundidad"
 sidebar_position: 4.1
 description: Aprende will, won't, shall, be going to, predicciones, decisiones, promesas, acuerdos, cláusulas temporales y condiciones.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Comunicación</span><span>Práctica</span>
 </div>
 
-Hablar del futuro no significa utilizar siempre will. Podemos expresar una decisión, una intención previa, una predicción, un horario o una posibilidad mediante distintas estructuras. Esta lección desarrolla el futuro simple con will y explica sus alternativas, ampliando la [introducción al futuro](./32-futuro.md).
+Hablar del futuro no significa utilizar siempre will. Podemos expresar una decisión, una intención previa, una predicción, un horario o una posibilidad mediante distintas estructuras. Esta lección desarrolla el futuro simple con will y explica sus alternativas, ampliando la <Link to="/verb-tenses/futuro">introducción al futuro</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -295,7 +295,7 @@ Estas construcciones no son todas variantes sintácticas de will + V1; son disti
 
 I'm going to meet my tutor next week presenta una intención. I'm meeting my tutor on Monday presenta un acuerdo concreto. The class starts at nine on Monday presenta un horario. Las diferencias pueden solaparse; ninguna estructura garantiza que el acontecimiento se cumpla.
 
-Consulta [Present Simple](./51-present-simple.md) y [Present Continuous](./52-present-continuous.md) para repasar sus usos futuros.
+Consulta <Link to="/verb-tenses/present-simple">Present Simple</Link> y <Link to="/verb-tenses/present-continuous">Present Continuous</Link> para repasar sus usos futuros.
 
 ## Future ability, obligation and possibility
 
@@ -661,10 +661,10 @@ Esta sesión puede sustituir la hora de futuro del <Link to="/study-guide#cronog
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [32 · El futuro en inglés](./32-futuro.md)
-- [51 · Present Simple](./51-present-simple.md)
-- [52 · Present Continuous](./52-present-continuous.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
+- <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [60 · Future Continuous](./60-future-continuous.md)

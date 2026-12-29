@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, presente, perfecto, conjugacion]
-title: "53 · Present Perfect — Presente perfecto a profundidad"
+title: "Present Perfect — Presente perfecto a profundidad"
 sidebar_position: 2.3
 description: Aprende have y has con participio pasado, experiencias, resultados actuales, for, since, already, yet y contrastes con el pasado simple.
 ---
@@ -206,7 +206,7 @@ Travelled/traveled y cancelled/canceled presentan variantes regionales. No todas
 | come | came | come | venir |
 | get | got | got/gotten | obtener, llegar a estar, según sentido |
 
-Read conserva la misma grafía, pero V1 suele pronunciarse /riːd/ y V2/V3 /rɛd/. Gotten es frecuente en inglés estadounidense en ciertos sentidos de get; got es habitual en británico. Have got como expresión de posesión sigue su propio patrón. Consulta los [100 verbos irregulares de la lección 31](./31-pasado.md).
+Read conserva la misma grafía, pero V1 suele pronunciarse /riːd/ y V2/V3 /rɛd/. Gotten es frecuente en inglés estadounidense en ciertos sentidos de get; got es habitual en británico. Have got como expresión de posesión sigue su propio patrón. Consulta los <Link to="/verb-tenses/31-pasado">100 verbos irregulares de la lección 31</Link>.
 
 ### Grupos útiles de memorización
 
@@ -647,9 +647,9 @@ Esta sesión es flexible y puede sustituir parte del cronograma existente.
 ## Temas relacionados
 
 - <Link to="/present-communication/have-has">18 · Have y has</Link>
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [31 · Pasado y verbos irregulares](./31-pasado.md)
-- [51 · Present Simple](./51-present-simple.md)
-- [52 · Present Continuous](./52-present-continuous.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/31-pasado">31 · Pasado y verbos irregulares</Link>
+- <Link to="/verb-tenses/present-simple">51 · Present Simple</Link>
+- <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)

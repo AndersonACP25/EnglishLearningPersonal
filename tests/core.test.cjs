@@ -155,11 +155,14 @@ test('favorites canonicalize routes, persist toggles and notify listeners',()=>{
 test('search plugin supplies a synchronous generated JSON module and indexes real lessons',async()=>{
   const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
   const content=await plugin.loadContent();
-  let route, generated;
-  await plugin.contentLoaded({content,actions:{createData:async(name,value)=>{generated=JSON.parse(value);return '/generated/'+name;},addRoute:value=>{route=value;}}});
+  let route, generated, sidebar;
+  await plugin.contentLoaded({content,actions:{setGlobalData:data=>{sidebar=data;},createData:async(name,value)=>{generated=JSON.parse(value);return '/generated/'+name;},addRoute:value=>{route=value;}}});
+  assert.equal(sidebar.lessonNumbers['/verb-tenses/past-simple'], '55');
+  assert.equal(sidebar.lessonNumbers['/fundamentals/abecedario'], '01');
+  assert.equal(sidebar.lessonNumbers['/vocabulary/age-groups'], '70');
   assert.equal(route.modules.indexData,'/generated/search-index.json');
   const docs=readSearchIndex(generated);
-  assert.ok(docs.length>=69);
+  assert.ok(docs.length>=70);
   assert.ok(searchDocuments(docs,'pronunciacion').length>0);
   assert.ok(searchDocuments(docs,'Present Simple').length>0);
   assert.ok(docs.some(d=>d.route==='/conjugaciones'));
@@ -176,7 +179,7 @@ test('normalization preserves letters and strips only combining accents',()=>{
 test('generated search corpus contains normalized title and content after JSON serialization',async()=>{
   const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
   const corpus=readSearchIndex(JSON.parse(JSON.stringify({version:2,documents:await plugin.loadContent()})));
-  assert.ok(corpus.length>=69);
+  assert.ok(corpus.length>=70);
   for(const d of corpus){
     assert.equal(d.searchTitle, normalizeForTest(d.title));
     assert.equal(d.searchText, normalizeForTest(d.text));
@@ -200,13 +203,14 @@ test('category and native tag filters combine with query without mutating corpus
   assert.equal(filterDocuments(corpus,'','').length,total);
 });
 
-test('all 69 numbered lessons have native taxonomy tags',async()=>{
+test('all 70 numbered lessons have native taxonomy tags',async()=>{
   const corpus=await require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')}).loadContent();
   const lessons=corpus.filter(d=>/(?:^|\/)\d{2}-[^/]+$/.test(d.id));
-  assert.equal(lessons.length,69);
+  assert.equal(lessons.length,70);
   const {tags}=require('../plugins/local-search/taxonomy');
   const native=require('node:fs').readFileSync(path.resolve(__dirname,'../docs/tags.yml'),'utf8');
   for(const d of lessons){
+    assert.doesNotMatch(d.title, /^\d+\s*·/, d.id);
     assert.ok(d.tags.length>=2,d.id);
     for(const t of d.tags){assert.equal(t.label,tags[t.key]);assert.ok(native.includes(t.key+':\n'),t.key);}
   }

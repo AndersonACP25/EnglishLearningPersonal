@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, conjugacion, verbos-irregulares]
-title: "31 · El pasado en inglés"
+title: "El pasado en inglés"
 sidebar_position: 3
 slug: /verb-tenses/31-pasado
 description: Aprende las cuatro formas del pasado, was y were, did, verbos regulares e irregulares, narración y comunicación profesional.
@@ -42,7 +42,7 @@ Para contar hechos terminados usa Past Simple; para describir qué estaba ocurri
 | Past Perfect | I had written a report. | Había escrito un informe. |
 | Past Perfect Continuous | I had been writing a report. | Había estado escribiendo un informe. |
 
-La forma elegida depende del significado, no solamente de cuánto tiempo ha pasado. El perfecto pasado necesita una referencia pasada posterior, aunque esta pueda estar implícita. Consulta el [mapa de tiempos y aspectos](./30-mapa-tiempos.md).
+La forma elegida depende del significado, no solamente de cuánto tiempo ha pasado. El perfecto pasado necesita una referencia pasada posterior, aunque esta pueda estar implícita. Consulta el <Link to="/verb-tenses/mapa-tiempos">mapa de tiempos y aspectos</Link>.
 
 ## Past Simple
 
@@ -475,7 +475,7 @@ No confundas used to + verbo base con be used to + sustantivo o -ing, que expres
 | Did you use Playwright last week? | Have you ever used Playwright? |
 | I lived there for two years. | I've lived here for two years. |
 
-En la última fila, la primera frase presenta una etapa pasada y la segunda puede expresar un estado que continúa. No basta con buscar for: esta expresión funciona con ambos tiempos. Repasa las variantes estadounidenses y británicas en la [lección 30](./30-mapa-tiempos.md).
+En la última fila, la primera frase presenta una etapa pasada y la segunda puede expresar un estado que continúa. No basta con buscar for: esta expresión funciona con ambos tiempos. Repasa las variantes estadounidenses y británicas en la <Link to="/verb-tenses/mapa-tiempos">lección 30</Link>.
 
 ## Storytelling — Narrar acontecimientos
 
@@ -698,5 +698,5 @@ Cuenta qué hiciste ayer durante uno o dos minutos. Incluye cinco verbos irregul
 - <Link to="/present-communication/presente-simple">23 · Presente simple</Link>
 - <Link to="/present-communication/presente-continuo">26 · Presente continuo</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [30 · Mapa de tiempos verbales](./30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
 - [32 · El futuro en inglés](./32-futuro.md)

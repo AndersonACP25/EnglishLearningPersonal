@@ -1,6 +1,6 @@
 ---
 tags: [pronunciacion, fonetica, vocales, listening, practica]
-title: "29 · Vowel combinations within and across words"
+title: "Vowel combinations within and across words"
 sidebar_position: 3
 description: Learn how vowel spellings, word stress and accent affect English pronunciation. Practice IPA, diphthongs, hiatus and linking with listening exercises and a QA dialogue.
 ---

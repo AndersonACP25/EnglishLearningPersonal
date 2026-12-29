@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, ropa, colores]
-title: "42 · Colores, ropa y accesorios"
+title: "Colores, ropa y accesorios"
 sidebar_position: 4
 description: Aprende colores, tonalidades, prendas, accesorios, materiales, tallas y conversaciones para describir y comprar ropa en inglés.
 ---

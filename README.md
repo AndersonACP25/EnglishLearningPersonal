@@ -19,9 +19,9 @@ El contenido original consta de 49 lecciones en siete bloques. La plataforma inc
 | 03 Pronunciación | Fonética, linking y vocales | 2 | 2 |
 | 04 Tiempos verbales | Mapa verbal, doce tiempos especializados y conjugaciones | 3 | 16 |
 | 05 Gramática y estructuras | Preposiciones, preguntas, conectores, formación de palabras y ortografía | 7 | 8 |
-| 06 Vocabulario cotidiano | Situaciones reales, compras, ocupaciones y vocabulario frecuente | 7 | 9 |
+| 06 Vocabulario cotidiano | Situaciones reales, compras, ocupaciones y vocabulario frecuente | 7 | 10 |
 | 07 Inglés profesional | QA Automation, comunicación y práctica integrada | 3 | 3 |
-| **Total** | | **49** | **69** |
+| **Total** | | **49** | **70** |
 
 Consultar [guía de estudio](docs/study-guide.md), [inventario](migration/INVENTORY.md) y [auditoría de migración](migration/AUDIT.md). El PDF original no se publica en el repositorio; el cotejo literal integral sigue pendiente.
 
@@ -48,7 +48,7 @@ Las funcionalidades se describen según el código de esta revisión; su disponi
 
 La primera ampliación desarrolló las 49 lecciones originales, bloque por bloque. Cada tema ampliado incorpora objetivos, definición bilingüe, teoría, ejemplos, errores frecuentes, práctica y resumen según corresponda, sin perder los apuntes originales. La plantilla y estilos compartidos mantienen consistencia visual. Consultar [seguimiento editorial](migration/EXPANSION.md).
 
-La segunda ampliación añade las lecciones 50–69: posesivos, doce tiempos verbales, conjugaciones, Have y To, matemáticas, dinero y compras, patrones ortográficos y ocupaciones. El contenido elaborado suma 69 lecciones (49 originales y 20 nuevas); consultar [segunda ampliación editorial](migration/EXPANSION-2.md) para conocer el estado de CI, revisión y fusión.
+La segunda ampliación añade las lecciones 50–69: posesivos, doce tiempos verbales, conjugaciones, Have y To, matemáticas, dinero y compras, patrones ortográficos y ocupaciones. La lección 70 cubre las categorías de edad. El contenido suma 70 lecciones (49 originales y 21 nuevas). Para más información, consultar [segunda ampliación editorial](migration/EXPANSION-2.md) para conocer el estado de CI, revisión y fusión.
 
 ## Fundamentos de aprendizaje
 
@@ -229,7 +229,7 @@ Repositorio público: no publicar secretos, documentos privados ni información 
 
 ### Navegación y traductor renovados
 
-Los siete índices comparten tarjetas de lecciones con numeración 01–69. El filtro del sidebar busca por nombre o número, sin sustituir el buscador de contenido completo. El buscador admite formatos de carga del índice y consulta metadatos de rutas de Docusaurus. El traductor utiliza dos paneles, intercambio de idiomas, audio y copia; conserva los proveedores originales y el envío explícito con Traducir para evitar consultas externas por cada pulsación. El límite se mide en bytes UTF-8. Validar funcionalmente en PC, móvil y modo oscuro tras publicar.
+Los siete índices comparten tarjetas de lecciones con títulos sin prefijo numérico. El filtro del sidebar busca por nombre o número, sin sustituir el buscador de contenido completo. El buscador admite formatos de carga del índice y consulta metadatos de rutas de Docusaurus. El traductor utiliza dos paneles, intercambio de idiomas, audio y copia; conserva los proveedores originales y el envío explícito con Traducir para evitar consultas externas por cada pulsación. El límite se mide en bytes UTF-8. Validar funcionalmente en PC, móvil y modo oscuro tras publicar.
 
 ## Cypress E2E
 
@@ -239,11 +239,11 @@ Instalación reproducible: `npm ci` y `npm ci --prefix e2e`. Ambos lockfiles est
 
 ## Presentación y descubrimiento
 
-El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, categoría y etiqueta. Las 69 lecciones se clasifican por temas, no por niveles MCER arbitrarios. La lección 51 incluye una comparación con Tabs nativos; se conservan sus tablas. La fecha de última actualización se obtiene del historial Git (requiere historial disponible en el entorno de compilación). La portada tiene descripción SEO y se genera un sitemap con el preset clásico; se mantiene la imagen social existente. No se requieren dependencias adicionales.
+El sitio utiliza etiquetas nativas de Docusaurus y filtros combinados de texto, categoría y etiqueta. Las 70 lecciones se clasifican por temas, no por niveles MCER arbitrarios. La lección 51 incluye una comparación con Tabs nativos; se conservan sus tablas. La fecha de última actualización se obtiene del historial Git (requiere historial disponible en el entorno de compilación). La portada tiene descripción SEO y se genera un sitemap con el preset clásico; se mantiene la imagen social existente. No se requieren dependencias adicionales.
 
 ## Internacionalización progresiva
 
-Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, pie de página, portada, presentación, guía de estudio, novedades y las ocho interfaces interactivas cuentan con traducción inglesa. Las traducciones completas de las 69 lecciones se incorporan progresivamente; las pendientes conservan las explicaciones originales. Los datos educativos bilingües se conservan. El catálogo de etiquetas mantiene sus claves y rutas. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
+Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/`. Se usa el selector nativo y los catálogos `i18n/en/`. La navegación, pie de página, portada, presentación, guía de estudio, novedades y las ocho interfaces interactivas cuentan con traducción inglesa. Las traducciones completas de las 70 lecciones se incorporan progresivamente; las pendientes conservan las explicaciones originales. Los datos educativos bilingües se conservan. El catálogo de etiquetas mantiene sus claves y rutas. `npm run start -- --locale en` inicia el entorno inglés; `npm run build` compila ambos idiomas. No se duplican las fuentes de flashcards ni los datos de estudio.
 
 ## Resaltados de lectura
 

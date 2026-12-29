@@ -2,6 +2,9 @@
 sidebar_position: 1
 title: Ejercicios
 ---
+
+import Link from '@docusaurus/Link';
+
 # Práctica
 
 Consulta la [práctica integrada y rutina de estudio](../professional-english/49-practica-integrada.md), que reúne los ejercicios del manual. 
@@ -22,4 +25,4 @@ Las actividades escritas de las lecciones incluyen soluciones para la autoevalua
 
 - [Favoritos](/favoritos): consulta las lecciones, palabras y verbos que hayas guardado.
 
-- [Comparador de conjugaciones](../verb-tenses/63-conjugaciones.mdx): compara las doce formas verbales por verbo, pronombre y tipo de oración.
+- <Link to="/conjugaciones">Comparador de conjugaciones</Link>: compara las doce formas verbales por verbo, pronombre y tipo de oración.

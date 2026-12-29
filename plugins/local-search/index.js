@@ -55,6 +55,13 @@ module.exports = function localSearchPlugin(context) {
     async contentLoaded({content, actions}) {
       const index = await actions.createData('search-index.json', JSON.stringify({version: 3, documents: content}));
       const base = context.baseUrl || '/';
+      // Use the source filename even for localized titles and custom slugs.
+      const lessonNumbers = {};
+      for (const {id, route} of content) {
+        const number = path.posix.basename(id).match(/^(\d+)-/)?.[1];
+        if (number) lessonNumbers[base + route.slice(1)] = number;
+      }
+      actions.setGlobalData({lessonNumbers});
       actions.addRoute({path: base + 'buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
     }
   };

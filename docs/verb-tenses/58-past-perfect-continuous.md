@@ -1,6 +1,6 @@
 ---
 tags: [tiempos-verbales, pasado, perfecto, continuo, conjugacion]
-title: "58 · Past Perfect Continuous — Pasado perfecto continuo a profundidad"
+title: "Past Perfect Continuous — Pasado perfecto continuo a profundidad"
 sidebar_position: 3.4
 description: Aprende had been y -ing, duración anterior, actividades recientes respecto al pasado, marcadores, contrastes y repaso de los cuatro tiempos del pasado.
 ---
@@ -11,7 +11,7 @@ import Link from '@docusaurus/Link';
   <span>Past Tenses</span><span>Teoría bilingüe</span><span>Duración</span><span>Práctica integradora</span>
 </div>
 
-El pasado perfecto continuo permite mirar hacia atrás desde un momento pasado y destacar una actividad que se había estado desarrollando. En español puede traducirse como «había estado trabajando», «llevaba trabajando» o «hacía dos horas que trabajaba». Continúa las lecciones de [Past Continuous](./56-past-continuous.md) y [Past Perfect](./57-past-perfect.md).
+El pasado perfecto continuo permite mirar hacia atrás desde un momento pasado y destacar una actividad que se había estado desarrollando. En español puede traducirse como «había estado trabajando», «llevaba trabajando» o «hacía dos horas que trabajaba». Continúa las lecciones de <Link to="/verb-tenses/past-continuous">Past Continuous</Link> y <Link to="/verb-tenses/past-perfect">Past Perfect</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -195,7 +195,7 @@ La duración explícita no es obligatoria cuando la referencia está clara.
 | panic | panicking | He'd been panicking. |
 | travel | traveling / travelling | They'd been traveling. |
 
-La forma -ing se construye igual que en el presente continuo: e muda, ie, duplicación, final ic y variantes regionales. Consulta las reglas completas en [52 · Present Continuous](./52-present-continuous.md).
+La forma -ing se construye igual que en el presente continuo: e muda, ie, duplicación, final ic y variantes regionales. Consulta las reglas completas en <Link to="/verb-tenses/present-continuous">52 · Present Continuous</Link>.
 
 ## Time markers — Marcadores temporales
 
@@ -633,11 +633,11 @@ Esta propuesta puede sustituir la hora de pasado del <Link to="/study-guide#cron
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [31 · El pasado en inglés y 100 verbos irregulares](./31-pasado.md)
-- [54 · Present Perfect Continuous](./54-present-perfect-continuous.md)
-- [55 · Past Simple](./55-past-simple.md)
-- [56 · Past Continuous](./56-past-continuous.md)
-- [57 · Past Perfect](./57-past-perfect.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
+- <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
+- <Link to="/verb-tenses/past-simple">55 · Past Simple</Link>
+- <Link to="/verb-tenses/past-continuous">56 · Past Continuous</Link>
+- <Link to="/verb-tenses/past-perfect">57 · Past Perfect</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [Índice de tiempos verbales](./index.md)

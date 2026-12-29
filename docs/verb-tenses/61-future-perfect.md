@@ -1,15 +1,17 @@
 ---
 tags: [tiempos-verbales, futuro, perfecto, conjugacion]
-title: "61 · Future Perfect — Futuro perfecto a profundidad"
+title: "Future Perfect — Futuro perfecto a profundidad"
 sidebar_position: 4.3
 description: Aprende will have y el participio pasado, resultados previstos, plazos, by y until, duración, voz pasiva y contrastes temporales.
 ---
+
+import Link from '@docusaurus/Link';
 
 <div className="elp-lesson-tags">
   <span>Future Tenses</span><span>Teoría bilingüe</span><span>Plazos y resultados</span><span>Práctica</span>
 </div>
 
-El futuro perfecto nos permite mirar retrospectivamente desde un momento futuro. En vez de indicar solamente qué haremos mañana, podemos expresar qué esperamos haber hecho para cierta hora, qué experiencias habremos acumulado o cuánto tiempo habrá durado un estado. Esta lección amplía [Future Simple](./59-future-simple.md) y [Future Continuous](./60-future-continuous.md).
+El futuro perfecto nos permite mirar retrospectivamente desde un momento futuro. En vez de indicar solamente qué haremos mañana, podemos expresar qué esperamos haber hecho para cierta hora, qué experiencias habremos acumulado o cuánto tiempo habrá durado un estado. Esta lección amplía <Link to="/verb-tenses/future-simple">Future Simple</Link> y <Link to="/verb-tenses/future-continuous">Future Continuous</Link>.
 
 ## Objetivos de aprendizaje
 
@@ -170,7 +172,7 @@ La subordinada conserva el orden declarativo. No inviertas nuevamente will y suj
 
 ## Past participle — Participio pasado
 
-El futuro perfecto utiliza las mismas formas V3 que el presente perfecto y el pasado perfecto. Repasa [Present Perfect](./53-present-perfect.md), [Past Perfect](./57-past-perfect.md) y la tabla de [100 verbos irregulares](./31-pasado.md).
+El futuro perfecto utiliza las mismas formas V3 que el presente perfecto y el pasado perfecto. Repasa <Link to="/verb-tenses/present-perfect">Present Perfect</Link>, <Link to="/verb-tenses/past-perfect">Past Perfect</Link> y la tabla de <Link to="/verb-tenses/31-pasado">100 verbos irregulares</Link>.
 
 ### Regular verbs — Verbos regulares
 
@@ -185,7 +187,7 @@ El futuro perfecto utiliza las mismas formas V3 que el presente perfecto y el pa
 | Acento inicial: no duplicar | open | opened | She'll have opened the store. |
 | Final ic | panic | panicked | He'll have panicked by then, if the prediction is correct. |
 
-Las reglas de formación son independientes del tiempo perfecto. En verbos regulares, V2 y V3 normalmente coinciden. Consulta [Past Simple](./55-past-simple.md) para ampliar la ortografía y las variantes regionales.
+Las reglas de formación son independientes del tiempo perfecto. En verbos regulares, V2 y V3 normalmente coinciden. Consulta <Link to="/verb-tenses/past-simple">Past Simple</Link> para ampliar la ortografía y las variantes regionales.
 
 ### Irregular verbs — Verbos irregulares
 
@@ -656,12 +658,12 @@ Esta sesión puede sustituir parte del cronograma existente de futuro. No añade
 
 ## Temas relacionados
 
-- [30 · Mapa de tiempos](./30-mapa-tiempos.md)
-- [31 · El pasado en inglés y 100 verbos irregulares](./31-pasado.md)
-- [32 · El futuro en inglés](./32-futuro.md)
-- [53 · Present Perfect](./53-present-perfect.md)
-- [57 · Past Perfect](./57-past-perfect.md)
-- [59 · Future Simple](./59-future-simple.md)
-- [60 · Future Continuous](./60-future-continuous.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
+- <Link to="/verb-tenses/31-pasado">31 · El pasado en inglés y 100 verbos irregulares</Link>
+- <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
+- <Link to="/verb-tenses/present-perfect">53 · Present Perfect</Link>
+- <Link to="/verb-tenses/past-perfect">57 · Past Perfect</Link>
+- <Link to="/verb-tenses/future-simple">59 · Future Simple</Link>
+- <Link to="/verb-tenses/future-continuous">60 · Future Continuous</Link>
 - [47 · QA Automation](../professional-english/47-qa-automation.md)
 - [62 · Future Perfect Continuous](./62-future-perfect-continuous.md)

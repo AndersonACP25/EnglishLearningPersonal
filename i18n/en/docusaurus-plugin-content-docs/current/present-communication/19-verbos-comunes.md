@@ -1,6 +1,6 @@
 ---
 tags: [conjugacion, vocabulario, presente]
-title: "19 · Common verbs and third person"
+title: "Common verbs and third person"
 sidebar_position: 3
 description: Learn common verbs, third-person singular present forms, endings, pronunciation, patterns and everyday and professional uses.
 ---

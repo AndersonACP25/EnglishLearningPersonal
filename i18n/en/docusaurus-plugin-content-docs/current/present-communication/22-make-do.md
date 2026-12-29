@@ -1,6 +1,6 @@
 ---
 tags: [vocabulario, conjugacion, comunicacion]
-title: "22 · Make vs. Do"
+title: "Make vs. Do"
 sidebar_position: 6
 description: Distinguish make and do through collocations, grammatical structures, everyday situations and professional examples.
 ---

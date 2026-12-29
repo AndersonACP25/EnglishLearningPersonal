@@ -1,6 +1,6 @@
 ---
 tags: [ingles-profesional, qa, vocabulario]
-title: "47 · Vocabulario de QA Automation"
+title: "Vocabulario de QA Automation"
 sidebar_position: 2
 description: Inglés técnico para QA manual y automatización, pruebas de interfaz y API, defectos, CI/CD, reuniones, documentación y entrevistas.
 ---
@@ -606,7 +606,7 @@ Traducción: Se informa de una actualización ficticia de pruebas automatizadas,
 | future with will | I'll retest the fix tomorrow. | Volveré a probar la corrección mañana. |
 | going to | We're going to update the test suite. | Vamos a actualizar la suite. |
 
-No utilices present perfect con yesterday como marcador de un tiempo pasado terminado en el modelo estándar. Repasa las lecciones de [tiempos verbales](../verb-tenses/index.md).
+No utilices present perfect con yesterday como marcador de un tiempo pasado terminado en el modelo estándar. Repasa las lecciones de <Link to="/verb-tenses">tiempos verbales</Link>.
 
 ### Active and passive voice — Voz activa y pasiva
 
@@ -823,7 +823,7 @@ No compartas datos internos, credenciales, clientes reales ni evidencias confide
 
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos verbales</Link>
 - [34 · Conectores](../grammar/34-connectors.md)
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
 - [36 · WH Questions](../grammar/36-wh-questions.md)

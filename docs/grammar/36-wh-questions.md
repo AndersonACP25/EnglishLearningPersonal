@@ -1,6 +1,6 @@
 ---
 tags: [gramatica, preguntas, comunicacion]
-title: "36 · WH questions y contracciones"
+title: "WH questions y contracciones"
 sidebar_position: 5
 description: Aprende preguntas WH, auxiliares, sujeto y objeto, preguntas indirectas, combinaciones de How, contracciones y conversaciones profesionales.
 ---
@@ -172,7 +172,7 @@ What pregunta de manera abierta; which selecciona entre un conjunto: What music 
 
 En preguntas que no solicitan el sujeto, el primer auxiliar normalmente precede al sujeto. Los demás auxiliares conservan su orden: How long has she been working? No se añade do a una estructura que ya utiliza be auxiliar, have auxiliar o un modal.
 
-Con have como verbo léxico, Do you have...? es habitual; Have you got...? es otra construcción. Repasa <Link to="/present-communication/have-has">Have y has</Link> y [Mapa de tiempos](../verb-tenses/30-mapa-tiempos.md).
+Con have como verbo léxico, Do you have...? es habitual; Have you got...? es otra construcción. Repasa <Link to="/present-communication/have-has">Have y has</Link> y <Link to="/verb-tenses/mapa-tiempos">Mapa de tiempos</Link>.
 
 ### Subject questions vs. object questions
 
@@ -579,6 +579,6 @@ Simula una conversación de cinco minutos. Prepara ocho preguntas variadas y al 
 - <Link to="/present-communication/do-does">21 · Do y does</Link>
 - <Link to="/present-communication/adverbios-percepcion">27 · Adverbios y percepción</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [30 · Mapa de tiempos verbales](../verb-tenses/30-mapa-tiempos.md)
+- <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos verbales</Link>
 - [33 · Preposiciones](./33-preposiciones.md)
 - [35 · Sentence patterns](./35-sentence-patterns.md)
