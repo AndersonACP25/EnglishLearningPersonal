@@ -47,11 +47,11 @@ Las cuatro formas del presente ya disponen de lecciones especializadas. Completa
 - <Link to="/verb-tenses/past-simple">Past Simple — Pasado simple a profundidad</Link>
 - <Link to="/verb-tenses/past-continuous">Past Continuous — Pasado continuo a profundidad</Link>
 - <Link to="/verb-tenses/past-perfect">Past Perfect — Pasado perfecto a profundidad</Link>
-- [Past Perfect Continuous — Pasado perfecto continuo a profundidad](./58-past-perfect-continuous.md)
+- <Link to="/verb-tenses/past-perfect-continuous">Past Perfect Continuous — Pasado perfecto continuo a profundidad</Link>
 
 </div>
 
-Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa el [repaso integrador del pasado](./58-past-perfect-continuous.md#past-tenses--repaso-integrador). Las páginas originales se conservan.
+Las cuatro formas del pasado ya disponen de lecciones especializadas. Completa el <Link to="/verb-tenses/past-perfect-continuous#past-tenses--repaso-integrador">repaso integrador del pasado</Link>. Las páginas originales se conservan.
 
 ## Future Tenses — Lecciones especializadas
 

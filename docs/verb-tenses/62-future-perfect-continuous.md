@@ -680,7 +680,7 @@ Utiliza esta tabla como referencia rápida después de estudiar cada lección es
 | <Link to="/verb-tenses/past-simple">Past Simple</Link> | S + V2 | I studied yesterday. | Estudié ayer. |
 | <Link to="/verb-tenses/past-continuous">Past Continuous</Link> | S + was/were + V-ing | I was studying at nine. | Estaba estudiando a las nueve. |
 | <Link to="/verb-tenses/past-perfect">Past Perfect</Link> | S + had + V3 | I'd completed two lessons by nine. | Había completado dos lecciones para las nueve. |
-| [Past Perfect Continuous](./58-past-perfect-continuous.md) | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |
+| <Link to="/verb-tenses/past-perfect-continuous">Past Perfect Continuous</Link> | S + had + been + V-ing | I'd been studying for an hour by nine. | Llevaba una hora estudiando para las nueve. |
 | [Future Simple](./59-future-simple.md) | S + will + V1 | I'll study tomorrow. | Estudiaré mañana. |
 | [Future Continuous](./60-future-continuous.md) | S + will + be + V-ing | I'll be studying at nine. | Estaré estudiando a las nueve. |
 | [Future Perfect](./61-future-perfect.md) | S + will + have + V3 | I'll have completed two lessons by nine. | Habré completado dos lecciones para las nueve. |
@@ -783,7 +783,7 @@ El checklist orienta la práctica y no certifica un nivel de inglés. Prioriza l
 - <Link to="/verb-tenses/31-pasado">31 · Pasado y 100 verbos irregulares</Link>
 - <Link to="/verb-tenses/futuro">32 · El futuro en inglés</Link>
 - <Link to="/verb-tenses/present-perfect-continuous">54 · Present Perfect Continuous</Link>
-- [58 · Past Perfect Continuous](./58-past-perfect-continuous.md)
+- <Link to="/verb-tenses/past-perfect-continuous">58 · Past Perfect Continuous</Link>
 - [59 · Future Simple](./59-future-simple.md)
 - [60 · Future Continuous](./60-future-continuous.md)
 - [61 · Future Perfect](./61-future-perfect.md)

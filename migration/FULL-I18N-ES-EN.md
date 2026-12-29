@@ -7,7 +7,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Fundamentos | 19/19 |
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 2/2 |
-| Tiempos verbales | 10/16 |
+| Tiempos verbales | 11/16 |
 | Gramática y estructuras | 0/8 |
 | Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
@@ -33,6 +33,8 @@ Tiempos verbales — Lección 56: Past Continuous. 45 ejercicios y ocho referenc
 Tiempos verbales — Lección 57: Past Perfect. 45 ejercicios y seis referencias entrantes en cuatro documentos. CI #250 aprobado.
 
 Lección 70 disponible en español e inglés. Mantener el número en el archivo y omitirlo en el título visible.
+
+Tiempos verbales — Lección 58: Past Perfect Continuous. 45 ejercicios y 15 actividades de repaso. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
