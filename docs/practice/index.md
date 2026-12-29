@@ -4,6 +4,7 @@ title: Ejercicios
 ---
 
 import Link from '@docusaurus/Link';
+
 # Práctica
 
 Consulta la [práctica integrada y rutina de estudio](../professional-english/49-practica-integrada.md), que reúne los ejercicios del manual. 
