@@ -687,7 +687,7 @@ Identifica diez materiales de estudio, cinco acciones académicas y cinco expres
 - <Link to="/present-communication/imperativo">20 · Imperativo</Link>
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
-- [34 · Conectores](../grammar/34-connectors.md)
+- <Link to="/grammar/connectors">34 · Conectores</Link>
 - [35 · Sentence patterns](../grammar/35-sentence-patterns.md)
 - [36 · WH Questions](../grammar/36-wh-questions.md)
 - [37 · Modal verbs](../grammar/37-modal-verbs.md)

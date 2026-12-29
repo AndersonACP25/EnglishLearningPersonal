@@ -602,7 +602,7 @@ Esta autoevaluación orienta tu práctica y no certifica un nivel. Utiliza el [l
 
 - <Link to="/pronunciation/pronunciacion-linking">28 · Pronunciación y linking</Link>
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
-- [34 · Conectores](./34-connectors.md)
+- <Link to="/grammar/connectors">34 · Conectores</Link>
 - [35 · Sentence patterns](./35-sentence-patterns.md)
 - [36 · WH Questions](./36-wh-questions.md)
 - [37 · Modal verbs](./37-modal-verbs.md)

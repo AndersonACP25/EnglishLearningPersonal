@@ -620,7 +620,7 @@ Dibuja un barrio ficticio con seis establecimientos y una parada de transporte. 
 - <Link to="/present-communication/rutinas">24 · Rutinas</Link>
 - <Link to="/present-communication/get-phrasal-verbs">25 · Get y phrasal verbs</Link>
 - <Link to="/grammar/preposiciones">33 · Preposiciones</Link>
-- [34 · Conectores](../grammar/34-connectors.md)
+- <Link to="/grammar/connectors">34 · Conectores</Link>
 - [36 · WH Questions](../grammar/36-wh-questions.md)
 - [43 · La casa](./43-casa.md)
 - [46 · 100 palabras en inglés](./46-100-palabras.md)

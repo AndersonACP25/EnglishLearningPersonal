@@ -533,6 +533,6 @@ Describe cinco habilidades actuales, tres recomendaciones y dos obligaciones fic
 - <Link to="/verb-tenses/mapa-tiempos">30 · Mapa de tiempos</Link>
 - <Link to="/verb-tenses/31-pasado">31 · Pasado</Link>
 - <Link to="/verb-tenses/futuro">32 · Futuro</Link>
-- [34 · Conectores](./34-connectors.md)
+- <Link to="/grammar/connectors">34 · Conectores</Link>
 - [35 · Sentence patterns](./35-sentence-patterns.md)
 - [36 · WH questions](./36-wh-questions.md)

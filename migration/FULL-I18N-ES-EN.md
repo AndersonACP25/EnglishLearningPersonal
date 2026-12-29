@@ -8,7 +8,7 @@ Alcance: español e inglés solamente. Traducciones nativas versionadas, sin API
 | Presente y comunicación | 12/12 |
 | Fonética y pronunciación | 2/2 |
 | Tiempos verbales | 16/16 |
-| Gramática y estructuras | 1/8 |
+| Gramática y estructuras | 2/8 |
 | Vocabulario cotidiano | 1/10 |
 | Inglés profesional | 0/3 |
 
@@ -46,7 +46,9 @@ Tiempos verbales — Lección 62: Future Perfect Continuous. 45 ejercicios, 15 a
 
 Tiempos verbales — Lección 63: Conjugaciones y formas verbales. 50 ejercicios y comparador interactivo. Índice del bloque traducido. 16/16, integrado en qa-env mediante el PR #30.
 
-Gramática y estructuras — Lección 33: Prepositions of place, time and movement. 40 ejercicios con respuestas, 22 tablas y un escenario de QA. Se adaptan 12 enlaces. CI pendiente.
+Gramática y estructuras — Lección 33: Prepositions of place, time and movement. 40 ejercicios con respuestas, 22 tablas y un escenario de QA. Se adaptan 12 enlaces. CI #261 aprobado.
+
+Gramática y estructuras — Lección 34: English connectors and linking words. 40 ejercicios con respuestas, 22 tablas y ejemplos de criterios de aceptación y reportes de QA. Se adaptan nueve enlaces. CI pendiente.
 
 Lote 1: abecedario (01), títulos y contenido localizado, buscador con lectura del documento localizado y fallback al original. Pendiente traducción de índices de sección cuando sus lecciones estén completas, revisión de enlaces y anclas, modo de estudio en inglés, búsqueda/favoritos, regresión offline y QA. Las definiciones bilingües, ejemplos, equivalencias y aproximaciones de pronunciación se conservan intencionalmente.
 
