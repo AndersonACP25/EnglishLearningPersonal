@@ -1,0 +1,171 @@
+/* Docusaurus 3.10: scope the layout to documentation tags, excluding blog tags. */
+:is(.docs-tags-list-page, .docs-tags-doc-list-page) main.col {
+  --tag-line: var(--ifm-color-emphasis-300);
+  --tag-tint: color-mix(in srgb, var(--ifm-color-primary) 10%, var(--ifm-background-surface-color));
+  flex: 0 1 66rem;
+  max-width: 100%;
+  min-width: 0;
+  margin-inline: auto;
+  overflow-wrap: anywhere;
+}
+
+.docs-tags-list-page main > h1,
+.docs-tags-doc-list-page main > header {
+  background: radial-gradient(circle at 95% 0%, var(--tag-tint), transparent 55%), var(--learning-surface);
+  border: 1px solid var(--tag-line);
+  border-radius: 1.25rem;
+  padding: clamp(1.25rem, 4vw, 2.5rem);
+}
+
+:is(.docs-tags-list-page, .docs-tags-doc-list-page) main h1 {
+  font-size: clamp(1.75rem, 4vw, 2.6rem);
+  letter-spacing: -.035em;
+  line-height: 1.16;
+  text-wrap: balance;
+}
+
+.docs-tags-list-page main > h1::before {
+  content: '#';
+  color: var(--ifm-color-primary);
+  margin-inline-end: .35em;
+}
+
+.docs-tags-doc-list-page main header > a {
+  display: inline-flex;
+  align-items: center;
+  gap: .6rem;
+  min-height: 44px;
+  padding: .45rem 1rem;
+  border-radius: 2rem;
+  background: var(--ifm-background-surface-color);
+  border: 1px solid var(--tag-line);
+  font-weight: 650;
+}
+
+.docs-tags-doc-list-page main header > a::before {
+  content: '←';
+}
+
+:is(.docs-tags-list-page, .docs-tags-doc-list-page) main > section {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 23rem), 1fr));
+}
+
+:is(.docs-tags-list-page, .docs-tags-doc-list-page) main section > article {
+  position: relative;
+  min-width: 0;
+  margin-block: 0 !important; /* Override Infima margin-vert--lg. */
+  border: 1px solid var(--tag-line);
+  border-radius: 1rem;
+  padding: clamp(1rem, 2.5vw, 1.5rem);
+  background: var(--ifm-background-surface-color);
+  box-shadow: 0 4px 14px rgb(10 42 80 / 5%);
+}
+
+.docs-tags-list-page main article > hr,
+.docs-tags-list-page main a[rel="tag"]::before,
+.docs-tags-list-page main a[rel="tag"]::after {
+  display: none;
+}
+
+.docs-tags-list-page main article h2 {
+  color: var(--ifm-color-primary);
+  font-size: 1.3rem;
+  margin-bottom: .8rem;
+}
+
+.docs-tags-list-page main article ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .6rem;
+  margin: 0;
+  list-style: none;
+}
+
+.docs-tags-list-page main article li {
+  margin: 0;
+  max-width: 100%;
+}
+
+.docs-tags-list-page main a[rel="tag"] {
+  display: flex;
+  align-items: center;
+  min-height: 44px;
+  gap: .6rem;
+  padding: .4rem .55rem .4rem .9rem;
+  background: var(--learning-surface);
+  border: 1px solid transparent;
+  border-radius: .8rem;
+  color: var(--ifm-font-color-base);
+  font-size: .95rem;
+  font-weight: 600;
+}
+
+.docs-tags-list-page main a[rel="tag"] span {
+  margin: 0;
+  padding: .18rem .45rem;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-color-primary);
+  border-radius: .5rem;
+  font-size: .8rem;
+  font-variant-numeric: tabular-nums;
+}
+
+.docs-tags-doc-list-page main article h2 {
+  margin: 0;
+  padding-inline-end: 2.8rem;
+  font-size: 1.25rem;
+  line-height: 1.35;
+  letter-spacing: -.015em;
+}
+
+.docs-tags-doc-list-page main article p {
+  margin: .85rem 0 0;
+  color: var(--ifm-color-emphasis-800);
+  line-height: 1.6;
+}
+
+/* Extend the existing lesson link without adding a second tab stop. */
+.docs-tags-doc-list-page main article > a::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 1rem;
+}
+
+.docs-tags-doc-list-page main article > a::before {
+  content: '→';
+  float: right;
+  display: grid;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  background: var(--tag-tint);
+  border-radius: 50%;
+  font-size: 1.2rem;
+}
+
+.docs-tags-doc-list-page main article:is(:hover, :focus-within),
+.docs-tags-list-page main a[rel="tag"]:is(:hover, :focus-visible),
+.docs-tags-doc-list-page main header > a:is(:hover, :focus-visible) {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 6px 20px rgb(10 42 80 / 10%);
+}
+
+.docs-tags-doc-list-page main article > a:focus-visible::after,
+.docs-tags-list-page main a[rel="tag"]:focus-visible,
+.docs-tags-doc-list-page main header > a:focus-visible {
+  outline: 3px solid var(--ifm-color-primary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .docs-tags-doc-list-page main article,
+  .docs-tags-list-page main a[rel="tag"] {
+    transition: border-color .16s, box-shadow .16s;
+  }
+}
+
+.docs-tags-doc-list-page main > header { margin-bottom: 1.25rem !important; }
+:is(.docs-tags-list-page, .docs-tags-doc-list-page) main > section { margin-top: 1.25rem !important; }

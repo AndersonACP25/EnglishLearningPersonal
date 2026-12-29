@@ -1,3 +1,5 @@
+@import './tags.css';
+
 :root {
   --doc-sidebar-width: 300px;
   --ifm-color-primary: #0866ad;
