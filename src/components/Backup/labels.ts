@@ -1,0 +1,28 @@
+import {translate} from '@docusaurus/Translate';
+
+export const labels = {
+  title: translate({id: 'backup.title', message: 'Respaldos JSON'}),
+  intro: translate({id: 'backup.intro', message: 'Exporta tus notas, avance, actividad y meta semanal. El archivo contiene texto sin cifrar. Guárdalo en un lugar privado.'}),
+  download: translate({id: 'backup.download', message: 'Descargar respaldo'}),
+  upload: translate({id: 'backup.upload', message: 'Seleccionar respaldo'}),
+  review: translate({id: 'backup.review', message: 'Revisar importación'}),
+  notes: translate({id: 'backup.notes', message: 'Nota'}),
+  progress: translate({id: 'backup.progress', message: 'Estado'}),
+  activity: translate({id: 'backup.activity', message: 'Actividad'}),
+  goal: translate({id: 'backup.goal', message: 'Meta semanal'}),
+  add: translate({id: 'backup.add', message: 'Agregar'}),
+  replace: translate({id: 'backup.replace', message: 'Reemplazar'}),
+  same: translate({id: 'backup.same', message: 'Sin cambios'}),
+  keep: translate({id: 'backup.keep', message: 'Conservar'}),
+  overwrite: translate({id: 'backup.overwrite', message: 'Reemplazar los registros locales en conflicto'}),
+  help: translate({id: 'backup.help', message: 'Los registros ausentes del archivo se conservan. Al reemplazar, se sobrescribe el registro completo de cada lección indicada, sin sumar tiempos. Descarga una copia local antes de reemplazar.'}),
+  apply: translate({id: 'backup.apply', message: 'Confirmar importación'}),
+  cancel: translate({id: 'backup.cancel', message: 'Cancelar'}),
+  invalid: translate({id: 'backup.invalid', message: 'No se pudo leer el respaldo. Comprueba el formato, el almacenamiento y el límite de 16 MB.'}),
+  failed: translate({id: 'backup.failed', message: 'No se pudo guardar. Revisa el espacio disponible.'}),
+  partial: translate({id: 'backup.partial', message: 'Restauración incompleta. Revisa tus datos antes de volver a importar.'}),
+  stale: translate({id: 'backup.stale', message: 'Los datos cambiaron. Vuelve a seleccionar el archivo.'}),
+  saved: translate({id: 'backup.saved', message: 'Importación completada.'}),
+  exportError: translate({id: 'backup.exportError', message: 'No se pudo crear un respaldo válido. Revisa los datos locales y su tamaño.'}),
+  empty: translate({id: 'backup.empty', message: 'Todavía no hay datos de estudio para exportar.'}),
+};

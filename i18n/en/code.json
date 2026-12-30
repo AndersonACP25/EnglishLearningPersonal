@@ -1216,5 +1216,224 @@
   },
   "search.suggestions.other": {
     "message": "Explore {count} documents or try a search:"
+  },
+  "progress.title": {
+    "message": "My progress"
+  },
+  "progress.pending": {
+    "message": "Not started"
+  },
+  "progress.active": {
+    "message": "In progress"
+  },
+  "progress.done": {
+    "message": "Completed"
+  },
+  "progress.status": {
+    "message": "Lesson status"
+  },
+  "progress.warning": {
+    "message": "Some progress could not be read or saved in this browser."
+  },
+  "progress.info": {
+    "message": "Progress is stored only in this browser. Clearing browser data will erase it."
+  },
+  "progress.resume": {
+    "message": "Resume"
+  },
+  "progress.start": {
+    "message": "Start"
+  },
+  "progress.next": {
+    "message": "Next up"
+  },
+  "progress.all": {
+    "message": "All"
+  },
+  "progress.filter": {
+    "message": "Filter by status"
+  },
+  "progress.complete": {
+    "message": "You completed every lesson!"
+  },
+  "progress.empty": {
+    "message": "No lessons match this status."
+  },
+  "progress.help": {
+    "message": "Set the status in each lesson. Only completed lessons count toward your percentage."
+  },
+  "progress.loading": {
+    "message": "Loading progress…"
+  },
+  "progress.overview": {
+    "message": "Overall progress"
+  },
+  "progress.today": {
+    "message": "Today"
+  },
+  "progress.totalTime": {
+    "message": "Total time"
+  },
+  "progress.recent": {
+    "message": "Recently visited lessons"
+  },
+  "progress.timing": {
+    "message": "Estimated time in hours, minutes and seconds. Tracking pauses when you leave the window or after two minutes of inactivity."
+  },
+  "progress.none": {
+    "message": "Open a lesson to start your history."
+  },
+  "progress.lastVisit": {
+    "message": "Last visit"
+  },
+  "progress.weekly": {
+    "message": "Weekly goal"
+  },
+  "progress.weekHelp": {
+    "message": "Monday through Sunday. Study for one minute a day to keep your streak."
+  },
+  "progress.streak": {
+    "message": "Current streak"
+  },
+  "progress.best": {
+    "message": "Longest streak"
+  },
+  "progress.reached": {
+    "message": "Weekly goal reached!"
+  },
+  "progress.days.one": {
+    "message": "1 day"
+  },
+  "progress.days.other": {
+    "message": "{count} days"
+  },
+  "notebook.title": {
+    "message": "My notebook"
+  },
+  "notebook.notes": {
+    "message": "My notes"
+  },
+  "notebook.prompt": {
+    "message": "Write your notes, questions or examples…"
+  },
+  "notebook.local": {
+    "message": "Autosaved only in this browser. Clearing site data deletes your notes."
+  },
+  "notebook.updated": {
+    "message": "Last edited"
+  },
+  "notebook.saved": {
+    "message": "Saved"
+  },
+  "notebook.error": {
+    "message": "Could not read or save this note. Copy your text before leaving."
+  },
+  "notebook.readError": {
+    "message": "Some notes could not be loaded."
+  },
+  "notebook.conflict": {
+    "message": "This note changed in another tab. Copy your draft before reloading."
+  },
+  "notebook.remove": {
+    "message": "Delete note"
+  },
+  "notebook.confirm": {
+    "message": "Delete this note in both languages?"
+  },
+  "notebook.search": {
+    "message": "Search by lesson or content"
+  },
+  "notebook.empty": {
+    "message": "Open a lesson and use “My notes” to write your first note."
+  },
+  "notebook.nothing": {
+    "message": "No notes match your search."
+  },
+  "notebook.explore": {
+    "message": "View my lessons"
+  },
+  "notebook.edit": {
+    "message": "Edit in lesson"
+  },
+  "notebook.loading": {
+    "message": "Loading notes…"
+  },
+  "notebook.draft": {
+    "message": "Empty draft. The previous note stays saved until you select Delete note."
+  },
+  "notebook.deleted": {
+    "message": "Note deleted"
+  },
+  "backup.title": {
+    "message": "JSON backups"
+  },
+  "backup.intro": {
+    "message": "Export your notes, progress, activity and weekly goal. The file contains unencrypted text. Keep it private."
+  },
+  "backup.download": {
+    "message": "Download backup"
+  },
+  "backup.upload": {
+    "message": "Choose backup"
+  },
+  "backup.review": {
+    "message": "Review import"
+  },
+  "backup.notes": {
+    "message": "Note"
+  },
+  "backup.progress": {
+    "message": "Status"
+  },
+  "backup.activity": {
+    "message": "Activity"
+  },
+  "backup.goal": {
+    "message": "Weekly goal"
+  },
+  "backup.add": {
+    "message": "Add"
+  },
+  "backup.replace": {
+    "message": "Replace"
+  },
+  "backup.same": {
+    "message": "Unchanged"
+  },
+  "backup.keep": {
+    "message": "Keep"
+  },
+  "backup.overwrite": {
+    "message": "Replace conflicting local records"
+  },
+  "backup.help": {
+    "message": "Records missing from the file are kept. Replacing overwrites each indicated record in full without adding times. Download a local copy before replacing."
+  },
+  "backup.apply": {
+    "message": "Confirm import"
+  },
+  "backup.cancel": {
+    "message": "Cancel"
+  },
+  "backup.invalid": {
+    "message": "Could not read backup. Check the format, browser storage and 16 MB limit."
+  },
+  "backup.failed": {
+    "message": "Could not save. Check available space."
+  },
+  "backup.partial": {
+    "message": "Incomplete restore. Review your data before importing again."
+  },
+  "backup.stale": {
+    "message": "Data changed. Select the file again."
+  },
+  "backup.saved": {
+    "message": "Import complete."
+  },
+  "backup.exportError": {
+    "message": "Could not create a valid backup. Check local data and size."
+  },
+  "backup.empty": {
+    "message": "There is no study data to export yet."
   }
 }

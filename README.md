@@ -287,3 +287,33 @@ CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupci�
 - CI ejecuta CORE, TypeScript, build bilingüe y validación de enlaces en `validate`. Publica `build/` como artefacto de corta duración, recuperado por Cypress en el mismo run, sin repetir la compilación. Las instalaciones reproducibles y evidencias de fallo se conservan.
 - No exigir Vercel como check de PR cuando los previews están deshabilitados; revisar reglas de protección en GitHub. Conservar los checks CORE y Cypress.
 - Para revisar QA localmente: `git checkout qa-env`, `git pull`, `npm ci`, `npm run preview:local`. No crear la release v2.1.0 hasta completar internacionalización y QA final.
+
+## Mi progreso
+
+En Herramientas → Mi progreso (`/progreso`) puedes consultar el avance general y por categoría. En cada lección elige Pendiente, En curso o Completada. Abrir una página no modifica el avance. Retomar abre la última lección marcada en curso. Solo las completadas cuentan para el porcentaje.
+
+El navegador guarda un estado y una marca de tiempo por ID de lección en localStorage con el prefijo `elp-progress-v1:`. Las versiones ES y EN comparten los datos en el mismo origen y perfil. Volver a Pendiente elimina solo esa entrada. No hay sincronización, cuenta ni respaldo en el servidor. Borrar los datos del sitio elimina el avance.
+
+### Tiempo e historial local
+
+Mi progreso muestra el tiempo estimado de hoy, el acumulado y las cinco últimas lecciones distintas visitadas. Cada lección tiene una entrada `elp-activity-v1:` con su última visita, tiempo total y subtotal del último día local. No se guardan las teclas ni el contenido de las interacciones. El historial es independiente del estado manual.
+
+El contador funciona en la lección visible con foco. Se pausa al salir o tras dos minutos sin interacción y se reanuda al volver, desplazarte, pulsar una tecla o tocar la pantalla. Se guarda cada 15 segundos y al salir. Un cierre inesperado puede perder el último intervalo. Los datos empiezan con esta versión.
+
+### Rachas y meta semanal
+
+La semana empieza el lunes según el calendario local. La meta inicial es de 60 minutos y se puede ajustar en Mi progreso. Cada día con al menos un minuto acumulado entre lecciones suma a la racha. Si ayer estudiaste, tienes hasta el final de hoy para continuarla. El mejor registro se conserva aunque se interrumpa la racha.
+
+La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan los campos anteriores y añaden subtotales diarios por fecha local. De las entradas antiguas solo se puede recuperar el último subtotal fechado de cada lección. El tiempo total anterior se conserva completo.
+
+### Mi cuaderno
+
+Abre **Mis notas** en una lección para escribir un apunte de texto libre. Cada cambio con contenido se guarda en este navegador. Para eliminar la nota usa **Eliminar nota** y confirma. Vaciar el editor deja intacta la última versión guardada. En Herramientas → Mi cuaderno (`/cuaderno`) puedes buscar por título o texto y volver al editor. Las notas aparecen por fecha de edición, de más reciente a más antigua.
+
+ES y EN comparten una nota por ID en `elp-notes-v1:` dentro del mismo perfil y origen. Si otra pestaña cambia el apunte, copia tu borrador antes de recargar. No hay sincronización ni respaldo externo. Al borrar los datos del sitio se pierden las notas. Evita incluir información sensible. Para acceder sin conexión, actualiza el paquete de herramientas y descarga las lecciones correspondientes.
+
+### Respaldos portátiles
+
+En Mi progreso o Mi cuaderno abre **Respaldos JSON** y descarga el archivo. En el otro dispositivo selecciona el archivo, revisa la lista y confirma. Los archivos contienen texto sin cifrar. Guárdalos en privado. La transferencia es manual y local. Incluye notas, estados, actividad por lección (con fechas para calcular rachas) y meta semanal personalizada. No incluye favoritos, resaltados, flashcards ni ajustes del navegador.
+
+El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el archivo y los identificadores antes de escribir. Por defecto agrega solo registros nuevos. Si eliges reemplazar, sobrescribe los conflictos completos sin sumar tiempos y conserva los registros ausentes del archivo. Descarga primero una copia local. Si se interrumpe una escritura, el sitio intenta revertir los cambios y avisa si no pudo restaurarlos todos.

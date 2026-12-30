@@ -1,0 +1,9 @@
+.panel {margin: 1rem 0; padding: .8rem 1rem; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .9rem; background: var(--learning-surface); overflow-wrap: anywhere}
+.panel summary {cursor: pointer; font-weight: 700; padding: .55rem 0; color: var(--ifm-color-primary)}
+.panel label {display: block; margin: .8rem 0}
+.panel input[type="file"] {display: block; max-width: 100%; margin-top: .5rem; font: inherit}
+.panel input[type="checkbox"] {width: 1.1rem; height: 1.1rem; display: inline-block; margin: 0; vertical-align: middle}
+.panel button {margin: .3rem .4rem .3rem 0; min-height: 44px; white-space: normal; max-width: 100%}
+.review {border-top: 1px solid var(--ifm-color-emphasis-300); padding-top: 1rem}
+.review ul {max-height: 15rem; overflow: auto; font-size: .92rem; padding-inline-start: 1.3rem}
+.panel :focus-visible {outline: 3px solid var(--ifm-color-primary); outline-offset: 2px}
