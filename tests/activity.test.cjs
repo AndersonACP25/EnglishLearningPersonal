@@ -87,3 +87,17 @@ test('validates the stored weekly goal', () => {
   assert.equal(weeklyGoal('bad'),60);
   assert.equal(weeklyGoal('120'),120);
 });
+
+test('a single 15-minute session counts as one day in both activity formats', () => {
+  const now = new Date(2026, 0, 7, 12).getTime();
+  const day = '2026-1-7';
+  for (const days of [undefined, {[day]:900000}]) {
+    const raw = JSON.stringify({last:now, total:900000, day, today:900000, days});
+    const row = readActivity({getItem:()=>raw}, 'verb-tenses/63-conjugaciones');
+    const stats = studyStats([row], now);
+    assert.equal(stats.streak, 1);
+    assert.equal(stats.today, 900000);
+    assert.equal(stats.elapsed, 900000);
+    assert.equal(stats.week[2], 900000);
+  }
+});
