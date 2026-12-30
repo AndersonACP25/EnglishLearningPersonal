@@ -1,0 +1,6 @@
+.exporter {border: 1px solid var(--ifm-color-emphasis-300); border-radius: 1rem; padding: 1rem; margin-bottom: 1.25rem}
+.exporter h2 {font-size: 1.15rem; margin-bottom: .4rem}
+.exporter p {font-size: .92rem; color: var(--ifm-color-emphasis-800)}
+.exporter div {display: flex; flex-wrap: wrap; gap: .65rem}
+.exporter button {min-height: 44px; white-space: normal}
+@media(max-width: 500px) { .exporter button {flex: 1 1 100%} }

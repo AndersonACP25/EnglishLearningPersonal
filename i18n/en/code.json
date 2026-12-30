@@ -1,4 +1,22 @@
 {
+  "noteExport.title": {
+    "message": "Export visible notes"
+  },
+  "noteExport.help": {
+    "message": "Only notes matching your search are included. For PDF, select “Save as PDF” when printing."
+  },
+  "noteExport.txt": {
+    "message": "Plain text (.txt)"
+  },
+  "noteExport.md": {
+    "message": "Markdown (.md)"
+  },
+  "noteExport.pdf": {
+    "message": "Print / PDF"
+  },
+  "noteExport.error": {
+    "message": "Could not start export."
+  },
   "search.title": {
     "message": "Search"
   },
