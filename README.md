@@ -317,3 +317,7 @@ ES y EN comparten una nota por ID en `elp-notes-v1:` dentro del mismo perfil y o
 En Mi progreso o Mi cuaderno abre **Respaldos JSON** y descarga el archivo. En el otro dispositivo selecciona el archivo, revisa la lista y confirma. Los archivos contienen texto sin cifrar. Guárdalos en privado. La transferencia es manual y local. Incluye notas, estados, actividad por lección (con fechas para calcular rachas) y meta semanal personalizada. No incluye favoritos, resaltados, flashcards ni ajustes del navegador.
 
 El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el archivo y los identificadores antes de escribir. Por defecto agrega solo registros nuevos. Si eliges reemplazar, sobrescribe los conflictos completos sin sumar tiempos y conserva los registros ausentes del archivo. Descarga primero una copia local. Si se interrumpe una escritura, el sitio intenta revertir los cambios y avisa si no pudo restaurarlos todos.
+
+### Palabra del día
+
+La portada ES/EN usa las 100 palabras de la lección 46, con una rotación por fecha local, ejemplos bilingües, audio mediante la voz del navegador, favoritos compartidos con Flashcards, práctica y acceso a los siete días anteriores. El contenido se incluye en la portada descargada. La reproducción sin conexión depende de las voces instaladas.
