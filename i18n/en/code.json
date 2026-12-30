@@ -1285,5 +1285,26 @@
   },
   "progress.lastVisit": {
     "message": "Last visit"
+  },
+  "progress.weekly": {
+    "message": "Weekly goal"
+  },
+  "progress.weekHelp": {
+    "message": "Monday through Sunday. Study for one minute a day to keep your streak."
+  },
+  "progress.streak": {
+    "message": "Current streak"
+  },
+  "progress.best": {
+    "message": "Longest streak"
+  },
+  "progress.reached": {
+    "message": "Weekly goal reached!"
+  },
+  "progress.days.one": {
+    "message": "1 day"
+  },
+  "progress.days.other": {
+    "message": "{count} days"
   }
 }

@@ -11,6 +11,21 @@ describe('Mi progreso', () => {
     cy.get('[data-testid="progress-count"]').should('have.text', '0 / 70');
   });
 
+  it('conserva la meta semanal y la racha entre idiomas', () => {
+    cy.visit('/progreso', {onBeforeLoad(win) {
+      const now = new Date();
+      const day = [now.getFullYear(), now.getMonth()+1, now.getDate()].join('-');
+      win.localStorage.setItem('elp-activity-v1:verb-tenses/63-conjugaciones',
+        JSON.stringify({last: now.getTime(), total: 900000, day, today: 900000}));
+    }});
+    cy.get('[data-testid="weekly-goal"] select').select('15');
+    cy.get('[data-testid="current-streak"]').should('have.text','1 día');
+    cy.visit('/en/progreso');
+    cy.get('[data-testid="weekly-goal"] select').should('have.value','15');
+    cy.get('[data-testid="current-streak"]').should('have.text','1 day');
+    cy.contains('Weekly goal reached!').should('be.visible');
+  });
+
   it('comparte el avance entre idiomas y permite volver a pendiente', () => {
     cy.visit('/verb-tenses/present-simple');
     cy.get('[data-testid="lesson-status"]').select('active');

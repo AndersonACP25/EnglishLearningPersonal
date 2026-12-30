@@ -1,7 +1,8 @@
+import WeeklyGoal from './WeeklyGoal';
 import React, {useEffect, useState} from 'react';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
-import {activityPrefix, duration, localDay, readActivity, type Activity} from './activity';
+import {activityPrefix, duration, studyStats, readActivity, type Activity} from './activity';
 import type {Lesson} from './model';
 import {labels} from './labels';
 import styles from './styles.module.css';
@@ -10,7 +11,7 @@ export default function History({lessons}: {lessons: Lesson[]}) {
   const {i18n: {currentLocale}} = useDocusaurusContext();
   const [history, setHistory] = useState<(Lesson & Activity)[]>([]);
   const [warning, setWarning] = useState(false);
-  const [day, setDay] = useState('');
+  const [now, setNow] = useState(Date.now);
   useEffect(() => {
     function refresh() {
       const rows: (Lesson & Activity)[] = [];
@@ -23,13 +24,13 @@ export default function History({lessons}: {lessons: Lesson[]}) {
       }
       setHistory(rows.sort((a, b) => b.last - a.last));
       setWarning(failed);
-      setDay(localDay(Date.now()));
+      setNow(Date.now());
     }
     function sync(event: StorageEvent) {
       if (!event.key || event.key.startsWith(activityPrefix)) refresh();
     }
     refresh();
-    const timer = window.setInterval(() => setDay(localDay(Date.now())), 30000);
+    const timer = window.setInterval(() => setNow(Date.now()), 30000);
     window.addEventListener('storage', sync);
     window.addEventListener('pageshow', refresh);
     return () => {
@@ -40,14 +41,15 @@ export default function History({lessons}: {lessons: Lesson[]}) {
   }, [lessons]);
 
   const total = history.reduce((sum, row) => sum + row.total, 0);
-  const today = history.reduce((sum, row) => sum + (row.day === day ? row.today : 0), 0);
+  const stats = studyStats(history, now);
   const date = new Intl.DateTimeFormat(currentLocale, {dateStyle: 'medium', timeStyle: 'short'});
   return <section className={styles.group} data-testid="study-history">
     <div className={styles.times}>
-      <div>{labels.today}<strong>{duration(today)}</strong></div>
+      <div>{labels.today}<strong>{duration(stats.today)}</strong></div>
       <div>{labels.totalTime}<strong>{duration(total)}</strong></div>
     </div>
     <p className={styles.note}>{labels.timing}</p>
+    <WeeklyGoal stats={stats} locale={currentLocale}/>
     <h2>{labels.recent}</h2>
     {warning && <p role="alert">{labels.warning}</p>}
     {!history.length && !warning && <p>{labels.none}</p>}

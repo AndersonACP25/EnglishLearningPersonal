@@ -24,4 +24,9 @@ export const labels = {
   timing: translate({id: 'progress.timing', message: 'Tiempo estimado en horas, minutos y segundos. Se pausa al salir de la ventana o tras dos minutos sin interacción.'}),
   none: translate({id: 'progress.none', message: 'Abre una lección para empezar tu historial.'}),
   lastVisit: translate({id: 'progress.lastVisit', message: 'Última visita'}),
+  weekly: translate({id: 'progress.weekly', message: 'Meta semanal'}),
+  weekHelp: translate({id: 'progress.weekHelp', message: 'De lunes a domingo. Un minuto de estudio en el día mantiene tu racha.'}),
+  streak: translate({id: 'progress.streak', message: 'Racha actual'}),
+  best: translate({id: 'progress.best', message: 'Mejor racha'}),
+  reached: translate({id: 'progress.reached', message: '¡Meta semanal alcanzada!'}),
 };

@@ -49,3 +49,41 @@ test('local midnight splits the daily subtotal without losing cumulative time', 
   assert.equal(readActivity(storage,'b'),null);
   assert.throws(()=>readActivity({getItem:()=>'{"total":-1}'},'a'));
 });
+
+const {weeklyGoal, studyStats} = model;
+const at = (day) => new Date(2026, 0, day, 12).getTime();
+test('week starts Monday and combines study across lessons without counting visits', () => {
+  const rows = [{days:{'2026-1-4':60000,'2026-1-5':30000,'2026-1-6':0}},
+    {days:{'2026-1-5':30000,'2026-1-6':59999}}];
+  const stats = studyStats(rows, at(6));
+  assert.equal(stats.streak, 2);
+  assert.equal(stats.best, 2);
+  assert.equal(stats.elapsed, 119999);
+  assert.equal(stats.today, 59999);
+  assert.equal(studyStats(rows, at(7)).streak, 0);
+  assert.equal(studyStats(rows, at(7)).best, 2);
+  assert.equal(studyStats(rows, at(12)).elapsed, 0);
+  assert.equal(studyStats([], at(6)).streak, 0);
+});
+
+test('preserves dated legacy totals and splits a study interval at New Year', () => {
+  const data = new Map([['elp-activity-v1:a',JSON.stringify({
+    last:at(0),day:'2025-12-31',today:59000,total:180000
+  })]]);
+  const storage = {getItem:k=>data.get(k) ?? null, setItem:(k,v)=>data.set(k,v)};
+  const midnight = new Date(2026,0,1).getTime();
+  record(storage,'a',midnight + 60000,61000);
+  const item = readActivity(storage,'a');
+  const stats = studyStats([item],at(1));
+  assert.equal(item.total,241000);
+  assert.equal(stats.elapsed,120000);
+  assert.equal(stats.streak,2);
+  assert.equal(studyStats([item],at(0)).streak,1);
+});
+
+test('validates the stored weekly goal', () => {
+  assert.equal(weeklyGoal(null),60);
+  assert.equal(weeklyGoal('0'),60);
+  assert.equal(weeklyGoal('bad'),60);
+  assert.equal(weeklyGoal('120'),120);
+});

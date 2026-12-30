@@ -46,7 +46,7 @@
 .group small[data-state="done"] {background: #d4f6e6; color: #13533d}
 .group small[data-state="active"] {background: #ffebc7; color: #784300}
 .control {font-size: .88rem; font-weight: 600; min-width: 0}
-.control select, .filters button {
+:is(.control, .weekly) select, .filters button {
   font: inherit;
   background: var(--ifm-background-surface-color);
   color: var(--ifm-font-color-base);
@@ -62,7 +62,7 @@
   color: var(--ifm-background-surface-color);
   border-color: var(--ifm-color-primary);
 }
-.control select:focus-visible, .page :focus-visible {outline: 3px solid var(--ifm-color-primary); outline-offset: 3px}
+:is(.control, .weekly) select:focus-visible, .page :focus-visible {outline: 3px solid var(--ifm-color-primary); outline-offset: 3px}
 
 .times {
   display: grid;
@@ -78,3 +78,29 @@
 }
 .visit {display: block; font-size: .83rem; font-weight: 400; color: var(--ifm-color-emphasis-700)}
 .filters {margin-top: 1.5rem}
+
+.weekly {margin-bottom: 1.5rem; border-block: 1px solid var(--ifm-color-emphasis-300); padding-top: 1rem}
+.weekly > div:first-child {margin-bottom: .8rem}
+.weekly b {color: var(--ifm-color-primary)}
+.weekly .week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  padding: 0;
+  gap: .25rem;
+  list-style: none;
+}
+.weekly .week li {
+  margin: 0;
+  border: none;
+  text-align: center;
+  font-size: .78rem;
+  font-weight: 600;
+}
+.week span {
+  display: block;
+  border-radius: .55rem;
+  background: var(--learning-surface);
+  margin-top: .25rem;
+  font-size: 1rem;
+}
+.week [data-studied="true"] span {background: #d4f6e6; color: #13533d}

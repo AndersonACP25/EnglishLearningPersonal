@@ -299,3 +299,9 @@ El navegador guarda un estado y una marca de tiempo por ID de lección en localS
 Mi progreso muestra el tiempo estimado de hoy, el acumulado y las cinco últimas lecciones distintas visitadas. Cada lección tiene una entrada `elp-activity-v1:` con su última visita, tiempo total y subtotal del último día local. No se guardan las teclas ni el contenido de las interacciones. El historial es independiente del estado manual.
 
 El contador funciona en la lección visible con foco. Se pausa al salir o tras dos minutos sin interacción y se reanuda al volver, desplazarte, pulsar una tecla o tocar la pantalla. Se guarda cada 15 segundos y al salir. Un cierre inesperado puede perder el último intervalo. Los datos empiezan con esta versión.
+
+### Rachas y meta semanal
+
+La semana empieza el lunes según el calendario local. La meta inicial es de 60 minutos y se puede ajustar en Mi progreso. Cada día con al menos un minuto acumulado entre lecciones suma a la racha. Si ayer estudiaste, tienes hasta el final de hoy para continuarla. El mejor registro se conserva aunque se interrumpa la racha.
+
+La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan los campos anteriores y añaden subtotales diarios por fecha local. De las entradas antiguas solo se puede recuperar el último subtotal fechado de cada lección. El tiempo total anterior se conserva completo.
