@@ -101,3 +101,18 @@ test('a single 15-minute session counts as one day in both activity formats', ()
     assert.equal(stats.week[2], 900000);
   }
 });
+
+test('streaks survive compilation without native iterable spread', () => {
+  // Exercise the array-only spread transform that the modern Node target skips.
+  const compiled = {};
+  new Function('exports', ts.transpileModule(source, {
+    compilerOptions: {module: ts.ModuleKind.CommonJS, target: ts.ScriptTarget.ES5, downlevelIteration: false}
+  }).outputText)(compiled);
+  const stats = compiled.studyStats([
+    {days: {'2026-1-7': 900000, '2026-1-5': 60000}},
+    {days: {'2026-1-6': 60000}}
+  ], new Date(2026, 0, 7, 12).getTime());
+  assert.equal(stats.elapsed, 1020000);
+  assert.equal(stats.streak, 3);
+  assert.equal(stats.best, 3);
+});

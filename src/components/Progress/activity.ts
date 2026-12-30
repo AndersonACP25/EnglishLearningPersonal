@@ -97,7 +97,9 @@ export function studyStats(rows: Activity[], now: number) {
   const monday = today - (new Date(now).getDay() + 6) % 7;
   const week = Array.from({length: 7}, (_, i) => totals.get(monday + i) ?? 0);
   let best = 0, run = 0, last = -Infinity;
-  for (const day of [...totals.keys()].sort((a,b) => a - b)) {
+  // The production spread transform treats iterators as arrays. Materialize dates first.
+  const orderedDays = Array.from(totals.keys()).sort((a, b) => a - b);
+  for (const day of orderedDays) {
     if ((totals.get(day) ?? 0) < 60000) continue;
     run = day === last + 1 ? run + 1 : 1;
     last = day;
