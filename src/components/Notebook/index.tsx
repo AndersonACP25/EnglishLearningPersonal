@@ -1,3 +1,5 @@
+import Backup from '../Backup';
+import {restored} from '../Backup/backup';
 import React, {useEffect, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
@@ -34,9 +36,11 @@ export default function Notebook() {
     refresh();
     window.addEventListener('storage', sync);
     window.addEventListener('pageshow', refresh);
+    window.addEventListener(restored, refresh);
     return () => {
       window.removeEventListener('storage', sync);
       window.removeEventListener('pageshow', refresh);
+      window.removeEventListener(restored, refresh);
     };
   }, [lessons]);
   const term = normalize(query);
@@ -46,6 +50,7 @@ export default function Notebook() {
     <main className={styles.page}>
       <h1>{labels.title}</h1>
       <p>{labels.local}</p>
+      <Backup lessons={lessons}/>
       <label>{labels.search}
         <input type="search" value={query} onChange={e => setQuery(e.target.value)}/>
       </label>

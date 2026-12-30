@@ -1,3 +1,4 @@
+import Backup from '../Backup';
 import History from './History';
 import React, {useState} from 'react';
 import Layout from '@theme/Layout';
@@ -33,6 +34,7 @@ export default function ProgressPage() {
           </Link> : <strong>{labels.complete}</strong>}
         </section>
         <p className={styles.note}>{labels.info}</p>
+        <Backup lessons={lessons}/>
         <History lessons={lessons}/>
         <div role="group" aria-label={labels.filter} className={styles.filters}>
           {(['all','pending','active','done'] as const).map(key =>

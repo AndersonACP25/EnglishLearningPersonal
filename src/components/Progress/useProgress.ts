@@ -1,3 +1,4 @@
+import {restored} from '../Backup/backup';
 import {useEffect, useState} from 'react';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import {prefix, readEntries, saveStatus, type Lesson, type Entries, type Status} from './model';
@@ -24,9 +25,11 @@ export function useProgress() {
     }
     window.addEventListener('storage', sync);
     window.addEventListener('pageshow', refresh);
+    window.addEventListener(restored, refresh);
     return () => {
       window.removeEventListener('storage', sync);
       window.removeEventListener('pageshow', refresh);
+      window.removeEventListener(restored, refresh);
     };
   }, [lessons]);
 

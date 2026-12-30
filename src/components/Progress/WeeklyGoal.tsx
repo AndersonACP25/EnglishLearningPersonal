@@ -1,3 +1,4 @@
+import {restored} from '../Backup/backup';
 import React, {useEffect, useState} from 'react';
 import {translate} from '@docusaurus/Translate';
 import {duration, goalKey, goals, weeklyGoal, type studyStats} from './activity';
@@ -26,9 +27,11 @@ export default function WeeklyGoal({stats, locale}: {stats: ReturnType<typeof st
     refresh();
     window.addEventListener('storage', sync);
     window.addEventListener('pageshow', refresh);
+    window.addEventListener(restored, refresh);
     return () => {
       window.removeEventListener('storage', sync);
       window.removeEventListener('pageshow', refresh);
+      window.removeEventListener(restored, refresh);
     };
   }, []);
   function change(minutes: number) {

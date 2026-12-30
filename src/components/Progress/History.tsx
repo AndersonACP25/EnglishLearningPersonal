@@ -1,3 +1,4 @@
+import {restored} from '../Backup/backup';
 import WeeklyGoal from './WeeklyGoal';
 import React, {useEffect, useState} from 'react';
 import Link from '@docusaurus/Link';
@@ -33,10 +34,12 @@ export default function History({lessons}: {lessons: Lesson[]}) {
     const timer = window.setInterval(() => setNow(Date.now()), 30000);
     window.addEventListener('storage', sync);
     window.addEventListener('pageshow', refresh);
+    window.addEventListener(restored, refresh);
     return () => {
       window.clearInterval(timer);
       window.removeEventListener('storage', sync);
       window.removeEventListener('pageshow', refresh);
+      window.removeEventListener(restored, refresh);
     };
   }, [lessons]);
 

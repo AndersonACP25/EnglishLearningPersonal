@@ -1363,5 +1363,77 @@
   },
   "notebook.deleted": {
     "message": "Note deleted"
+  },
+  "backup.title": {
+    "message": "JSON backups"
+  },
+  "backup.intro": {
+    "message": "Export your notes, progress, activity and weekly goal. The file contains unencrypted text. Keep it private."
+  },
+  "backup.download": {
+    "message": "Download backup"
+  },
+  "backup.upload": {
+    "message": "Choose backup"
+  },
+  "backup.review": {
+    "message": "Review import"
+  },
+  "backup.notes": {
+    "message": "Note"
+  },
+  "backup.progress": {
+    "message": "Status"
+  },
+  "backup.activity": {
+    "message": "Activity"
+  },
+  "backup.goal": {
+    "message": "Weekly goal"
+  },
+  "backup.add": {
+    "message": "Add"
+  },
+  "backup.replace": {
+    "message": "Replace"
+  },
+  "backup.same": {
+    "message": "Unchanged"
+  },
+  "backup.keep": {
+    "message": "Keep"
+  },
+  "backup.overwrite": {
+    "message": "Replace conflicting local records"
+  },
+  "backup.help": {
+    "message": "Records missing from the file are kept. Replacing overwrites each indicated record in full without adding times. Download a local copy before replacing."
+  },
+  "backup.apply": {
+    "message": "Confirm import"
+  },
+  "backup.cancel": {
+    "message": "Cancel"
+  },
+  "backup.invalid": {
+    "message": "Could not read backup. Check the format, browser storage and 16 MB limit."
+  },
+  "backup.failed": {
+    "message": "Could not save. Check available space."
+  },
+  "backup.partial": {
+    "message": "Incomplete restore. Review your data before importing again."
+  },
+  "backup.stale": {
+    "message": "Data changed. Select the file again."
+  },
+  "backup.saved": {
+    "message": "Import complete."
+  },
+  "backup.exportError": {
+    "message": "Could not create a valid backup. Check local data and size."
+  },
+  "backup.empty": {
+    "message": "There is no study data to export yet."
   }
 }
