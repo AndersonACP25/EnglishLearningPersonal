@@ -305,3 +305,9 @@ El contador funciona en la lección visible con foco. Se pausa al salir o tras d
 La semana empieza el lunes según el calendario local. La meta inicial es de 60 minutos y se puede ajustar en Mi progreso. Cada día con al menos un minuto acumulado entre lecciones suma a la racha. Si ayer estudiaste, tienes hasta el final de hoy para continuarla. El mejor registro se conserva aunque se interrumpa la racha.
 
 La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan los campos anteriores y añaden subtotales diarios por fecha local. De las entradas antiguas solo se puede recuperar el último subtotal fechado de cada lección. El tiempo total anterior se conserva completo.
+
+### Mi cuaderno
+
+Abre **Mis notas** en una lección para escribir un apunte de texto libre. Cada cambio con contenido se guarda en este navegador. Para eliminar la nota usa **Eliminar nota** y confirma. Vaciar el editor deja intacta la última versión guardada. En Herramientas → Mi cuaderno (`/cuaderno`) puedes buscar por título o texto y volver al editor. Las notas aparecen por fecha de edición, de más reciente a más antigua.
+
+ES y EN comparten una nota por ID en `elp-notes-v1:` dentro del mismo perfil y origen. Si otra pestaña cambia el apunte, copia tu borrador antes de recargar. No hay sincronización ni respaldo externo. Al borrar los datos del sitio se pierden las notas. Evita incluir información sensible. Para acceder sin conexión, actualiza el paquete de herramientas y descarga las lecciones correspondientes.

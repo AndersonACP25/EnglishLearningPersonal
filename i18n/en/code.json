@@ -1306,5 +1306,62 @@
   },
   "progress.days.other": {
     "message": "{count} days"
+  },
+  "notebook.title": {
+    "message": "My notebook"
+  },
+  "notebook.notes": {
+    "message": "My notes"
+  },
+  "notebook.prompt": {
+    "message": "Write your notes, questions or examples…"
+  },
+  "notebook.local": {
+    "message": "Autosaved only in this browser. Clearing site data deletes your notes."
+  },
+  "notebook.updated": {
+    "message": "Last edited"
+  },
+  "notebook.saved": {
+    "message": "Saved"
+  },
+  "notebook.error": {
+    "message": "Could not read or save this note. Copy your text before leaving."
+  },
+  "notebook.readError": {
+    "message": "Some notes could not be loaded."
+  },
+  "notebook.conflict": {
+    "message": "This note changed in another tab. Copy your draft before reloading."
+  },
+  "notebook.remove": {
+    "message": "Delete note"
+  },
+  "notebook.confirm": {
+    "message": "Delete this note in both languages?"
+  },
+  "notebook.search": {
+    "message": "Search by lesson or content"
+  },
+  "notebook.empty": {
+    "message": "Open a lesson and use “My notes” to write your first note."
+  },
+  "notebook.nothing": {
+    "message": "No notes match your search."
+  },
+  "notebook.explore": {
+    "message": "View my lessons"
+  },
+  "notebook.edit": {
+    "message": "Edit in lesson"
+  },
+  "notebook.loading": {
+    "message": "Loading notes…"
+  },
+  "notebook.draft": {
+    "message": "Empty draft. The previous note stays saved until you select Delete note."
+  },
+  "notebook.deleted": {
+    "message": "Note deleted"
   }
 }
