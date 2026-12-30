@@ -1,0 +1,106 @@
+.page {
+  width: min(54rem, 100% - 2rem);
+  margin: clamp(1.5rem, 5vw, 4rem) auto;
+  overflow-wrap: anywhere;
+}
+.page h1 {letter-spacing: -.04em}
+.summary, .group {
+  padding: clamp(1rem, 3vw, 1.6rem);
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 1rem;
+}
+.summary {background: var(--learning-surface)}
+.summary strong {font-size: 1.3rem}
+.summary b {font-size: 2rem; color: var(--ifm-color-primary)}
+.group {margin-top: 1.2rem}
+.group h2 {font-size: 1.2rem; margin: 0}
+.row, .control, .filters {
+  display: flex;
+  align-items: center;
+  gap: .6rem;
+  flex-wrap: wrap;
+}
+.row {justify-content: space-between}
+.row strong {font-variant-numeric: tabular-nums}
+.page progress {
+  display: block;
+  width: 100%;
+  margin: .8rem 0 1rem;
+  height: .8rem;
+  border: none;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--ifm-color-emphasis-200);
+  accent-color: var(--ifm-color-primary);
+}
+.page progress::-webkit-progress-bar {background: var(--ifm-color-emphasis-200)}
+.page progress::-webkit-progress-value {background: var(--ifm-color-primary)}
+.group progress {height: .4rem}
+.resume {display: inline-block; padding-block: .55rem; font-weight: 700}
+.note {font-size: .9rem; margin: .75rem 0 1.5rem; color: var(--ifm-color-emphasis-700)}
+.group ul {list-style: none; margin: 0; padding: 0}
+.group li + li {border-top: 1px solid var(--ifm-color-emphasis-200); margin: 0}
+.group a {padding: .8rem .3rem; font-weight: 600}
+.group a:hover, .group a:focus-visible {background: var(--learning-surface)}
+.group small {padding: .18rem .65rem; border-radius: 1rem; background: var(--learning-surface); color: var(--ifm-font-color-base)}
+.group small[data-state="done"] {background: #d4f6e6; color: #13533d}
+.group small[data-state="active"] {background: #ffebc7; color: #784300}
+.control {font-size: .88rem; font-weight: 600; min-width: 0}
+:is(.control, .weekly) select, .filters button {
+  font: inherit;
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-font-color-base);
+  border: 1px solid var(--ifm-color-emphasis-400);
+  padding: .45rem .7rem;
+  border-radius: .65rem;
+  cursor: pointer;
+  min-height: 44px;
+  max-width: 100%;
+}
+.filters button[aria-pressed="true"] {
+  background: var(--ifm-color-primary);
+  color: var(--ifm-background-surface-color);
+  border-color: var(--ifm-color-primary);
+}
+:is(.control, .weekly) select:focus-visible, .page :focus-visible {outline: 3px solid var(--ifm-color-primary); outline-offset: 3px}
+
+.times {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 9rem), 1fr));
+  gap: .75rem;
+}
+.times div {background: var(--learning-surface); border-radius: .8rem; padding: 1rem}
+.times strong {
+  display: block;
+  font-size: clamp(1.2rem, 4vw, 1.8rem);
+  color: var(--ifm-color-primary);
+  font-variant-numeric: tabular-nums;
+}
+.visit {display: block; font-size: .83rem; font-weight: 400; color: var(--ifm-color-emphasis-700)}
+.filters {margin-top: 1.5rem}
+
+.weekly {margin-bottom: 1.5rem; border-block: 1px solid var(--ifm-color-emphasis-300); padding-top: 1rem}
+.weekly > div:first-child {margin-bottom: .8rem}
+.weekly b {color: var(--ifm-color-primary)}
+.weekly .week {
+  display: grid;
+  grid-template-columns: repeat(7, minmax(0, 1fr));
+  padding: 0;
+  gap: .25rem;
+  list-style: none;
+}
+.weekly .week li {
+  margin: 0;
+  border: none;
+  text-align: center;
+  font-size: .78rem;
+  font-weight: 600;
+}
+.week span {
+  display: block;
+  border-radius: .55rem;
+  background: var(--learning-surface);
+  margin-top: .25rem;
+  font-size: 1rem;
+}
+.week [data-studied="true"] span {background: #d4f6e6; color: #13533d}

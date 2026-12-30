@@ -1,3 +1,5 @@
+import LessonNotes from '@site/src/components/Notebook/LessonNotes';
+import LessonProgress from '@site/src/components/Progress/LessonProgress';
 import Highlights from '@site/src/components/Highlights';
 import React, {type ComponentProps} from 'react';
 import Content from '@theme-original/DocItem/Content';
@@ -10,5 +12,15 @@ import Toolbar from '@site/src/components/StudyMode/Toolbar';
 
 export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {metadata} = useDoc();
-  return <StudyProvider><Toolbar action={<FavoriteButton item={lessonFavorite(metadata.title, metadata.permalink)}/>}/><Highlights key={metadata.permalink} lessonKey={metadata.permalink}><Content {...props}/></Highlights></StudyProvider>;
+  const item = lessonFavorite(metadata.title, metadata.permalink);
+  return <StudyProvider>
+    <Toolbar action={<>
+      <LessonProgress permalink={metadata.permalink}/>
+      <FavoriteButton item={item}/>
+    </>}/>
+    <LessonNotes key={item.route} route={item.route}/>
+    <Highlights key={metadata.permalink} lessonKey={metadata.permalink}>
+      <Content {...props}/>
+    </Highlights>
+  </StudyProvider>;
 }

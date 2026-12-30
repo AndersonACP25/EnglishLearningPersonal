@@ -61,7 +61,11 @@ module.exports = function localSearchPlugin(context) {
         const number = path.posix.basename(id).match(/^(\d+)-/)?.[1];
         if (number) lessonNumbers[base + route.slice(1)] = number;
       }
-      actions.setGlobalData({lessonNumbers});
+      // Keep the reading dashboard independent of the full-text search payload.
+      const lessons = content.filter(doc => lessonNumbers[base + doc.route.slice(1)])
+        .map(({id, route, title, category}) => ({id, route, title, category, number: Number(lessonNumbers[base + route.slice(1)])}))
+        .sort((a, b) => a.number - b.number);
+      actions.setGlobalData({lessonNumbers, lessons});
       actions.addRoute({path: base + 'buscar', component: '@site/src/components/SearchPage/index.tsx', modules: {indexData: index}, exact: true});
     }
   };
