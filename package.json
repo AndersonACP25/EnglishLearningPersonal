@@ -12,7 +12,10 @@
     "e2e:open": "npm --prefix e2e run open",
     "e2e:run": "npm --prefix e2e run test",
     "preview:local": "npm run build && npm run serve -- --host localhost --port 3000",
-    "check:i18n": "node scripts/check-i18n-links.cjs"
+    "check:i18n": "node scripts/check-i18n-links.cjs",
+    "install:all": "npm ci && npm ci --prefix e2e",
+    "check": "node scripts/check-parallel.cjs",
+    "validate": "npm run check && npm run build"
   },
   "engines": {
     "node": ">=20"

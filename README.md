@@ -136,6 +136,9 @@ Abrir http://localhost:3000.
 | Comando | Uso |
 | --- | --- |
 | npm ci | Instalar las versiones del lockfile. |
+| npm run install:all | Instalar dependencias de la aplicación y Cypress en orden. |
+| npm run check | Ejecutar pruebas CORE y TypeScript en paralelo. |
+| npm run validate | Ejecutar check y, si pasa, build completo (incluye i18n y manifest offline). |
 | npm run start | Servidor de desarrollo con recarga. |
 | npm test | Ejecutar pruebas unitarias CORE con Node.js. |
 | npm run typecheck | Revisar tipos sin emitir archivos. |
