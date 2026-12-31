@@ -347,3 +347,7 @@ El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el ar
 ### Palabra del día
 
 La portada ES/EN usa las 100 palabras de la lección 46, con una rotación por fecha local, ejemplos bilingües, audio mediante la voz del navegador, favoritos compartidos con Flashcards, práctica y acceso a los siete días anteriores. El contenido se incluye en la portada descargada. La reproducción sin conexión depende de las voces instaladas.
+
+### Auditoría de rendimiento de laboratorio
+
+El job Lighthouse de CI consume el build validado y genera ocho informes JSON (inicio ES, buscador ES, Present Simple ES e inicio EN, móvil/escritorio). Consultar el resumen del run y el artefacto `elp-lighthouse` (14 días). Se usa Lighthouse 13.9.1 mediante npx, Chrome headless y Node 22, sin añadir dependencias a la aplicación. Los scores son diagnósticos; no hay umbrales mínimos todavía. LCP y CLS son mediciones de laboratorio, TBT no sustituye INP real. Ver [auditoría de rendimiento](migration/PERFORMANCE-AUDIT.md).
