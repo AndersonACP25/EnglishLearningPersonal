@@ -1,0 +1,48 @@
+# Roadmap vigente — estabilización y mantenimiento
+
+Referencia: qa-env a59c8809aee0cc382c0403352ce0af0c27740631, 31/12/2026. Los planes históricos de migration/ se conservan como evidencia, no como estado actual.
+
+| Fase | Alcance | Estado |
+| --- | --- | --- |
+| 1 | Modularidad, utilidades, CSS y dependencias | Fusionada, PR #46; riesgo transitivo residual |
+| 2 | Rendimiento, caché, responsive, iconos | Fusionada, PR #47; repetir laboratorio móvil |
+| 3 | Accesibilidad automatizada, foco, contraste y axe | Fusionada, PR #48; aceptación manual pendiente |
+| 4 | Cypress por riesgo, recuperación y prevención | Fusionada, PR #49; 74 CORE y 102 E2E aprobados |
+| 5 | README, arquitectura, colaboración, roadmap y agentes | En revisión; validar CI y merge |
+| 6 | Regresión final y promoción a producción | Pendiente; decisión GO/NO-GO |
+
+## Evidencia de referencia
+
+- [CI final fase 4](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53031461491): 74/74 CORE, 102/102 Cypress (23 specs, 1:36 reportado), 8 Lighthouse, cero violaciones en seis escenarios axe. Siete resultados incomplete por escenario/regla requieren revisión.
+- [Fase 2](migration/PERFORMANCE-AUDIT.md): tamaño 38.422.566 → 30.699.238 bytes (-20,10%) en el cierre de esa fase; no es una medición del build actual.
+- Inventario del árbol base: 82 documentos ES, 77 archivos EN correspondientes, 70 lecciones numeradas con archivo localizado. No equivale a cotejo lingüístico integral.
+
+## Pendientes y condiciones de fase 6
+
+| ID | Prioridad | Tarea | Evidencia de aceptación |
+| --- | --- | --- | --- |
+| R-01 | Alta | Repetir Lighthouse móvil, investigar LCP y TBT de portadas | Mediciones comparables repetidas; causa y corrección si persiste, o justificación documentada |
+| R-02 | Alta | Revisar 36 entradas npm audit app (25 altas, 11 moderadas) | Nueva auditoría, análisis transitivo, mitigación compatible o aceptación explícita del riesgo por propietario |
+| R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
+| R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |
+| R-05 | Alta | Regresión funcional ES/EN | Build del SHA candidato, CORE/E2E completos y smoke de herramientas, exportaciones y privacidad |
+| R-06 | Alta | Resolver cinco documentos auxiliares EN | Localización o excepción explícita documentada antes de declarar traducción completa/release |
+| R-07 | Media | Cotejo pedagógico contra manual original | Revisar material disponible; mantener pendiente explícito si no se cuenta con fuente |
+| R-08 | Media | Exportaciones dinámicas/CSS y crecimiento caché runtime | Diagnóstico antes de eliminar código; no confundir ausencia de referencias con ausencia de uso |
+| R-09 | Alta | Promoción qa-env → main y comprobación Vercel | GO explícito del propietario, CI del SHA exacto, deploy correcto y smoke posterior |
+
+Documentos auxiliares EN ausentes en el árbol base: practice/index.md, practice/pronunciacion.mdx, professional-english/index.md, resources/index.md y vocabulary/index.md. Verificar contenido efectivo y rutas antes de localizar; no eliminar fallback para ocultar ausencia.
+
+## Riesgos y decisiones
+
+El último Lighthouse (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente.
+
+Auditoría aplicación: 36 entradas reportadas, no 36 explotaciones confirmadas ni necesariamente 36 advisories únicos. La mitigación compatible está pendiente; no forzar overrides mayores. E2E: 0 reportadas. La accesibilidad automatizada no certifica WCAG. Los informes expiran; regenerarlos cuando corresponda.
+
+## Release
+
+No crear v2.1.0 ni promover a main antes de resolver el alcance de traducción y QA final. No declarar producción validada por un PR a QA. Registrar SHA, CI, resultados manuales, riesgos residuales, autorización y despliegue. Preparar CHANGELOG/release notes con el alcance realmente promovido en fase 6.
+
+## Después de estabilizar
+
+Priorizar observaciones de uso real y deuda comprobada, no ampliar alcance automáticamente. Nuevas funcionalidades, dependencias, servicios o IA requieren decisión de alcance del propietario. El proyecto mantiene su enfoque personal y estático.

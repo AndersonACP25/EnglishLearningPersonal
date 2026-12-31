@@ -16,7 +16,9 @@ Leer AGENTS.md primero. Aplicar únicamente las skills relacionadas con la tarea
 
 ## Contexto para agentes
 
-- README.md: arquitectura, herramientas, uso y limitaciones.
+- README.md: entrada al proyecto, herramientas, instalación y evidencia de referencia.
+- ARCHITECTURE.md: contratos de módulos, datos y PWA; CONTRIBUTING.md: flujo de colaboración.
+- ROADMAP.md: estado vigente, pendientes R-01–R-09 y criterios de promoción.
 - migration/INVENTORY.md y migration/AUDIT.md: trazabilidad de contenido y revisión histórica.
 - templates/lesson.md: formato de lecciones.
 - package.json y docusaurus.config.ts: configuración efectiva del proyecto.

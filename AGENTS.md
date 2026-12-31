@@ -8,7 +8,7 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 - Aplicación estática con interactividad en el navegador, PWA y almacenamiento local. No hay backend propio, autenticación, base de datos ni integración de IA generativa en la aplicación.
 - Traductor: MyMemory y Free Dictionary API; audio: Web Speech API. Las consultas externas requieren conexión y no deben contener datos privados.
 - Las 49 lecciones originales, 200 flashcards y 28 ejercicios iniciales son una referencia histórica, no límites de crecimiento.
-- Consultar README.md, .agents/WORKFLOW.md y la skill correspondiente antes de trabajar.
+- Consultar README.md, ARCHITECTURE.md, ROADMAP.md, CONTRIBUTING.md, .agents/WORKFLOW.md y la skill correspondiente antes de trabajar. El roadmap vigente prevalece sobre el estado histórico de migration/.
 
 ## Arquitectura y mantenibilidad
 - docs/: contenido fuente; un archivo Markdown por tema. MDX solo cuando se necesite interactividad o composición.
@@ -99,6 +99,11 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - Preflight obligatorio de migración: antes de escribir una lección, simular el lote con `npm run check:i18n -- --plan fundamentals/50-possessive-nouns.md` (rutas relativas a docs; admite varias). Revisar todas las referencias entrantes y salientes que indique, incluso índices y páginas auxiliares; aplicar Link con rutas públicas verificadas y anclas preservadas. Después de preparar la traducción, ejecutar `npm run check:i18n` sin parámetros y el build completo. Si solo hay API remota, enumerar el árbol Git recursivo del SHA base, inspeccionar por tandas todos los documentos efectivos EN (traducción si existe, fuente ES si no), más las nuevas traducciones, sin asumir que el inventario histórico o una búsqueda parcial es exhaustivo. Agrupar traducción, enlaces y roadmap en un commit atómico antes de actualizar el PR; declarar cualquier comprobación que no pueda ejecutarse.
 
 - Al traducir índices o etiquetas de navegación, buscar en todos los specs Cypress y acciones compartidas las expectativas de texto del idioma anterior. Seleccionar enlaces por href localizado estable cuando se prueba navegación y comprobar explícitamente la etiqueta esperada en cada idioma cuando se prueba i18n. Actualizar las aserciones en el mismo lote; no eliminar cobertura ni aumentar timeouts para ocultar discrepancias.
+
+## Documentación y aceptación de estabilización
+- Mantener README como entrada breve, ARCHITECTURE.md para contratos técnicos, CONTRIBUTING.md para flujo y ROADMAP.md para pendientes/decisiones. No duplicar métricas históricas como actuales; citar SHA y CI.
+- No declarar traducción completa por presencia de archivos: revisar auxiliares EN, fallback y cotejo editorial. No declarar WCAG ni ausencia de vulnerabilidades por CI verde.
+- Antes de promover: resolver condiciones R-01 a R-09 del roadmap según prioridad; registrar pruebas manuales, mediciones móviles repetidas y riesgo residual explícito. No crear release ni desplegar por iniciativa propia.
 
 ## Ramas y despliegues
 - Desarrollo: ramas feat/*, fix/*, docs/* desde qa-env y PR hacia qa-env. Main es producción; promoción explícita por PR qa-env → main, sin fusionar automáticamente. Mantener ambas ramas sincronizadas cuando haya fixes de producción.
