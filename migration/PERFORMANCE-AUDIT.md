@@ -1,0 +1,90 @@
+# Fase 2 — Rendimiento y experiencia móvil
+
+Base: `5e1713c16dc5bae2de59d64bfbbe3c6d558ed86a` (qa-env después del PR #46).
+Fecha: 2026-12-31.
+
+## Línea base inicial
+
+Inventario Git: icon-512.png 787072 bytes, icon-maskable-512.png 787072, icon-192.png 110857, apple-touch-icon.png 97453. Total 1782454 bytes. No equivale al peso de carga inicial. Conservar dimensiones, transparencia y área segura maskable al comprimir.
+
+El buscador recalcula opciones, filtros y resultados en cada render, incluso al ampliar el límite. El service worker usa descarga secuencial, hash SHA-256 y activación atómica; conservar estas garantías. No modificar aún la selección de chunks por idioma.
+
+## Medición reproducible
+
+`npm run build` seguido de `npm run perf:report`. El informe mide archivos físicos, gzip estimado por archivo de texto, 20 recursos mayores y paquetes offline completos ES/EN/ambos usando la política real. CI conserva el JSON 14 días. No sumar gzip como transferencia inicial ni bytes offline como cuota real: alias y caché pueden añadir coste. Comparar contra la misma configuración de build. No representa Lighthouse ni Core Web Vitals.
+
+## Próximos lotes
+
+1. Medición inicial en CI, Lighthouse móvil/escritorio en build servido y rutas representativas.
+2. Optimización de iconos y recursos, conservando formatos PWA.
+3. Memoización de cálculos costosos con dependencias explícitas y regresión de búsqueda.
+4. Caché y PWA: revisar volumen y actualización sin perder contenido descargado.
+5. Pruebas responsive 320/375/425/768/1440 px; ES/EN, tema claro/oscuro, sidebar, resaltados, notas, exportaciones.
+6. Comparación final con línea base y pruebas CORE/Cypress.
+
+Sin terminal npm ni navegador de rendimiento conectado en esta sesión. Las métricas de build y experiencia real quedan pendientes; no declarar mejoras de velocidad sin medición.
+
+## Línea base medida en CI
+
+[CI #52988306216](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52988306216), commit `53d35e77b7f430803405b00f1b3fd9d6113e6c5a`: 725 archivos, 38422566 bytes. JS 20427632 bytes (4872722 gzip estimado), HTML 13949741, CSS 266726, PNG 3564908. Paquetes completos: ES 19161763 bytes / 346 recursos, EN 31144437 / 539, ambos 38175941 / 692. Los dos mayores chunks JS pesan 4286330 (ES) y 4310714 (EN) bytes; identificar su contenido antes de modificar división de chunks. Los PNG se duplican físicamente por locale. No equivale a transferencia de una sola página.
+
+## Segundo lote
+
+SearchPage memoiza opciones de categorías/etiquetas por documentos y locale, corpus filtrado por documentos y filtros, resultados por corpus y consulta. Mostrar más resultados no vuelve a ejecutar la clasificación mientras las dependencias permanezcan estables. No se cambian ranking, consulta, filtros, selección ni persistencia. Pendiente medir tiempos de interacción en navegador y comprobar CI.
+
+Se añade al informe una estimación de recursos JS/CSS referenciados directamente por HTML de rutas representativas (no incluye imports dinámicos, precargas indirectas ni red real). Permite distinguir chunks de entrada del inventario completo. Los iconos PNG no se modifican en este lote: falta un flujo de compresión binaria verificable que conserve píxeles, dimensiones y área maskable. No reducir paquetes offline por heurística.
+
+## Tercer lote — índice compacto
+
+[CI #52991529785](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52991529785), commit `b22464827d0158559b056d4f78a666418bc30712`: build 38422888 bytes. Las ocho rutas medidas tienen todos sus recursos directos presentes; ES 745708 bytes JS/CSS (211651 gzip estimado), EN 771449 (217668 gzip). Los chunks de 4.3 MB no aparecen en esas referencias HTML directas; no se afirma que sean el coste inicial ni se ha inspeccionado su contenido binario.
+
+El plugin de búsqueda serializaba cada título y texto dos veces (original y normalizado). Esquema 4 conserva texto original y metadatos; el hook prepara las formas normalizadas una vez por índice/metadata, manteniendo compatibilidad con índices anteriores. Sin fetch nuevo ni cambios en rutas, SW, ranking o manifest. Prueba CORE compara resultados, extractos y tamaño JSON de ambos idiomas contra representación anterior. El impacto real en chunks/build queda pendiente de CI; la normalización inicial añade trabajo al cargar el buscador, medir en navegador antes de afirmar mejora de latencia.
+
+## Cuarto lote — resultados del índice compacto y cálculos de práctica
+
+[CI #52992714840](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52992714840), commit `bd2f2818eaa6105244713e488c58f2baafaf3549`: 67/67 CORE, Cypress aprobado. Build 34190918 bytes frente a 38422566 de línea base; JS 16195984 frente a 20427632; gzip JS estimado 3970443 frente a 4872722. Chunks 6930bb06 ES 2184589 y EN 2178777 bytes. Offline ES 17061037 (346 recursos), EN 26912789 (539), ambos 33944293 (692). Referencias HTML directas sin faltantes; gzip ES 211650 y EN 217667. No se afirma una reducción medida de latencia inicial.
+
+Flashcards reutiliza categorías, conjunto de IDs favoritos, pool y contador conocido según dependencias explícitas. Exercises calcula categorías estáticas fuera del render y memoiza filtros, tipos y estadísticas; normaliza categoría una vez por cambio. Conjugation memoiza selección, conjugaciones y grupos visibles. No se memoizan funciones de eventos ni se modifica el orden de sesiones, audio, persistencia, reglas de evaluación o foco. Pendiente CI y perfil de interacción real. Los cambios reducen cálculos redundantes, no implican una mejora cuantificada de INP.
+
+## Quinto lote — actualización incremental offline
+
+[CI #52994164095](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52994164095), commit `3b9c0f8fa7d52f81df7ef96e96d653421c8409cf`: 67/67 CORE, Cypress aprobado. Build 34191914 bytes, offline ES 17061535, EN 26913785, ambos 33945289; cantidad de recursos sin cambios.
+
+Al reemplazar o actualizar un paquete, intentar reutilizar la respuesta de la caché activa por URL exacta, solo si pasa las mismas comprobaciones de origen, tipo, Cache-Control y SHA-256 del nuevo manifest. Si falta, cambia o falla la lectura/verificación, solicitar recurso de red y verificarlo. Mantener descarga secuencial, caché staging independiente, cancelación, activación atómica y borrado de la anterior solo después del commit. Sin modificar selección, formato del manifest, conteo, progreso ni almacenamiento persistente. Los bytes de progreso siguen siendo recursos procesados, no bytes transferidos por red. La estimación de cuota conserva el tamaño completo porque staging necesita espacio adicional. No se promete menor tamaño instalado, solo menor transferencia potencial en actualizaciones con recursos idénticos. Dos pruebas CORE cubren reutilización, fallback, rechazo y cancelación; falta validación real entre despliegues y medición de red.
+
+## Sexto lote — responsive
+
+[CI #52995078179](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52995078179), commit `c1cf9cc5253419840c9f669f6247ddab9974e53d`: aprobado. Ajustes CSS localizados en Flashcards, Exercises, Translator, Offline, ExportPage, SearchPage, Conjugation y biblioteca: permitir reducción de controles, ajuste de etiquetas largas y objetivos táctiles de 44px donde procede. Mantener desplazamiento interno de tablas y listas, sin ocultar overflow global ni cambiar DOM/traducciones.
+
+Nueva matriz Cypress responsive: 5 casos, 19 visitas en ES/EN a 320, 375, 425, 768 y 1440 px. Comprueba landmark main, encabezado y ancho del documento; tolerancia 2px para redondeos. No equivale a inspección visual, pruebas táctiles en dispositivos reales ni cobertura de todos los estados, temas o rutas. Pendiente CI.
+
+## Séptimo lote — herramientas de lectura y tema oscuro
+
+[CI #52999365946](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52999365946), commit `3a82f9d3527bba6fcb7beabdc7a735fd482b41ea`: 69/69 CORE, 67/67 Cypress (136 total), matriz responsive 5/5, 19 visitas sin desbordamiento global según las aserciones. Los cinco viewports de referencia quedan cubiertos por smoke, no por inspección visual exhaustiva.
+
+Se ajustan los estilos de Highlights, StudyMode, LessonExport y Notebook para que controles, encabezados y etiquetas puedan ajustarse a 320 px con objetivos táctiles de 44 px donde corresponde. Reglas nuevas limitadas a pantalla, no impresión. Se añaden dos casos Cypress de lectura en modo oscuro ES/EN: apertura de herramientas, edición de nota, exportación, panel de resaltados y modo estudio; comprobación de ancho del documento con herramientas abiertas. Pendiente validar CI y dispositivo real. No se cambia la lógica ni se declaran comprobados contraste WCAG ni métricas de navegador.
+
+## Octavo lote — Lighthouse
+
+[CI #53000562316](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53000562316), commit `d28867b19136d0984ada1fbeb5478574ffe67337`: 69/69 CORE, 69/69 Cypress, herramientas de lectura oscuras ES/EN aprobadas.
+
+Job independiente Lighthouse 13.9.1 con Node 22 y Chrome headless del runner, consume el mismo artefacto del build. Ocho auditorías: home ES, buscador ES, Present Simple ES, home EN; cada ruta en móvil y escritorio. Servidor HTTP estático local, sin Vercel; no reproduce headers CDN ni compresión de producción. JSON retenidos 14 días y tabla en el resumen de Actions. Se registran puntuaciones, LCP, CLS, TBT y FCP; no se imponen umbrales de score todavía, pero sí se exige que las auditorías se completen y se obtengan ocho informes. TBT es métrica de laboratorio, no INP real. La CLI externa se ejecuta con versión fija por npx, sin cambiar package.json ni lockfiles de aplicación; las transitivas del comando no tienen lockfile propio. Comparar ejecuciones repetidas con misma versión de Chrome y condiciones antes de definir budgets. Pendiente CI.
+
+## Noveno lote — diagnóstico PNG y visibilidad Lighthouse
+
+[CI #53001544161](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53001544161), commit `b05b8eacc34a515e4297cc7915fb171259e96bb9`: 70/70 CORE, 69/69 Cypress, job Lighthouse aprobado y artefacto elp-lighthouse generado con ocho informes. Chrome 159.0.8154.58. El resumen se escribía solo en GITHUB_STEP_SUMMARY; ahora se conserva también en logs con tee para analizar puntuaciones en próximas ejecuciones. No se inventan las puntuaciones de la ejecución anterior.
+
+Script Python estándar scripts/optimize-png.py: valida firma, estructura, CRC, IDAT contiguos; recomprime sin modificar bytes de scanlines filtradas ni otros chunks, conserva el original si no reduce tamaño y rechaza APNG. CI ejecuta diagnóstico de los cuatro iconos sin escribir. Aplicación local explícita: python3 scripts/optimize-png.py --write. No se cambian PNG en este commit; se espera medir reducción real antes de publicar binarios. El diagnóstico no añade dependencias npm ni modifica build.
+
+## Décimo lote — iconos optimizados
+
+CI #53002663415: 70/70 CORE, 69/69 Cypress y 8/8 Lighthouse. Desktop rendimiento 100 en cuatro rutas; móvil inicio ES 91, EN 98, buscador 90, lección 95. LCP móvil 1.5–1.8 s; TBT 137.5–409 ms. Accesibilidad lección 97, otras 100; buenas prácticas y SEO 100. Build previo 34199300 bytes.
+
+Se publican cuatro PNG recomprimidos con DEFLATE fijo; verificación independiente de descompresión byte a byte del flujo original de scanlines y conservación de chunks no IDAT. No son exactamente los tamaños del diagnóstico zlib Python, pero son sin pérdida. Resultados:
+
+- static/img/icon-192.png: 110857 → 3778 bytes.
+- static/img/icon-512.png: 787072 → 13513 bytes.
+- static/img/icon-maskable-512.png: 787072 → 11616 bytes.
+- static/img/apple-touch-icon.png: 97453 → 3521 bytes.
+
+Pendiente CI final, comparación del build y revisión en PWA real. No se cambia manifest ni rutas.

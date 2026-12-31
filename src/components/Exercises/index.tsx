@@ -1,5 +1,5 @@
 import {translate} from '@docusaurus/Translate';
-import React, {useEffect, useRef, useState} from 'react';
+import React, {useEffect, useMemo, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
 import {questions, type Question} from './questions';
 import {isCorrect, summarize, type Attempt} from './evaluate';
@@ -10,6 +10,8 @@ import styles from './styles.module.css';
 import PracticeSetup from './PracticeSetup';
 import PracticeResult from './PracticeResult';
 import ActivePractice from './ActivePractice';
+
+const categories = [...new Set(questions.map(q => q.category))];
 
 export default function Exercises() {
   const [ready, setReady] = useState(false);
@@ -26,13 +28,15 @@ export default function Exercises() {
   const promptRef = useRef<HTMLHeadingElement>(null);
   const feedbackRef = useRef<HTMLHeadingElement>(null);
   const resultRef = useRef<HTMLHeadingElement>(null);
-  const categories = [...new Set(questions.map(q => q.category))];
-  const byCategory = questions.filter(q => !category || q.category.normalize('NFC') === category.normalize('NFC'));
-  const types = new Set(byCategory.map(q => q.type));
-  const pool = byCategory.filter(q => !kind || q.type === kind);
+  const byCategory = useMemo(() => {
+    const normalized = category.normalize('NFC');
+    return questions.filter(q => !normalized || q.category.normalize('NFC') === normalized);
+  }, [category]);
+  const types = useMemo(() => new Set(byCategory.map(q => q.type)), [byCategory]);
+  const pool = useMemo(() => byCategory.filter(q => !kind || q.type === kind), [byCategory, kind]);
   const current = session[index];
   const finished = session.length > 0 && index >= session.length;
-  const stats = summarize(attempts);
+  const stats = useMemo(() => summarize(attempts), [attempts]);
   const last = submitted ? attempts[attempts.length - 1] : undefined;
   useEffect(() => {
     if (finished) resultRef.current?.focus();

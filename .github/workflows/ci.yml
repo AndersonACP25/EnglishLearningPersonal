@@ -32,6 +32,17 @@ jobs:
         run: npm run audit:app || true
       - name: Validar pruebas CORE, TypeScript y build
         run: npm run validate
+      - name: Diagnóstico de compresión PNG sin pérdida
+        run: python3 scripts/optimize-png.py
+      - name: Medir tamaño de compilación
+        run: npm run perf:report -- --output /tmp/elp-performance.json
+      - name: Guardar informe de rendimiento
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-performance
+          path: /tmp/elp-performance.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Guardar compilación validada
         uses: actions/upload-artifact@v7
         with:
@@ -87,3 +98,53 @@ jobs:
             /tmp/elp-server.log
           if-no-files-found: ignore
           retention-days: 7
+
+  lighthouse:
+    name: Lighthouse (diagnóstico)
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v8
+        with:
+          name: elp-build
+          path: build/
+      - name: Medir rendimiento móvil y escritorio
+        run: |
+          mkdir -p /tmp/elp-lighthouse
+          python3 -m http.server 3001 --bind 127.0.0.1 --directory build > /tmp/elp-lighthouse/server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:3001/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:3001/ >/dev/null
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          test -n "$CHROME_PATH"
+          "$CHROME_PATH" --version
+          for profile in mobile desktop; do
+            flags=()
+            if [ "$profile" = desktop ]; then flags+=(--preset=desktop); fi
+            for target in home: search:buscar/ lesson:verb-tenses/present-simple/ english:en/; do
+              name="${target%%:*}"
+              route="${target#*:}"
+              npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" "${flags[@]}" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
+                --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
+            done
+          done
+          node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Conservar informes Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-lighthouse
+          path: /tmp/elp-lighthouse/
+          if-no-files-found: warn
+          retention-days: 14

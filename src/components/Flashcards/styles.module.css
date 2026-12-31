@@ -16,3 +16,12 @@
 .actions { display: flex; gap: .6rem; flex-wrap: wrap; margin-block: 1rem; }
 .actions button { flex: 1 1 160px; }
 .note { font-size: .9rem; }
+
+/* Narrow devices: allow intrinsic form controls and long labels to shrink. */
+.settings > *, .settings select, .actions > * {min-width:0;max-width:100%;}
+@media(max-width:480px){
+  .meta{flex-wrap:wrap;overflow-wrap:anywhere;}
+  .settings select,.actions button{min-height:44px;}
+  .actions button{white-space:normal;overflow-wrap:anywhere;}
+  .check{overflow-wrap:anywhere;}
+}

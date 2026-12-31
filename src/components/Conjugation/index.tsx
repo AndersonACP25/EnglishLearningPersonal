@@ -21,9 +21,9 @@ export default function Conjugation() {
   const [filter,setFilter] = useState('all');
   const [status,setStatus] = useState('');
   const speech = useSpeech();
-  const verb = verbs.find(item => item.base === selected) ?? verbs[0];
-  const forms = conjugate(verb,person,type);
-  const displayed = groups.flatMap((group,i) => filter === 'all' || filter === group ? [{group,i}] : []);
+  const verb = useMemo(() => verbs.find(item => item.base === selected) ?? verbs[0], [verbs, selected]);
+  const forms = useMemo(() => conjugate(verb,person,type), [verb, person, type]);
+  const displayed = useMemo(() => groups.flatMap((group,i) => filter === 'all' || filter === group ? [{group,i}] : []), [filter]);
   function change(action: () => void) {
     speech.stop();
     setStatus('');

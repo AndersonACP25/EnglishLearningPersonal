@@ -1,5 +1,5 @@
 import {translate} from '@docusaurus/Translate';
-import React, {useState} from 'react';
+import React, {useMemo, useState} from 'react';
 import Layout from '@theme/Layout';
 import {searchDocuments, filterDocuments} from './search';
 import styles from './styles.module.css';
@@ -18,11 +18,11 @@ export default function SearchPage({indexData}: {indexData?: unknown}) {
   const [limit, setLimit] = useState(15);
   const [category, setCategory] = useState('');
   const [tag, setTag] = useState('');
-  const categoryOptions = Array.from(new Map(documents.filter(d => d.category).map(d => [d.category!, categoryLabel(d.category!, d.categoryLabel || d.category!)] as const))).sort((a, b) => a[1].localeCompare(b[1], currentLocale));
-  const tagOptions = Array.from(new Map(documents.flatMap(d => (d.tags || []).map(t => [t.key, tagLabel(t.key, t.label)] as const)))).sort((a, b) => a[1].localeCompare(b[1], currentLocale));
-  const filtered = filterDocuments(documents, category, tag);
+  const categoryOptions = useMemo(() => Array.from(new Map(documents.filter(d => d.category).map(d => [d.category!, categoryLabel(d.category!, d.categoryLabel || d.category!)] as const))).sort((a, b) => a[1].localeCompare(b[1], currentLocale)), [documents, currentLocale]);
+  const tagOptions = useMemo(() => Array.from(new Map(documents.flatMap(d => (d.tags || []).map(t => [t.key, tagLabel(t.key, t.label)] as const)))).sort((a, b) => a[1].localeCompare(b[1], currentLocale)), [documents, currentLocale]);
+  const filtered = useMemo(() => filterDocuments(documents, category, tag), [documents, category, tag]);
   // The query is the single source of truth; calculate from the current corpus.
-  const results = query.trim() ? searchDocuments(filtered, query) : filtered.map(doc => ({doc, score: 0, excerpt: doc.text.slice(0, 150)}));
+  const results = useMemo(() => query.trim() ? searchDocuments(filtered, query) : filtered.map(doc => ({doc, score: 0, excerpt: doc.text.slice(0, 150)})), [filtered, query]);
   const active = Boolean(query.trim() || category || tag);
   function change(value: string) {setQuery(value); setLimit(15);}
   function resetFilters() {setCategory(''); setTag(''); setLimit(15);}

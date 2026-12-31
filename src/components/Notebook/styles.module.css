@@ -41,3 +41,9 @@
   .page .card time {display: block; color: #444; break-after: avoid}
   .page .card p {font-size: 11pt; color: black; border: none; padding: 0; orphans: 3; widows: 3}
 }
+
+@media screen and (max-width:480px){
+  .panel,.card{min-width:0;overflow-wrap:anywhere;}
+  .panel textarea{min-width:0;max-width:100%;}
+  .actions > *{min-width:0;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+}

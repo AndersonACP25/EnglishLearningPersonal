@@ -1,6 +1,6 @@
 import {useEffect, useMemo, useState} from 'react';
 import {useAllDocsData} from '@docusaurus/plugin-content-docs/client';
-import {readSearchIndex, resolveDocuments} from './search';
+import {readSearchIndex, resolveDocuments, prepareDocuments} from './search';
 
 export function useSearchIndex(indexData?: unknown) {
   const docsData = useAllDocsData();
@@ -17,7 +17,7 @@ export function useSearchIndex(indexData?: unknown) {
     }
     return () => {active = false;};
   }, [indexData]);
-  const documents = useMemo(() => resolveDocuments(readSearchIndex(loaded), docsData), [loaded, docsData]);
+  const documents = useMemo(() => resolveDocuments(prepareDocuments(readSearchIndex(loaded)), docsData), [loaded, docsData]);
   const waiting = Boolean(loaded && typeof (loaded as PromiseLike<unknown>).then === 'function');
   return {documents, loadError, ready, waiting};
 }

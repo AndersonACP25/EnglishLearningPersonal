@@ -146,6 +146,7 @@ Abrir http://localhost:3000.
 | npm run check:unused | Alias de la validación TypeScript obligatoria, incluidos locales y parámetros sin uso. |
 | npm run audit:app | Auditoría JSON del árbol de dependencias de la aplicación. |
 | npm run audit:e2e | Auditoría JSON del árbol independiente de Cypress. |
+| npm run perf:report | Medir recursos, tamaños gzip y paquetes offline de un build existente. |
 | npm run build | Generar sitio estático y validar enlaces. |
 | npm run serve | Servir el build de producción localmente. |
 | npm run clear | Limpiar caché de Docusaurus. |
@@ -346,3 +347,7 @@ El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el ar
 ### Palabra del día
 
 La portada ES/EN usa las 100 palabras de la lección 46, con una rotación por fecha local, ejemplos bilingües, audio mediante la voz del navegador, favoritos compartidos con Flashcards, práctica y acceso a los siete días anteriores. El contenido se incluye en la portada descargada. La reproducción sin conexión depende de las voces instaladas.
+
+### Auditoría de rendimiento de laboratorio
+
+El job Lighthouse de CI consume el build validado y genera ocho informes JSON (inicio ES, buscador ES, Present Simple ES e inicio EN, móvil/escritorio). Consultar el resumen del run y el artefacto `elp-lighthouse` (14 días). Se usa Lighthouse 13.9.1 mediante npx, Chrome headless y Node 22, sin añadir dependencias a la aplicación. Los scores son diagnósticos; no hay umbrales mínimos todavía. LCP y CLS son mediciones de laboratorio, TBT no sustituye INP real. Ver [auditoría de rendimiento](migration/PERFORMANCE-AUDIT.md).

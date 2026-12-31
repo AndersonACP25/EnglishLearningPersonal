@@ -26,3 +26,8 @@
 .elp-lesson-list li a::after {content:'→';margin-inline-start:auto;color:var(--ifm-color-primary);}
 .elp-lesson-list ol li a:hover {text-decoration:none;border-color:var(--ifm-color-primary);}
 
+@media(max-width:480px){
+  .elp-home-actions a{min-width:0;max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+  .elp-home-hero h1{overflow-wrap:anywhere;}
+  .elp-lesson-card a{min-width:0;overflow-wrap:anywhere;}
+}

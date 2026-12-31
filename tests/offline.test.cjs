@@ -24,3 +24,31 @@ test('professional English uses the actual public route',()=>{
   const m={...manifest,entries:[...manifest.entries,entry('/professional-english/','es','professional-english')]};
   assert.ok(policy.select(m,{languages:['es'],groups:['professional-english']}).some(e=>e.url==='/professional-english/'));
 });
+
+test('offline updates reuse only verified cached responses and fetch changed or missing resources',async()=>{
+  const item=entry('/assets/js/main.123.js','es','assets');
+  const validResponse={hash:item.sha256};
+  const invalidResponse={hash:'old'};
+  let requests=0;
+  const signal=new AbortController().signal;
+  const valid=async response=>response.hash===item.sha256;
+  const fetch=async url=>{assert.equal(url,item.url);requests++;return validResponse;};
+  assert.equal(await policy.reuseOrFetch(item,{match:async url=>{assert.equal(url,item.url);return validResponse;},valid,fetch,signal}),validResponse);
+  assert.equal(requests,0);
+  for(const match of [async()=>invalidResponse,async()=>undefined,async()=>{throw Error('cache');}]){
+    assert.equal(await policy.reuseOrFetch(item,{match,valid,fetch,signal}),validResponse);
+  }
+  assert.equal(requests,3);
+  await assert.rejects(policy.reuseOrFetch(item,{match:async()=>undefined,valid,fetch:async()=>invalidResponse,signal}),/Invalid resource/);
+});
+test('offline update cancellation prevents fallback network requests',async()=>{
+  const controller=new AbortController();
+  let requests=0;
+  await assert.rejects(policy.reuseOrFetch(manifest.entries[0],{
+    match:async()=>{controller.abort();return {cached:true};},
+    valid:async()=>true,
+    fetch:async()=>{requests++;},
+    signal:controller.signal
+  }),{name:'AbortError'});
+  assert.equal(requests,0);
+});
