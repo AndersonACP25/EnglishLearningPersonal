@@ -99,19 +99,19 @@ No introducir información privada en el traductor. Los respaldos son texto sin 
 
 ## Calidad y estado de estabilización
 
-Referencia verificable: [CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178, fase 6.2. Auditorías de dependencias de referencia: CI 53037594421 (dry-run sin reducción); ver [seguridad](migration/SECURITY-AUDIT.md).
+Referencia verificable: [CI 53038586353](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53038586353), SHA 06fabc4, fase 6.4. Auditorías de dependencias de referencia: CI 53037594421 (dry-run sin reducción); ver [seguridad](migration/SECURITY-AUDIT.md).
 
 | Control | Resultado observado |
 | --- | --- |
-| CORE | 76/76 (CI 53037594421) |
+| CORE | 76/76 |
 | Cypress | 103/103, 23 specs |
 | TypeScript y build ES/EN | Correctos |
-| Lighthouse | 14/14 auditorías completadas; medianas móvil ES/EN/lección 99/99/95 |
+| Lighthouse | 14/14 auditorías completadas; medianas móvil ES/EN/lección 99/68/98 |
 | Axe-core | 0 infracciones en seis escenarios; revisión manual incomplete pendiente |
 | npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas); 15 avisos únicos; aceptación residual pendiente |
 | npm audit E2E | 0 reportadas |
 
-El aumento de 81 a 102 casos Cypress en fase 4 es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. Las mediciones repetidas del CI 53035540160 no confirman regresión persistente en portadas; se conserva la variabilidad y se revalidará el candidato y móvil real. No equivalen a métricas de campo. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
+El aumento de 81 a 102 casos Cypress en fase 4 es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. CI 53038586353 reproduce LCP de 5,07 s en las tres muestras de inicio EN; investigación R-01 reabierta, candidato y móvil real pendientes. No equivalen a métricas de campo. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
 
 ## Flujo de entrega
 
@@ -121,6 +121,7 @@ CI realiza un build validado por ejecución y comparte el artefacto con Cypress 
 
 ## Documentación
 
+- [Regresión final y aceptación](migration/FINAL-REGRESSION.md): matriz automatizada y casos manuales pendientes.
 - [Guía de uso detallada](migration/USER-GUIDE.md): progreso, notas, exportaciones y respaldos.
 - [Roadmap vigente](ROADMAP.md): estado de estabilización, riesgos y condiciones de promoción.
 - [Arquitectura](ARCHITECTURE.md): mapa técnico y contratos.
