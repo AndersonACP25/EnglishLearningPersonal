@@ -96,3 +96,7 @@ PR #47 fusionado. [CI final #53004416730](https://github.com/AndersonACP25/Engli
 ## Seguimiento posterior a fase 3
 
 CI [53013808447](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53013808447) (commit `f3247e6af6f3ffdf0b523c5ee8c8822b44ab3027`): Lighthouse escritorio 100 en las cuatro rutas; móvil inicio ES 89 (LCP 1.50s, TBT 425ms), Present Simple 67 (LCP 5.25s, TBT 65.5ms), búsqueda 96 (LCP 1.50s, TBT 209ms), inicio EN 100 (LCP 1.50s, TBT 61ms). Accesibilidad, buenas prácticas y SEO 100 en las ocho auditorías. Frente a la última medición de fase 2, posible regresión móvil, especialmente lección. Repetir medición y analizar LCP en fase 6 antes de producción; no atribuir causalidad a cambios de accesibilidad sin evidencia y no tratar datos de laboratorio como datos de campo.
+
+## Seguimiento al cierre fase 4
+
+CI 53031461491, SHA afafdbf: escritorio 100 las cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s, TBT 43,50 ms), lección 94 (LCP 1,80 s, TBT 245,50 ms), búsqueda 97 (LCP 1,50 s, TBT 194,50 ms). Accesibilidad, buenas prácticas y SEO 100 en ocho auditorías. Investigar portadas mediante repeticiones comparables antes de producción (R-01). No atribuir causalidad sin trazas ni presentar laboratorio como campo.

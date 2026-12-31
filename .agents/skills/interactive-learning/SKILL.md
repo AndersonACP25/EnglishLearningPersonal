@@ -16,3 +16,5 @@ description: Mantener herramientas de aprendizaje modulares, accesibles y compat
 9. Actualizar README y aplicar project-quality. No confundir el navegador simulado con prueba de voz o PWA real.
 
 10. Offline: regenerar inventario desde build bilingüe, verificar selección y hashes, conservar paquete previo ante error/cancelación y datos locales al eliminar. Usar servidor aislado en Cypress para verificar fallos reales de red del origen; no sustituir modo avión y reinicio de PWA en dispositivo. No afirmar disponibilidad de audio o traducción sin comprobar requisitos externos.
+
+11. Para persistencia y exportación, comprobar aislamiento de lecciones, conflicto de notas, recuperación de datos dañados y contenido de Blob; respaldos JSON no equivalen a copia total. Validar paginación y filtros ES/EN sobre build real. Documentar cambios de contrato en ARCHITECTURE.md y uso en guía de herramientas.
