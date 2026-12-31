@@ -20,3 +20,12 @@
 .alerts:empty{display:none}
 .alerts > *{margin:0}
 .alerts button{display:block;margin-top:.75rem}
+
+/* Preserve complete translated labels without widening the page. */
+.choice > span,.panel legend,.panel code{min-width:0;overflow-wrap:anywhere;}
+.choices{grid-template-columns:minmax(0,1fr);}
+@media(max-width:480px){
+  .panel button,.alerts button{max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+  .panel li{overflow-wrap:anywhere;}
+  .choice{min-height:44px;min-width:0;}
+}
