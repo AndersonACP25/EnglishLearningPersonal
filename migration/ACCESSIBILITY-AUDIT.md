@@ -17,3 +17,7 @@ CI [53004416730](https://github.com/AndersonACP25/EnglishLearningPersonal/action
 ## Primer lote
 
 StudyTable conserva el mismo botón DOM al mostrar/ocultar celdas, añade aria-expanded y aria-controls con ID React estable. No renderiza respuestas ocultas. Sidebar devuelve foco al filtro al limpiar, en lugar de dejarlo en un botón que desaparece. Se conserva el diseño, persistencia y rutas. Pruebas de teclado en Cypress, pendientes de CI. No se ha ejecutado lector de pantalla ni inspección visual en esta sesión.
+
+## Corrección CI del primer lote
+
+CI #53005576947: CORE y Lighthouse correctos; 69/71 Cypress. Los dos nuevos casos no observaron el efecto de cy.press(ENTER) en Electron (aria-expanded permaneció false; filtro no recibió foco). La causa probable es la entrega del evento de teclado en el runner, no confirmada como defecto de la aplicación. Se usa type('{enter}') dirigido al botón enfocado y se comprueba foco antes de activar. Se mantienen las aserciones de foco y estado, sin click forzado, retries ni espera fija. Pendiente repetir CI; la simulación de teclado no sustituye prueba física.
