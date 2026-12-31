@@ -46,3 +46,7 @@ CI #53026275545: 96/97 Cypress, CORE/build y Lighthouse correctos; ambas pruebas
 ## Lote 5 — traductor y APIs controladas
 
 CI #53027258674 aprobado: 72/72 CORE, 97/97 Cypress, 8/8 Lighthouse, cero violaciones axe en seis escenarios. Cinco casos nuevos: traducción con dirección y parámetros reales, deduplicación IPA, reversión de idiomas; diccionario 404 sin perder traducción (EN); HTTP 503 y respuesta inválida con reintento y decodificación HTML; límite de 500 bytes UTF-8 y ausencia de petición sin envío; timeout mediante reloj controlado y recuperación. Todas las respuestas externas se interceptan; no se mide disponibilidad real de proveedores. Corrección preventiva del spread sobre Set en translate.ts (IPA): Array.from(new Set(...)); la prueba exige dos IPA distintas sin duplicado. Sin dependencias. Previsto 102 Cypress; CI pendiente. Auditoría transversal completa sigue pendiente para lote 6.
+
+## Corrección CI lote 5
+
+CI #53028575404: 101/102 Cypress, CORE/build y Lighthouse aprobados; cuatro de cinco pruebas nuevas aprobaron, incluida la deduplicación IPA. El caso de timeout no llegó a ejecutar la solicitud: Cypress rechazó el alias reservado `slow` en cy.as(). Se renombra a `delayedTranslation`, sin modificar la lógica del caso, el reloj controlado, los límites de espera ni las aserciones. Pendiente CI para validar el escenario completo.

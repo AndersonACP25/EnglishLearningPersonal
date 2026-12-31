@@ -103,7 +103,7 @@ describe('Traductor CORE · servicios controlados',()=>{
 
   it('informa timeout y permite reintentar sin depender del reloj real',()=>{
     // A delayed response cannot win against the request's own 15 s abort.
-    cy.intercept('GET',memory,{statusCode:200,headers,body:success('obsolete response'),delay:2000}).as('slow');
+    cy.intercept('GET',memory,{statusCode:200,headers,body:success('obsolete response'),delay:2000}).as('delayedTranslation');
     cy.visit('/traductor');
     input().type('buenos días');
     cy.clock(Date.now(),['setTimeout','clearTimeout']);
