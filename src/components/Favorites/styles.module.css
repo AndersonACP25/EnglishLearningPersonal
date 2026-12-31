@@ -10,7 +10,7 @@
 .item h2 { font-size: 1.15rem; margin: .35rem 0; }
 .item p { margin-bottom: 0; }
 .bookmark { display: inline-flex; align-items: center; gap: .4rem; padding: .5rem .7rem; border-radius: .55rem; background: var(--ifm-background-surface-color); border: 1px solid var(--ifm-toc-border-color); color: var(--ifm-color-primary); cursor: pointer; font: inherit; font-size: .9rem; }
-.bookmark[aria-pressed="true"] { color: var(--elp-accent); border-color: var(--elp-accent); }
+.bookmark[aria-pressed="true"] { color: var(--elp-accent-text); border-color: var(--elp-accent-text); }
 .bookmark:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
 .bookmark:disabled { opacity: .5; cursor: default; }
 .control small { display: block; font-size: .8rem; }

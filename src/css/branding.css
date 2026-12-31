@@ -2,7 +2,7 @@
 .learning-brand { display: flex; align-items: center; gap: 1rem; margin-bottom: 1rem; }
 .learning-brand img { width: clamp(64px, 12vw, 108px); height: auto; flex-shrink: 0; }
 .learning-brand h1 { margin: 0; overflow-wrap: anywhere; }
-.learning-brand h1 span { color: var(--elp-accent); }
+.learning-brand h1 span { color: var(--elp-accent-text); }
 .navbar__logo img { object-fit: contain; }
 @media (max-width: 480px) { .learning-brand { align-items: flex-start; flex-direction: column; } }
 

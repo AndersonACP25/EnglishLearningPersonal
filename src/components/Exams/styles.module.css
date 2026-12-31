@@ -12,7 +12,7 @@
 .page label:hover,.page label:has(:checked),.result {background:var(--ifm-color-emphasis-100)}
 .page input {accent-color:var(--ifm-color-primary);margin-right:.5rem}
 .result {padding:1rem;font-size:1.45rem;font-weight:700;border-radius:1rem}
-.wrong {color:var(--ifm-color-danger-dark)}
+.wrong {color:var(--elp-danger-text)}
 .page fieldset p {margin:.5rem 0}
 .controls {display:flex;gap:.6rem;flex-wrap:wrap}
 .history {margin:1.25rem 0;border:1px solid var(--ifm-color-emphasis-300);border-radius:1rem;padding:1rem}
