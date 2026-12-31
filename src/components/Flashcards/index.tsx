@@ -40,7 +40,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
   }, []);
 
   const cards = decks[deck];
-  const categories = useMemo(() => [...new Set(cards.map(card => card.category))], [cards]);
+  const categories = useMemo(() => Array.from(new Set(cards.map(card => card.category))), [cards]);
   const favoriteIds = useMemo(() => new Set(favorites.items.map(item => item.id)), [favorites.items]);
   const pool = useMemo(() => cards.filter(card => (!category || card.category === category) && (!onlyReview || ratings[card.id] === 'review') && (!onlyFavorites || favoriteIds.has('card:' + card.id))), [cards, category, onlyReview, ratings, onlyFavorites, favoriteIds]);
   const current = session[position];

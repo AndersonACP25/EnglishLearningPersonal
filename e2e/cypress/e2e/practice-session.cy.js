@@ -40,6 +40,12 @@ describe('Práctica CORE · sesiones completas y recuperación',()=>{
   it('recupera valoraciones corruptas y respeta la dirección español a inglés',()=>{
     cy.visit('/flashcards',{onBeforeLoad(win){win.localStorage.setItem('elp-flashcards-v1','{invalid');}});
     cy.get(selectors.flashcards.start).should('be.enabled');
+    cy.contains('label','Categoría').find('select').should(select=>{
+      const values=Array.from(select[0].options,option=>option.value);
+      expect(values.length,'individual vocabulary categories').to.be.greaterThan(2);
+      expect(values).not.to.include('[object Set]');
+      expect(new Set(values).size).to.equal(values.length);
+    });
     cy.contains('label','Dirección').find('select').select('es-en');
     flashcards.start();
     cy.get('main h2[lang="es"]').should('not.be.empty');
@@ -58,6 +64,7 @@ describe('Práctica CORE · sesiones completas y recuperación',()=>{
     const normalize=value=>value.normalize('NFD').replace(/\p{M}/gu,'').trim().toLowerCase();
     cy.get(selectors.exercises.category).should('have.length',1).and('be.enabled').then(select=>{
       const options=Array.from(select[0].options).map(option=>({value:option.value,label:option.textContent}));
+      expect(options.map(option=>normalize(option.value)), 'individual category values').to.deep.equal(['','gramatica','vocabulario','traduccion']);
       const matches=options.filter(option=>normalize(option.value)==='traduccion');
       expect(matches,'translation category; actual options: '+JSON.stringify(options)).to.have.length(1);
       cy.get(selectors.exercises.category).select(matches[0].value);
