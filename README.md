@@ -99,7 +99,7 @@ No introducir información privada en el traductor. Los respaldos son texto sin 
 
 ## Calidad y estado de estabilización
 
-Referencia verificable: [CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178, fase 6.2. Auditorías de dependencias de referencia: cierre de fase 4, CI 53031461491.
+Referencia verificable: [CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178, fase 6.2. Auditorías de dependencias de referencia: CI 53036578438; ver [seguridad](migration/SECURITY-AUDIT.md).
 
 | Control | Resultado observado |
 | --- | --- |

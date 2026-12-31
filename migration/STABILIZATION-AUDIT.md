@@ -42,3 +42,7 @@ Cambios de seguimiento: incorporar noUnusedLocals y noUnusedParameters a typeche
 Mitigación provisional: mantener procesamiento de contenido controlado por repositorio, revisar cambios de terceros antes de compilar, no exponer el servidor de desarrollo públicamente ni agregar procesamiento de HTML no confiable. No equivale a corregir las vulnerabilidades. Antes de producción volver a auditar y decidir explícitamente sobre riesgo residual. No hay ejecución npm local disponible en esta sesión; lockfile intacto.
 
 Cobertura adicional: pruebas CORE de portapapeles y descargas, incluidos fallos y liberación de object URLs. Pendiente verificar CI de este lote. La revisión de exportaciones dinámicas y CSS huérfano no es exhaustiva: no eliminar por heurística.
+
+## Fase 6.3
+
+CI 53036578438 confirma 36 entradas app y cero E2E. Se identifican 15 avisos directos en domutils, parse5 y html-minifier-terser. Ver [auditoría de seguridad](SECURITY-AUDIT.md) para versiones y restricciones. Se incorpora evidencia JSON y dry-run no destructivo; no se han modificado dependencias ni aceptado riesgos residuales. R-02 pendiente de decisión después del CI.
