@@ -44,6 +44,54 @@
   "custom.count": {
     "message": "Selected"
   },
+  "blockExam.title": {
+    "message": "Block exams"
+  },
+  "blockExam.help": {
+    "message": "Choose a block and answer five questions in English. Finish to see your score, explanations and lessons to review. Your best score is saved in this browser."
+  },
+  "blockExam.start": {
+    "message": "Start"
+  },
+  "blockExam.best": {
+    "message": "Best score"
+  },
+  "blockExam.exam": {
+    "message": "Exam"
+  },
+  "blockExam.result": {
+    "message": "Result"
+  },
+  "blockExam.right": {
+    "message": "Correct"
+  },
+  "blockExam.wrong": {
+    "message": "Incorrect"
+  },
+  "blockExam.yours": {
+    "message": "Your answer"
+  },
+  "blockExam.answer": {
+    "message": "Correct answer"
+  },
+  "blockExam.review": {
+    "message": "Review"
+  },
+  "blockExam.retry": {
+    "message": "Retry"
+  },
+  "blockExam.finish": {
+    "message": "Finish"
+  },
+  "blockExam.back": {
+    "message": "Back to blocks"
+  },
+  "blockExam.leave": {
+    "message": "Leave and discard your answers for this attempt?"
+  },
+  "blockExam.warning": {
+    "message": "Could not access your score history in this browser."
+  },
   "lessonExport.title": {
     "message": "Export lesson"
   },

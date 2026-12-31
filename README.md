@@ -306,6 +306,10 @@ La semana empieza el lunes según el calendario local. La meta inicial es de 60 
 
 La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan los campos anteriores y añaden subtotales diarios por fecha local. De las entradas antiguas solo se puede recuperar el último subtotal fechado de cada lección. El tiempo total anterior se conserva completo.
 
+### Exámenes por bloque
+
+En **Herramientas → Exámenes por bloque** (/examenes), selecciona uno de los siete bloques. Cada intento presenta cinco preguntas en inglés con orden aleatorio y tres opciones. Al finalizar verás la puntuación, las explicaciones en el idioma de la interfaz y enlaces a las lecciones. Puedes reintentar con las mismas preguntas en otro orden. El mejor resultado de cada bloque se guarda en este navegador con la clave `elp-exam-best-v1:<bloque>`. No modifica el avance manual ni se incluye en el respaldo JSON.
+
 ### Exportar una lección, su categoría o el manual
 
 En **Herramientas → Exportar lecciones** combina categorías completas y lecciones individuales. Buscar filtra la vista y conserva la selección. Marcar una categoría incluye todas sus lecciones aunque haya un filtro. El archivo sigue el orden del curso sin duplicados.

@@ -36,8 +36,10 @@ export default function Highlights({lessonKey,children,tools,expanded}:{lessonKe
       setError('');
     }
     document.addEventListener('selectionchange',select);
+    // A reader can select server-rendered text before hydration finishes.
+    if (window.getSelection()?.rangeCount) select();
     return ()=>document.removeEventListener('selectionchange',select);
-  },[]);
+  },[lessonKey]);
   useEffect(()=>{
     if(!ready||!root.current)return;
     const el=root.current;
@@ -56,13 +58,14 @@ export default function Highlights({lessonKey,children,tools,expanded}:{lessonKe
   },[items,ready,lessonKey]);
   function save(next:Highlight[]){
     try {localStorage.setItem(STORAGE_KEY,updateHighlights(localStorage.getItem(STORAGE_KEY),lessonKey,next));setItems(next);setError('');return true;}
-    catch {setError(translate({id:'highlight.error',message:"No se pudo guardar el resaltado en este dispositivo."}));}
+    catch {setError(translate({id:'highlight.error',message:"No se pudo guardar el resaltado en este dispositivo."}));return false;}
   }
   function add(color:Color){
     if(!selection)return;
     if(items.length>=100){setError(translate({id:'highlight.limit',message:"Máximo de 100 resaltados por lección."}));return;}
     if(items.some(item=>overlaps(item,selection))){setError(translate({id:'highlight.invalid',message:"Selecciona texto de un solo párrafo o elemento de lista, sin superponer resaltados."}));return;}
-    if (!save([...items,{...selection,color,id:Date.now().toString(36)+'-'+Math.random().toString(36).slice(2)}])) return;
+    const id = Date.now().toString(36) + '-' + Math.random().toString(36).slice(2);
+    if (!save([...items,{...selection,color,id}])) return;
     window.getSelection()?.removeAllRanges();setSelection(null);
   }
   return <>

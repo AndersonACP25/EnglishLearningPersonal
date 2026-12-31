@@ -26,7 +26,9 @@ describe('Paleta contextual', () => {
     cy.viewport(375,812);
     cy.visit('/verb-tenses/present-simple');
     cy.get('[data-testid="lesson-tools"]').should('have.attr','aria-expanded','false');
-    cy.contains('.markdown p','El presente simple es una de las estructuras').scrollIntoView();
+    cy.window().should(win => expect(win.CSS.highlights.has('elp-green')).to.equal(true));
+    cy.contains('.theme-doc-markdown p','El presente simple es una de las estructuras')
+      .then(row => row[0].scrollIntoView({block:'center'}));
     highlights.selectText('El presente simple es una de las estructuras',18);
     cy.get('[data-testid="highlight-palette"] button[aria-label="Verde"]').should('be.visible').click();
     cy.get('[data-testid="highlight-palette"]').should('not.exist');

@@ -18,6 +18,9 @@ export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {hash} = useLocation();
   const [expanded, setExpanded] = React.useState(false);
   React.useEffect(() => setExpanded(hash === '#mis-notas'), [hash, metadata.permalink]);
+  React.useEffect(() => {
+    if (expanded && hash === '#mis-notas') document.getElementById('mis-notas')?.scrollIntoView({block: 'start'});
+  }, [expanded, hash]);
   const source = React.useRef<HTMLDivElement>(null);
   const item = lessonFavorite(metadata.title, metadata.permalink);
   return <StudyProvider>
