@@ -7,7 +7,7 @@ export const restored = 'elp-backup-restored';
 type Local = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
 type Kind = 'notes' | 'progress' | 'activity' | 'goal';
 type Item = {key: string; title: string; kind: Kind; value: unknown};
-type Change = {item: Item; before: string | null; after: string};
+export type Change = {item: Item; before: string | null; after: string};
 
 function catalog(lessons: Lesson[]) {
   const keys = new Map<string, {title: string; kind: Kind; lesson?: Lesson}>();
@@ -107,4 +107,8 @@ export function applyBackup(storage: Local, changes: Change[]) {
     }
     return partial ? 'partial' : 'failed';
   }
+}
+
+export function selectedChanges(changes: Change[], replacements: ReadonlySet<string>) {
+  return changes.filter(change => change.before === null || replacements.has(change.item.key));
 }
