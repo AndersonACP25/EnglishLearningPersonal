@@ -1,5 +1,5 @@
 import {translate} from '@docusaurus/Translate';
-import React, {useEffect, useRef, useState} from 'react';
+import React, {useEffect, useMemo, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import {useSpeech} from '../Pronunciation/useSpeech';
@@ -39,12 +39,14 @@ export default function Flashcards({decks}: {decks: Decks}) {
     setReady(true);
   }, []);
 
-  const categories = [...new Set(decks[deck].map(card => card.category))];
-  const pool = decks[deck].filter(card => (!category || card.category === category) && (!onlyReview || ratings[card.id] === 'review') && (!onlyFavorites || favorites.items.some(item => item.id === 'card:' + card.id)));
+  const cards = decks[deck];
+  const categories = useMemo(() => [...new Set(cards.map(card => card.category))], [cards]);
+  const favoriteIds = useMemo(() => new Set(favorites.items.map(item => item.id)), [favorites.items]);
+  const pool = useMemo(() => cards.filter(card => (!category || card.category === category) && (!onlyReview || ratings[card.id] === 'review') && (!onlyFavorites || favoriteIds.has('card:' + card.id))), [cards, category, onlyReview, ratings, onlyFavorites, favoriteIds]);
   const current = session[position];
   const finished = session.length > 0 && position >= session.length;
   const total = decks.words.length + decks.verbs.length;
-  const known = [...decks.words, ...decks.verbs].filter(card => ratings[card.id] === 'known').length;
+  const known = useMemo(() => [...decks.words, ...decks.verbs].filter(card => ratings[card.id] === 'known').length, [decks.words, decks.verbs, ratings]);
 
   useEffect(() => {
     if (finished) resultRef.current?.focus();
