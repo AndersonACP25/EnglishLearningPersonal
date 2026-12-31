@@ -6,11 +6,18 @@ async function startOfflineServer(projectRoot){
   const root=path.resolve(projectRoot,'../build');
   await fs.access(path.join(root,'offline-manifest.json'));
   let offline=false;
+  let fault=null;
+  const held=new Set();
+  function release(){for(const res of held)res.destroy();held.clear();}
   const sockets=new Set();
   const server=http.createServer(async(req,res)=>{
     if(offline){req.socket.destroy();return;}
     try{
       const url=new URL(req.url,'http://localhost');
+      if(fault && url.pathname===fault.path){
+        if(fault.mode==='hold'){held.add(res);res.on('close',()=>held.delete(res));return;}
+        if(fault.mode==='fail'){res.writeHead(503,{'Cache-Control':'no-store'}).end('Test resource unavailable');return;}
+      }
       const relative=decodeURIComponent(url.pathname).replace(/^\/+/, '');
       const candidate=path.resolve(root,relative);
       if(candidate!==root&&!candidate.startsWith(root+path.sep)){res.writeHead(403).end();return;}
@@ -28,6 +35,6 @@ async function startOfflineServer(projectRoot){
   });
   server.on('connection',socket=>{sockets.add(socket);socket.on('close',()=>sockets.delete(socket));});
   await new Promise((resolve,reject)=>{server.once('error',reject);server.listen(0,'127.0.0.1',resolve);});
-  return {origin:'http://127.0.0.1:'+server.address().port,setOffline(value){offline=value;if(value)for(const socket of sockets)socket.destroy();},close(){for(const socket of sockets)socket.destroy();return new Promise(resolve=>server.close(resolve));}};
+  return {origin:'http://127.0.0.1:'+server.address().port,setOffline(value){offline=value;if(value)for(const socket of sockets)socket.destroy();},setFault(value){release();fault=value;},heldCount(){return held.size;},close(){release();for(const socket of sockets)socket.destroy();return new Promise(resolve=>server.close(resolve));}};
 }
 module.exports={startOfflineServer};

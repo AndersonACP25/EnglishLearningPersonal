@@ -10,3 +10,13 @@
 .group small {margin-left:auto;white-space:nowrap;color:var(--ifm-color-primary)}
 .page input[type=checkbox] {width:1.1rem;height:1.1rem;flex-shrink:0;accent-color:var(--ifm-color-primary)}
 .total {display:block;margin:1rem 0 .5rem;color:var(--ifm-color-primary)}
+
+/* Long localized lesson names must not force the scrollable list wider. */
+.bar > *, .list section,.list label {min-width:0;max-width:100%;}
+.list label{overflow-wrap:anywhere;}
+@media(max-width:480px){
+  .bar input,.bar button{flex:1 1 100%;min-height:44px;}
+  .bar button{white-space:normal;overflow-wrap:anywhere;}
+  .list label:not(.group){padding-inline-start:1.2rem;}
+  .list .group{flex-wrap:wrap;}
+}

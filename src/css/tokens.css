@@ -1,0 +1,34 @@
+:root {
+  --doc-sidebar-width: 300px;
+  --ifm-color-primary: #0866ad;
+  --ifm-color-primary-dark: #075c9c;
+  --ifm-color-primary-darker: #075692;
+  --ifm-color-primary-darkest: #073b70;
+  --ifm-color-primary-light: #0972c0;
+  --ifm-color-primary-lighter: #0a78ca;
+  --ifm-color-primary-lightest: #1687d9;
+  --ifm-line-height-base: 1.7;
+  --ifm-font-family-base: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --ifm-heading-font-weight: 700;
+  --ifm-navbar-shadow: 0 1px 0 var(--ifm-toc-border-color);
+  --ifm-menu-color-active: var(--ifm-color-primary);
+  --learning-surface: #f3f6fb;
+  --elp-accent: #d65d05;
+  --elp-accent-text: #a64800;
+  --elp-success-text: #14643e;
+  --elp-danger-text: #a51d32;
+}
+[data-theme='dark'] {
+  --ifm-color-primary: #91baff;
+  --ifm-color-primary-dark: #6ea4ff;
+  --ifm-color-primary-darker: #5c99ff;
+  --ifm-color-primary-darkest: #2877ff;
+  --ifm-color-primary-light: #b4d0ff;
+  --ifm-color-primary-lighter: #c6dbff;
+  --ifm-color-primary-lightest: #f9fbff;
+  --learning-surface: #222b3b;
+  --elp-accent: #ffb536;
+  --elp-accent-text: #ffb536;
+  --elp-success-text: #86efac;
+  --elp-danger-text: #ff9aa8;
+}

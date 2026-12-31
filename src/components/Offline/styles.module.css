@@ -11,7 +11,7 @@
 .choice small{display:block;font-size:.8rem;margin-top:.3rem;color:var(--ifm-color-emphasis-700)}
 .total{font-size:clamp(1.5rem,4vw,2.5rem);font-weight:750;color:var(--ifm-color-primary);overflow-wrap:anywhere}
 .note{font-size:.85rem;color:var(--ifm-color-emphasis-700);margin-top:1rem}
-.saved{color:var(--ifm-color-success-darkest)}
+.saved{color:var(--elp-success-text)}
 .panel progress{display:block;width:100%;margin:.5rem 0;accent-color:var(--ifm-color-primary)}
 .panel button{margin-top:.75rem}
 @media(max-width:760px){.grid{grid-template-columns:1fr}}
@@ -20,3 +20,12 @@
 .alerts:empty{display:none}
 .alerts > *{margin:0}
 .alerts button{display:block;margin-top:.75rem}
+
+/* Preserve complete translated labels without widening the page. */
+.choice > span,.panel legend,.panel code{min-width:0;overflow-wrap:anywhere;}
+.choices{grid-template-columns:minmax(0,1fr);}
+@media(max-width:480px){
+  .panel button,.alerts button{max-width:100%;min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+  .panel li{overflow-wrap:anywhere;}
+  .choice{min-height:44px;min-width:0;}
+}

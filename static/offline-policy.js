@@ -25,7 +25,25 @@
     if(/\.[a-z0-9]+$/i.test(url))return [url];
     return [...new Set([url,url.replace(/\/$/,''),url.replace(/\/$/,'')+'/'])];
   }
-  const api={validate,select,aliases};
+  // Reuse only a verified response for the exact resource URL. A failed cache
+  // read or digest is a cache miss, never permission to bypass verification.
+  async function reuseOrFetch(entry,{match,valid,fetch,signal}){
+    signal.throwIfAborted();
+    let cached;
+    try{
+      cached=await match(entry.url);
+      if(cached&&await valid(cached)){
+        signal.throwIfAborted();
+        return cached;
+      }
+    }catch{}
+    signal.throwIfAborted();
+    const response=await fetch(entry.url);
+    if(!await valid(response))throw Error('Invalid resource: '+entry.url);
+    signal.throwIfAborted();
+    return response;
+  }
+  const api={validate,select,aliases,reuseOrFetch};
   if(typeof module!=='undefined'&&module.exports)module.exports=api;
   else root.ELPOffline=api;
 })(typeof self!=='undefined'?self:globalThis);

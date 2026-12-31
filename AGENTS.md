@@ -8,14 +8,15 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 - Aplicación estática con interactividad en el navegador, PWA y almacenamiento local. No hay backend propio, autenticación, base de datos ni integración de IA generativa en la aplicación.
 - Traductor: MyMemory y Free Dictionary API; audio: Web Speech API. Las consultas externas requieren conexión y no deben contener datos privados.
 - Las 49 lecciones originales, 200 flashcards y 28 ejercicios iniciales son una referencia histórica, no límites de crecimiento.
-- Consultar README.md, .agents/WORKFLOW.md y la skill correspondiente antes de trabajar.
+- Consultar README.md, ARCHITECTURE.md, ROADMAP.md, CONTRIBUTING.md, .agents/WORKFLOW.md y la skill correspondiente antes de trabajar. El roadmap vigente prevalece sobre el estado histórico de migration/.
 
 ## Arquitectura y mantenibilidad
 - docs/: contenido fuente; un archivo Markdown por tema. MDX solo cuando se necesite interactividad o composición.
 - plugins/: lógica de compilación e índices (buscador, flashcards); no duplicar las tablas de vocabulario o verbos.
 - src/components/: componentes, hooks y lógica de dominio por funcionalidad; separar datos, evaluación, almacenamiento y presentación.
+- src/utils/: utilidades transversales sin dependencia de componentes; mantener persistencia, reglas educativas y mensajes localizados en su módulo. La validación TypeScript obligatoria incluye locales y parámetros sin uso (npm run typecheck; alias npm run check:unused); confirmar referencias MDX, plugins y rutas antes de eliminar exportaciones.
 - src/pages/: entradas de rutas; src/theme/: extensiones de Docusaurus; preferir wrappers sobre reemplazar temas completos.
-- src/css/custom.css: tokens y estilos globales; *.module.css: estilos específicos. Evitar CSS inline y reglas globales innecesarias.
+- src/css/custom.css: punto de entrada de estilos globales; mantener el orden de imports. src/css/tokens.css: variables de tema. Los demás CSS globales se organizan por responsabilidad; *.module.css: estilos específicos. Evitar CSS inline y reglas globales innecesarias. Al extraer estilos, preservar selectores, especificidad, orden y media queries; comprobar ambos temas y responsive.
 - static/ y src/client/: recursos públicos, manifest y service worker. No cachear datos privados ni consultas de terceros.
 - Respetar SSR: no acceder a window, localStorage, navigator o speechSynthesis durante renderizado del servidor. Manejar ausencia de API, errores, carga y estados vacíos.
 - Preservar rutas públicas, slugs explícitos e identificadores de tarjetas. Docusaurus puede quitar prefijos numéricos de los nombres de archivos: comprobar permalink real, no deducirlo únicamente del nombre. Preferir enlaces Markdown relativos entre documentos del mismo árbol; cuando un documento tenga traducción independiente, utilizar Link de Docusaurus con la ruta pública localizada y conservar los IDs de anclas compartidas. Mantener claves de traducción estáticas y evitar duplicar lógica o contenido educativo.
@@ -78,6 +79,10 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - No crear clases POM por defecto, ni exponer estado interno de React solo para automatizar. Las acciones de este proyecto operan por UI; los App Actions directos quedan reservados para preparación de estado cuando exista una API estable.
 - Preferir IDs/data-testid para controles, roles/labels y texto para comportamiento visible o i18n. Usar reintentos nativos, no waits fijos, mantener aislamiento y no esconder assertions de negocio en helpers.
 
+- Para materializar Set, Map o sus iteradores en arrays del cliente, usar Array.from(...), no spread directo; el build produjo opciones [object Set] aunque las pruebas unitarias aprobaron. Validar el build real con Cypress cuando cambien colecciones.
+- Usar alias Cypress descriptivos por dominio (p. ej. delayedTranslation), evitando palabras reservadas como slow. Ante un fallo de selección, comprobar opciones reales y valores, no solo texto ni ampliar timeouts.
+- Simular APIs externas, fallos HTTP y reloj cuando se pruebe recuperación; conservar aserciones de estado y datos, sin sleeps ni omisión de pruebas. Revisar los resultados del SHA exacto.
+
 ## Offline Learning
 - Generar inventario desde el build real, no desde slugs deducidos. Mantener archivos públicos de mismo origen, comprobar respuesta y hash, descargar a caché temporal antes de activar un paquete. Preservar paquete previo ante fallo y no borrar localStorage de estudio. No cachear API externa, secretos ni respuestas privadas. Validar navegación offline real y distinguir caché de descarga explícita.
 
@@ -94,6 +99,11 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - Preflight obligatorio de migración: antes de escribir una lección, simular el lote con `npm run check:i18n -- --plan fundamentals/50-possessive-nouns.md` (rutas relativas a docs; admite varias). Revisar todas las referencias entrantes y salientes que indique, incluso índices y páginas auxiliares; aplicar Link con rutas públicas verificadas y anclas preservadas. Después de preparar la traducción, ejecutar `npm run check:i18n` sin parámetros y el build completo. Si solo hay API remota, enumerar el árbol Git recursivo del SHA base, inspeccionar por tandas todos los documentos efectivos EN (traducción si existe, fuente ES si no), más las nuevas traducciones, sin asumir que el inventario histórico o una búsqueda parcial es exhaustivo. Agrupar traducción, enlaces y roadmap en un commit atómico antes de actualizar el PR; declarar cualquier comprobación que no pueda ejecutarse.
 
 - Al traducir índices o etiquetas de navegación, buscar en todos los specs Cypress y acciones compartidas las expectativas de texto del idioma anterior. Seleccionar enlaces por href localizado estable cuando se prueba navegación y comprobar explícitamente la etiqueta esperada en cada idioma cuando se prueba i18n. Actualizar las aserciones en el mismo lote; no eliminar cobertura ni aumentar timeouts para ocultar discrepancias.
+
+## Documentación y aceptación de estabilización
+- Mantener README como entrada breve, ARCHITECTURE.md para contratos técnicos, CONTRIBUTING.md para flujo y ROADMAP.md para pendientes/decisiones. No duplicar métricas históricas como actuales; citar SHA y CI.
+- No declarar traducción completa por presencia de archivos: revisar auxiliares EN, fallback y cotejo editorial. No declarar WCAG ni ausencia de vulnerabilidades por CI verde.
+- Antes de promover: resolver condiciones R-01 a R-09 del roadmap según prioridad; registrar pruebas manuales, mediciones móviles repetidas y riesgo residual explícito. No crear release ni desplegar por iniciativa propia.
 
 ## Ramas y despliegues
 - Desarrollo: ramas feat/*, fix/*, docs/* desde qa-env y PR hacia qa-env. Main es producción; promoción explícita por PR qa-env → main, sin fusionar automáticamente. Mantener ambas ramas sincronizadas cuando haya fixes de producción.

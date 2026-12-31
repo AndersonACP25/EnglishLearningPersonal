@@ -109,7 +109,8 @@ test('score handles empty and mixed attempts',()=>{
   assert.deepEqual(summarize([true,false,true].map(correct=>({correct}))),{correct:2,total:3,percentage:67});
 });
 test('shuffle preserves contents and original input',()=>{
-  const {shuffle,plainEnglish}=load('src/components/Flashcards/session.ts');
+  const {shuffle}=load('src/utils/arrays.ts');
+  const {plainEnglish}=load('src/utils/text.ts');
   const original=[1,2,3,4];
   assert.deepEqual(shuffle(original).sort(),original);
   assert.deepEqual(original,[1,2,3,4]);
@@ -176,19 +177,33 @@ test('normalization preserves letters and strips only combining accents',()=>{
   assert.equal(normalize('  QA Automation  '),'qa automation');
 });
 
-test('generated search corpus contains normalized title and content after JSON serialization',async()=>{
-  const plugin=require('../plugins/local-search')({siteDir:path.resolve(__dirname,'..')});
-  const corpus=readSearchIndex(JSON.parse(JSON.stringify({version:2,documents:await plugin.loadContent()})));
-  assert.ok(corpus.length>=70);
-  for(const d of corpus){
-    assert.equal(d.searchTitle, normalizeForTest(d.title));
-    assert.equal(d.searchText, normalizeForTest(d.text));
+test('compact search index preserves display text, ranking and normalized fields after preparation',async()=>{
+  const {prepareDocuments, normalize}=load('src/components/SearchPage/search.ts');
+  const create=require('../plugins/local-search');
+  const siteDir=path.resolve(__dirname,'..');
+  for(const currentLocale of ['es','en']){
+    const plugin=create({siteDir,i18n:{currentLocale}});
+    const raw=await plugin.loadContent();
+    let generated;
+    await plugin.contentLoaded({content:raw,actions:{createData:async(name,body)=>{generated=body;return '/generated/'+name;},setGlobalData(){},addRoute(){}}});
+    const index=JSON.parse(generated);
+    assert.equal(index.version,4);
+    const compact=readSearchIndex(index);
+    assert.ok(compact.length>=70);
+    assert.ok(compact.every(d=>!Object.hasOwn(d,'searchTitle')&&!Object.hasOwn(d,'searchText')));
+    const prepared=prepareDocuments(compact);
+    const legacy=compact.map(d=>({...d,searchTitle:normalize(d.title),searchText:normalize(d.text)}));
+    assert.deepEqual(prepared,legacy);
+    assert.ok(Buffer.byteLength(generated)<Buffer.byteLength(JSON.stringify({version:3,documents:legacy})));
+    for(const query of ['  PRESENT   SIMPLE  ','pronunciacion','went','QA Automation','zzzzelpnoresultzzzz']){
+      assert.deepEqual(searchDocuments(prepared,query),searchDocuments(legacy,query));
+      const compactResults=searchDocuments(compact,query).map(({doc,score,excerpt})=>({id:doc.id,score,excerpt}));
+      const preparedResults=searchDocuments(prepared,query).map(({doc,score,excerpt})=>({id:doc.id,score,excerpt}));
+      assert.deepEqual(compactResults,preparedResults);
+    }
+    assert.ok(searchDocuments(prepared,'Present Simple').some(r=>r.doc.id.endsWith('51-present-simple')));
+    assert.deepEqual(searchDocuments(prepared,'zzzzelpnoresultzzzz'),[]);
   }
-  const present=searchDocuments(corpus,'  PRESENT   SIMPLE  ');
-  assert.ok(present.some(r=>r.doc.id.endsWith('51-present-simple')));
-  assert.ok(searchDocuments(corpus,'pronunciacion').some(r=>r.doc.searchTitle.includes('pronunciacion')||r.doc.searchText.includes('pronunciacion')));
-  assert.deepEqual(searchDocuments(corpus,'zzzzelpnoresultzzzz'),[]);
-  function normalizeForTest(value){return value.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/\s+/g,' ').trim();}
 });
 
 test('category and native tag filters combine with query without mutating corpus',async()=>{

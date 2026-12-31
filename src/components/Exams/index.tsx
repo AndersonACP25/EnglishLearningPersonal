@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {usePluginData} from '@docusaurus/useGlobalData';
-import {shuffle} from '../Flashcards/session';
+import {shuffle} from '../../utils/arrays';
 import {categoryLabel} from '../SearchPage/labels';
 import type {Lesson} from '../Progress/model';
 import {blocks, score, type Task} from './bank';
@@ -24,6 +24,8 @@ export default function Exams() {
   const [history, setHistory] = useState<History>({});
   const [warning, setWarning] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
+  const returnHeading = useRef<HTMLHeadingElement>(null);
+  const returning = useRef(false);
   useEffect(() => {
     try {
       const records: History = {};
@@ -37,7 +39,10 @@ export default function Exams() {
       setBest(saved);
     } catch { setWarning(true); }
   }, []);
-  useEffect(() => {if (tasks.length) heading.current?.focus();}, [tasks, finished]);
+  useEffect(() => {
+    if(tasks.length) heading.current?.focus();
+    else if(returning.current){returning.current=false;returnHeading.current?.focus();}
+  }, [tasks, finished]);
   function start(id: string) {
     setKey(id);
     setTasks(shuffle(blocks[id]).map(task => ({...task, options: shuffle(task.options)})));
@@ -57,7 +62,7 @@ export default function Exams() {
   }
   return <Layout title={labels.title}>
     <main className={styles.page}>
-      <h1>{labels.title}</h1>
+      <h1 ref={returnHeading} tabIndex={-1}>{labels.title}</h1>
       {warning && <p role="alert">{labels.warning}</p>}
       {!key ? <>
         <p>{labels.help}</p>
@@ -106,7 +111,7 @@ export default function Exams() {
               </button>}
             <button type="button" className="button button--secondary" onClick={() => {
               if (!finished && answered && !window.confirm(labels.leave)) return;
-              setKey(''); setTasks([]);
+              returning.current=true;setKey(''); setTasks([]);
             }}>{labels.back}</button>
           </div>
         </form>

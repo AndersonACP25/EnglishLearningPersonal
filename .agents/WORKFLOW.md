@@ -36,3 +36,7 @@ Crear ramas de trabajo desde qa-env y abrir PR hacia qa-env. Promover lotes esta
 ## Preflight editorial ES/EN
 
 Simular todas las lecciones del lote con `npm run check:i18n -- --plan <ruta.md> [otra-ruta.md]`. Resolver tanto enlaces entrantes como salientes, incluyendo índices. Verificar permalinks en el build o referencias públicas previamente comprobadas. En entorno remoto sin checkout, enumerar todos los Markdown/MDX del árbol Git recursivo y revisar el árbol EN efectivo por tandas antes de publicar; agrupar todos los cambios en un único árbol/commit. Ejecutar el guard sin plan y build cuando exista terminal; CI conserva su validación estricta. No avanzar con nuevas lecciones si el último CI del lote sigue fallando.
+
+## Cierre de estabilización
+
+Consultar ROADMAP.md antes de planificar. Diferenciar documentos históricos de estado actual. Registrar SHA, resultados del último CI y límites de automatización. No tratar el job Lighthouse verde como umbral de rendimiento ni axe sin violaciones como certificación. Para promoción, comprobar condiciones de fase 6, aceptación manual, riesgo residual de dependencias y autorización del propietario.

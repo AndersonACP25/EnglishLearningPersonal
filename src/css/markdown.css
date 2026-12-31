@@ -1,0 +1,21 @@
+.markdown h2 { margin-top: 2.25rem; border-bottom: 1px solid var(--ifm-toc-border-color); padding-bottom: .5rem; }
+.markdown table { display: block; max-width: 100%; overflow-x: auto; border-radius: .5rem; }
+.markdown table th { background: var(--learning-surface); text-align: left; }
+.markdown table td, .markdown table th { padding: .7rem .85rem; }
+.markdown .alert { border-radius: .7rem; box-shadow: none; }
+.learning-hero { padding: clamp(1.25rem, 4vw, 3rem); background: var(--learning-surface); border: 1px solid var(--ifm-toc-border-color); border-top: 3px solid var(--elp-accent); border-radius: 1rem; margin-bottom: 2rem; }
+.learning-hero h1 { font-size: clamp(2rem, 5vw, 3rem); line-height: 1.15; }
+.learning-kicker { color: var(--ifm-color-primary); font-weight: 700; letter-spacing: .08em; font-size: .8rem; text-transform: uppercase; }
+.learning-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin: 1.5rem 0; }
+.learning-card { border: 1px solid var(--ifm-toc-border-color); border-radius: .8rem; padding: 1rem 1.2rem; background: var(--ifm-background-surface-color); }
+.learning-card h3 { font-size: 1.1rem; margin-bottom: .5rem; }
+.learning-card p { margin-bottom: 0; }
+.learning-example { border-inline-start: 3px solid var(--ifm-color-primary); background: var(--learning-surface); padding: 1rem; border-radius: .5rem; margin-block: 1rem; }
+@media (max-width: 996px) {
+  .markdown table td, .markdown table th { padding: .55rem .65rem; }
+  .markdown h2 { margin-top: 1.75rem; }
+}
+
+
+/* Inline reading links must not rely on colour alone (WCAG 1.4.1). */
+.markdown :is(p, li, td, blockquote) a:not(.button) {text-decoration: underline; text-underline-offset: .18em; text-decoration-thickness: .08em;}

@@ -22,7 +22,7 @@
 .quote {flex:1;min-width:0;padding:.2rem .5rem;border-inline-start:4px solid var(--swatch);overflow-wrap:anywhere;font-size:.9rem}
 .list small {width:100%;color:var(--ifm-color-emphasis-700)}
 .remove,.clear {border:1px solid var(--ifm-toc-border-color);border-radius:.55rem;background:var(--ifm-background-surface-color);color:var(--ifm-font-color-base);font:inherit;font-size:.8rem;padding:.4rem .7rem;cursor:pointer}
-.remove:hover,.clear:hover {border-color:var(--ifm-color-danger);color:var(--ifm-color-danger)}
+.remove:hover,.clear:hover {border-color:var(--ifm-color-danger);color:var(--elp-danger-text)}
 .empty {border:1px dashed var(--ifm-color-emphasis-300);border-radius:.7rem;text-align:center;padding:1rem}
 .panel :is(summary,button):focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:-2px}
 @media(max-width:520px){.colors{grid-template-columns:repeat(2,minmax(0,1fr))}.summary{padding:.75rem;gap:.4rem}.counter{font-size:.68rem}.body{padding:.75rem}}
@@ -44,3 +44,13 @@
   .palette {top:auto!important;left:50%!important;transform:translateX(-50%);bottom:calc(1rem + env(safe-area-inset-bottom))}
 }
 @media print {.palette,.panel{display:none}}
+
+@media screen and (max-width:480px){
+  .summary{flex-wrap:wrap;}
+  .heading{flex:1 1 100%;overflow-wrap:anywhere;}
+  .counter{white-space:normal;overflow-wrap:anywhere;max-width:100%;}
+  .summary::after{margin-inline-start:auto;}
+  .colors button{min-width:0;min-height:44px;overflow-wrap:anywhere;flex-wrap:wrap;}
+  .remove,.clear{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+  .palette{box-sizing:border-box;max-width:calc(100vw - 16px);}
+}

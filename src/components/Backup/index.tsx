@@ -1,3 +1,4 @@
+import {downloadBlob} from '../../utils/download';
 import {categoryLabel} from '../SearchPage/labels';
 import {Comparison} from './Comparison';
 import {sync} from './syncLabels';
@@ -38,14 +39,7 @@ export default function Backup({lessons}: {lessons: Lesson[]}) {
         }
         return;
       }
-      const link = document.createElement('a');
-      const url = URL.createObjectURL(file);
-      link.href = url;
-      link.download = name;
-      document.body.appendChild(link);
-      link.click();
-      link.remove();
-      window.setTimeout(() => URL.revokeObjectURL(url), 30000);
+      downloadBlob(file, name);
     } catch { setMessage(labels.exportError); }
   }
 

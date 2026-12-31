@@ -29,12 +29,41 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Auditoría informativa de dependencias
-        run: npm audit --json || true
-      - run: npm test
-      - run: npm run typecheck
-      - run: npm run build
+        run: |
+          mkdir -p /tmp/elp-security
+          npm audit --json > /tmp/elp-security/app.json || true
+          cat /tmp/elp-security/app.json
+          node scripts/audit-summary.cjs /tmp/elp-security/app.json || echo "::warning::Application audit unavailable or invalid"
+      - name: Evaluar actualizaciones compatibles sin modificar lockfile
+        run: |
+          npm audit fix --dry-run --ignore-scripts --json > /tmp/elp-security/fix-plan.json || true
+          cat /tmp/elp-security/fix-plan.json
+          npm outdated --json > /tmp/elp-security/outdated.json || true
+          cat /tmp/elp-security/outdated.json
+          git diff --exit-code -- package.json package-lock.json
+      - name: Conservar evidencia de seguridad de aplicación
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-security-app
+          path: /tmp/elp-security/
+          if-no-files-found: warn
+          retention-days: 14
+      - name: Validar pruebas CORE, TypeScript y build
+        run: npm run validate
+      - name: Diagnóstico de compresión PNG sin pérdida
+        run: python3 scripts/optimize-png.py
+      - name: Medir tamaño de compilación
+        run: npm run perf:report -- --output /tmp/elp-performance.json
+      - name: Guardar informe de rendimiento
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-performance
+          path: /tmp/elp-performance.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Guardar compilación validada
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: elp-build
           path: build/
@@ -59,10 +88,23 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             e2e/package-lock.json
-      - run: npm ci
-      - run: npm ci --prefix e2e
+      - run: npm run install:all
+      - name: Auditoría informativa de Cypress
+        run: |
+          mkdir -p /tmp/elp-security
+          npm audit --prefix e2e --json > /tmp/elp-security/e2e.json || true
+          cat /tmp/elp-security/e2e.json
+          node scripts/audit-summary.cjs /tmp/elp-security/e2e.json || echo "::warning::E2E audit unavailable or invalid"
+      - name: Conservar evidencia de seguridad E2E
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-security-e2e
+          path: /tmp/elp-security/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Recuperar compilación validada
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: elp-build
           path: build/
@@ -77,9 +119,17 @@ jobs:
           done
           curl --fail --silent http://localhost:3000/ >/dev/null
           npm run e2e:run
+      - name: Conservar diagnósticos axe-core
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-accessibility
+          path: e2e/accessibility-reports/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Evidencias de fallos E2E
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cypress-failure-evidence
           path: |
@@ -87,3 +137,65 @@ jobs:
             /tmp/elp-server.log
           if-no-files-found: ignore
           retention-days: 7
+
+  lighthouse:
+    name: Lighthouse (diagnóstico)
+    needs: validate
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-node@v6
+        with:
+          node-version: '22'
+      - uses: actions/download-artifact@v8
+        with:
+          name: elp-build
+          path: build/
+      - name: Medir rendimiento móvil y escritorio
+        run: |
+          mkdir -p /tmp/elp-lighthouse
+          python3 -m http.server 3001 --bind 127.0.0.1 --directory build > /tmp/elp-lighthouse/server.log 2>&1 &
+          SERVER_PID=$!
+          trap 'kill "$SERVER_PID" 2>/dev/null || true' EXIT
+          for attempt in $(seq 1 30); do
+            if curl --fail --silent http://127.0.0.1:3001/ >/dev/null; then break; fi
+            sleep 1
+          done
+          curl --fail --silent http://127.0.0.1:3001/ >/dev/null
+          export CHROME_PATH="$(command -v google-chrome || command -v chromium || command -v chromium-browser)"
+          test -n "$CHROME_PATH"
+          "$CHROME_PATH" --version
+          for profile in mobile desktop; do
+            flags=()
+            if [ "$profile" = desktop ]; then flags+=(--preset=desktop); fi
+            for target in home: search:buscar/ lesson:verb-tenses/present-simple/ english:en/; do
+              name="${target%%:*}"
+              route="${target#*:}"
+              npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" "${flags[@]}" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
+                --save-assets --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
+            done
+          done
+          # Repeat the mobile routes most affected by variance, on the same build.
+          # Interleave routes to avoid grouping every sample at one point in time.
+          for sample in 2 3; do
+            for target in home: lesson:verb-tenses/present-simple/ english:en/; do
+              name="${target%%:*}"
+              route="${target#*:}"
+              npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
+                --save-assets --output=json --output-path="/tmp/elp-lighthouse/mobile-$name-$sample.json" --quiet
+            done
+          done
+          node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse --repeated | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Conservar informes Lighthouse
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-lighthouse
+          path: /tmp/elp-lighthouse/
+          if-no-files-found: warn
+          retention-days: 14

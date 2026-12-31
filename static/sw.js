@@ -51,13 +51,19 @@ async function download(selection,send,id,expectedVersion){
     signal.throwIfAborted();
     staging=PACK+manifest.version+'-'+crypto.randomUUID();
     const target=await caches.open(staging);
+    const previousCache=previous?await caches.open(previous.name):null;
     let bytes=0,done=0,count=0;
     const totalBytes=entries.reduce((n,e)=>n+e.bytes,0);
     // Sequential requests deliberately limit peak memory and network pressure.
     for(const entry of entries){
       signal.throwIfAborted();
-      const response=await fetch(entry.url,{cache:'reload',credentials:'same-origin',signal});
-      if(!cacheable(response)||new URL(response.url).origin!==self.location.origin||await digest(response.clone())!==entry.sha256)throw Error('Invalid resource: '+entry.url);
+      const valid=async response=>!!response&&cacheable(response)&&new URL(response.url).origin===self.location.origin&&await digest(response.clone())===entry.sha256;
+      const response=await policy.reuseOrFetch(entry,{
+        match: url=>previousCache?previousCache.match(url):undefined,
+        valid,
+        fetch: url=>fetch(url,{cache:'reload',credentials:'same-origin',signal}),
+        signal
+      });
       const keys=entry.group==='assets'? [entry.url]:policy.aliases(entry.url);
       for(const key of keys){signal.throwIfAborted();await target.put(key,response.clone());count++;}
       bytes+=entry.bytes;done++;

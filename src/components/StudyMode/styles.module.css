@@ -12,3 +12,19 @@
 .headingActions > :first-child {margin-inline-end:auto}
 @media(max-width:580px){.headingActions > :first-child {flex-basis:100%}}
 @media print {.toolbar {display:none}}
+
+@media screen and (max-width:480px){
+  .headingActions > *,.options > *{min-width:0;max-width:100%;}
+  .headingActions button,.toolbar > button{min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+  .options label{min-height:44px;overflow-wrap:anywhere;}
+  .options input{flex-shrink:0;}
+}
+
+/* The reveal control remains focused after toggling its content. */
+.reveal:focus-visible {outline-offset:3px;}
+@media (forced-colors: active) {
+  .reveal:focus-visible {outline:2px solid Highlight;}
+}
+
+@media screen {.reveal{min-height:24px;min-width:24px;}}
+@media screen and (pointer:coarse){.reveal{min-height:44px;min-width:44px;}}

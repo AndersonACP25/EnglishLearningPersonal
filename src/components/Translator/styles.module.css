@@ -23,7 +23,7 @@
 .iconButton:focus-visible,.clearButton:focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:2px;}
 .iconButton:disabled {opacity:.35;cursor:not-allowed;}
 .clearButton {position:absolute;top:.65rem;right:.65rem;}
-.overLimit,.error {color:var(--ifm-color-danger);font-size:.85rem;}
+.overLimit,.error {color:var(--elp-danger-text);font-size:.85rem;}
 .error {padding:.6rem 1rem;margin:0;}
 .pronunciation {display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;border:1px solid var(--ifm-toc-border-color);border-radius:.9rem;margin-top:1rem;padding:1rem 1.2rem;}
 .pronunciation h2 {font-size:1rem;margin:0 0 .5rem;}
@@ -35,3 +35,14 @@
 .privacy {font-size:.8rem;color:var(--ifm-color-emphasis-700);margin:1rem 0;}
 .srOnly {position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap;}
 @media(max-width:650px){.panels{grid-template-columns:1fr;}.targetPanel{border-inline-start:0;border-top:1px solid var(--ifm-toc-border-color);}.sourcePanel,.targetPanel{min-height:170px;}.editor textarea,.output{min-height:135px;font-size:1.1rem;}.footer button{flex:1;}.languages{padding:.4rem;}.pronunciation{align-items:stretch;}}
+
+/* Allow translated labels and pronunciation settings to wrap. */
+.language,.settings,.settings label,.footer > *{min-width:0;max-width:100%;}
+.language,.footer > span{overflow-wrap:anywhere;}
+@media(max-width:480px){
+  .panelActions{flex-wrap:wrap;}
+  .settings{width:100%;}
+  .settings label{flex:1 1 100%; }
+  .settings select,.footer button{min-height:44px;}
+  .footer button{white-space:normal;overflow-wrap:anywhere;}
+}

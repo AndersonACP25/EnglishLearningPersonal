@@ -15,7 +15,7 @@ export async function translate(text: string, direction: 'es-en' | 'en-es', sign
       const dictionary = await fetch('https://api.dictionaryapi.dev/api/v2/entries/en/' + encodeURIComponent(english.trim().toLowerCase()), {signal});
       if (dictionary.ok) {
         const entries = await dictionary.json();
-        if (Array.isArray(entries)) phonetics = [...new Set<string>(entries.flatMap(entry => [entry.phonetic, ...(entry.phonetics || []).map((p: {text?: string}) => p.text)]).filter((p: unknown) => typeof p === 'string' && p))];
+        if (Array.isArray(entries)) phonetics = Array.from(new Set<string>(entries.flatMap(entry => [entry.phonetic, ...(entry.phonetics || []).map((p: {text?: string}) => p.text)]).filter((p: unknown) => typeof p === 'string' && p)));
       }
     } catch (error) {if (signal.aborted) throw error;}
   }

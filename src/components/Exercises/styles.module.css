@@ -18,3 +18,13 @@
 .score { font-size: 2.8rem; font-weight: 700; color: var(--ifm-color-primary); }
 .note { font-size: .9rem; }
 .panel form { margin-bottom: 1rem; }
+
+/* Keep controls and practice feedback inside the panel at mobile widths. */
+.settings > *, .settings select, .answer, .actions > * {min-width:0;max-width:100%;}
+@media(max-width:480px){
+  .meta{flex-wrap:wrap;}
+  .panel legend,.option,.feedback,.review{overflow-wrap:anywhere;}
+  .option input{flex-shrink:0;}
+  .settings select,.actions button,.option{min-height:44px;}
+  .actions button{white-space:normal;overflow-wrap:anywhere;}
+}

@@ -1,6 +1,6 @@
 # Validación manual de Offline Learning 2.1
 
-Entorno: preview HTTPS o producción actualizada; anotar dispositivo, navegador, versión, fecha y evidencia. No usar npm start.
+Entorno: origen HTTPS de QA que sirva el build del SHA candidato, o localhost seguro en el propio dispositivo; producción solo para smoke posterior a promoción. No usar IP LAN HTTP como sustituto de HTTPS para service worker; anotar dispositivo, navegador, versión, fecha y evidencia. No usar npm start.
 
 - [ ] Instalar PWA, abrir gestor y descargar paquete completo ES con Wi-Fi.
 - [ ] Confirmar versión, tamaño estimado, finalización y paquete guardado.
