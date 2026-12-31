@@ -108,6 +108,7 @@ EnglishLearningPersonal/
 ├── src/
 │   ├── client/               # Registro del service worker
 │   ├── components/           # Herramientas y lógica reutilizable
+│   ├── utils/                # Utilidades transversales de texto, arreglos y navegador
 │   ├── css/                  # Entrada custom.css, tokens y estilos globales por responsabilidad
 │   ├── pages/                # Entradas de páginas interactivas
 │   └── theme/                # Extensiones de Docusaurus
@@ -142,6 +143,9 @@ Abrir http://localhost:3000.
 | npm run start | Servidor de desarrollo con recarga. |
 | npm test | Ejecutar pruebas unitarias CORE con Node.js. |
 | npm run typecheck | Revisar tipos sin emitir archivos. |
+| npm run check:unused | Diagnóstico de locales e importaciones TypeScript sin uso (no bloqueante). |
+| npm run audit:app | Auditoría JSON del árbol de dependencias de la aplicación. |
+| npm run audit:e2e | Auditoría JSON del árbol independiente de Cypress. |
 | npm run build | Generar sitio estático y validar enlaces. |
 | npm run serve | Servir el build de producción localmente. |
 | npm run clear | Limpiar caché de Docusaurus. |

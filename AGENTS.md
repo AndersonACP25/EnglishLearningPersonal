@@ -14,6 +14,7 @@ Mantener una biblioteca personal de inglés que combina apuntes, práctica activ
 - docs/: contenido fuente; un archivo Markdown por tema. MDX solo cuando se necesite interactividad o composición.
 - plugins/: lógica de compilación e índices (buscador, flashcards); no duplicar las tablas de vocabulario o verbos.
 - src/components/: componentes, hooks y lógica de dominio por funcionalidad; separar datos, evaluación, almacenamiento y presentación.
+- src/utils/: utilidades transversales sin dependencia de componentes; mantener persistencia, reglas educativas y mensajes localizados en su módulo. Revisar código sin uso con npm run check:unused; confirmar referencias MDX, plugins y rutas antes de eliminar exportaciones.
 - src/pages/: entradas de rutas; src/theme/: extensiones de Docusaurus; preferir wrappers sobre reemplazar temas completos.
 - src/css/custom.css: punto de entrada de estilos globales; mantener el orden de imports. src/css/tokens.css: variables de tema. Los demás CSS globales se organizan por responsabilidad; *.module.css: estilos específicos. Evitar CSS inline y reglas globales innecesarias. Al extraer estilos, preservar selectores, especificidad, orden y media queries; comprobar ambos temas y responsive.
 - static/ y src/client/: recursos públicos, manifest y service worker. No cachear datos privados ni consultas de terceros.

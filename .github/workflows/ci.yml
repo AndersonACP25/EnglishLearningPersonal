@@ -29,7 +29,9 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Auditoría informativa de dependencias
-        run: npm audit --json || true
+        run: npm run audit:app || true
+      - name: Diagnóstico informativo de código TypeScript sin uso
+        run: npm run check:unused || true
       - name: Validar pruebas CORE, TypeScript y build
         run: npm run validate
       - name: Guardar compilación validada
@@ -59,6 +61,8 @@ jobs:
             package-lock.json
             e2e/package-lock.json
       - run: npm run install:all
+      - name: Auditoría informativa de Cypress
+        run: npm run audit:e2e || true
       - name: Recuperar compilación validada
         uses: actions/download-artifact@v4
         with:

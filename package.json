@@ -15,7 +15,10 @@
     "check:i18n": "node scripts/check-i18n-links.cjs",
     "install:all": "npm ci && npm ci --prefix e2e",
     "check": "node scripts/check-parallel.cjs",
-    "validate": "npm run check && npm run build"
+    "validate": "npm run check && npm run build",
+    "check:unused": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
+    "audit:app": "npm audit --json",
+    "audit:e2e": "npm audit --prefix e2e --json"
   },
   "engines": {
     "node": ">=20"
