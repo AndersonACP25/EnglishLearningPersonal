@@ -1,10 +1,12 @@
+import {selectors} from '../support/selectors';
+
 const memory='https://api.mymemory.translated.net/get*';
 const dictionary='https://api.dictionaryapi.dev/api/v2/entries/en/*';
 const headers={'access-control-allow-origin':'*'};
 const success=text=>({responseStatus:200,responseData:{translatedText:text}});
-const input=()=>cy.get('#translation-input').should('be.enabled');
-const submit=()=>cy.get('main form button[type="submit"]');
-const output=()=>cy.get('main form [aria-live="polite"][aria-busy]');
+const input=()=>cy.get(selectors.translator.input).should('be.enabled');
+const submit=()=>cy.get(selectors.translator.submit);
+const output=()=>cy.get(selectors.translator.output);
 function mockMemory(body,statusCode=200){
   return cy.intercept('GET',memory,{statusCode,headers,body});
 }
@@ -89,10 +91,10 @@ describe('Traductor CORE · servicios controlados',()=>{
       set.call(field,'é'.repeat(250));
       field.dispatchEvent(new win.Event('input',{bubbles:true}));
     });
-    cy.get('#translation-limit').should('have.text','500/500 bytes');
+    cy.get(selectors.translator.limit).should('have.text','500/500 bytes');
     submit().should('be.enabled');
     input().type('é');
-    cy.get('#translation-limit').should('have.text','502/500 bytes');
+    cy.get(selectors.translator.limit).should('have.text','502/500 bytes');
     submit().should('be.disabled');
     cy.contains('Reduce el texto a 500 bytes.').should('be.visible');
     cy.get('button[aria-label="Borrar texto"]').click();
