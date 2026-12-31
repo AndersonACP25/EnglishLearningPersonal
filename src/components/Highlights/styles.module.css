@@ -44,3 +44,13 @@
   .palette {top:auto!important;left:50%!important;transform:translateX(-50%);bottom:calc(1rem + env(safe-area-inset-bottom))}
 }
 @media print {.palette,.panel{display:none}}
+
+@media screen and (max-width:480px){
+  .summary{flex-wrap:wrap;}
+  .heading{flex:1 1 100%;overflow-wrap:anywhere;}
+  .counter{white-space:normal;overflow-wrap:anywhere;max-width:100%;}
+  .summary::after{margin-inline-start:auto;}
+  .colors button{min-width:0;min-height:44px;overflow-wrap:anywhere;flex-wrap:wrap;}
+  .remove,.clear{min-height:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
+  .palette{box-sizing:border-box;max-width:calc(100vw - 16px);}
+}

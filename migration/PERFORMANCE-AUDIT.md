@@ -57,3 +57,9 @@ Al reemplazar o actualizar un paquete, intentar reutilizar la respuesta de la ca
 [CI #52995078179](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52995078179), commit `c1cf9cc5253419840c9f669f6247ddab9974e53d`: aprobado. Ajustes CSS localizados en Flashcards, Exercises, Translator, Offline, ExportPage, SearchPage, Conjugation y biblioteca: permitir reducción de controles, ajuste de etiquetas largas y objetivos táctiles de 44px donde procede. Mantener desplazamiento interno de tablas y listas, sin ocultar overflow global ni cambiar DOM/traducciones.
 
 Nueva matriz Cypress responsive: 5 casos, 19 visitas en ES/EN a 320, 375, 425, 768 y 1440 px. Comprueba landmark main, encabezado y ancho del documento; tolerancia 2px para redondeos. No equivale a inspección visual, pruebas táctiles en dispositivos reales ni cobertura de todos los estados, temas o rutas. Pendiente CI.
+
+## Séptimo lote — herramientas de lectura y tema oscuro
+
+[CI #52999365946](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52999365946), commit `3a82f9d3527bba6fcb7beabdc7a735fd482b41ea`: 69/69 CORE, 67/67 Cypress (136 total), matriz responsive 5/5, 19 visitas sin desbordamiento global según las aserciones. Los cinco viewports de referencia quedan cubiertos por smoke, no por inspección visual exhaustiva.
+
+Se ajustan los estilos de Highlights, StudyMode, LessonExport y Notebook para que controles, encabezados y etiquetas puedan ajustarse a 320 px con objetivos táctiles de 44 px donde corresponde. Reglas nuevas limitadas a pantalla, no impresión. Se añaden dos casos Cypress de lectura en modo oscuro ES/EN: apertura de herramientas, edición de nota, exportación, panel de resaltados y modo estudio; comprobación de ancho del documento con herramientas abiertas. Pendiente validar CI y dispositivo real. No se cambia la lógica ni se declaran comprobados contraste WCAG ni métricas de navegador.

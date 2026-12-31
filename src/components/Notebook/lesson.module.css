@@ -38,3 +38,10 @@
 }
 
 .actions {padding:0;border:0;margin:0;min-width:0}
+
+@media screen and (max-width:480px){
+  .panel{min-width:0;overflow-wrap:anywhere;}
+  .buttons > *{min-width:0;max-width:100%;}
+  .buttons button{flex:1 1 100%;min-height:44px;white-space:normal;overflow-wrap:anywhere;}
+  .panel select{min-width:0;width:100%;min-height:44px;}
+}
