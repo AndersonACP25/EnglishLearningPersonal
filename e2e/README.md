@@ -32,3 +32,7 @@ Los tres escenarios de flashcards fallaron por botones separados del DOM durante
 ## Offline Learning
 
 `support/offline-server.cjs` levanta un origen HTTP local aislado en puerto dinámico y sirve los archivos de build sin transformar. Las tareas offline:start y offline:network controlan exclusivamente ese servidor. La prueba de integración descarga desde UI, verifica que el manifiesto no se puede consultar con el servidor desconectado y navega con el navegador (no cy.visit durante la desconexión). `navigator.onLine` puede seguir siendo true: esto comprueba ausencia de respuesta del origen, no modo avión del dispositivo. Se restaura el servidor en afterEach y se cierra en after:run. No requiere servicios externos. Las pruebas manuales de móvil, cancelación y actualización se documentan aparte.
+
+### Accesibilidad: foco y teclado
+
+Los casos de foco/ARIA verifican el efecto de la activación por clic normal, no certifican activación por teclado. Los intentos con cy.press y type Enter en Electron fallaron en CI #53005576947 y #53006873880; no atribuir el fallo a Electron como causa confirmada. Antes de cerrar accesibilidad, comprobar con navegador real: Tab/Shift+Tab hasta revelar contenido, Enter y Espacio para alternar conservando foco; filtrar sidebar, Tab hasta Limpiar, Enter/Espacio y comprobar retorno al campo. Repetir ES/EN y temas claro/oscuro. Registrar resultados, no omitir estos criterios.

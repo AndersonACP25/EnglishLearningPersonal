@@ -21,3 +21,7 @@ StudyTable conserva el mismo botón DOM al mostrar/ocultar celdas, añade aria-e
 ## Corrección CI del primer lote
 
 CI #53005576947: CORE y Lighthouse correctos; 69/71 Cypress. Los dos nuevos casos no observaron el efecto de cy.press(ENTER) en Electron (aria-expanded permaneció false; filtro no recibió foco). La causa probable es la entrega del evento de teclado en el runner, no confirmada como defecto de la aplicación. Se usa type('{enter}') dirigido al botón enfocado y se comprueba foco antes de activar. Se mantienen las aserciones de foco y estado, sin click forzado, retries ni espera fija. Pendiente repetir CI; la simulación de teclado no sustituye prueba física.
+
+## Segundo fallo y separación de cobertura
+
+CI #53006873880: CORE/build y Lighthouse correctos; Cypress repite exactamente las dos aserciones fallidas después de sustituir cy.press por type Enter. No se ha demostrado que Electron entregue la activación nativa ni se ha demostrado un defecto de la aplicación. Separamos las comprobaciones: Cypress usa clic normal sobre botón previamente enfocado, verifica identidad del DOM, foco, aria-expanded, aria-controls, ocultación real y retorno al filtro. No se presenta como prueba de activación por teclado. La verificación nativa de Enter/Espacio y navegación Tab/Shift+Tab se mantiene explícitamente pendiente en la revisión manual, sin deshabilitar casos ni cambiar comportamiento de aplicación para satisfacer el runner. No hay esperas artificiales, force ni retries.
