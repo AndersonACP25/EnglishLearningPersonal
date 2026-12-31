@@ -13,10 +13,39 @@ async function walk(root, directory = root) {
   return files.sort();
 }
 
+// Local scripts/styles referenced directly by generated HTML. No network requests.
+function directAssets(html, route) {
+  const urls = new Set();
+  for (const match of html.matchAll(/<(script|link)\b[^>]*>/gi)) {
+    const tag = match[0];
+    const attribute = name => tag.match(new RegExp('\\b'+name+'\\s*=\\s*(?:"([^"]*)"|\'([^\']*)\')','i'))?.slice(1).find(value=>value!==undefined);
+    if (match[1].toLowerCase()==='link' && !/(?:^|\s)stylesheet(?:\s|$)/i.test(attribute('rel')||'')) continue;
+    const raw=attribute(match[1].toLowerCase()==='script'?'src':'href');
+    if(!raw)continue;
+    const url=new URL(raw,'https://elp.invalid'+route);
+    if(url.origin==='https://elp.invalid' && /\.(?:js|css)$/i.test(url.pathname))urls.add(url.pathname.slice(1));
+  }
+  return [...urls].sort();
+}
+
+async function routeReport(root, inventory) {
+  const rows=[];
+  for(const route of ['/','/en/','/buscar/','/en/buscar/','/flashcards/','/en/flashcards/','/fundamentals/abecedario/','/en/fundamentals/abecedario/']){
+    const file=route.slice(1)+'index.html';
+    if(!inventory.has(file))continue;
+    const html=await fs.readFile(path.join(root,file),'utf8');
+    const assets=directAssets(html,route);
+    const resolved=assets.map(name=>inventory.get(name)).filter(Boolean);
+    rows.push({route,htmlBytes:inventory.get(file).bytes,directAssetBytes:resolved.reduce((n,x)=>n+x.bytes,0),directAssetGzipBytes:resolved.reduce((n,x)=>n+(x.gzipBytes||0),0),assets,missing:assets.filter(name=>!inventory.has(name))});
+  }
+  return rows;
+}
+
 async function report(root) {
   const manifest = JSON.parse(await fs.readFile(path.join(root,'offline-manifest.json'),'utf8'));
   const types = {};
   const largest = [];
+  const inventory = new Map();
   let totalBytes = 0;
   let totalFiles = 0;
   for (const file of await walk(root)) {
@@ -29,14 +58,17 @@ async function report(root) {
     if (gzipBytes !== null) {row.gzipBytes += gzipBytes;row.gzipFiles++;}
     totalBytes += data.length;
     totalFiles++;
-    largest.push({file,bytes:data.length,gzipBytes});
+    const item={file,bytes:data.length,gzipBytes};
+    largest.push(item);
+    inventory.set(file,item);
   }
   const groups = ['fundamentals','present-communication','pronunciation','verb-tenses','grammar','vocabulary','professional-english','tools'];
   const offline = [['es'],['en'],['es','en']].map(languages=>{
     const entries = select(manifest,{languages,groups});
     return {languages,resources:entries.length,bytes:entries.reduce((sum,e)=>sum+e.bytes,0)};
   });
-  return {schema:1,totalFiles,totalBytes,types,largest:largest.sort((a,b)=>b.bytes-a.bytes||a.file.localeCompare(b.file)).slice(0,20),offline};
+  const routes=await routeReport(root,inventory);
+  return {schema:1,routes,totalFiles,totalBytes,types,largest:largest.sort((a,b)=>b.bytes-a.bytes||a.file.localeCompare(b.file)).slice(0,20),offline};
 }
 
 async function main(){
@@ -48,4 +80,4 @@ async function main(){
   if(output) await fs.writeFile(path.resolve(output),JSON.stringify(result,null,2)+'\n');
 }
 if(require.main===module)main().catch(error=>{console.error(error);process.exitCode=1;});
-module.exports={report};
+module.exports={report,directAssets};

@@ -3,7 +3,7 @@ const assert = require('node:assert/strict');
 const fs = require('node:fs/promises');
 const os = require('node:os');
 const path = require('node:path');
-const {report} = require('../scripts/performance-report.cjs');
+const {report,directAssets} = require('../scripts/performance-report.cjs');
 
 test('performance report measures physical build and actual offline selection without changing files',async()=>{
   const root=await fs.mkdtemp(path.join(os.tmpdir(),'elp-perf-'));
@@ -29,4 +29,9 @@ test('performance report measures physical build and actual offline selection wi
     assert.deepEqual(result.offline.map(x=>x.resources),[2,3,4]);
     assert.equal(await fs.readFile(path.join(root,'offline-manifest.json'),'utf8'),manifest);
   }finally{await fs.rm(root,{recursive:true,force:true});}
+});
+
+test('direct route assets include local scripts and styles only, without duplicates',()=>{
+  const html='<script src="/assets/main.js"></script><script src="/assets/main.js?v=1"></script><script src="https://third.example/a.js"></script><link rel="stylesheet" href="../assets/theme.css"><link rel="icon" href="/icon.png"><link rel="preload" href="/later.js">';
+  assert.deepEqual(directAssets(html,'/en/buscar/'),['assets/main.js','en/assets/theme.css']);
 });
