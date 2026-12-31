@@ -3,7 +3,7 @@ import React, {useEffect, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
 import {questions, type Question} from './questions';
 import {isCorrect, summarize, type Attempt} from './evaluate';
-import {shuffle} from '../Flashcards/session';
+import {shuffle} from '../../utils/arrays';
 import {useSpeech} from '../Pronunciation/useSpeech';
 import styles from './styles.module.css';
 

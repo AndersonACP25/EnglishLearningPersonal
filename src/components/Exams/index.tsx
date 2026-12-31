@@ -3,7 +3,7 @@ import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {usePluginData} from '@docusaurus/useGlobalData';
-import {shuffle} from '../Flashcards/session';
+import {shuffle} from '../../utils/arrays';
 import {categoryLabel} from '../SearchPage/labels';
 import type {Lesson} from '../Progress/model';
 import {blocks, score, type Task} from './bank';

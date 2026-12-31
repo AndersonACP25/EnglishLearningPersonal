@@ -3,6 +3,7 @@ import React, {useEffect, useRef, useState} from 'react';
 import {useConnection} from '../Offline/useConnection';
 import {useSpeech} from '../Pronunciation/useSpeech';
 import {translate, type Translation} from './translate';
+import {copyText} from '../../utils/clipboard';
 import {localizedError} from './errors';
 
 type Direction = 'es-en' | 'en-es';
@@ -43,6 +44,6 @@ export function useTranslator() {
     finally {window.clearTimeout(timer); if (request.current === controller) setLoading(false);}
   }
   function listen(text: string, isEnglish: boolean) {if (speech.speaking) speech.stop(); else speech.speak(text,isEnglish ? accent : 'es-ES',rate,'');}
-  async function copy() {if (!result) return; try {await navigator.clipboard.writeText(result.text); setCopied(true);} catch {setError(t({id:"translator.copyError",message:"No se pudo copiar automáticamente. Selecciona el texto para copiarlo."}));}}
+  async function copy() {if (!result) return; try {await copyText(result.text); setCopied(true);} catch {setError(t({id:"translator.copyError",message:"No se pudo copiar automáticamente. Selecciona el texto para copiarlo."}));}}
   return {online, input, setInput, direction, result, loading, error, rate, setRate, accent, setAccent, copied, speech, inputRef, bytes, valid, source, target, english, resetResult, swap, submit, listen, copy};
 }

@@ -3,7 +3,9 @@ import React, {useEffect, useRef, useState} from 'react';
 import Layout from '@theme/Layout';
 import Link from '@docusaurus/Link';
 import {useSpeech} from '../Pronunciation/useSpeech';
-import {type Card, type Decks, type Rating, type Ratings, plainEnglish, readRatings, saveRatings, shuffle} from './session';
+import {type Card, type Decks, type Rating, type Ratings, readRatings, saveRatings} from './session';
+import {shuffle} from '../../utils/arrays';
+import {plainEnglish} from '../../utils/text';
 import styles from './styles.module.css';
 import {useFavorites} from '../Favorites/useFavorites';
 

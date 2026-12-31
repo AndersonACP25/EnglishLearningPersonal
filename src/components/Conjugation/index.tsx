@@ -3,6 +3,7 @@ import React, {useId, useMemo, useState} from 'react';
 import {usePluginData} from '@docusaurus/useGlobalData';
 import {useSpeech} from '../Pronunciation/useSpeech';
 import {buildVerbs, conjugate, groups, aspects, type Person, type SentenceType} from './model';
+import {copyText} from '../../utils/clipboard';
 import styles from './styles.module.css';
 
 type Deck = {verbs?: Array<{english:string; spanish:string; forms?:string[]}>};
@@ -30,8 +31,7 @@ export default function Conjugation() {
   }
   async function copy(value: string) {
     try {
-      if (!navigator.clipboard) throw new Error('Clipboard unavailable');
-      await navigator.clipboard.writeText(value);
+      await copyText(value);
       setStatus(t({id:"conjugation.copied",message:"Texto copiado."}));
     } catch {
       setStatus(t({id:"conjugation.copyError",message:"No se pudo copiar automáticamente. Selecciona el texto y cópialo manualmente."}));

@@ -11,19 +11,6 @@ export type Decks = {words: Card[]; verbs: Card[]};
 export type Rating = 'known' | 'review';
 export type Ratings = Record<string, Rating>;
 
-export function shuffle<T>(items: T[]): T[] {
-  const result = [...items];
-  for (let i = result.length - 1; i > 0; i--) {
-    const j = Math.floor(Math.random() * (i + 1));
-    [result[i], result[j]] = [result[j], result[i]];
-  }
-  return result;
-}
-
-export function plainEnglish(text: string) {
-  return text.replace(/\s*\[[^\]]*\]/g, '').trim();
-}
-
 export function readRatings(): Ratings {
   try {
     const value: unknown = JSON.parse(localStorage.getItem('elp-flashcards-v1') || '{}');
