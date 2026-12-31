@@ -109,7 +109,8 @@ test('score handles empty and mixed attempts',()=>{
   assert.deepEqual(summarize([true,false,true].map(correct=>({correct}))),{correct:2,total:3,percentage:67});
 });
 test('shuffle preserves contents and original input',()=>{
-  const {shuffle,plainEnglish}=load('src/components/Flashcards/session.ts');
+  const {shuffle}=load('src/utils/arrays.ts');
+  const {plainEnglish}=load('src/utils/text.ts');
   const original=[1,2,3,4];
   assert.deepEqual(shuffle(original).sort(),original);
   assert.deepEqual(original,[1,2,3,4]);

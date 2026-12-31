@@ -108,7 +108,8 @@ EnglishLearningPersonal/
 ├── src/
 │   ├── client/               # Registro del service worker
 │   ├── components/           # Herramientas y lógica reutilizable
-│   ├── css/                  # Tokens y estilos globales
+│   ├── utils/                # Utilidades transversales de texto, arreglos y navegador
+│   ├── css/                  # Entrada custom.css, tokens y estilos globales por responsabilidad
 │   ├── pages/                # Entradas de páginas interactivas
 │   └── theme/                # Extensiones de Docusaurus
 ├── static/                   # Logo, iconos, manifest, SW y offline
@@ -136,9 +137,15 @@ Abrir http://localhost:3000.
 | Comando | Uso |
 | --- | --- |
 | npm ci | Instalar las versiones del lockfile. |
+| npm run install:all | Instalar dependencias de la aplicación y Cypress en orden. |
+| npm run check | Ejecutar pruebas CORE y TypeScript en paralelo. |
+| npm run validate | Ejecutar check y, si pasa, build completo (incluye i18n y manifest offline). |
 | npm run start | Servidor de desarrollo con recarga. |
 | npm test | Ejecutar pruebas unitarias CORE con Node.js. |
-| npm run typecheck | Revisar tipos sin emitir archivos. |
+| npm run typecheck | Revisar tipos, locales e importaciones sin uso, sin emitir archivos. |
+| npm run check:unused | Alias de la validación TypeScript obligatoria, incluidos locales y parámetros sin uso. |
+| npm run audit:app | Auditoría JSON del árbol de dependencias de la aplicación. |
+| npm run audit:e2e | Auditoría JSON del árbol independiente de Cypress. |
 | npm run build | Generar sitio estático y validar enlaces. |
 | npm run serve | Servir el build de producción localmente. |
 | npm run clear | Limpiar caché de Docusaurus. |

@@ -1,0 +1,11 @@
+/* Author presentation and native blog author spacing. */
+.elp-author-card {display:flex;align-items:flex-start;gap:1.25rem;padding:1.4rem;border:1px solid var(--ifm-toc-border-color);border-radius:1rem;background:var(--learning-surface);margin:1rem 0 2rem}
+.elp-author-avatar {display:grid;place-items:center;width:100px;height:100px;flex-shrink:0;border-radius:50%;background:var(--ifm-color-primary-darkest);color:#fff;font-size:1.8rem;font-weight:700;overflow:hidden}
+.elp-author-avatar img {width:100%;height:100%;object-fit:cover;display:block}
+.elp-author-info {min-width:0;flex:1}
+.elp-author-info strong {display:block;font-size:1.2rem;margin-bottom:.6rem}
+.elp-author-info p {margin-bottom:.8rem}
+.avatar__intro {display:flex;flex-direction:column;gap:.3rem}
+.avatar__name,.avatar__subtitle {display:block;line-height:1.5}
+.avatar__subtitle {margin-top:.15rem}
+@media(max-width:600px){.elp-author-card{flex-direction:column;align-items:center;text-align:center}.elp-author-avatar{width:84px;height:84px}}

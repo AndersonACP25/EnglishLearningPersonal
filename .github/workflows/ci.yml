@@ -29,12 +29,11 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Auditoría informativa de dependencias
-        run: npm audit --json || true
-      - run: npm test
-      - run: npm run typecheck
-      - run: npm run build
+        run: npm run audit:app || true
+      - name: Validar pruebas CORE, TypeScript y build
+        run: npm run validate
       - name: Guardar compilación validada
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: elp-build
           path: build/
@@ -59,10 +58,11 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             e2e/package-lock.json
-      - run: npm ci
-      - run: npm ci --prefix e2e
+      - run: npm run install:all
+      - name: Auditoría informativa de Cypress
+        run: npm run audit:e2e || true
       - name: Recuperar compilación validada
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: elp-build
           path: build/
@@ -79,7 +79,7 @@ jobs:
           npm run e2e:run
       - name: Evidencias de fallos E2E
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cypress-failure-evidence
           path: |

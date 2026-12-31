@@ -1,8 +1,9 @@
+import {plainEnglish as clean} from '../../utils/text';
+
 export type Person = 'I' | 'You' | 'He' | 'She' | 'It' | 'We' | 'They';
 export type SentenceType = 'affirmative' | 'negative' | 'question';
 export type Verb = {base: string; past: string; participle: string; third: string; ing: string; spanish: string; variants?: string; note?: string; complement?: string};
 type SourceCard = {english: string; spanish: string; forms?: string[]};
-const clean = (value: string) => value.replace(/\s*\[[^\]]*\]/g, '').trim();
 const first = (value: string) => clean(value).split(/\s*\/\s*/)[0];
 const third = (base: string) => base === 'have' ? 'has' : base === 'be' ? 'is' : /[^aeiou]y$/.test(base) ? base.slice(0, -1) + 'ies' : /(?:s|sh|ch|x|z|o)$/.test(base) ? base + 'es' : base + 's';
 // Curated doubling exceptions for the bounded vocabulary, not a universal spelling algorithm.
