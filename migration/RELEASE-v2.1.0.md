@@ -1,24 +1,31 @@
-# EnglishLearningPersonal v2.1.0 — Offline Learning
+# EnglishLearningPersonal v2.1.0 — Offline Learning y estabilización
 
-## Nuevas funcionalidades
-- Gestor de contenido offline en español e inglés.
-- Descarga completa o por bloques, selección de idiomas y herramientas.
-- Estimación de tamaño, progreso real, cancelación y eliminación.
-- Detección de versiones nuevas y actualización manual con selección guardada.
-- Indicador de conexión y pantallas alternativas bilingües.
-- Consulta de almacenamiento y solicitud de persistencia.
+**Borrador de release — no publicada.** Alcance previsto, sujeto a aceptación del candidato y comparación final con producción.
 
-## Calidad técnica
-- Inventario generado durante el build y validación SHA-256.
-- Activación del paquete tras completar recursos; conservación del anterior ante fallo antes del commit.
-- Sin backend ni nuevas dependencias.
-- 30 CORE y 36 Cypress aprobadas en CI #151 (SHA anterior al cierre documental).
-- Descarga y navegación con origen HTTP inaccesible verificadas mediante Cypress.
+## Aprendizaje
+- 70 lecciones en siete bloques y 82 documentos con archivo EN correspondiente; 200 flashcards y banco inicial de 28 preguntas interactivas.
+- Buscador por contenido, categorías y etiquetas; herramientas de conjugación, traducción, audio y repaso.
+- Modo estudio, notas, resaltados, favoritos, progreso, exámenes y palabra del día; exportación selectiva TXT/Markdown e impresión PDF, respaldo JSON de alcance limitado.
 
-## Consideraciones
-- Instalar la PWA no descarga automáticamente todo el contenido.
-- Traductor requiere Internet; audio depende de voces locales.
-- Almacenamiento sujeto a políticas del navegador.
-- Los títulos individuales y explicaciones de las lecciones aún conservan su idioma original.
-- Pendientes smoke físico, cancelación/rollback y actualización entre despliegues.
-- Confirmar CI final y despliegue antes de publicar; Vercel alcanzó el límite de compilaciones en la revisión #151.
+## Offline
+- PWA con descarga por idioma/bloque, estimación, progreso, cancelación, actualización y eliminación de paquetes.
+- Inventario de build y validación SHA-256; activación tras descarga completa, preservación del paquete previo ante fallo o cancelación antes de activar.
+- Indicador de conexión, almacenamiento y pantallas alternativas bilingües.
+
+## Estabilización
+- Modularización de componentes, CSS y utilidades, índice compacto y optimización sin pérdida de iconos.
+- Mejoras responsive, contraste, foco, semántica y objetivos táctiles.
+- Cobertura de regresión y recuperación de datos, filtros Set/Map, traductor y offline.
+- CI con build único, diagnósticos de rendimiento, seguridad y documentación de aceptación.
+
+## Evidencia
+CI [53042121974](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53042121974), SHA 5a3be7d: 77 CORE, 103 Cypress, 14 auditorías Lighthouse, seis escenarios axe sin violaciones confirmadas. Medianas móvil ES/EN/lección 89/100/98; muestras atípicas conservadas. Resultado de referencia, no CI del SHA final.
+
+## Limitaciones y pendientes
+- Instalar no descarga automáticamente todo el contenido. Traductor requiere Internet; audio y almacenamiento dependen del navegador.
+- Respaldo JSON local sin cifrar y de alcance limitado; no sustituye todos los datos de estudio.
+- Localización 82/82 archivos no certifica cotejo pedagógico integral.
+- 15 avisos transitivos únicos (36 entradas); dry-run sin corrección compatible, aceptación del propietario pendiente.
+- Pendientes aceptación manual, revisión de incomplete axe, PWA real, rendimiento físico y CI/despliegue final.
+
+Ver [changelog](../CHANGELOG.md), [plan de publicación](RELEASE-PLAN-v2.1.0.md) y [English release notes](RELEASE-v2.1.0.en.md). No crear tag ni release antes de GO.

@@ -99,14 +99,14 @@ No introducir información privada en el traductor. Los respaldos son texto sin 
 
 ## Calidad y estado de estabilización
 
-Referencia verificable: [CI 53041109083](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53041109083), SHA 5085606, fase 6.4. Auditorías de dependencias de referencia: CI 53037594421 (dry-run sin reducción); ver [seguridad](migration/SECURITY-AUDIT.md).
+Referencia verificable: [CI 53042121974](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53042121974), SHA 5a3be7d, fase 6.4. Auditorías de dependencias de referencia: CI 53037594421 (dry-run sin reducción); ver [seguridad](migration/SECURITY-AUDIT.md).
 
 | Control | Resultado observado |
 | --- | --- |
 | CORE | 77/77 |
 | Cypress | 103/103, 23 specs |
 | TypeScript y build ES/EN | Correctos |
-| Lighthouse | 14/14 auditorías completadas; medianas móvil ES/EN/lección 99/100/98 |
+| Lighthouse | 14/14 auditorías completadas; medianas móvil ES/EN/lección 89/100/98 |
 | Axe-core | 0 infracciones en seis escenarios; revisión manual incomplete pendiente |
 | npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas); 15 avisos únicos; aceptación residual pendiente |
 | npm audit E2E | 0 reportadas |
@@ -121,6 +121,7 @@ CI realiza un build validado por ejecución y comparte el artefacto con Cypress 
 
 ## Documentación
 
+- [CHANGELOG](CHANGELOG.md) y [plan de publicación v2.1.0](migration/RELEASE-PLAN-v2.1.0.md): borrador, no publicada.
 - [Regresión final y aceptación](migration/FINAL-REGRESSION.md): matriz automatizada y casos manuales pendientes.
 - [Guía de uso detallada](migration/USER-GUIDE.md): progreso, notas, exportaciones y respaldos.
 - [Roadmap vigente](ROADMAP.md): estado de estabilización, riesgos y condiciones de promoción.

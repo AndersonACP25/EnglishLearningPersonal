@@ -9,7 +9,7 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 | 3 | Accesibilidad automatizada, foco, contraste y axe | Fusionada, PR #48; aceptación manual pendiente |
 | 4 | Cypress por riesgo, recuperación y prevención | Fusionada, PR #49; 74 CORE y 102 E2E aprobados |
 | 5 | README, arquitectura, colaboración, roadmap y agentes | Fusionada, PR #50; CI 53033465374 aprobado |
-| 6 | Regresión final y promoción a producción | En curso; lote 6.1 aprobado y 6.2 análisis repetido aprobado; 6.3 diagnóstico aprobado; 6.4 matriz de regresión en revisión; aceptación manual y riesgo residual pendientes |
+| 6 | Regresión final y promoción a producción | En curso; lote 6.1 aprobado y 6.2 análisis repetido aprobado; 6.3 diagnóstico aprobado; 6.4 regresión automatizada aprobada; 6.5 preparación documental v2.1.0 en revisión; aceptación manual y riesgo residual pendientes |
 
 ## Evidencia de referencia
 
@@ -25,7 +25,7 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 | R-02 | Alta | Revisar 36 entradas npm audit app (25 altas, 11 moderadas) | CI 53037594421: dry-run sin reducción (36 entradas); aceptación explícita del propietario pendiente antes de producción |
 | R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
 | R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |
-| R-05 | Alta | Regresión funcional ES/EN | CI 53041109083 aprobado (77 CORE/103 E2E); [matriz final](migration/FINAL-REGRESSION.md), smoke candidato pendiente |
+| R-05 | Alta | Regresión funcional ES/EN | CI 53042121974 aprobado (77 CORE/103 E2E); [matriz final](migration/FINAL-REGRESSION.md), smoke candidato pendiente |
 | R-06 | Alta | Cinco documentos auxiliares EN localizados | CI 53034726241 aprobado; smoke final pendiente; no certifica cotejo lingüístico |
 | R-07 | Media | Cotejo pedagógico contra manual original | Revisar material disponible; mantener pendiente explícito si no se cuenta con fuente |
 | R-08 | Media | Exportaciones dinámicas/CSS y crecimiento caché runtime | Diagnóstico antes de eliminar código; no confundir ausencia de referencias con ausencia de uso |
@@ -41,7 +41,7 @@ Auditoría aplicación: 36 entradas reportadas, no 36 explotaciones confirmadas 
 
 ## Release
 
-No crear v2.1.0 ni promover a main antes de resolver el alcance de traducción y QA final. No declarar producción validada por un PR a QA. Registrar SHA, CI, resultados manuales, riesgos residuales, autorización y despliegue. Preparar CHANGELOG/release notes con el alcance realmente promovido en fase 6.
+No crear v2.1.0 ni promover a main antes de resolver el alcance de traducción y QA final. No declarar producción validada por un PR a QA. Registrar SHA, CI, resultados manuales, riesgos residuales, autorización y despliegue. [CHANGELOG Unreleased](CHANGELOG.md), [notas ES](migration/RELEASE-v2.1.0.md), [notas EN](migration/RELEASE-v2.1.0.en.md) y [plan de publicación/reversión](migration/RELEASE-PLAN-v2.1.0.md) preparados. Comparación de referencia main/PR diverged 55 adelante/5 detrás; verificar sincronización y diff antes de promoción. No se crea tag ni release.
 
 ## Después de estabilizar
 

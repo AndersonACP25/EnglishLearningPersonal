@@ -81,4 +81,4 @@ Duplicar filas por caso y entorno. NA requiere justificación; BLOCKED no equiva
 
 ## Decisión de publicación
 
-Estado actual: NO-GO para producción; QA puede continuar. Antes de promover: CI completo del SHA candidato, validar R-01 en candidato y dispositivo, aceptación explícita R-02, aceptación manual R-03/R-04/R-05/R-06, documentar R-07/R-08 y preparar release notes. El propietario autoriza PR qa-env → main y fusión; verificar CI de promoción y Vercel tras merge, luego smoke del despliegue. No crear tag ni release todavía.
+Estado actual: NO-GO para producción; QA puede continuar. Antes de promover: CI completo del SHA candidato, validar R-01 en candidato y dispositivo, aceptación explícita R-02, aceptación manual R-03/R-04/R-05/R-06, documentar R-07/R-08 y revisar [release notes y plan de publicación](RELEASE-PLAN-v2.1.0.md). Los borradores se prepararon en lote 6.5 sin publicar. El propietario autoriza PR qa-env → main y fusión; verificar CI de promoción y Vercel tras merge, luego smoke del despliegue. No crear tag ni release todavía.
