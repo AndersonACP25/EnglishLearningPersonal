@@ -32,6 +32,8 @@ jobs:
         run: npm run audit:app || true
       - name: Validar pruebas CORE, TypeScript y build
         run: npm run validate
+      - name: Diagnóstico de compresión PNG sin pérdida
+        run: python3 scripts/optimize-png.py
       - name: Medir tamaño de compilación
         run: npm run perf:report -- --output /tmp/elp-performance.json
       - name: Guardar informe de rendimiento
@@ -137,7 +139,7 @@ jobs:
                 --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
             done
           done
-          node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse >> "$GITHUB_STEP_SUMMARY"
+          node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Conservar informes Lighthouse
         if: always()
         uses: actions/upload-artifact@v7
