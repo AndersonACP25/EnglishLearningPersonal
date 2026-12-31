@@ -8,22 +8,8 @@ import styles from './styles.module.css';
 import FavoriteButton from '../Favorites/FavoriteButton';
 import {useFavorites} from '../Favorites/useFavorites';
 
-function categoryLabel(value: string): string {
-  switch(value) {
-    case "Personas y relaciones": return translate({id:"flashcards.category.0",message:"Personas y relaciones"});
-    case "Trabajo y organización": return translate({id:"flashcards.category.1",message:"Trabajo y organización"});
-    case "Aprendizaje y comunicación": return translate({id:"flashcards.category.2",message:"Aprendizaje y comunicación"});
-    case "Tiempo y frecuencia": return translate({id:"flashcards.category.3",message:"Tiempo y frecuencia"});
-    case "Viajes y transporte": return translate({id:"flashcards.category.4",message:"Viajes y transporte"});
-    case "Compras y dinero": return translate({id:"flashcards.category.5",message:"Compras y dinero"});
-    case "Entorno y clima": return translate({id:"flashcards.category.6",message:"Entorno y clima"});
-    case "Bienestar y sensaciones": return translate({id:"flashcards.category.7",message:"Bienestar y sensaciones"});
-    case "Cualidades y emociones": return translate({id:"flashcards.category.8",message:"Cualidades y emociones"});
-    case "Acciones útiles": return translate({id:"flashcards.category.9",message:"Acciones útiles"});
-    case "Verbos irregulares": return translate({id:"flashcards.category.10",message:"Verbos irregulares"});
-    default: return value;
-  }
-}
+import {categoryLabel} from './labels';
+import SessionResult from './SessionResult';
 
 export default function Flashcards({decks}: {decks: Decks}) {
   const [deck, setDeck] = useState<keyof Decks>('words');
@@ -117,12 +103,7 @@ export default function Flashcards({decks}: {decks: Decks}) {
             <button type="button" className="button button--primary" data-testid="flashcard-start" disabled={!ready || !pool.length} onClick={() => start()}>{translate({id:"flashcards.start",message:"Comenzar sesión"})}</button>
           </section>
         ) : finished ? (
-          <section className={styles.panel}>
-            <h2 ref={resultRef} tabIndex={-1}>{translate({id:"flashcards.finished",message:"¡Sesión completada!"})}</h2>
-            <p><strong>{translate({id:"flashcards.score",message:"{known} de {total}"}, {known:sessionKnown,total:session.length})}</strong> {sessionKnown===1 ? translate({id:"flashcards.remembered.one",message:"tarjeta recordada."}) : translate({id:"flashcards.remembered.other",message:"tarjetas recordadas."})}</p>
-            <p>{translate({id:"flashcards.reviewCount",message:"{count} para repasar."}, {count:session.length-sessionKnown})}</p>
-            <div className={styles.actions}><button type="button" className="button button--primary" onClick={() => start(session)}>{translate({id:"flashcards.repeat",message:"Repetir sesión"})}</button><button type="button" className="button button--secondary" onClick={reset}>{translate({id:"flashcards.otherDeck",message:"Elegir otro mazo"})}</button></div>
-          </section>
+          <SessionResult resultRef={resultRef} sessionKnown={sessionKnown} total={session.length} onRepeat={() => start(session)} onReset={reset} />
         ) : current && (
           <section className={styles.panel}>
             <div className={styles.meta}><span>{categoryLabel(current.category)}</span><span>{position + 1} / {session.length}</span></div>
