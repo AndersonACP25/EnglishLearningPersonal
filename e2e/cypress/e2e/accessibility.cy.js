@@ -25,3 +25,23 @@ describe('Accesibilidad · foco de los controles de lectura',()=>{
     cy.get(filter).should('be.focused').and('have.value','');
   });
 });
+
+
+describe('Accesibilidad · filtros y anuncios de disponibilidad',()=>{
+  it('recupera el foco al limpiar consulta y restablecer filtros',()=>{
+    cy.visit('/buscar');
+    cy.get('#elp-search').should('be.enabled').type('Present Simple');
+    cy.contains('button','Limpiar').click();
+    cy.get('#elp-search').should('be.focused').and('have.value','');
+    cy.get('#elp-category').select('grammar');
+    cy.contains('button','Restablecer filtros').click();
+    cy.get('#elp-search').should('be.focused');
+    cy.get('#elp-category').should('have.value','');
+  });
+  it('expone disponibilidad de tarjetas y preguntas mediante regiones de estado',()=>{
+    cy.visit('/flashcards');
+    cy.get('main [role="status"]').contains(/tarjetas? disponibles?/).should('be.visible');
+    cy.visit('/ejercicios');
+    cy.get('main [role="status"]').contains(/preguntas? disponibles?/).should('be.visible');
+  });
+});
