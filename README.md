@@ -247,7 +247,7 @@ Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/
 
 ## Resaltados de lectura
 
-Selecciona texto en un párrafo o una lista y elige un color en la paleta flotante. En móvil aparece abajo. Pulsa Escape o × para cerrarla. En **Más herramientas** puedes gestionar los resaltados, editar tus notas y exportar. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización entre dispositivos. Pendiente smoke móvil y modo oscuro.
+Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de lista y elige un color. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización automática entre dispositivos. Pendiente smoke móvil y modo oscuro.
 
 ## Vista previa bilingüe local
 
@@ -292,7 +292,7 @@ CI #151: 30 CORE y 36 Cypress aprobadas, incluyendo descarga por UI, interrupci�
 
 En Herramientas → Mi progreso (`/progreso`) puedes consultar el avance general y por categoría. En cada lección elige Pendiente, En curso o Completada. Abrir una página no modifica el avance. Retomar abre la última lección marcada en curso. Solo las completadas cuentan para el porcentaje.
 
-El navegador guarda un estado y una marca de tiempo por ID de lección en localStorage con el prefijo `elp-progress-v1:`. Las versiones ES y EN comparten los datos en el mismo origen y perfil. Volver a Pendiente elimina solo esa entrada. No hay sincronización, cuenta ni respaldo en el servidor. Borrar los datos del sitio elimina el avance.
+El navegador guarda un estado y una marca de tiempo por ID de lección en localStorage con el prefijo `elp-progress-v1:`. Las versiones ES y EN comparten los datos en el mismo origen y perfil. Volver a Pendiente elimina solo esa entrada. No hay sincronización automática, cuenta ni respaldo en el servidor. Borrar los datos del sitio elimina el avance.
 
 ### Tiempo e historial local
 
@@ -326,13 +326,13 @@ En Mi cuaderno, deja la búsqueda vacía para exportar todo o filtra por título
 
 Abre **Mis notas** en una lección para escribir un apunte de texto libre. Cada cambio con contenido se guarda en este navegador. Para eliminar la nota usa **Eliminar nota** y confirma. Vaciar el editor deja intacta la última versión guardada. En Herramientas → Mi cuaderno (`/cuaderno`) puedes buscar por título o texto y volver al editor. Las notas aparecen por fecha de edición, de más reciente a más antigua.
 
-ES y EN comparten una nota por ID en `elp-notes-v1:` dentro del mismo perfil y origen. Si otra pestaña cambia el apunte, copia tu borrador antes de recargar. No hay sincronización ni respaldo externo. Al borrar los datos del sitio se pierden las notas. Evita incluir información sensible. Para acceder sin conexión, actualiza el paquete de herramientas y descarga las lecciones correspondientes.
+ES y EN comparten una nota por ID en `elp-notes-v1:` dentro del mismo perfil y origen. Si otra pestaña cambia el apunte, copia tu borrador antes de recargar. No hay sincronización automática ni respaldo externo. Al borrar los datos del sitio se pierden las notas. Evita incluir información sensible. Para acceder sin conexión, actualiza el paquete de herramientas y descarga las lecciones correspondientes.
 
-### Respaldos portátiles
+### Sincronización manual y respaldos portátiles
 
-En Mi progreso o Mi cuaderno abre **Respaldos JSON** y descarga el archivo. En el otro dispositivo selecciona el archivo, revisa la lista y confirma. Los archivos contienen texto sin cifrar. Guárdalos en privado. La transferencia es manual y local. Incluye notas, estados, actividad por lección (con fechas para calcular rachas) y meta semanal personalizada. No incluye favoritos, resaltados, flashcards ni ajustes del navegador.
+En Mi progreso o Mi cuaderno abre **Sincronización manual y respaldos JSON**. Usa **Compartir respaldo** si tu navegador permite compartir archivos JSON o descarga el archivo y pásalo por un canal privado. En el otro dispositivo selecciona el archivo, revisa la lista y confirma. Los archivos contienen texto sin cifrar. Guárdalos en privado. La transferencia es manual y local. Incluye notas, estados, actividad por lección (con fechas para calcular rachas) y meta semanal personalizada. No incluye favoritos, resaltados, flashcards ni ajustes del navegador.
 
-El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el archivo y los identificadores antes de escribir. Por defecto agrega solo registros nuevos. Si eliges reemplazar, sobrescribe los conflictos completos sin sumar tiempos y conserva los registros ausentes del archivo. Descarga primero una copia local. Si se interrumpe una escritura, el sitio intenta revertir los cambios y avisa si no pudo restaurarlos todos.
+El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el archivo y los identificadores antes de escribir. Por defecto agrega solo registros nuevos. Compara las versiones de cada conflicto y elige cuál conservar. Para actualizar también el primer dispositivo, exporta desde el segundo e importa el resultado en el primero. Los borrados no se propagan. Si eliges reemplazar, sobrescribe los conflictos completos sin sumar tiempos y conserva los registros ausentes del archivo. Descarga primero una copia local. Si se interrumpe una escritura, el sitio intenta revertir los cambios y avisa si no pudo restaurarlos todos.
 
 ### Palabra del día
 

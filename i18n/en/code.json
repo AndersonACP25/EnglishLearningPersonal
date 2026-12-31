@@ -1,4 +1,31 @@
 {
+  "sync.title": {
+    "message": "Manual sync and JSON backups"
+  },
+  "sync.steps": {
+    "message": "Share the backup with your other device. Open this section there, select the file and review the changes before confirming."
+  },
+  "sync.share": {
+    "message": "Share backup"
+  },
+  "sync.unavailable": {
+    "message": "Unable to share the file. Download the backup and transfer it privately."
+  },
+  "sync.local": {
+    "message": "This device"
+  },
+  "sync.file": {
+    "message": "Received file"
+  },
+  "sync.active": {
+    "message": "In progress"
+  },
+  "sync.done": {
+    "message": "Completed"
+  },
+  "sync.unreadable": {
+    "message": "Unreadable record"
+  },
   "collection.scope": {
     "message": "Content"
   },
