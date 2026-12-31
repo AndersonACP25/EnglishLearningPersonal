@@ -54,13 +54,15 @@ describe('Práctica CORE · sesiones completas y recuperación',()=>{
   it('restablece el tipo de ejercicio al cambiar a una categoría incompatible',()=>{
     cy.visit('/ejercicios');
     exercises.chooseType('choice');
-    // Resolve the actual option value, tolerating NFC/NFD without depending on its translated label.
-    cy.contains('label','Tema').find('select').should('be.enabled').then(select=>{
-      const matches=Array.from(select[0].options).filter(option=>option.value.normalize('NFC')==='Traducción');
-      expect(matches,'translation category option').to.have.length(1);
-      cy.wrap(select).select(matches[0].value);
+    // Scope to the category control, not a substring of the label/option text.
+    const normalize=value=>value.normalize('NFD').replace(/\p{M}/gu,'').trim().toLowerCase();
+    cy.get(selectors.exercises.category).should('have.length',1).and('be.enabled').then(select=>{
+      const options=Array.from(select[0].options).map(option=>({value:option.value,label:option.textContent}));
+      const matches=options.filter(option=>normalize(option.value)==='traduccion');
+      expect(matches,'translation category; actual options: '+JSON.stringify(options)).to.have.length(1);
+      cy.get(selectors.exercises.category).select(matches[0].value);
     });
-    cy.contains('label','Tema').find('select').should(select=>expect(select.val().normalize('NFC')).to.equal('Traducción'));
+    cy.get(selectors.exercises.category).should(select=>expect(normalize(select.val())).to.equal('traduccion'));
     cy.get(selectors.exercises.type).should('have.value','');
     cy.get(selectors.exercises.type).find('option[value="choice"]').should('have.prop','disabled',true);
     cy.get(selectors.exercises.type).find('option[value="fill"]').should('have.prop','disabled',true);
