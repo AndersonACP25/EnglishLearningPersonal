@@ -16,8 +16,14 @@ import Toolbar from '@site/src/components/StudyMode/Toolbar';
 export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {metadata} = useDoc();
   const {hash} = useLocation();
-  const [expanded, setExpanded] = React.useState(false);
-  React.useEffect(() => setExpanded(hash === '#mis-notas'), [hash, metadata.permalink]);
+  // Keep the server-rendered toggle inactive until the route's initial state is applied.
+  const [panel, setPanel] = React.useState<{route: string; open: boolean} | null>(null);
+  const route = metadata.permalink + hash;
+  const ready = panel?.route === route;
+  const expanded = ready && panel?.open === true;
+  React.useEffect(() => {
+    setPanel({route, open: hash === '#mis-notas'});
+  }, [route, hash]);
   React.useEffect(() => {
     if (expanded && hash === '#mis-notas') document.getElementById('mis-notas')?.scrollIntoView({block: 'start'});
   }, [expanded, hash]);
@@ -28,7 +34,8 @@ export default function ContentWrapper(props: ComponentProps<typeof Content>) {
       <LessonProgress permalink={metadata.permalink}/>
       <FavoriteButton item={item}/>
       <button type="button" className="button button--secondary button--sm" data-testid="lesson-tools"
-        aria-controls="lesson-options" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
+        disabled={!ready} aria-controls="lesson-options" aria-expanded={expanded}
+        onClick={() => setPanel({route, open: !expanded})}>
         {translate({id: 'reader.more', message: 'Más herramientas'})} <span aria-hidden="true">{expanded ? '−' : '+'}</span>
       </button>
     </>}/>
