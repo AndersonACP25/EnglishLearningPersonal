@@ -11,7 +11,7 @@ import PracticeSetup from './PracticeSetup';
 import PracticeResult from './PracticeResult';
 import ActivePractice from './ActivePractice';
 
-const categories = [...new Set(questions.map(q => q.category))];
+const categories = Array.from(new Set(questions.map(q => q.category)));
 
 export default function Exercises() {
   const [ready, setReady] = useState(false);

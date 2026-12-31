@@ -79,6 +79,10 @@ Consultar .agents/README.md para selección de skills y .agents/WORKFLOW.md para
 - No crear clases POM por defecto, ni exponer estado interno de React solo para automatizar. Las acciones de este proyecto operan por UI; los App Actions directos quedan reservados para preparación de estado cuando exista una API estable.
 - Preferir IDs/data-testid para controles, roles/labels y texto para comportamiento visible o i18n. Usar reintentos nativos, no waits fijos, mantener aislamiento y no esconder assertions de negocio en helpers.
 
+- Para materializar Set, Map o sus iteradores en arrays del cliente, usar Array.from(...), no spread directo; el build produjo opciones [object Set] aunque las pruebas unitarias aprobaron. Validar el build real con Cypress cuando cambien colecciones.
+- Usar alias Cypress descriptivos por dominio (p. ej. delayedTranslation), evitando palabras reservadas como slow. Ante un fallo de selección, comprobar opciones reales y valores, no solo texto ni ampliar timeouts.
+- Simular APIs externas, fallos HTTP y reloj cuando se pruebe recuperación; conservar aserciones de estado y datos, sin sleeps ni omisión de pruebas. Revisar los resultados del SHA exacto.
+
 ## Offline Learning
 - Generar inventario desde el build real, no desde slugs deducidos. Mantener archivos públicos de mismo origen, comprobar respuesta y hash, descargar a caché temporal antes de activar un paquete. Preservar paquete previo ante fallo y no borrar localStorage de estudio. No cachear API externa, secretos ni respuestas privadas. Validar navegación offline real y distinguir caché de descarga explícita.
 

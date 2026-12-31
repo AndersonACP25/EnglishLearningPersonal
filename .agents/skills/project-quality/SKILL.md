@@ -13,3 +13,5 @@ description: Revisar calidad proporcional, rutas, integración y preparación de
 6. Preparar lote completo antes de actualizar la rama; preferir una publicación agrupada. Conventional Commits en español.
 7. Crear o actualizar PR hacia qa-env (main solo para promoción o migración inicial) con resumen, riesgos y validaciones reales. Consultar CI del último SHA y Vercel cuando corresponda a main; leer logs de fallos y corregir causa.
 8. No fusionar sin autorización. Si no se pudo ejecutar un comando o acceder a un preview, indicarlo claramente.
+
+9. Prevenir regresiones del build: usar Array.from al convertir Set/Map o iteradores en arrays; ejecutar el control CORE de patrones y Cypress sobre el build. Revisar selectores estables, alias no reservados, API simulada y datos de recuperación. Si se repite un fallo, inspeccionar DOM/valores y logs antes de modificar assertions. No confundir una búsqueda sintáctica con auditoría semántica completa.

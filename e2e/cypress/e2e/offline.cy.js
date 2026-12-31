@@ -9,6 +9,14 @@ describe('Gestor offline',()=>{
     cy.get(selectors.offline.download).should('be.enabled');
     cy.contains('label','Español').find('input').uncheck();
     cy.get(selectors.offline.download).should('be.disabled');
+    cy.contains('label','Inglés').find('input').check().should('be.checked');
+    offline.estimate();
+    cy.get(selectors.offline.download).should('be.enabled');
+    cy.contains('button','Deseleccionar bloques').click();
+    cy.get(selectors.offline.download).should('be.disabled');
+    cy.contains('label','Fundamentos').find('input').check().should('be.checked');
+    offline.estimate();
+    cy.get(selectors.offline.download).should('be.enabled');
     cy.visit('/en/offline');
     cy.contains('h1','Offline content').should('be.visible');
     offline.estimate();
