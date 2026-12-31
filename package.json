@@ -18,7 +18,8 @@
     "validate": "npm run check && npm run build",
     "check:unused": "npm run typecheck",
     "audit:app": "npm audit --json",
-    "audit:e2e": "npm audit --prefix e2e --json"
+    "audit:e2e": "npm audit --prefix e2e --json",
+    "perf:report": "node scripts/performance-report.cjs"
   },
   "engines": {
     "node": ">=20"

@@ -146,6 +146,7 @@ Abrir http://localhost:3000.
 | npm run check:unused | Alias de la validación TypeScript obligatoria, incluidos locales y parámetros sin uso. |
 | npm run audit:app | Auditoría JSON del árbol de dependencias de la aplicación. |
 | npm run audit:e2e | Auditoría JSON del árbol independiente de Cypress. |
+| npm run perf:report | Medir recursos, tamaños gzip y paquetes offline de un build existente. |
 | npm run build | Generar sitio estático y validar enlaces. |
 | npm run serve | Servir el build de producción localmente. |
 | npm run clear | Limpiar caché de Docusaurus. |

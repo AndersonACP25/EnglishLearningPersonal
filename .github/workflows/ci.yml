@@ -32,6 +32,15 @@ jobs:
         run: npm run audit:app || true
       - name: Validar pruebas CORE, TypeScript y build
         run: npm run validate
+      - name: Medir tamaño de compilación
+        run: npm run perf:report -- --output /tmp/elp-performance.json
+      - name: Guardar informe de rendimiento
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-performance
+          path: /tmp/elp-performance.json
+          if-no-files-found: error
+          retention-days: 14
       - name: Guardar compilación validada
         uses: actions/upload-artifact@v7
         with:
