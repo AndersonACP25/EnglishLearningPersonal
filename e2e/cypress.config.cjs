@@ -33,7 +33,13 @@ module.exports = defineConfig({
         async 'offline:start'(){
           if(!server)server=await startOfflineServer(config.projectRoot);
           server.setOffline(false);
+          server.setFault(null);
           return server.origin;
+        },
+        'offline:fault'(fault){
+          if(!server)throw Error('Offline test server not started');
+          if(fault!==null && (!['hold','fail'].includes(fault.mode)||typeof fault.path!=='string'||!fault.path.startsWith('/')))throw Error('Invalid offline fault');
+          server.setFault(fault);return null;
         },
         'offline:network'(down){
           if(!server)throw Error('Offline test server not started');
