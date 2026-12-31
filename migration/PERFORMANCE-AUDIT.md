@@ -75,3 +75,16 @@ Job independiente Lighthouse 13.9.1 con Node 22 y Chrome headless del runner, co
 [CI #53001544161](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53001544161), commit `b05b8eacc34a515e4297cc7915fb171259e96bb9`: 70/70 CORE, 69/69 Cypress, job Lighthouse aprobado y artefacto elp-lighthouse generado con ocho informes. Chrome 159.0.8154.58. El resumen se escribía solo en GITHUB_STEP_SUMMARY; ahora se conserva también en logs con tee para analizar puntuaciones en próximas ejecuciones. No se inventan las puntuaciones de la ejecución anterior.
 
 Script Python estándar scripts/optimize-png.py: valida firma, estructura, CRC, IDAT contiguos; recomprime sin modificar bytes de scanlines filtradas ni otros chunks, conserva el original si no reduce tamaño y rechaza APNG. CI ejecuta diagnóstico de los cuatro iconos sin escribir. Aplicación local explícita: python3 scripts/optimize-png.py --write. No se cambian PNG en este commit; se espera medir reducción real antes de publicar binarios. El diagnóstico no añade dependencias npm ni modifica build.
+
+## Décimo lote — iconos optimizados
+
+CI #53002663415: 70/70 CORE, 69/69 Cypress y 8/8 Lighthouse. Desktop rendimiento 100 en cuatro rutas; móvil inicio ES 91, EN 98, buscador 90, lección 95. LCP móvil 1.5–1.8 s; TBT 137.5–409 ms. Accesibilidad lección 97, otras 100; buenas prácticas y SEO 100. Build previo 34199300 bytes.
+
+Se publican cuatro PNG recomprimidos con DEFLATE fijo; verificación independiente de descompresión byte a byte del flujo original de scanlines y conservación de chunks no IDAT. No son exactamente los tamaños del diagnóstico zlib Python, pero son sin pérdida. Resultados:
+
+- static/img/icon-192.png: 110857 → 3778 bytes.
+- static/img/icon-512.png: 787072 → 13513 bytes.
+- static/img/icon-maskable-512.png: 787072 → 11616 bytes.
+- static/img/apple-touch-icon.png: 97453 → 3521 bytes.
+
+Pendiente CI final, comparación del build y revisión en PWA real. No se cambia manifest ni rutas.
