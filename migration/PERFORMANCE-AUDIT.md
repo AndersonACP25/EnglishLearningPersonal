@@ -106,3 +106,17 @@ CI 53031461491, SHA afafdbf: escritorio 100 las cuatro rutas; móvil inicio ES 4
 CI 53034726241 (c023e04) aprobado: 74 CORE, 103 Cypress, 8 Lighthouse, cero violaciones axe. Móvil ES home 74 (LCP 1,50s, TBT 1389,99ms), EN home 100 (LCP 1,50s, TBT 50ms), lesson 67 (LCP 5,23s, TBT 42,50ms), search 98 (LCP 1,50s, TBT 167ms). Desktop 100; accesibilidad, buenas prácticas y SEO 100 en ocho informes. Los resultados fluctúan respecto de fase 2 y 4; no hay causa demostrada.
 
 Se amplía el job Lighthouse de ocho a catorce auditorías: dos muestras adicionales de inicio ES, inicio EN y Present Simple móvil, intercaladas en el mismo runner y sobre el mismo build. Se conserva tabla original (primera muestra) y se añade mediana, rango, benchmark CPU, elementos LCP cuando existan y principales costes JS/hilo principal. JSON originales retenidos. No se cambia la app, el throttling, las rutas, las reglas de accesibilidad, ni se selecciona solo el mejor score. Un caso CORE comprueba mediana, datos ausentes y muestras completas. Previsto 75 CORE y 103 E2E. El CI de este lote generará evidencia; R-01 permanece abierto hasta analizarla y decidir si hay corrección de código necesaria. No se han inspeccionado trazas anteriores ni se garantiza mejora de rendimiento.
+
+## Resultado y decisión del lote 6.2
+
+[CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178: 75/75 CORE, 103/103 Cypress, 14 auditorías Lighthouse, cero violaciones axe en seis escenarios. Chrome 159.0.8154.112. Resultados de laboratorio sobre el mismo build:
+
+| Ruta móvil | Scores | Mediana | LCP mediana (rango) | TBT mediana (rango) |
+| --- | --- | ---: | --- | --- |
+| Inicio ES | 70/99/99 | 99 | 1,50 s (1,50–1,50) | 124,50 ms (114–4385,50) |
+| Inicio EN | 68/99/99 | 99 | 1,50 s (1,50–5,11) | 120,50 ms (69,50–123) |
+| Present Simple | 96/95/95 | 95 | 1,80 s (1,80–1,80) | 191,50 ms (181,50–214,50) |
+
+Búsqueda móvil 90 en una sola muestra (LCP 1,50s, TBT 405,42ms); escritorio 100 en cuatro rutas. Benchmark CPU inicio ES 507/2664/2733, evaluación de scripts 3928/650/651ms, main.js 3833/683/689ms. La primera muestra ES coincide con entorno anormalmente lento y costes de ejecución superiores del mismo JS; su TBT de 4385,50ms no se elimina. EN primera muestra LCP 5,11s con CPU 2695,5 y TBT 69,50ms: no se puede atribuir esa caída a CPU. El extractor no obtuvo elemento LCP; no se inspeccionaron trazas completas. Main.js concentra el mayor coste reconocido, pero las otras muestras muestran ejecución estable; no hay evidencia para justificar una refactorización específica. Comparar con fase 2 (94/100/98) es orientativo, no benchmark controlado entre versiones de Chrome y runners.
+
+Decisión: cerrar la investigación R-01 sin cambios productivos por ausencia de regresión persistente en estas muestras; conservar 14 auditorías, medianas, rangos y JSON. No establecer umbrales rígidos de score ni descartar resultados atípicos. Revalidar en el SHA candidato de fase 6 y en móvil real. Si las medianas empeoran consistentemente o el smoke reproduce lentitud, abrir investigación de trazas, LCP y chunks antes de promover. No se certifica rendimiento de campo. Próximo lote: seguridad y dependencias.

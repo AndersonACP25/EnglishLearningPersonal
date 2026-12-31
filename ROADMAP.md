@@ -9,7 +9,7 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 | 3 | Accesibilidad automatizada, foco, contraste y axe | Fusionada, PR #48; aceptación manual pendiente |
 | 4 | Cypress por riesgo, recuperación y prevención | Fusionada, PR #49; 74 CORE y 102 E2E aprobados |
 | 5 | README, arquitectura, colaboración, roadmap y agentes | Fusionada, PR #50; CI 53033465374 aprobado |
-| 6 | Regresión final y promoción a producción | En curso; lote 6.1 aprobado y 6.2 diagnóstico repetido pendiente CI |
+| 6 | Regresión final y promoción a producción | En curso; lote 6.1 aprobado y 6.2 análisis repetido aprobado; siguiente 6.3 seguridad |
 
 ## Evidencia de referencia
 
@@ -21,7 +21,7 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 
 | ID | Prioridad | Tarea | Evidencia de aceptación |
 | --- | --- | --- | --- |
-| R-01 | Alta | Repetir Lighthouse móvil, investigar LCP y TBT de portadas | Mediciones comparables repetidas; causa y corrección si persiste, o justificación documentada |
+| R-01 | Alta | Rendimiento móvil: análisis repetido realizado | CI 53035540160: medianas 99/99/95, no se confirma regresión persistente; revalidar candidato y dispositivo real |
 | R-02 | Alta | Revisar 36 entradas npm audit app (25 altas, 11 moderadas) | Nueva auditoría, análisis transitivo, mitigación compatible o aceptación explícita del riesgo por propietario |
 | R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
 | R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |
@@ -35,7 +35,7 @@ Documentos auxiliares EN incorporados en lote 6.1: practice/index.md, practice/p
 
 ## Riesgos y decisiones
 
-El cierre de fase 4 (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente. CI 53034726241: móvil ES 74 (TBT 1389,99 ms), EN 100, lección 67 (LCP 5,23 s), búsqueda 98. Se añaden mediciones repetidas y diagnóstico; R-01 sigue abierto.
+El cierre de fase 4 (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente. CI 53034726241: móvil ES 74 (TBT 1389,99 ms), EN 100, lección 67 (LCP 5,23 s), búsqueda 98. CI 53035540160: tres muestras por ruta móvil prioritaria, medianas ES 99, EN 99 y lección 95. Primera muestra ES benchmark CPU 507 frente a 2664/2733; coste main.js 3833 frente a 683/689 ms. Se justifica no modificar componentes sin evidencia de regresión persistente. R-01 análisis realizado, revalidación de candidato y smoke móvil pendientes. Los LCP puntuales altos no tienen causa identificada; mantener monitorización y no descartar muestras.
 
 Auditoría aplicación: 36 entradas reportadas, no 36 explotaciones confirmadas ni necesariamente 36 advisories únicos. La mitigación compatible está pendiente; no forzar overrides mayores. E2E: 0 reportadas. La accesibilidad automatizada no certifica WCAG. Los informes expiran; regenerarlos cuando corresponda.
 
