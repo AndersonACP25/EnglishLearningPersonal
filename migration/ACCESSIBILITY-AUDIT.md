@@ -49,3 +49,25 @@ Se subrayan enlaces de lectura dentro de párrafos/listas/celdas/citas, excluyen
 CI [53012022427](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53012022427): 72/72 CORE, 79/79 Cypress, 8/8 Lighthouse; los seis escenarios axe registran cero violaciones confirmadas (antes 22 apariciones de nodos). Persisten siete resultados incomplete por escenario/regla (no siete nodos): uno en cada escenario salvo buscador oscuro, que tiene dos. No se han validado manualmente los contrastes no concluyentes.
 
 Se elevan favoritos y enlaces de resultado a 44px; etiquetas interactivas, revelar celdas, limpiar sidebar y resúmenes de exportación tienen mínimo 24px, con 44px en los contextos táctiles o estrechos especificados. Se reserva margen de desplazamiento para foco bajo navbar y se añade tratamiento forced-colors. No se altera navegación, escala global, impresión ni se oculta overflow. Dos pruebas Cypress del buscador ES/EN a 320px verifican dimensiones de controles, contenido y reflow. El viewport estrecho es aproximación de reflow, no prueba de zoom real 200%/400%, teclado ni lectores de pantalla. A partir de la línea base cero, todas las violaciones confirmadas de las reglas WCAG seleccionadas en los seis escenarios axe bloquean CI; incomplete sigue registrado para inspección manual. Pendiente nueva ejecución.
+
+## Cierre del alcance automatizado — fase 3
+
+Evidencia: [CI 53013808447](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53013808447), commit `f3247e6af6f3ffdf0b523c5ee8c8822b44ab3027`: 72/72 CORE, 81/81 Cypress, 8/8 Lighthouse; accesibilidad Lighthouse 100/100 en las ocho auditorías (línea base: 97 en ambas auditorías Present Simple, 100 en otras seis). Axe-core: cero violaciones confirmadas en seis escenarios, siete resultados incomplete por escenario/regla (1/2/1/1/1/1), no equivalen a siete nodos ni a siete defectos. Se conservan informes y se exige cero violaciones de las reglas seleccionadas. Fase automatizada lista para revisión y merge tras CI del cierre documental. No se declara conformidad WCAG 2.2 AA ni cierre de la revisión manual.
+
+### Pendientes de aceptación manual (antes de producción, fase 6)
+
+| ID | Prueba | Criterio de aceptación | Estado |
+| --- | --- | --- | --- |
+| A11Y-M01 | Tab/Shift+Tab, Enter/Espacio, revelar/ocultar celdas ES/EN | Orden lógico, botón conserva foco, respuesta cambia y se anuncia el estado | Pendiente |
+| A11Y-M02 | Sidebar y buscador, limpiar filtros con teclado | Foco retorna al campo; sin trampas | Pendiente |
+| A11Y-M03 | Tablas con overflow, flechas horizontales, Tab para salir | Acceso a todas las columnas; foco visible y salida normal | Pendiente |
+| A11Y-M04 | Zoom real navegador 200% y 400%, ES/EN | Texto y controles completos, sin pérdida de función; desplazamiento bidimensional solo donde es esencial | Pendiente |
+| A11Y-M05 | NVDA con navegador Windows, lección, búsqueda, práctica, flashcards | Nombres/roles/estados correctos, orden de lectura y anuncios comprensibles | Pendiente |
+| A11Y-M06 | Contraste claro/oscuro en elementos incomplete del último artefacto | Evaluar cada nodo y estado real; documentar contraste o justificación; corregir incumplimientos | Pendiente |
+| A11Y-M07 | Alto contraste/forced-colors, foco y selección en móvil real | Controles distinguibles, foco no oculto, objetivos utilizables | Pendiente |
+
+Ejecutar en build de qa-env, registrar navegador/OS, versión, ruta, tema, idioma, evidencia y resultado; no marcar aprobados sin ejecución. Los informes elp-accessibility caducan tras 14 días: regenerar en CI si hace falta. Mantener estos pendientes como condición de aceptación de producción, no como certificación.
+
+### Riesgo de rendimiento a revisar
+
+En el mismo CI Lighthouse registró móvil home 89 (LCP 1.50s, TBT 425ms), lesson 67 (LCP 5.25s, TBT 65.5ms), search 96, english 100; escritorio 100 en las cuatro rutas. Frente a fase 2 (94/98/97/100 respectivamente), caída puntual sobre todo en lesson. Una única medición de laboratorio no establece regresión persistente ni causa; repetir en condiciones comparables, inspeccionar elemento LCP y trazas si persiste antes de producción. No reducir accesibilidad para ganar puntuación. Registrar como pendiente de fase 6; si se confirma, corregir antes del pase a main.

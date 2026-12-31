@@ -27,6 +27,7 @@ module.exports = defineConfig({
           fs.writeFileSync(path.join(dir,report.name+'.json'),JSON.stringify(report,null,2));
           console.log('[axe] '+report.name+': '+report.violations.length+' violations, '+report.incomplete.length+' incomplete');
           for(const issue of report.violations)console.log('[axe] '+issue.id+' | '+issue.impact+' | '+issue.nodes.map(node=>node.target.join(' ')).join('; '));
+          for(const issue of report.incomplete)console.log('[axe-manual] '+report.name+' | '+issue.id+' | '+issue.nodes.length+' nodes');
           return null;
         },
         async 'offline:start'(){
