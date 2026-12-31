@@ -21,4 +21,26 @@ describe('Exportar una lección', () => {
       expect(copies.join('')).not.to.include('Anotación privada');
     });
   });
+
+  it('prepara todas las lecciones de la categoría actual y conserva la opción del manual', () => {
+    let count = 0;
+    cy.visit('/verb-tenses/present-simple', {onBeforeLoad(win) {
+      cy.stub(win, 'print').callsFake(() => {
+        count = win.document.querySelectorAll('[data-lesson-print] h1').length;
+      });
+    }});
+    cy.get('[data-testid="lesson-export"]').within(() => {
+      cy.get('summary').click();
+      cy.get('option[value="manual"]').should('contain.text', 'Manual completo');
+      cy.get('select').select('category');
+      cy.get('option:checked').invoke('text').then(label => {
+        const expected = Number(label.match(/\d+/)[0]);
+        expect(expected).to.be.greaterThan(1);
+        cy.contains('button', 'Imprimir / PDF').click();
+        cy.get('[role="alert"]').should('not.exist');
+        cy.contains('button', 'Imprimir / PDF', {timeout: 30000}).should('be.enabled')
+          .then(() => expect(count).to.equal(expected));
+      });
+    });
+  });
 });

@@ -1,4 +1,19 @@
 {
+  "collection.scope": {
+    "message": "Content"
+  },
+  "collection.single": {
+    "message": "This lesson"
+  },
+  "collection.category": {
+    "message": "Current category"
+  },
+  "collection.manual": {
+    "message": "Full handbook"
+  },
+  "collection.cancel": {
+    "message": "Cancel"
+  },
   "lessonExport.title": {
     "message": "Export lesson"
   },

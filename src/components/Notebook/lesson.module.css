@@ -22,3 +22,17 @@
   .print tr {break-inside: avoid;}
   .print pre {white-space: pre-wrap;}
 }
+.panel select {
+  display: block;
+  max-width: 100%;
+  padding: .5rem;
+  margin: .3rem 0 .7rem;
+  border: 1px solid var(--ifm-color-emphasis-400);
+  border-radius: .5rem;
+  color: inherit;
+  background: var(--ifm-background-color);
+}
+.panel progress {max-width: 100%; accent-color: var(--ifm-color-primary);}
+@media print {
+  .print > :global(.theme-doc-markdown) + :global(.theme-doc-markdown) {break-before: page;}
+}

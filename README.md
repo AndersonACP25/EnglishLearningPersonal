@@ -306,9 +306,11 @@ La semana empieza el lunes según el calendario local. La meta inicial es de 60 
 
 La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan los campos anteriores y añaden subtotales diarios por fecha local. De las entradas antiguas solo se puede recuperar el último subtotal fechado de cada lección. El tiempo total anterior se conserva completo.
 
-### Exportar una lección
+### Exportar una lección, su categoría o el manual
 
-En modo lectura, abre **Exportar lección** y elige TXT, Markdown o Imprimir / PDF. Para guardar un PDF selecciona esa opción en el diálogo del navegador. Las respuestas desplegables se omiten salvo que marques **Incluir respuestas**. La exportación se genera en el dispositivo y excluye las notas personales.
+En modo lectura, abre **Exportar lección** y selecciona la lección actual, su categoría o el manual completo. Elige TXT, Markdown o Imprimir / PDF. Para guardar un PDF selecciona esa opción en el diálogo del navegador. Las respuestas desplegables se omiten salvo que marques **Incluir respuestas**. La exportación se genera en el dispositivo y excluye las notas personales.
+
+El manual sigue el orden de las lecciones en el idioma activo. Puedes cancelar la preparación. Si una página no está disponible, comprueba la conexión y vuelve a intentarlo. No se descarga un archivo parcial.
 
 ### Exportar apuntes
 
