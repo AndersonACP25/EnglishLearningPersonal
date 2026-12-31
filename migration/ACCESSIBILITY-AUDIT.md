@@ -1,0 +1,19 @@
+# Fase 3 — Accesibilidad
+
+Base qa-env: `531f4592a0f97226ff0091388b947f21bdc36fde` tras PR #47. Objetivo WCAG 2.2 AA; no se declara conformidad a partir de pruebas automáticas.
+
+## Línea base
+
+CI [53004416730](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53004416730): 70/70 CORE, 69/69 Cypress, 8/8 Lighthouse. Accesibilidad 97 en Present Simple móvil/escritorio, 100 en las otras seis auditorías. Los scores no identifican por sí solos la causa ni prueban conformidad. Consultar informes JSON y repetir auditorías en estados interactivos.
+
+## Plan
+
+1. Foco y teclado: controles que desaparecen, navegación, selección, cierre de paneles, tablas y diálogos; WCAG 2.1.1, 2.4.3, 2.4.7, 2.4.11.
+2. Semántica y nombres accesibles, estados, mensajes, formularios, tablas, jerarquía de encabezados e idioma; 1.3.1, 3.3.2, 4.1.2, 4.1.3.
+3. Contraste claro/oscuro, foco visible, objetivos táctiles, zoom y reflow; 1.4.3, 1.4.10, 1.4.11, 2.5.8.
+4. Auditoría automatizada de estados representativos con axe-core/Cypress si se puede instalar y bloquear de forma reproducible; mantener Lighthouse.
+5. Regresión ES/EN y revisión manual con teclado y lector de pantalla; registrar limitaciones y pendientes.
+
+## Primer lote
+
+StudyTable conserva el mismo botón DOM al mostrar/ocultar celdas, añade aria-expanded y aria-controls con ID React estable. No renderiza respuestas ocultas. Sidebar devuelve foco al filtro al limpiar, en lugar de dejarlo en un botón que desaparece. Se conserva el diseño, persistencia y rutas. Pruebas de teclado en Cypress, pendientes de CI. No se ha ejecutado lector de pantalla ni inspección visual en esta sesión.

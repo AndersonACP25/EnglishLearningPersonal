@@ -19,3 +19,9 @@
   .options label{min-height:44px;overflow-wrap:anywhere;}
   .options input{flex-shrink:0;}
 }
+
+/* The reveal control remains focused after toggling its content. */
+.reveal:focus-visible {outline-offset:3px;}
+@media (forced-colors: active) {
+  .reveal:focus-visible {outline:2px solid Highlight;}
+}

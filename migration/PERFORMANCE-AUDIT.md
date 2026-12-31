@@ -88,3 +88,7 @@ Se publican cuatro PNG recomprimidos con DEFLATE fijo; verificación independien
 - static/img/apple-touch-icon.png: 97453 → 3521 bytes.
 
 Pendiente CI final, comparación del build y revisión en PWA real. No se cambia manifest ni rutas.
+
+## Cierre fase 2
+
+PR #47 fusionado. [CI final #53004416730](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53004416730): 70/70 CORE, 69/69 Cypress y 8/8 Lighthouse. Build 30699238 bytes frente a 38422566; PNG 64856 bytes, offline ES 15314343, EN 23419401, ambos 30450905. Rendimiento móvil inicio ES 94, EN 100, búsqueda 97, lección 98; desktop 100 en las cuatro rutas. Accesibilidad lección 97. Resultados de laboratorio; PWA física y métricas de usuarios reales pendientes.
