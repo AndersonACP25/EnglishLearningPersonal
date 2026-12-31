@@ -14,6 +14,9 @@
   --ifm-menu-color-active: var(--ifm-color-primary);
   --learning-surface: #f3f6fb;
   --elp-accent: #d65d05;
+  --elp-accent-text: #a64800;
+  --elp-success-text: #14643e;
+  --elp-danger-text: #a51d32;
 }
 [data-theme='dark'] {
   --ifm-color-primary: #91baff;
@@ -25,4 +28,7 @@
   --ifm-color-primary-lightest: #f9fbff;
   --learning-surface: #222b3b;
   --elp-accent: #ffb536;
+  --elp-accent-text: #ffb536;
+  --elp-success-text: #86efac;
+  --elp-danger-text: #ff9aa8;
 }

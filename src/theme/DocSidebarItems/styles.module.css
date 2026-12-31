@@ -5,3 +5,6 @@
 .meta {display:flex;justify-content:space-between;align-items:center;gap:.5rem;font-size:.75rem;margin-top:.5rem;color:var(--ifm-color-emphasis-700);}
 .meta button {background:none;border:0;color:var(--ifm-color-primary);cursor:pointer;font:inherit;}
 .empty {list-style:none;padding:.5rem;font-size:.85rem;color:var(--ifm-color-emphasis-700);}
+
+.meta button {min-height:24px;min-width:24px;}
+@media screen and (pointer:coarse){.meta button{min-height:44px;}}

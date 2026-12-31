@@ -19,3 +19,12 @@
   .options label{min-height:44px;overflow-wrap:anywhere;}
   .options input{flex-shrink:0;}
 }
+
+/* The reveal control remains focused after toggling its content. */
+.reveal:focus-visible {outline-offset:3px;}
+@media (forced-colors: active) {
+  .reveal:focus-visible {outline:2px solid Highlight;}
+}
+
+@media screen {.reveal{min-height:24px;min-width:24px;}}
+@media screen and (pointer:coarse){.reveal{min-height:44px;min-width:44px;}}

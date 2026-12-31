@@ -41,7 +41,7 @@ export default function SessionSetup({decks, deck, setDeck, category, setCategor
             <label className={styles.check}><input type="checkbox" checked={random} onChange={e => setRandom(e.target.checked)} /> {translate({id:"flashcards.random",message:"Orden aleatorio"})}</label>
             <label className={styles.check}><input type="checkbox" checked={onlyReview} onChange={e => setOnlyReview(e.target.checked)} /> {translate({id:"flashcards.onlyReview",message:"Solo tarjetas marcadas para repasar"})}</label>
             <label className={styles.check}><input type="checkbox" checked={onlyFavorites} onChange={e => setOnlyFavorites(e.target.checked)} /> {translate({id:"flashcards.onlyFavorites",message:"Solo favoritos"})}</label>
-            <p>{available === 1 ? translate({id:"flashcards.available.one",message:"{count} tarjeta disponible"}, {count:available}) : translate({id:"flashcards.available.other",message:"{count} tarjetas disponibles"}, {count:available})}</p>
+            <p role="status">{available === 1 ? translate({id:"flashcards.available.one",message:"{count} tarjeta disponible"}, {count:available}) : translate({id:"flashcards.available.other",message:"{count} tarjetas disponibles"}, {count:available})}</p>
             <button type="button" className="button button--primary" data-testid="flashcard-start" disabled={!ready || !available} onClick={onStart}>{translate({id:"flashcards.start",message:"Comenzar sesión"})}</button>
           </section>
   );

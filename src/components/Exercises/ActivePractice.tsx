@@ -36,11 +36,13 @@ export default function ActivePractice({current, index, total, submitted, answer
         </fieldset>
         {!submitted && <button type="submit" className="button button--primary" disabled={!answer.trim()}>{translate({id:"exercises.check",message:"Comprobar respuesta"})}</button>}
       </form>
-      {last && <div className={styles.feedback} role="status">
+      {last && <div className={styles.feedback}>
+        <div role="status">
         <h3 ref={feedbackRef} tabIndex={-1}>{last.correct ? translate({id:"exercises.correct",message:"¡Correcto!"}) : translate({id:"exercises.incorrect",message:"Revisa tu respuesta"})}</h3>
         <p><strong>{translate({id:"exercises.model",message:"Respuesta modelo:"})}</strong> {current.answers[0]}</p>
         <p>{current.explanation}</p>
         {current.type === 'translation' && <small>{translate({id:"exercises.translationNote",message:"Se comparan respuestas predefinidas; otras traducciones correctas pueden no coincidir."})}</small>}
+        </div>
         <div className={styles.actions}>
           {current.type === 'translation' && <button type="button" className="button button--outline button--primary" disabled={!speechSupported} onClick={onListen}>{translate({id:"exercises.listen",message:"Escuchar respuesta"})}</button>}
           <Link to={current.lesson} className="button button--outline button--secondary">{translate({id:"exercises.reviewLesson",message:"Repasar lección"})}</Link>

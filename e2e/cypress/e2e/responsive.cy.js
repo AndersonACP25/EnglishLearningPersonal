@@ -56,3 +56,24 @@ describe('Responsive · herramientas de lectura en modo oscuro',()=>{
     });
   }
 });
+
+
+// CSS viewport reflow equivalent, not actual browser zoom or text resizing.
+describe('Accesibilidad · reflow y tamaño de controles',()=>{
+  for(const {locale,route} of [{locale:'es',route:'/buscar'},{locale:'en',route:'/en/buscar'}]){
+    it('buscador '+locale+' · 320 px y controles de resultados',()=>{
+      cy.viewport(320,568);
+      cy.visit(route);
+      cy.get('#elp-search').should('be.enabled').type('Present Simple');
+      cy.get('main article').first().should('be.visible').within(()=>{
+        cy.get('button[aria-pressed]').should('be.visible').and('be.enabled').should(button=>{
+          const rect=button[0].getBoundingClientRect();
+          expect(rect.width,'favorite width').to.be.at.least(44);
+          expect(rect.height,'favorite height').to.be.at.least(44);
+        });
+        cy.get('a').last().should(link=>expect(link[0].getBoundingClientRect().height,'lesson link height').to.be.at.least(44));
+      });
+      cy.document().should(doc=>expect(doc.documentElement.scrollWidth).to.be.at.most(doc.documentElement.clientWidth+2));
+    });
+  }
+});

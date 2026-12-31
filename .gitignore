@@ -92,3 +92,6 @@ Desktop.ini
 .agents/cache/
 .agents/logs/
 *.local.env
+
+# Generated axe diagnostic reports
+e2e/accessibility-reports/

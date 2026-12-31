@@ -88,6 +88,14 @@ jobs:
           done
           curl --fail --silent http://localhost:3000/ >/dev/null
           npm run e2e:run
+      - name: Conservar diagnósticos axe-core
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-accessibility
+          path: e2e/accessibility-reports/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Evidencias de fallos E2E
         if: failure()
         uses: actions/upload-artifact@v7

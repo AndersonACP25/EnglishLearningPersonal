@@ -45,3 +45,6 @@
   .buttons button{flex:1 1 100%;min-height:44px;white-space:normal;overflow-wrap:anywhere;}
   .panel select{min-width:0;width:100%;min-height:44px;}
 }
+
+@media screen {.panel summary{min-height:24px;}}
+@media screen and (max-width:480px){.panel summary{min-height:44px;}}

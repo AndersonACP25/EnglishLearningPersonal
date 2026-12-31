@@ -88,3 +88,11 @@ Se publican cuatro PNG recomprimidos con DEFLATE fijo; verificación independien
 - static/img/apple-touch-icon.png: 97453 → 3521 bytes.
 
 Pendiente CI final, comparación del build y revisión en PWA real. No se cambia manifest ni rutas.
+
+## Cierre fase 2
+
+PR #47 fusionado. [CI final #53004416730](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53004416730): 70/70 CORE, 69/69 Cypress y 8/8 Lighthouse. Build 30699238 bytes frente a 38422566; PNG 64856 bytes, offline ES 15314343, EN 23419401, ambos 30450905. Rendimiento móvil inicio ES 94, EN 100, búsqueda 97, lección 98; desktop 100 en las cuatro rutas. Accesibilidad lección 97. Resultados de laboratorio; PWA física y métricas de usuarios reales pendientes.
+
+## Seguimiento posterior a fase 3
+
+CI [53013808447](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53013808447) (commit `f3247e6af6f3ffdf0b523c5ee8c8822b44ab3027`): Lighthouse escritorio 100 en las cuatro rutas; móvil inicio ES 89 (LCP 1.50s, TBT 425ms), Present Simple 67 (LCP 5.25s, TBT 65.5ms), búsqueda 96 (LCP 1.50s, TBT 209ms), inicio EN 100 (LCP 1.50s, TBT 61ms). Accesibilidad, buenas prácticas y SEO 100 en las ocho auditorías. Frente a la última medición de fase 2, posible regresión móvil, especialmente lección. Repetir medición y analizar LCP en fase 6 antes de producción; no atribuir causalidad a cambios de accesibilidad sin evidencia y no tratar datos de laboratorio como datos de campo.
