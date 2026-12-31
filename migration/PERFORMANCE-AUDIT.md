@@ -100,3 +100,9 @@ CI [53013808447](https://github.com/AndersonACP25/EnglishLearningPersonal/action
 ## Seguimiento al cierre fase 4
 
 CI 53031461491, SHA afafdbf: escritorio 100 las cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s, TBT 43,50 ms), lección 94 (LCP 1,80 s, TBT 245,50 ms), búsqueda 97 (LCP 1,50 s, TBT 194,50 ms). Accesibilidad, buenas prácticas y SEO 100 en ocho auditorías. Investigar portadas mediante repeticiones comparables antes de producción (R-01). No atribuir causalidad sin trazas ni presentar laboratorio como campo.
+
+## Fase 6 · lote 6.2: medición repetida y diagnóstico
+
+CI 53034726241 (c023e04) aprobado: 74 CORE, 103 Cypress, 8 Lighthouse, cero violaciones axe. Móvil ES home 74 (LCP 1,50s, TBT 1389,99ms), EN home 100 (LCP 1,50s, TBT 50ms), lesson 67 (LCP 5,23s, TBT 42,50ms), search 98 (LCP 1,50s, TBT 167ms). Desktop 100; accesibilidad, buenas prácticas y SEO 100 en ocho informes. Los resultados fluctúan respecto de fase 2 y 4; no hay causa demostrada.
+
+Se amplía el job Lighthouse de ocho a catorce auditorías: dos muestras adicionales de inicio ES, inicio EN y Present Simple móvil, intercaladas en el mismo runner y sobre el mismo build. Se conserva tabla original (primera muestra) y se añade mediana, rango, benchmark CPU, elementos LCP cuando existan y principales costes JS/hilo principal. JSON originales retenidos. No se cambia la app, el throttling, las rutas, las reglas de accesibilidad, ni se selecciona solo el mejor score. Un caso CORE comprueba mediana, datos ausentes y muestras completas. Previsto 75 CORE y 103 E2E. El CI de este lote generará evidencia; R-01 permanece abierto hasta analizarla y decidir si hay corrección de código necesaria. No se han inspeccionado trazas anteriores ni se garantiza mejora de rendimiento.

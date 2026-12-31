@@ -9,7 +9,7 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 | 3 | Accesibilidad automatizada, foco, contraste y axe | Fusionada, PR #48; aceptación manual pendiente |
 | 4 | Cypress por riesgo, recuperación y prevención | Fusionada, PR #49; 74 CORE y 102 E2E aprobados |
 | 5 | README, arquitectura, colaboración, roadmap y agentes | Fusionada, PR #50; CI 53033465374 aprobado |
-| 6 | Regresión final y promoción a producción | En curso; lote 6.1 de localización auxiliar pendiente CI |
+| 6 | Regresión final y promoción a producción | En curso; lote 6.1 aprobado y 6.2 diagnóstico repetido pendiente CI |
 
 ## Evidencia de referencia
 
@@ -26,16 +26,16 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 | R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
 | R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |
 | R-05 | Alta | Regresión funcional ES/EN | Build del SHA candidato, CORE/E2E completos y smoke de herramientas, exportaciones y privacidad |
-| R-06 | Alta | Cinco documentos auxiliares EN localizados | Pendiente CI bilingüe y smoke; no certifica cotejo lingüístico |
+| R-06 | Alta | Cinco documentos auxiliares EN localizados | CI 53034726241 aprobado; smoke final pendiente; no certifica cotejo lingüístico |
 | R-07 | Media | Cotejo pedagógico contra manual original | Revisar material disponible; mantener pendiente explícito si no se cuenta con fuente |
 | R-08 | Media | Exportaciones dinámicas/CSS y crecimiento caché runtime | Diagnóstico antes de eliminar código; no confundir ausencia de referencias con ausencia de uso |
 | R-09 | Alta | Promoción qa-env → main y comprobación Vercel | GO explícito del propietario, CI del SHA exacto, deploy correcto y smoke posterior |
 
-Documentos auxiliares EN incorporados en lote 6.1: practice/index.md, practice/pronunciacion.mdx, professional-english/index.md, resources/index.md y vocabulary/index.md. Validación de rutas, anclas e índice pendiente del CI; no se modifica la política de fallback.
+Documentos auxiliares EN incorporados en lote 6.1: practice/index.md, practice/pronunciacion.mdx, professional-english/index.md, resources/index.md y vocabulary/index.md. Validación de rutas, anclas e índice aprobada en CI 53034726241; no se modifica la política de fallback.
 
 ## Riesgos y decisiones
 
-El último Lighthouse (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente.
+El cierre de fase 4 (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente. CI 53034726241: móvil ES 74 (TBT 1389,99 ms), EN 100, lección 67 (LCP 5,23 s), búsqueda 98. Se añaden mediciones repetidas y diagnóstico; R-01 sigue abierto.
 
 Auditoría aplicación: 36 entradas reportadas, no 36 explotaciones confirmadas ni necesariamente 36 advisories únicos. La mitigación compatible está pendiente; no forzar overrides mayores. E2E: 0 reportadas. La accesibilidad automatizada no certifica WCAG. Los informes expiran; regenerarlos cuando corresponda.
 

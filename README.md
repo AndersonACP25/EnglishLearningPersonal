@@ -19,7 +19,7 @@ Biblioteca personal de inglés y plataforma web de práctica activa. Nació de u
 | Inglés profesional | 3 | 3 |
 | **Total** | **49** | **70** |
 
-El catálogo incluye 82 documentos indexados, de los cuales 70 son lecciones numeradas. Español es la fuente canónica; inglés se sirve bajo /en/. Esta revisión incorpora los cinco documentos auxiliares restantes: 82 archivos localizados de los 82 documentos fuente, incluidas las 70 lecciones numeradas. Validación de CI pendiente para este lote. La presencia de un archivo localizado no certifica su calidad lingüística. Consultar [inventario](migration/INVENTORY.md), [auditoría editorial](migration/AUDIT.md) y [seguimiento de traducción](migration/FULL-I18N-ES-EN.md). El cotejo integral con el manual privado sigue pendiente.
+El catálogo incluye 82 documentos indexados, de los cuales 70 son lecciones numeradas. Español es la fuente canónica; inglés se sirve bajo /en/. Esta revisión incorpora los cinco documentos auxiliares restantes: 82 archivos localizados de los 82 documentos fuente, incluidas las 70 lecciones numeradas. CI 53034726241 aprobó el lote. La presencia de un archivo localizado no certifica su calidad lingüística. Consultar [inventario](migration/INVENTORY.md), [auditoría editorial](migration/AUDIT.md) y [seguimiento de traducción](migration/FULL-I18N-ES-EN.md). El cotejo integral con el manual privado sigue pendiente.
 
 ## Herramientas de aprendizaje
 
@@ -111,7 +111,7 @@ Referencia verificable: [CI 53031461491](https://github.com/AndersonACP25/Englis
 | npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas) |
 | npm audit E2E | 0 reportadas |
 
-El aumento de 81 a 102 casos Cypress es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. La medición de laboratorio del mismo CI muestra rendimiento móvil de 49/68 en portada ES/EN: investigar antes de producción, aunque el job sea verde. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
+El aumento de 81 a 102 casos Cypress en fase 4 es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. La medición de laboratorio del mismo CI muestra rendimiento móvil de 49/68 en portada ES/EN: investigar antes de producción, aunque el job sea verde. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
 
 ## Flujo de entrega
 
