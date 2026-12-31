@@ -6,6 +6,7 @@ description: Learn English at your own pace with 70 lessons, vocabulary, pronunc
 hide_title: true
 ---
 
+import DailyWord from '@site/src/components/DailyWord';
 import Link from '@docusaurus/Link';
 
 <div className="elp-home">
@@ -14,6 +15,7 @@ import Link from '@docusaurus/Link';
     <img src="/img/elp-logo.svg" alt="EnglishLearningPersonal logo" width="160" height="160" />
   </section>
   <div className="elp-stats"><div><strong>70</strong><span>Lessons</span></div><div><strong>7</strong><span>Sections</span></div><div><strong>200</strong><span>Flashcards</span></div><div><strong>28</strong><span>Interactive exercises</span></div></div>
+  <DailyWord />
   <p className="learning-example" lang="en">English interface: the home page and project presentation are translated. All eight study tool interfaces are available in English. Lesson content, flashcard translations, exercise prompts and explanations retain their Spanish learning context while content localization continues.</p>
   <h2>Learning tools</h2>
   <div className="elp-tool-grid"><Link className="elp-nav-card" to="/traductor"><span className="elp-card-tag">ES → EN</span><h3>Translator</h3><p>Translate and listen to words.</p><span className="elp-card-action">Open →</span></Link>

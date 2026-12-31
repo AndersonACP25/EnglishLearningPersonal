@@ -1435,5 +1435,35 @@
   },
   "backup.empty": {
     "message": "There is no study data to export yet."
+  },
+  "dailyWord.title": {
+    "message": "Word of the day"
+  },
+  "dailyWord.listen": {
+    "message": "Listen"
+  },
+  "dailyWord.practice": {
+    "message": "Practice"
+  },
+  "dailyWord.back": {
+    "message": "Show word"
+  },
+  "dailyWord.history": {
+    "message": "Past 7 days"
+  },
+  "dailyWord.today": {
+    "message": "Today"
+  },
+  "dailyWord.good": {
+    "message": "Correct!"
+  },
+  "dailyWord.again": {
+    "message": "Try again."
+  },
+  "dailyWord.prompt": {
+    "message": "Complete the sentence"
+  },
+  "dailyWord.unavailable": {
+    "message": "Audio unavailable in this browser."
   }
 }
