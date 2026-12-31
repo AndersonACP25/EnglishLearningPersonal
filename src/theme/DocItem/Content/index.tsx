@@ -1,3 +1,4 @@
+import LessonExport from '@site/src/components/Notebook/LessonExport';
 import LessonNotes from '@site/src/components/Notebook/LessonNotes';
 import LessonProgress from '@site/src/components/Progress/LessonProgress';
 import Highlights from '@site/src/components/Highlights';
@@ -12,6 +13,7 @@ import Toolbar from '@site/src/components/StudyMode/Toolbar';
 
 export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {metadata} = useDoc();
+  const source = React.useRef<HTMLDivElement>(null);
   const item = lessonFavorite(metadata.title, metadata.permalink);
   return <StudyProvider>
     <Toolbar action={<>
@@ -19,8 +21,9 @@ export default function ContentWrapper(props: ComponentProps<typeof Content>) {
       <FavoriteButton item={item}/>
     </>}/>
     <LessonNotes key={item.route} route={item.route}/>
+    <LessonExport key={metadata.permalink} route={item.route} source={source}/>
     <Highlights key={metadata.permalink} lessonKey={metadata.permalink}>
-      <Content {...props}/>
+      <div ref={source}><Content {...props}/></div>
     </Highlights>
   </StudyProvider>;
 }

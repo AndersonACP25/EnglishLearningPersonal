@@ -306,6 +306,16 @@ La semana empieza el lunes según el calendario local. La meta inicial es de 60 
 
 La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan los campos anteriores y añaden subtotales diarios por fecha local. De las entradas antiguas solo se puede recuperar el último subtotal fechado de cada lección. El tiempo total anterior se conserva completo.
 
+### Exportar una lección, su categoría o el manual
+
+En modo lectura, abre **Exportar lección** y selecciona la lección actual, su categoría o el manual completo. Elige TXT, Markdown o Imprimir / PDF. Para guardar un PDF selecciona esa opción en el diálogo del navegador. Las respuestas desplegables se omiten salvo que marques **Incluir respuestas**. La exportación se genera en el dispositivo y excluye las notas personales.
+
+El manual sigue el orden de las lecciones en el idioma activo. Puedes cancelar la preparación. Si una página no está disponible, comprueba la conexión y vuelve a intentarlo. No se descarga un archivo parcial.
+
+### Exportar apuntes
+
+En Mi cuaderno, deja la búsqueda vacía para exportar todo o filtra por título o contenido. Texto plano (.txt) y Markdown (.md) descargan un archivo UTF-8 con títulos, fechas UTC y texto. Markdown conserva cada apunte en un bloque literal. Imprimir / PDF abre el diálogo del navegador para imprimir o guardar como PDF cuando el dispositivo lo permite. Estos documentos son para lectura. La restauración de datos utiliza el respaldo JSON.
+
 ### Mi cuaderno
 
 Abre **Mis notas** en una lección para escribir un apunte de texto libre. Cada cambio con contenido se guarda en este navegador. Para eliminar la nota usa **Eliminar nota** y confirma. Vaciar el editor deja intacta la última versión guardada. En Herramientas → Mi cuaderno (`/cuaderno`) puedes buscar por título o texto y volver al editor. Las notas aparecen por fecha de edición, de más reciente a más antigua.

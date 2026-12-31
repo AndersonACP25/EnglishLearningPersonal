@@ -1,4 +1,49 @@
 {
+  "collection.scope": {
+    "message": "Content"
+  },
+  "collection.single": {
+    "message": "This lesson"
+  },
+  "collection.category": {
+    "message": "Current category"
+  },
+  "collection.manual": {
+    "message": "Full handbook"
+  },
+  "collection.cancel": {
+    "message": "Cancel"
+  },
+  "lessonExport.title": {
+    "message": "Export lesson"
+  },
+  "lessonExport.answers": {
+    "message": "Include answers"
+  },
+  "lessonExport.study": {
+    "message": "Turn off study mode to export the full lesson."
+  },
+  "lessonExport.help": {
+    "message": "Your notes are excluded. For PDF, select “Save as PDF” when printing."
+  },
+  "noteExport.title": {
+    "message": "Export visible notes"
+  },
+  "noteExport.help": {
+    "message": "Only notes matching your search are included. For PDF, select “Save as PDF” when printing."
+  },
+  "noteExport.txt": {
+    "message": "Plain text (.txt)"
+  },
+  "noteExport.md": {
+    "message": "Markdown (.md)"
+  },
+  "noteExport.pdf": {
+    "message": "Print / PDF"
+  },
+  "noteExport.error": {
+    "message": "Could not start export."
+  },
   "search.title": {
     "message": "Search"
   },
