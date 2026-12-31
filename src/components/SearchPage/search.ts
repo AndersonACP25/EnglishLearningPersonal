@@ -59,6 +59,17 @@ export function readSearchIndex(value: unknown): SearchDocument[] {
   return [];
 }
 
+/** Prepare normalized search fields once per loaded corpus, not per keystroke.
+ * Keep display text and accept older indexes with precomputed fields.
+ */
+export function prepareDocuments(documents: SearchDocument[]): SearchDocument[] {
+  return documents.map(doc => ({
+    ...doc,
+    searchTitle: typeof doc.searchTitle === 'string' ? doc.searchTitle : normalize(doc.title),
+    searchText: typeof doc.searchText === 'string' ? doc.searchText : normalize(doc.text),
+  }));
+}
+
 /** Match generated docs metadata by ID (Docusaurus removes number prefixes). */
 export function resolveDocuments(documents: SearchDocument[], data: unknown): SearchDocument[] {
   const routes = new Map<string, string>();
