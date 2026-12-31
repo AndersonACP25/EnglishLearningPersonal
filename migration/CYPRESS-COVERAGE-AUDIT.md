@@ -14,3 +14,7 @@ Base qa-env `adf9d37e19d13a1fb07aae28be8ddac650cb5fc2` tras PR #48. Referencia v
 ## Lote 1
 
 Cuatro pruebas nuevas en practice-session.cy.js: repaso vacío y sesión de una tarjeta con repetición y persistencia; recuperación de JSON corrupto y dirección inversa; cambio de categoría incompatible y rechazo de respuesta vacía; sesión de cinco preguntas con 80%, repaso de único error y resultado 100%. Se usan respuestas esperadas independientes del evaluador y se verifica el prompt de cada pregunta, sin depender del orden aleatorio. La última prueba usa banco conocido; cambios educativos legítimos exigirán actualizar expectativas. No se modifica código productivo ni dependencias. Previsto 85 Cypress; CI pendiente. Las aceptaciones manuales de fase 3 y rendimiento permanecen registradas para fase 6.
+
+## Corrección CI lote 1
+
+CI #53017664599: CORE/build y Lighthouse correctos, 84/85 Cypress. Los otros tres casos nuevos aprobaron; el caso de categoría incompatible falló antes de evaluar el comportamiento porque cy.select no encontró coincidencia literal con Traducción. El componente filtra categorías con normalización NFC; se identifica el valor real del option normalizado y se exige exactamente una coincidencia, se selecciona el valor original y se verifica la categoría elegida. Se comprueba disabled mediante propiedad DOM de option. La diferencia Unicode es una hipótesis, no se inspeccionó el DOM del runner; si persiste, investigar opciones reales. Se mantienen todas las expectativas funcionales y no se cambian datos ni producto. Pendiente CI.

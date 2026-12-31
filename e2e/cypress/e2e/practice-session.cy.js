@@ -54,11 +54,17 @@ describe('Práctica CORE · sesiones completas y recuperación',()=>{
   it('restablece el tipo de ejercicio al cambiar a una categoría incompatible',()=>{
     cy.visit('/ejercicios');
     exercises.chooseType('choice');
-    cy.contains('label','Tema').find('select').select('Traducción');
+    // Resolve the actual option value, tolerating NFC/NFD without depending on its translated label.
+    cy.contains('label','Tema').find('select').should('be.enabled').then(select=>{
+      const matches=Array.from(select[0].options).filter(option=>option.value.normalize('NFC')==='Traducción');
+      expect(matches,'translation category option').to.have.length(1);
+      cy.wrap(select).select(matches[0].value);
+    });
+    cy.contains('label','Tema').find('select').should(select=>expect(select.val().normalize('NFC')).to.equal('Traducción'));
     cy.get(selectors.exercises.type).should('have.value','');
-    cy.get(selectors.exercises.type).find('option[value="choice"]').should('be.disabled');
-    cy.get(selectors.exercises.type).find('option[value="fill"]').should('be.disabled');
-    cy.get(selectors.exercises.type).find('option[value="translation"]').should('not.be.disabled');
+    cy.get(selectors.exercises.type).find('option[value="choice"]').should('have.prop','disabled',true);
+    cy.get(selectors.exercises.type).find('option[value="fill"]').should('have.prop','disabled',true);
+    cy.get(selectors.exercises.type).find('option[value="translation"]').should('have.prop','disabled',false);
     cy.contains('[role="status"]','8 preguntas disponibles · 8 en esta sesión').should('be.visible');
     exercises.start();
     cy.get('progress[aria-label="Progreso de práctica"]').should('have.attr','max','8');
