@@ -1,0 +1,11 @@
+/* Footer: a quieter hierarchy, larger touch targets and flexible navigation. */
+.footer--dark {--ifm-footer-background-color:#082b50;--ifm-footer-color:#e1eaf5;--ifm-footer-link-color:#d0e1f4;--ifm-footer-title-color:#fff;background:linear-gradient(130deg,#082b50,#0c213b);border-top:3px solid #ff851b;padding:3rem 0 1.4rem}
+.footer__links {row-gap:1.5rem;margin-bottom:2rem}
+.footer__title {font-size:.82rem;letter-spacing:.08em;text-transform:uppercase;margin-bottom:.9rem}
+.footer__item {margin:.15rem 0}
+.footer__link-item {display:inline-block;padding:.3rem 0;line-height:1.5;font-size:.92rem;transition:color .15s}
+.footer__link-item:hover {color:#fff;text-decoration:underline;text-underline-offset:.2em}
+.footer__logo {border-radius:.7rem;background:#fff;padding:.35rem;margin:0 0 .8rem}
+.footer__copyright {border-top:1px solid #ffffff30;padding-top:1rem;font-size:.85rem;color:#d0e1f4}
+@media(max-width:996px){.footer--dark{padding:2rem 0 1.25rem}.footer__links{row-gap:1.25rem}}
+

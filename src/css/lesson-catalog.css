@@ -1,0 +1,6 @@
+/* Catálogos de lecciones: número original, no contador local. */
+.elp-lesson-list ul {list-style:none;padding:0;margin:0;display:grid;gap:.55rem;}
+.elp-lesson-list ul li {margin:0!important;}
+.elp-lesson-list ul li a {display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.9rem 1.1rem;border:1px solid var(--ifm-toc-border-color);border-radius:.65rem;background:var(--ifm-background-surface-color);color:var(--ifm-font-color-base);font-weight:600;line-height:1.45;transition:border-color .15s,background .15s;}
+.elp-lesson-list ul li a:hover,.elp-lesson-list ul li a:focus-visible {background:var(--learning-surface);border-color:var(--ifm-color-primary);text-decoration:none;}
+.elp-lesson-list ul li a::after {flex-shrink:0;}

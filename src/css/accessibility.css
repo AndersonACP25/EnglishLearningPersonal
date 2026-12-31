@@ -1,0 +1,11 @@
+/* Shared keyboard focus and narrow-screen controls. */
+:where(.markdown, main) :is(a, button, select, input, textarea, summary):focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:3px;}
+.markdown details > summary {cursor:pointer;overflow-wrap:anywhere;}
+.markdown table:focus-visible {outline:2px solid var(--ifm-color-primary);outline-offset:2px;}
+.elp-nav-card,.elp-lesson-list li a,.elp-definition-pair > div {min-width:0;overflow-wrap:anywhere;}
+@media(max-width:480px){
+  :where(.markdown, main) :is(select, input:not([type=checkbox]):not([type=radio]), textarea){max-width:100%;min-width:0;}
+  .elp-lesson-list ul li a{padding:.75rem;gap:.6rem;}
+  .elp-stats div{min-width:0;}
+}
+

@@ -108,7 +108,7 @@ EnglishLearningPersonal/
 ├── src/
 │   ├── client/               # Registro del service worker
 │   ├── components/           # Herramientas y lógica reutilizable
-│   ├── css/                  # Tokens y estilos globales
+│   ├── css/                  # Entrada custom.css, tokens y estilos globales por responsabilidad
 │   ├── pages/                # Entradas de páginas interactivas
 │   └── theme/                # Extensiones de Docusaurus
 ├── static/                   # Logo, iconos, manifest, SW y offline
