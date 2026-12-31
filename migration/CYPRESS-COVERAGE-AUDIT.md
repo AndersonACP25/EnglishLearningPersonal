@@ -1,0 +1,16 @@
+# Fase 4 — cobertura Cypress basada en riesgo
+
+Base qa-env `adf9d37e19d13a1fb07aae28be8ddac650cb5fc2` tras PR #48. Referencia validada: CI #53013808447, 72 CORE, 81 Cypress y 8 Lighthouse; seis auditorías axe incluidas en Cypress. No se persigue porcentaje de cobertura de líneas ni duplicación de pruebas unitarias. Se priorizan recorridos funcionales, fallos, límites, persistencia y recuperación. Las pruebas no dependen de servicios externos reales, tiempos fijos, force, retries globales ni hashes CSS.
+
+| Dominio | Cobertura anterior observada | Brecha prioritaria | Lote |
+| --- | --- | --- | --- |
+| Flashcards / ejercicios | Valoración inicial, error, avance, idioma | Sesión completa, repaso de errores, filtros incompatibles, estado corrupto, normalización | 1 |
+| Buscador y navegación | Idioma, filtros, foco, rutas | Sin coincidencias, combinación de filtros, paginación y recuperación | 2 |
+| Persistencia local | Notas, favoritos, resaltados, progreso compartido | Datos dañados y aislamiento entre lecciones; recuperación | 3 |
+| Offline y exportación | Descarga real, lectura sin servidor y exportaciones existentes | Cancelación, fallo y recuperación, selección de recursos y validación de archivos | 4 |
+| Traductor | Interfaz bilingüe | Éxito/error/timeout con respuestas controladas, sin llamadas externas reales | 5 |
+| Calidad de suite | Acciones compartidas, testIsolation, CI sin retries | Revisar duplicaciones, tiempos, selectores y causas de fallos; cierre | 6 |
+
+## Lote 1
+
+Cuatro pruebas nuevas en practice-session.cy.js: repaso vacío y sesión de una tarjeta con repetición y persistencia; recuperación de JSON corrupto y dirección inversa; cambio de categoría incompatible y rechazo de respuesta vacía; sesión de cinco preguntas con 80%, repaso de único error y resultado 100%. Se usan respuestas esperadas independientes del evaluador y se verifica el prompt de cada pregunta, sin depender del orden aleatorio. La última prueba usa banco conocido; cambios educativos legítimos exigirán actualizar expectativas. No se modifica código productivo ni dependencias. Previsto 85 Cypress; CI pendiente. Las aceptaciones manuales de fase 3 y rendimiento permanecen registradas para fase 6.
