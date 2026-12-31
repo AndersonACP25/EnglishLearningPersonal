@@ -44,6 +44,8 @@
   "item.label.Mi progreso": {
     "message": "My progress"
   },
+  "item.label.Exportar lecciones": {"message": "Export lessons"},
+  "item.label.Exámenes por bloque": {"message": "Block exams"},
   "item.label.Mi cuaderno": {
     "message": "My notebook"
   }

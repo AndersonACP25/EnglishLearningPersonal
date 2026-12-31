@@ -1,4 +1,166 @@
 {
+  "sync.title": {
+    "message": "Manual sync and JSON backups"
+  },
+  "sync.steps": {
+    "message": "Share the backup with your other device. Open this section there, select the file and review the changes before confirming."
+  },
+  "sync.share": {
+    "message": "Share backup"
+  },
+  "sync.unavailable": {
+    "message": "Unable to share the file. Download the backup and transfer it privately."
+  },
+  "sync.local": {
+    "message": "This device"
+  },
+  "sync.file": {
+    "message": "Received file"
+  },
+  "sync.active": {
+    "message": "In progress"
+  },
+  "sync.done": {
+    "message": "Completed"
+  },
+  "sync.unreadable": {
+    "message": "Unreadable record"
+  },
+  "collection.scope": {
+    "message": "Content"
+  },
+  "collection.single": {
+    "message": "This lesson"
+  },
+  "collection.category": {
+    "message": "Current category"
+  },
+  "collection.manual": {
+    "message": "Full handbook"
+  },
+  "collection.cancel": {
+    "message": "Cancel"
+  },
+  "reader.more": {
+    "message": "More tools"
+  },
+  "reader.close": {
+    "message": "Close palette"
+  },
+  "reader.custom": {
+    "message": "Choose multiple lessons or categories"
+  },
+  "custom.title": {
+    "message": "Export lessons"
+  },
+  "custom.search": {
+    "message": "Search by title or category"
+  },
+  "custom.help": {
+    "message": "Combine entire categories with individual lessons. The file follows the course order without duplicates."
+  },
+  "custom.all": {
+    "message": "Select all"
+  },
+  "custom.clear": {
+    "message": "Clear selection"
+  },
+  "custom.empty": {
+    "message": "No matches."
+  },
+  "custom.count": {
+    "message": "Selected"
+  },
+  "blockExam.history": {
+    "message": "Attempt history"
+  },
+  "blockExam.next": {
+    "message": "Suggested review"
+  },
+  "blockExam.due": {
+    "message": "Review today"
+  },
+  "backup.exam": {
+    "message": "Best score"
+  },
+  "blockExam.title": {
+    "message": "Block exams"
+  },
+  "blockExam.help": {
+    "message": "Choose a block and answer five questions in English. Finish to see your score, explanations and lessons to review. Your best score is saved in this browser."
+  },
+  "blockExam.start": {
+    "message": "Start"
+  },
+  "blockExam.best": {
+    "message": "Best score"
+  },
+  "blockExam.exam": {
+    "message": "Exam"
+  },
+  "blockExam.result": {
+    "message": "Result"
+  },
+  "blockExam.right": {
+    "message": "Correct"
+  },
+  "blockExam.wrong": {
+    "message": "Incorrect"
+  },
+  "blockExam.yours": {
+    "message": "Your answer"
+  },
+  "blockExam.answer": {
+    "message": "Correct answer"
+  },
+  "blockExam.review": {
+    "message": "Review"
+  },
+  "blockExam.retry": {
+    "message": "Retry"
+  },
+  "blockExam.finish": {
+    "message": "Finish"
+  },
+  "blockExam.back": {
+    "message": "Back to blocks"
+  },
+  "blockExam.leave": {
+    "message": "Leave and discard your answers for this attempt?"
+  },
+  "blockExam.warning": {
+    "message": "Could not access your score history in this browser."
+  },
+  "lessonExport.title": {
+    "message": "Export lesson"
+  },
+  "lessonExport.answers": {
+    "message": "Include answers"
+  },
+  "lessonExport.study": {
+    "message": "Turn off study mode to export the full lesson."
+  },
+  "lessonExport.help": {
+    "message": "Your notes are excluded. For PDF, select “Save as PDF” when printing."
+  },
+  "noteExport.title": {
+    "message": "Export visible notes"
+  },
+  "noteExport.help": {
+    "message": "Only notes matching your search are included. For PDF, select “Save as PDF” when printing."
+  },
+  "noteExport.txt": {
+    "message": "Plain text (.txt)"
+  },
+  "noteExport.md": {
+    "message": "Markdown (.md)"
+  },
+  "noteExport.pdf": {
+    "message": "Print / PDF"
+  },
+  "noteExport.error": {
+    "message": "Could not start export."
+  },
   "search.title": {
     "message": "Search"
   },
@@ -1368,7 +1530,7 @@
     "message": "JSON backups"
   },
   "backup.intro": {
-    "message": "Export your notes, progress, activity and weekly goal. The file contains unencrypted text. Keep it private."
+    "message": "Export your notes, progress, activity, weekly goal and best exam scores. The file contains unencrypted text. Keep it private."
   },
   "backup.download": {
     "message": "Download backup"
@@ -1435,5 +1597,35 @@
   },
   "backup.empty": {
     "message": "There is no study data to export yet."
+  },
+  "dailyWord.title": {
+    "message": "Word of the day"
+  },
+  "dailyWord.listen": {
+    "message": "Listen"
+  },
+  "dailyWord.practice": {
+    "message": "Practice"
+  },
+  "dailyWord.back": {
+    "message": "Show word"
+  },
+  "dailyWord.history": {
+    "message": "Past 7 days"
+  },
+  "dailyWord.today": {
+    "message": "Today"
+  },
+  "dailyWord.good": {
+    "message": "Correct!"
+  },
+  "dailyWord.again": {
+    "message": "Try again."
+  },
+  "dailyWord.prompt": {
+    "message": "Complete the sentence"
+  },
+  "dailyWord.unavailable": {
+    "message": "Audio unavailable in this browser."
   }
 }

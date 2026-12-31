@@ -1,3 +1,6 @@
+import {translate} from '@docusaurus/Translate';
+import {useLocation} from '@docusaurus/router';
+import LessonExport from '@site/src/components/Notebook/LessonExport';
 import LessonNotes from '@site/src/components/Notebook/LessonNotes';
 import LessonProgress from '@site/src/components/Progress/LessonProgress';
 import Highlights from '@site/src/components/Highlights';
@@ -12,15 +15,28 @@ import Toolbar from '@site/src/components/StudyMode/Toolbar';
 
 export default function ContentWrapper(props: ComponentProps<typeof Content>) {
   const {metadata} = useDoc();
+  const {hash} = useLocation();
+  const [expanded, setExpanded] = React.useState(false);
+  React.useEffect(() => setExpanded(hash === '#mis-notas'), [hash, metadata.permalink]);
+  React.useEffect(() => {
+    if (expanded && hash === '#mis-notas') document.getElementById('mis-notas')?.scrollIntoView({block: 'start'});
+  }, [expanded, hash]);
+  const source = React.useRef<HTMLDivElement>(null);
   const item = lessonFavorite(metadata.title, metadata.permalink);
   return <StudyProvider>
     <Toolbar action={<>
       <LessonProgress permalink={metadata.permalink}/>
       <FavoriteButton item={item}/>
+      <button type="button" className="button button--secondary button--sm" data-testid="lesson-tools"
+        aria-controls="lesson-options" aria-expanded={expanded} onClick={() => setExpanded(!expanded)}>
+        {translate({id: 'reader.more', message: 'Más herramientas'})} <span aria-hidden="true">{expanded ? '−' : '+'}</span>
+      </button>
     </>}/>
-    <LessonNotes key={item.route} route={item.route}/>
-    <Highlights key={metadata.permalink} lessonKey={metadata.permalink}>
-      <Content {...props}/>
+    <Highlights key={metadata.permalink} lessonKey={metadata.permalink} expanded={expanded} tools={<>
+      <LessonNotes route={item.route}/>
+      <LessonExport route={item.route} source={source}/>
+    </>}>
+      <div ref={source}><Content {...props}/></div>
     </Highlights>
   </StudyProvider>;
 }

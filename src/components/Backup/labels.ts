@@ -2,13 +2,14 @@ import {translate} from '@docusaurus/Translate';
 
 export const labels = {
   title: translate({id: 'backup.title', message: 'Respaldos JSON'}),
-  intro: translate({id: 'backup.intro', message: 'Exporta tus notas, avance, actividad y meta semanal. El archivo contiene texto sin cifrar. Guárdalo en un lugar privado.'}),
+  intro: translate({id: 'backup.intro', message: 'Exporta tus notas, avance, actividad, meta semanal y mejores resultados de exámenes. El archivo contiene texto sin cifrar. Guárdalo en un lugar privado.'}),
   download: translate({id: 'backup.download', message: 'Descargar respaldo'}),
   upload: translate({id: 'backup.upload', message: 'Seleccionar respaldo'}),
   review: translate({id: 'backup.review', message: 'Revisar importación'}),
   notes: translate({id: 'backup.notes', message: 'Nota'}),
   progress: translate({id: 'backup.progress', message: 'Estado'}),
   activity: translate({id: 'backup.activity', message: 'Actividad'}),
+  exam: translate({id: 'backup.exam', message: 'Mejor resultado'}),
   goal: translate({id: 'backup.goal', message: 'Meta semanal'}),
   add: translate({id: 'backup.add', message: 'Agregar'}),
   replace: translate({id: 'backup.replace', message: 'Reemplazar'}),

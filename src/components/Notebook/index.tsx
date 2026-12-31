@@ -1,3 +1,4 @@
+import ExportNotes from './ExportNotes';
 import Backup from '../Backup';
 import {restored} from '../Backup/backup';
 import React, {useEffect, useState} from 'react';
@@ -58,6 +59,7 @@ export default function Notebook() {
       {!notes && <p>{labels.loading}</p>}
       {notes?.length === 0 && !warning && <p>{labels.empty}</p>}
       {notes && notes.length > 0 && !matches?.length && <p role="status">{labels.nothing}</p>}
+      {!warning && matches && matches.length > 0 && <ExportNotes notes={matches} title={labels.title}/>}
       {matches?.map(note => <article key={note.id} className={styles.card}>
         <h2>{note.title}</h2>
         <time dateTime={new Date(note.updated).toISOString()}>{labels.updated} · {date.format(note.updated)}</time>

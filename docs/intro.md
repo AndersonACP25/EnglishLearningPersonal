@@ -6,6 +6,7 @@ description: Aprende inglés a tu ritmo con 70 lecciones, vocabulario, pronuncia
 hide_title: true
 ---
 
+import DailyWord from '@site/src/components/DailyWord';
 import Link from '@docusaurus/Link';
 
 <div className="elp-home">
@@ -14,6 +15,7 @@ import Link from '@docusaurus/Link';
     <img src="/img/elp-logo.svg" alt="Escudo EnglishLearningPersonal" width="160" height="160" />
   </section>
   <div className="elp-stats"><div><strong>70</strong><span>Lecciones</span></div><div><strong>7</strong><span>Bloques</span></div><div><strong>200</strong><span>Flashcards</span></div><div><strong>28</strong><span>Ejercicios interactivos</span></div></div>
+  <DailyWord />
   <h2>Herramientas de aprendizaje</h2>
   <div className="elp-tool-grid"><Link className="elp-nav-card" to="/traductor"><span className="elp-card-tag">ES → EN</span><h3>Traductor</h3><p>Traduce y escucha palabras.</p><span className="elp-card-action">Abrir →</span></Link>
 <Link className="elp-nav-card" to="/pronunciacion-audio"><span className="elp-card-tag">Audio</span><h3>Pronunciación</h3><p>Escucha y repite.</p><span className="elp-card-action">Abrir →</span></Link>

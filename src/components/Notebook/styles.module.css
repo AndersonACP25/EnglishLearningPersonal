@@ -28,3 +28,16 @@
 .actions a, .actions button, .page a {display: inline-flex; align-items: center; min-height: 44px}
 .card h2 {margin-bottom: .3rem; font-size: 1.3rem}
 .card p {white-space: pre-wrap; margin: 1rem 0; border-inline-start: 3px solid var(--ifm-color-primary); padding-inline-start: 1rem}
+
+@media print {
+  :global(body):has(.page) :global(.navbar),
+  :global(body):has(.page) :global(.footer),
+  .page > :not(h1):not(article),
+  .page .card a {display: none !important}
+  .page {width: 100%; margin: 0; color: black}
+  .page h1 {font-size: 22pt; border-bottom: 2pt solid #13558a; padding-bottom: 8pt}
+  .page .card {border: none; background: white; color: black; padding: 0; margin: 16pt 0}
+  .page .card h2 {font-size: 15pt; color: #13558a; break-after: avoid}
+  .page .card time {display: block; color: #444; break-after: avoid}
+  .page .card p {font-size: 11pt; color: black; border: none; padding: 0; orphans: 3; widows: 3}
+}
