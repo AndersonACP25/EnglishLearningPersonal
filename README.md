@@ -4,7 +4,7 @@ Biblioteca personal de inglés y plataforma web de práctica activa. Nació de u
 
 [Visitar sitio publicado](https://english-learning-personal.vercel.app/) · [Arquitectura](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Guía de contribución](CONTRIBUTING.md)
 
-> Estado de referencia: fase 4 fusionada en qa-env, 31/12/2026. Las capacidades de esa rama no implican que estén desplegadas en producción.
+> Estado de referencia: fase 5 fusionada en qa-env; fase 6 en validación, 31/12/2026. Las capacidades de esa rama no implican que estén desplegadas en producción.
 
 ## Contenido y alcance
 
@@ -19,7 +19,7 @@ Biblioteca personal de inglés y plataforma web de práctica activa. Nació de u
 | Inglés profesional | 3 | 3 |
 | **Total** | **49** | **70** |
 
-El catálogo incluye 82 documentos indexados, de los cuales 70 son lecciones numeradas. Español es la fuente canónica; inglés se sirve bajo /en/. Hay 77 archivos localizados de los 82 documentos fuente, incluidas las 70 lecciones numeradas; los cinco documentos auxiliares pendientes usan fallback. La presencia de un archivo localizado no certifica su calidad lingüística. Consultar [inventario](migration/INVENTORY.md), [auditoría editorial](migration/AUDIT.md) y [seguimiento de traducción](migration/FULL-I18N-ES-EN.md). El cotejo integral con el manual privado sigue pendiente.
+El catálogo incluye 82 documentos indexados, de los cuales 70 son lecciones numeradas. Español es la fuente canónica; inglés se sirve bajo /en/. Esta revisión incorpora los cinco documentos auxiliares restantes: 82 archivos localizados de los 82 documentos fuente, incluidas las 70 lecciones numeradas. Validación de CI pendiente para este lote. La presencia de un archivo localizado no certifica su calidad lingüística. Consultar [inventario](migration/INVENTORY.md), [auditoría editorial](migration/AUDIT.md) y [seguimiento de traducción](migration/FULL-I18N-ES-EN.md). El cotejo integral con el manual privado sigue pendiente.
 
 ## Herramientas de aprendizaje
 

@@ -1,6 +1,6 @@
 # Roadmap vigente — estabilización y mantenimiento
 
-Referencia: qa-env a59c8809aee0cc382c0403352ce0af0c27740631, 31/12/2026. Los planes históricos de migration/ se conservan como evidencia, no como estado actual.
+Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los planes históricos de migration/ se conservan como evidencia, no como estado actual.
 
 | Fase | Alcance | Estado |
 | --- | --- | --- |
@@ -8,14 +8,14 @@ Referencia: qa-env a59c8809aee0cc382c0403352ce0af0c27740631, 31/12/2026. Los pla
 | 2 | Rendimiento, caché, responsive, iconos | Fusionada, PR #47; repetir laboratorio móvil |
 | 3 | Accesibilidad automatizada, foco, contraste y axe | Fusionada, PR #48; aceptación manual pendiente |
 | 4 | Cypress por riesgo, recuperación y prevención | Fusionada, PR #49; 74 CORE y 102 E2E aprobados |
-| 5 | README, arquitectura, colaboración, roadmap y agentes | En revisión; validar CI y merge |
-| 6 | Regresión final y promoción a producción | Pendiente; decisión GO/NO-GO |
+| 5 | README, arquitectura, colaboración, roadmap y agentes | Fusionada, PR #50; CI 53033465374 aprobado |
+| 6 | Regresión final y promoción a producción | En curso; lote 6.1 de localización auxiliar pendiente CI |
 
 ## Evidencia de referencia
 
 - [CI final fase 4](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53031461491): 74/74 CORE, 102/102 Cypress (23 specs, 1:36 reportado), 8 Lighthouse, cero violaciones en seis escenarios axe. Siete resultados incomplete por escenario/regla requieren revisión.
 - [Fase 2](migration/PERFORMANCE-AUDIT.md): tamaño 38.422.566 → 30.699.238 bytes (-20,10%) en el cierre de esa fase; no es una medición del build actual.
-- Inventario del árbol base: 82 documentos ES, 77 archivos EN correspondientes, 70 lecciones numeradas con archivo localizado. No equivale a cotejo lingüístico integral.
+- Inventario del árbol base: 82 documentos ES, 77 archivos EN; lote 6.1 añade cinco archivos correspondientes (82/82 previstos), 70 lecciones numeradas. No equivale a cotejo lingüístico integral.
 
 ## Pendientes y condiciones de fase 6
 
@@ -26,12 +26,12 @@ Referencia: qa-env a59c8809aee0cc382c0403352ce0af0c27740631, 31/12/2026. Los pla
 | R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
 | R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |
 | R-05 | Alta | Regresión funcional ES/EN | Build del SHA candidato, CORE/E2E completos y smoke de herramientas, exportaciones y privacidad |
-| R-06 | Alta | Resolver cinco documentos auxiliares EN | Localización o excepción explícita documentada antes de declarar traducción completa/release |
+| R-06 | Alta | Cinco documentos auxiliares EN localizados | Pendiente CI bilingüe y smoke; no certifica cotejo lingüístico |
 | R-07 | Media | Cotejo pedagógico contra manual original | Revisar material disponible; mantener pendiente explícito si no se cuenta con fuente |
 | R-08 | Media | Exportaciones dinámicas/CSS y crecimiento caché runtime | Diagnóstico antes de eliminar código; no confundir ausencia de referencias con ausencia de uso |
 | R-09 | Alta | Promoción qa-env → main y comprobación Vercel | GO explícito del propietario, CI del SHA exacto, deploy correcto y smoke posterior |
 
-Documentos auxiliares EN ausentes en el árbol base: practice/index.md, practice/pronunciacion.mdx, professional-english/index.md, resources/index.md y vocabulary/index.md. Verificar contenido efectivo y rutas antes de localizar; no eliminar fallback para ocultar ausencia.
+Documentos auxiliares EN incorporados en lote 6.1: practice/index.md, practice/pronunciacion.mdx, professional-english/index.md, resources/index.md y vocabulary/index.md. Validación de rutas, anclas e índice pendiente del CI; no se modifica la política de fallback.
 
 ## Riesgos y decisiones
 

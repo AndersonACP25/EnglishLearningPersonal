@@ -57,7 +57,7 @@ describe('Internacionalización inicial', () => {
     cy.location('pathname').should('match', /^\/en\/?$/);
     cy.contains('h1', 'Learn English.').should('be.visible');
   });
-  it('mantiene accesibles las referencias todavía no traducidas', () => {
+  it('mantiene accesibles la guía y las referencias localizadas', () => {
     cy.visit('/en/');
     cy.contains('a', 'Study guide and levels').should('have.attr', 'href', '/en/study-guide').click();
     cy.location('pathname').should('match', /^\/en\/study-guide\/?$/);
@@ -66,6 +66,8 @@ describe('Internacionalización inicial', () => {
     cy.contains('a', 'Reference sources').should('have.attr', 'href', '/en/resources').click();
     cy.location('pathname').should('match', /^\/en\/resources\/?$/);
     cy.get('.markdown').should('be.visible');
+    cy.contains('h1','Reference sources for the expansions').should('be.visible');
+    cy.get('.markdown a[href^="https://"]').should('have.length',6);
   });
   it('traduce los filtros y comparte favoritos entre idiomas', () => {
     cy.visit('/en/buscar');
@@ -90,6 +92,8 @@ describe('Internacionalización inicial', () => {
     cy.get('button[aria-label="Swap languages"]').click();
     cy.get('#translation-input').should('have.attr', 'lang', 'en');
     cy.visit('/en/pronunciacion-audio');
+    cy.contains('h1','Pronunciation lab').should('be.visible');
+    cy.get('#cómo-practicar').should('exist');
     cy.contains('h2', 'Listen and repeat').should('be.visible');
     cy.contains('label', 'English text').should('be.visible');
   });
@@ -264,5 +268,26 @@ describe('Internacionalización inicial', () => {
       cy.location('pathname').should('be.oneOf', [lesson, lesson + '/']);
       cy.get('article h1').should('contain.text', label);
     }
+  });
+  it('localiza los índices auxiliares y preserva enlaces y anclas',()=>{
+    cy.visit('/en/practice');
+    cy.contains('h1','Practice').should('be.visible');
+    cy.get('.markdown a[href="/en/pronunciacion-audio"]').should('have.text','Pronunciation lab').click();
+    cy.location('pathname').should('match',/^\/en\/pronunciacion-audio\/?$/);
+    cy.contains('h1','Pronunciation lab').should('be.visible');
+    for(const [route,title,count] of [
+      ['/en/professional-english','Professional English and practice',3],
+      ['/en/vocabulary','Everyday vocabulary',10],
+    ]){
+      cy.visit(route);
+      cy.contains('h1',title).should('be.visible');
+      cy.get('.markdown .elp-lesson-list a').should('have.length',count).each(link=>{
+        expect(link.attr('href')).to.match(/^\/en\//);
+      });
+      cy.get('#lecciones-disponibles').should('exist');
+    }
+    cy.get('.markdown a[href="/en/vocabulary/46-100-palabras#learning-plan--cronograma-de-diez-sesiones"]').click();
+    cy.location('hash').should('eq','#learning-plan--cronograma-de-diez-sesiones');
+    cy.get('#learning-plan--cronograma-de-diez-sesiones').should('exist');
   });
 });
