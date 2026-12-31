@@ -22,3 +22,9 @@ Advertencias observadas: punycode (DEP0040), url.parse (DEP0169), upload-artifac
 - Añadir auditoría independiente para e2e/Cypress; mantener auditorías informativas sin reducir las comprobaciones CORE.
 - Utilidades transversales ya extraídas: arrays, text, clipboard, download.
 - Pendiente: revisar diagnóstico del nuevo SHA, comprobar referencias MDX/dinámicas y evaluar correcciones de seguridad con lockfile regenerado por npm y regresión. No declarar saneamiento completo hasta verificarlo.
+
+## Segunda verificación — 2026-12-31
+
+[CI #52984047812](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52984047812), commit `9a089337edf975e849719a61f4b7240976b9c36c`: 62/62 CORE y 62/62 Cypress. Diagnóstico TypeScript sin errores de locales ni parámetros sin uso. No demuestra ausencia de exportaciones huérfanas ni CSS sin uso. Auditoría E2E: 0 vulnerabilidades reportadas. Auditoría aplicación: 36 entradas, sin cambio.
+
+Cambios de seguimiento: incorporar noUnusedLocals y noUnusedParameters a typecheck obligatorio y eliminar ejecución redundante; actualizar las acciones de artefactos a upload v7 y download v8 (versiones publicadas consultadas en los repositorios oficiales: v7.0.2 y v8.0.2). Validar transferencia de artefactos en el nuevo CI. Los avisos de Node de librerías transitivas no se consideran resueltos. La corrección de parse5 requiere regenerar lockfile con npm; no realizar edición manual ni actualización forzada. Mantener pendiente la mitigación de dependencias y registrar los resultados antes de producción.

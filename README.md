@@ -142,8 +142,8 @@ Abrir http://localhost:3000.
 | npm run validate | Ejecutar check y, si pasa, build completo (incluye i18n y manifest offline). |
 | npm run start | Servidor de desarrollo con recarga. |
 | npm test | Ejecutar pruebas unitarias CORE con Node.js. |
-| npm run typecheck | Revisar tipos sin emitir archivos. |
-| npm run check:unused | Diagnóstico de locales e importaciones TypeScript sin uso (no bloqueante). |
+| npm run typecheck | Revisar tipos, locales e importaciones sin uso, sin emitir archivos. |
+| npm run check:unused | Alias de la validación TypeScript obligatoria, incluidos locales y parámetros sin uso. |
 | npm run audit:app | Auditoría JSON del árbol de dependencias de la aplicación. |
 | npm run audit:e2e | Auditoría JSON del árbol independiente de Cypress. |
 | npm run build | Generar sitio estático y validar enlaces. |

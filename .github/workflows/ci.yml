@@ -30,12 +30,10 @@ jobs:
       - run: npm ci
       - name: Auditoría informativa de dependencias
         run: npm run audit:app || true
-      - name: Diagnóstico informativo de código TypeScript sin uso
-        run: npm run check:unused || true
       - name: Validar pruebas CORE, TypeScript y build
         run: npm run validate
       - name: Guardar compilación validada
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: elp-build
           path: build/
@@ -64,7 +62,7 @@ jobs:
       - name: Auditoría informativa de Cypress
         run: npm run audit:e2e || true
       - name: Recuperar compilación validada
-        uses: actions/download-artifact@v4
+        uses: actions/download-artifact@v8
         with:
           name: elp-build
           path: build/
@@ -81,7 +79,7 @@ jobs:
           npm run e2e:run
       - name: Evidencias de fallos E2E
         if: failure()
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v7
         with:
           name: cypress-failure-evidence
           path: |

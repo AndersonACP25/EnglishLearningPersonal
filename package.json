@@ -7,7 +7,7 @@
     "build": "npm run check:i18n && docusaurus build && node scripts/generate-offline-manifest.cjs",
     "serve": "docusaurus serve",
     "clear": "docusaurus clear",
-    "typecheck": "tsc --noEmit",
+    "typecheck": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
     "test": "node --test tests/*.test.cjs",
     "e2e:open": "npm --prefix e2e run open",
     "e2e:run": "npm --prefix e2e run test",
@@ -16,7 +16,7 @@
     "install:all": "npm ci && npm ci --prefix e2e",
     "check": "node scripts/check-parallel.cjs",
     "validate": "npm run check && npm run build",
-    "check:unused": "tsc --noEmit --noUnusedLocals --noUnusedParameters",
+    "check:unused": "npm run typecheck",
     "audit:app": "npm audit --json",
     "audit:e2e": "npm audit --prefix e2e --json"
   },
