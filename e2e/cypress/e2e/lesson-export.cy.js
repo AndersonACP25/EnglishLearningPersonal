@@ -6,6 +6,7 @@ describe('Exportar una lección', () => {
         copies.push(win.document.querySelector('[data-lesson-print]').textContent);
       });
     }});
+    cy.get('[data-testid="lesson-tools"]').click();
     cy.get('#mis-notas summary').click();
     cy.get('#mis-notas textarea').type('Anotación privada');
     cy.get('[data-testid="lesson-export"]').within(() => {
@@ -29,6 +30,7 @@ describe('Exportar una lección', () => {
         count = win.document.querySelectorAll('[data-lesson-print] h1').length;
       });
     }});
+    cy.get('[data-testid="lesson-tools"]').click();
     cy.get('[data-testid="lesson-export"]').within(() => {
       cy.get('summary').click();
       cy.get('option[value="manual"]').should('contain.text', 'Manual completo');

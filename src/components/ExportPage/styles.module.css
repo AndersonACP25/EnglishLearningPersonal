@@ -1,0 +1,12 @@
+.page {width:min(94%, 56rem);margin:2rem auto 4rem}
+.page h1 {font-size:clamp(1.7rem,4vw,2.5rem);letter-spacing:-.035em}
+.bar {display:flex;flex-wrap:wrap;gap:.6rem;margin:1rem 0}
+.bar input {flex:1 1 16rem;min-width:0;border:1px solid var(--ifm-color-emphasis-400);border-radius:.65rem;background:var(--ifm-background-surface-color);color:inherit;font:inherit;padding:.65rem}
+.list {max-height:46vh;overflow:auto;border:1px solid var(--ifm-color-emphasis-300);border-radius:1rem;scroll-padding-top:4rem}
+.list label {display:flex;align-items:center;gap:.7rem;padding:.65rem .9rem;cursor:pointer;min-height:44px}
+.list label:not(.group) {padding-left:2rem}
+.list label:hover,.list label:focus-within {background:var(--ifm-color-emphasis-200)}
+.list .group {position:sticky;top:0;background:var(--ifm-color-emphasis-100);font-weight:700}
+.group small {margin-left:auto;white-space:nowrap;color:var(--ifm-color-primary)}
+.page input[type=checkbox] {width:1.1rem;height:1.1rem;flex-shrink:0;accent-color:var(--ifm-color-primary)}
+.total {display:block;margin:1rem 0 .5rem;color:var(--ifm-color-primary)}

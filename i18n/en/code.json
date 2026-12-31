@@ -41,6 +41,84 @@
   "collection.cancel": {
     "message": "Cancel"
   },
+  "reader.more": {
+    "message": "More tools"
+  },
+  "reader.close": {
+    "message": "Close palette"
+  },
+  "reader.custom": {
+    "message": "Choose multiple lessons or categories"
+  },
+  "custom.title": {
+    "message": "Export lessons"
+  },
+  "custom.search": {
+    "message": "Search by title or category"
+  },
+  "custom.help": {
+    "message": "Combine entire categories with individual lessons. The file follows the course order without duplicates."
+  },
+  "custom.all": {
+    "message": "Select all"
+  },
+  "custom.clear": {
+    "message": "Clear selection"
+  },
+  "custom.empty": {
+    "message": "No matches."
+  },
+  "custom.count": {
+    "message": "Selected"
+  },
+  "blockExam.title": {
+    "message": "Block exams"
+  },
+  "blockExam.help": {
+    "message": "Choose a block and answer five questions in English. Finish to see your score, explanations and lessons to review. Your best score is saved in this browser."
+  },
+  "blockExam.start": {
+    "message": "Start"
+  },
+  "blockExam.best": {
+    "message": "Best score"
+  },
+  "blockExam.exam": {
+    "message": "Exam"
+  },
+  "blockExam.result": {
+    "message": "Result"
+  },
+  "blockExam.right": {
+    "message": "Correct"
+  },
+  "blockExam.wrong": {
+    "message": "Incorrect"
+  },
+  "blockExam.yours": {
+    "message": "Your answer"
+  },
+  "blockExam.answer": {
+    "message": "Correct answer"
+  },
+  "blockExam.review": {
+    "message": "Review"
+  },
+  "blockExam.retry": {
+    "message": "Retry"
+  },
+  "blockExam.finish": {
+    "message": "Finish"
+  },
+  "blockExam.back": {
+    "message": "Back to blocks"
+  },
+  "blockExam.leave": {
+    "message": "Leave and discard your answers for this attempt?"
+  },
+  "blockExam.warning": {
+    "message": "Could not access your score history in this browser."
+  },
   "lessonExport.title": {
     "message": "Export lesson"
   },

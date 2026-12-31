@@ -1,4 +1,4 @@
-.toolbar { border: 1px solid var(--ifm-toc-border-color); border-radius: .75rem; background: var(--learning-surface); padding: .85rem 1rem; margin-block: .8rem 1.25rem; }
+.toolbar { border: 1px solid var(--ifm-toc-border-color); border-radius: .75rem; background: var(--learning-surface); padding: .55rem; margin-block: .5rem 1rem; }
 .heading { display: flex; align-items: center; justify-content: space-between; gap: .6rem; flex-wrap: wrap; }
 .toolbar p { font-size: .9rem; margin: .8rem 0; }
 .options { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,180px),1fr)); gap: .65rem; margin-bottom: .8rem; }
@@ -6,5 +6,9 @@
 .reveal { border: 1px solid var(--ifm-toc-border-color); background: var(--ifm-background-surface-color); color: var(--ifm-color-primary); border-radius: .4rem; padding: .3rem .65rem; font: inherit; font-size: .85rem; cursor: pointer; }
 .reveal:focus-visible { outline: 2px solid var(--ifm-color-primary); outline-offset: 2px; }
 
-.headingActions {display:flex;align-items:center;justify-content:flex-end;flex-wrap:wrap;gap:.65rem;}
+.headingActions {display:flex;align-items:center;width:100%;justify-content:flex-start;flex-wrap:wrap;gap:.45rem;}
 @media(max-width:480px){.headingActions{justify-content:flex-start;width:100%;}}
+
+.headingActions > :first-child {margin-inline-end:auto}
+@media(max-width:580px){.headingActions > :first-child {flex-basis:100%}}
+@media print {.toolbar {display:none}}
