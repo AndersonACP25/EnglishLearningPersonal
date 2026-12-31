@@ -62,11 +62,14 @@ describe('Paquete offline — integración con servidor real',()=>{
       faultPath=chosen[index].url;
       cy.task('offline:fault',{mode:'fail',path:faultPath});
     });
-    cy.contains('label','Inglés').find('input').check();
-    cy.contains('label','Español').find('input').uncheck();
+    cy.contains('label','Inglés').find('input').check().should('be.checked');
+    cy.contains('label','Español').find('input').should('be.checked').uncheck().should('not.be.checked');
+    cy.contains('label','Inglés').find('input').should('be.checked');
     offline.estimate();
     offline.download();
     cy.contains('[role="alert"]','No se pudo completar la operación',{timeout:120000}).should('be.visible');
+    cy.contains('[role="alert"]','No se pudo completar la operación').find('summary').click();
+    cy.contains('[role="alert"]','Invalid resource:').should('be.visible');
     offline.request('ELP_OFFLINE_STATUS').then(pack=>expect(pack).to.deep.equal(original));
     cy.window().then(win=>win.caches.keys()).then(keys=>{
       expect(keys.filter(key=>key.startsWith('elp-pack-v1-'))).to.deep.equal([original.name]);
