@@ -71,6 +71,18 @@
   "custom.count": {
     "message": "Selected"
   },
+  "blockExam.history": {
+    "message": "Attempt history"
+  },
+  "blockExam.next": {
+    "message": "Suggested review"
+  },
+  "blockExam.due": {
+    "message": "Review today"
+  },
+  "backup.exam": {
+    "message": "Best score"
+  },
   "blockExam.title": {
     "message": "Block exams"
   },
@@ -1518,7 +1530,7 @@
     "message": "JSON backups"
   },
   "backup.intro": {
-    "message": "Export your notes, progress, activity and weekly goal. The file contains unencrypted text. Keep it private."
+    "message": "Export your notes, progress, activity, weekly goal and best exam scores. The file contains unencrypted text. Keep it private."
   },
   "backup.download": {
     "message": "Download backup"

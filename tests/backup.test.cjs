@@ -92,3 +92,21 @@ test('manual sync replaces only chosen conflicts and preserves local-only data',
   assert.equal(dest.getItem('elp-weekly-goal-v1'), '90');
   assert.equal(selectedChanges(previewBackup(sample(),dest,lessons).changes, new Set([note])).length, 0);
 });
+
+test('backup transfers validated block scores without inventing attempts', () => {
+  const catalog = [{id:'a',title:'A',category:'grammar'}];
+  const src = local(), dst = local();
+  const key = 'elp-exam-best-v1:grammar';
+  src.setItem(key,'4');
+  src.setItem('elp-exam-history-v1:grammar','[{"at":1,"points":4}]');
+  const data = exportBackup(src,catalog);
+  assert.deepEqual(JSON.parse(data).records,[{key,value:4}]);
+  const plan = previewBackup(data,dst,catalog);
+  assert.equal(applyBackup(dst,plan.changes),'saved');
+  assert.equal(dst.getItem(key),'4');
+  assert.equal(dst.getItem('elp-exam-history-v1:grammar'),null);
+  for (const value of [-1,2.5,6,'4',false]) {
+    const invalid = {...JSON.parse(data),records:[{key,value}]};
+    assert.throws(()=>previewBackup(JSON.stringify(invalid),dst,catalog));
+  }
+});

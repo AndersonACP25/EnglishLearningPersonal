@@ -1,3 +1,4 @@
+import {bestPrefix, validPoints} from '../Exams/history';
 import {prefix as notes, readNote} from '../Notebook/store';
 import {prefix as progress, readEntries, type Lesson} from '../Progress/model';
 import {activityPrefix as activity, goalKey, goals, readActivity} from '../Progress/activity';
@@ -5,7 +6,7 @@ import {activityPrefix as activity, goalKey, goals, readActivity} from '../Progr
 export const maxBytes = 16 * 1024 * 1024;
 export const restored = 'elp-backup-restored';
 type Local = Pick<Storage, 'getItem' | 'setItem' | 'removeItem'>;
-type Kind = 'notes' | 'progress' | 'activity' | 'goal';
+type Kind = 'notes' | 'progress' | 'activity' | 'goal' | 'exam';
 type Item = {key: string; title: string; kind: Kind; value: unknown};
 export type Change = {item: Item; before: string | null; after: string};
 
@@ -13,7 +14,8 @@ function catalog(lessons: Lesson[]) {
   const keys = new Map<string, {title: string; kind: Kind; lesson?: Lesson}>();
   keys.set(goalKey, {title: '', kind: 'goal'});
   for (const lesson of lessons) {
-    const {title, id} = lesson;
+    const {title, id, category} = lesson;
+    if (category) keys.set(bestPrefix + category, {title:category, kind:'exam'});
     keys.set(notes + id, {kind:'notes', title, lesson});
     keys.set(progress + id, {kind:'progress', title, lesson});
     keys.set(activity + id, {kind:'activity', title, lesson});
@@ -30,6 +32,10 @@ function validDay(key: string) {
 
 // Read only known keys, and rebuild every value from validated fields.
 function validate(kind: Kind, value: unknown, lesson?: Lesson) {
+  if (kind === 'exam') {
+    if (!validPoints(value)) throw new Error('exam');
+    return value;
+  }
   if (kind === 'goal') {
     if (typeof value !== 'number' || !goals.includes(value)) throw new Error('goal');
     return value;

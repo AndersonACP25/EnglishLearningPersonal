@@ -1,3 +1,4 @@
+import {categoryLabel} from '../SearchPage/labels';
 import {Comparison} from './Comparison';
 import {sync} from './syncLabels';
 import React, {useEffect, useState} from 'react';
@@ -97,7 +98,7 @@ export default function Backup({lessons}: {lessons: Lesson[]}) {
         const replace = replacements.has(item.key);
         return <li key={item.key}>
           <strong>{before === null ? labels.add : replace ? labels.replace : labels.keep}</strong>
-          {' · '}{labels[item.kind]} {item.title}
+          {' · '}{labels[item.kind]} {item.kind === 'exam' ? categoryLabel(item.title,item.title) : item.title}
           {before !== null && <Comparison change={change} replace={replace} onChange={useFile => {
             const next = new Set(replacements);
             if (useFile) next.add(item.key);

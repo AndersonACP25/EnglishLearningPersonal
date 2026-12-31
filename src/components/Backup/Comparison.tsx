@@ -8,6 +8,7 @@ import styles from './styles.module.css';
 function describe(kind: Change['item']['kind'], raw: string | null) {
   try {
     const value = JSON.parse(raw ?? 'null');
+    if (kind === 'exam' && Number.isInteger(value)) return value + ' / 5';
     if (kind === 'goal' && typeof value === 'number') return value + ' min';
     if (kind === 'activity' && Number.isFinite(value.total)) {
       return duration(value.total) + ' · ' + new Date(value.last).toLocaleString();
