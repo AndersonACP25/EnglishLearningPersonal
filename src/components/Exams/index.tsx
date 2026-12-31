@@ -10,7 +10,9 @@ import {blocks, score, type Task} from './bank';
 import {labels} from './labels';
 import styles from './styles.module.css';
 
-const prefix = 'elp-exam-best-v1:';
+import HistoryPanel from './HistoryPanel';
+import {bestPrefix, historyPrefix, readAttempts, recordAttempt, reviewDate, type History} from './history';
+
 export default function Exams() {
   const {lessons} = usePluginData('elp-local-search') as {lessons: Lesson[]};
   const {i18n: {currentLocale}} = useDocusaurusContext();
@@ -19,15 +21,19 @@ export default function Exams() {
   const [answers, setAnswers] = useState<string[]>([]);
   const [finished, setFinished] = useState(false);
   const [best, setBest] = useState<Record<string,number>>({});
+  const [history, setHistory] = useState<History>({});
   const [warning, setWarning] = useState(false);
   const heading = useRef<HTMLHeadingElement>(null);
   useEffect(() => {
     try {
+      const records: History = {};
       const saved: Record<string,number> = {};
       for (const id of Object.keys(blocks)) {
-        const value = localStorage.getItem(prefix + id);
+        records[id] = readAttempts(localStorage.getItem(historyPrefix + id));
+        const value = localStorage.getItem(bestPrefix + id);
         if (value !== null && /^[0-5]$/.test(value)) saved[id] = Number(value);
       }
+      setHistory(records);
       setBest(saved);
     } catch { setWarning(true); }
   }, []);
@@ -44,9 +50,8 @@ export default function Exams() {
     if (finished || answered !== tasks.length) return;
     setFinished(true);
     try {
-      const previous = localStorage.getItem(prefix + key);
-      const high = Math.max(correct, previous && /^[0-5]$/.test(previous) ? Number(previous) : 0);
-      localStorage.setItem(prefix + key, String(high));
+      const {high,attempts} = recordAttempt(localStorage,key,correct,Date.now());
+      setHistory({...history, [key]:attempts});
       setBest({...best, [key]:high});
     } catch { setWarning(true); }
   }
@@ -56,15 +61,20 @@ export default function Exams() {
       {warning && <p role="alert">{labels.warning}</p>}
       {!key ? <>
         <p>{labels.help}</p>
+        <HistoryPanel history={history} start={start} locale={currentLocale}/>
         <div className={styles.grid}>{Object.keys(blocks).map(id =>
           <button type="button" key={id} onClick={() => start(id)} data-block={id}>
             <strong>{categoryLabel(id,id)}</strong>
             <span>{best[id] === undefined ? labels.start : labels.best + ' · ' + best[id] + ' / ' + blocks[id].length} →</span>
+            {history[id]?.length > 0 && <small>{labels.next} · {reviewDate(history[id][0]).toLocaleDateString(currentLocale)}</small>}
           </button>)}</div>
       </> : <>
         <h2 ref={heading} tabIndex={-1}>{categoryLabel(key,key)} · {finished ? labels.result : labels.exam}</h2>
         {finished && <p role="status" data-testid="exam-score" className={styles.result}>
           {correct} / {tasks.length} · {Math.round(correct * 100 / tasks.length)}%
+        </p>}
+        {finished && !warning && history[key]?.length > 0 && <p data-testid="next-review">
+          {labels.next} · {reviewDate(history[key][0]).toLocaleDateString(currentLocale)}
         </p>}
         <form onSubmit={event => {event.preventDefault(); finish();}}>
           {tasks.map((task, index) => {

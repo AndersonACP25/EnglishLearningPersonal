@@ -15,3 +15,12 @@
 .wrong {color:var(--ifm-color-danger-dark)}
 .page fieldset p {margin:.5rem 0}
 .controls {display:flex;gap:.6rem;flex-wrap:wrap}
+.history {margin:1.25rem 0;border:1px solid var(--ifm-color-emphasis-300);border-radius:1rem;padding:1rem}
+.history h2 {font-size:1.1rem}
+.history button {margin:0 .5rem .8rem 0;white-space:normal}
+.history summary {cursor:pointer;font-weight:700}
+.history ol {max-height:19rem;overflow:auto;padding:0;margin-bottom:0}
+.history li {display:flex;gap:.6rem;flex-wrap:wrap;align-items:center;border-top:1px solid var(--ifm-color-emphasis-200);padding:.75rem 0}
+.history time {font-size:.85rem;color:var(--ifm-color-emphasis-700)}
+.history strong {margin-inline-start:auto;white-space:nowrap}
+.grid small {font-weight:500}

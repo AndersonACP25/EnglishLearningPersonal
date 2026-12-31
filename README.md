@@ -219,9 +219,9 @@ chore(ai): actualizar instrucciones de agentes
 | 5 CI/CD | Implementada |
 | 6 PWA | Implementada; gestor de paquetes offline y validación de integración CI #151; smoke móvil pendiente |
 | 7 Herramientas de aprendizaje | Implementada; estabilización y smoke funcional pendientes |
-| 8 Seguimiento e IA | Pendiente de definición e implementación |
+| 8 Seguimiento e IA | Seguimiento local, metas, historial y repaso espaciado por bloque implementados. IA sin definir |
 
-Posibles próximos pasos: dashboard personal, historial de sesiones, metas, repetición espaciada, exportación/importación del progreso e IA. No se presentan como funcionalidades existentes.
+Mi progreso, Mi cuaderno, la palabra del día, las exportaciones y los exámenes funcionan sin una cuenta. La sincronización es manual mediante respaldos JSON.
 
 ## Privacidad y limitaciones
 
@@ -308,7 +308,9 @@ La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan l
 
 ### Exámenes por bloque
 
-En **Herramientas → Exámenes por bloque** (/examenes), selecciona uno de los siete bloques. Cada intento presenta cinco preguntas en inglés con orden aleatorio y tres opciones. Al finalizar verás la puntuación, las explicaciones en el idioma de la interfaz y enlaces a las lecciones. Puedes reintentar con las mismas preguntas en otro orden. El mejor resultado de cada bloque se guarda en este navegador con la clave `elp-exam-best-v1:<bloque>`. No modifica el avance manual ni se incluye en el respaldo JSON.
+En **Herramientas → Exámenes por bloque** (/examenes), selecciona uno de los siete bloques. Cada intento presenta cinco preguntas en inglés con orden aleatorio y tres opciones. Al finalizar verás la puntuación, las explicaciones en el idioma de la interfaz y enlaces a las lecciones. Puedes reintentar con las mismas preguntas en otro orden. El mejor resultado de cada bloque se guarda en este navegador con la clave `elp-exam-best-v1:<bloque>`. La mejor marca se incluye en los respaldos JSON nuevos. No modifica el avance manual.
+
+El historial local conserva los últimos diez intentos completos por bloque en `elp-exam-history-v1:<bloque>`, con fecha y puntuación, sin guardar respuestas. El último intento determina el próximo repaso. Si aciertas hasta tres preguntas, se sugiere el día siguiente. Con cuatro aciertos se esperan tres días y con cinco, siete días. Al abrir los exámenes, **Para repasar hoy** reúne los bloques pendientes. Puedes practicar antes de la fecha sugerida. El historial y las fechas de repaso permanecen en el dispositivo. Importar una marca anterior no inventa intentos.
 
 ### Exportar una lección, su categoría o el manual
 
@@ -330,7 +332,7 @@ ES y EN comparten una nota por ID en `elp-notes-v1:` dentro del mismo perfil y o
 
 ### Sincronización manual y respaldos portátiles
 
-En Mi progreso o Mi cuaderno abre **Sincronización manual y respaldos JSON**. Usa **Compartir respaldo** si tu navegador permite compartir archivos JSON o descarga el archivo y pásalo por un canal privado. En el otro dispositivo selecciona el archivo, revisa la lista y confirma. Los archivos contienen texto sin cifrar. Guárdalos en privado. La transferencia es manual y local. Incluye notas, estados, actividad por lección (con fechas para calcular rachas) y meta semanal personalizada. No incluye favoritos, resaltados, flashcards ni ajustes del navegador.
+En Mi progreso o Mi cuaderno abre **Sincronización manual y respaldos JSON**. Usa **Compartir respaldo** si tu navegador permite compartir archivos JSON o descarga el archivo y pásalo por un canal privado. En el otro dispositivo selecciona el archivo, revisa la lista y confirma. Los archivos contienen texto sin cifrar. Guárdalos en privado. La transferencia es manual y local. Incluye notas, estados, actividad por lección (con fechas para calcular rachas), meta semanal personalizada y mejores puntuaciones por bloque. No incluye favoritos, resaltados, flashcards ni ajustes del navegador.
 
 El formato elp-study versión 1 acepta hasta 16 MB. La importación valida el archivo y los identificadores antes de escribir. Por defecto agrega solo registros nuevos. Compara las versiones de cada conflicto y elige cuál conservar. Para actualizar también el primer dispositivo, exporta desde el segundo e importa el resultado en el primero. Los borrados no se propagan. Si eliges reemplazar, sobrescribe los conflictos completos sin sumar tiempos y conserva los registros ausentes del archivo. Descarga primero una copia local. Si se interrumpe una escritura, el sitio intenta revertir los cambios y avisa si no pudo restaurarlos todos.
 
