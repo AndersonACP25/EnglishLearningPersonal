@@ -36,3 +36,7 @@ Los tres escenarios de flashcards fallaron por botones separados del DOM durante
 ### Accesibilidad: foco y teclado
 
 Los casos de foco/ARIA verifican el efecto de la activación por clic normal, no certifican activación por teclado. Los intentos con cy.press y type Enter en Electron fallaron en CI #53005576947 y #53006873880; no atribuir el fallo a Electron como causa confirmada. Antes de cerrar accesibilidad, comprobar con navegador real: Tab/Shift+Tab hasta revelar contenido, Enter y Espacio para alternar conservando foco; filtrar sidebar, Tab hasta Limpiar, Enter/Espacio y comprobar retorno al campo. Repetir ES/EN y temas claro/oscuro. Registrar resultados, no omitir estos criterios.
+
+### Diagnóstico axe-core
+
+`axe-core@4.11.1` está limitado a devDependencies de e2e y fijado en su lockfile. Los seis casos de `axe-diagnostic.cy.js` auditan WCAG 2.0/2.1/2.2 A/AA disponibles en axe en estados ES/EN y claro/oscuro. Los informes JSON se generan en `e2e/accessibility-reports/` y se conservan en el artefacto `elp-accessibility` durante 14 días. Es línea base diagnóstica: las violaciones no bloquean todavía, pero el caso falla si la auditoría no se ejecuta. No equivale a conformidad; revisar incomplete, teclado y lector de pantalla. No se incorpora axe al bundle.

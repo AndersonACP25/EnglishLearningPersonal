@@ -18,6 +18,17 @@ module.exports = defineConfig({
       const {startOfflineServer}=require('./support/offline-server.cjs');
       let server;
       on('task',{
+        'a11y:source'(){return require('axe-core').source;},
+        'a11y:report'(report){
+          const fs=require('node:fs'),path=require('node:path');
+          const dir=path.join(config.projectRoot,'accessibility-reports');
+          fs.mkdirSync(dir,{recursive:true});
+          if(!/^[a-z0-9-]+$/.test(report.name))throw Error('Invalid audit name');
+          fs.writeFileSync(path.join(dir,report.name+'.json'),JSON.stringify(report,null,2));
+          console.log('[axe] '+report.name+': '+report.violations.length+' violations, '+report.incomplete.length+' incomplete');
+          for(const issue of report.violations)console.log('[axe] '+issue.id+' | '+issue.impact+' | '+issue.nodes.map(node=>node.target.join(' ')).join('; '));
+          return null;
+        },
         async 'offline:start'(){
           if(!server)server=await startOfflineServer(config.projectRoot);
           server.setOffline(false);

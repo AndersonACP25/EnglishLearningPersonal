@@ -10,6 +10,7 @@
     "test": "cypress run --browser electron"
   },
   "devDependencies": {
+    "axe-core": "4.11.1",
     "cypress": "16.5.1"
   }
 }
