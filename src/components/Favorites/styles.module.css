@@ -16,3 +16,5 @@
 .control small { display: block; font-size: .8rem; }
 .note { margin-top: 1.5rem; font-size: .9rem; }
 .empty a { margin-bottom: .5rem; }
+
+.bookmark {min-height:44px;min-width:44px;max-width:100%;white-space:normal;overflow-wrap:anywhere;}
