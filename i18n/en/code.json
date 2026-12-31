@@ -1,4 +1,16 @@
 {
+  "lessonExport.title": {
+    "message": "Export lesson"
+  },
+  "lessonExport.answers": {
+    "message": "Include answers"
+  },
+  "lessonExport.study": {
+    "message": "Turn off study mode to export the full lesson."
+  },
+  "lessonExport.help": {
+    "message": "Your notes are excluded. For PDF, select “Save as PDF” when printing."
+  },
   "noteExport.title": {
     "message": "Export visible notes"
   },
