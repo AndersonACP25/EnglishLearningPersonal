@@ -28,3 +28,17 @@ Advertencias observadas: punycode (DEP0040), url.parse (DEP0169), upload-artifac
 [CI #52984047812](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52984047812), commit `9a089337edf975e849719a61f4b7240976b9c36c`: 62/62 CORE y 62/62 Cypress. Diagnóstico TypeScript sin errores de locales ni parámetros sin uso. No demuestra ausencia de exportaciones huérfanas ni CSS sin uso. Auditoría E2E: 0 vulnerabilidades reportadas. Auditoría aplicación: 36 entradas, sin cambio.
 
 Cambios de seguimiento: incorporar noUnusedLocals y noUnusedParameters a typecheck obligatorio y eliminar ejecución redundante; actualizar las acciones de artefactos a upload v7 y download v8 (versiones publicadas consultadas en los repositorios oficiales: v7.0.2 y v8.0.2). Validar transferencia de artefactos en el nuevo CI. Los avisos de Node de librerías transitivas no se consideran resueltos. La corrección de parse5 requiere regenerar lockfile con npm; no realizar edición manual ni actualización forzada. Mantener pendiente la mitigación de dependencias y registrar los resultados antes de producción.
+
+## Tercera verificación y decisión de compatibilidad — 2026-12-31
+
+[CI #52985453713](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/52985453713), commit `0f4ab0049f5cb5a7ded696b26bbc7ab89c0c2bbb`: 62 CORE y 62 Cypress aprobadas. Transferencia de artefactos correcta y sin advertencias de runtime obsoleto de las acciones. El job E2E conserva DEP0005 de Buffer(); no se silenció. Auditoría app: 36 entradas; E2E: 0.
+
+| Paquete instalado | Aviso y decisión |
+| --- | --- |
+| parse5 7.3.0 | [GHSA-wp8c-jm64-5g84](https://github.com/advisories/GHSA-wp8c-jm64-5g84): corregido en 8.1.1. Cheerio 1.0.0-rc.12 y parse5-htmlparser2-tree-adapter 7.1.0 declaran ^7.0.0; la rama 8.1.1 de hast-util-raw ya está instalada. No forzar cambio mayor sin migrar consumidores y comprobar build. |
+| domutils 3.2.2 y 2.8.0 | [GHSA-42h4-gpjh-8xhf](https://osv.dev/vulnerability/GHSA-42h4-gpjh-8xhf): corrección 4.1.0; no hay corrección para 3.x según aviso. No forzar versiones mayores incompatibles con cheerio. |
+| html-minifier-terser 7.2.0 y 6.1.0 | [GHSA-rhj3-8v7v-9x9v](https://osv.dev/vulnerability/GHSA-rhj3-8v7v-9x9v): versiones hasta 8.0.0 afectadas, sin corrección automática según auditoría. Evaluar migración upstream de Docusaurus/webpack, no sustituir por otro paquete sin validar API. |
+
+Mitigación provisional: mantener procesamiento de contenido controlado por repositorio, revisar cambios de terceros antes de compilar, no exponer el servidor de desarrollo públicamente ni agregar procesamiento de HTML no confiable. No equivale a corregir las vulnerabilidades. Antes de producción volver a auditar y decidir explícitamente sobre riesgo residual. No hay ejecución npm local disponible en esta sesión; lockfile intacto.
+
+Cobertura adicional: pruebas CORE de portapapeles y descargas, incluidos fallos y liberación de object URLs. Pendiente verificar CI de este lote. La revisión de exportaciones dinámicas y CSS huérfano no es exhaustiva: no eliminar por heurística.
