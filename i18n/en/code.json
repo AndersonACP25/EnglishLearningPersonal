@@ -14,6 +14,36 @@
   "collection.cancel": {
     "message": "Cancel"
   },
+  "reader.more": {
+    "message": "More tools"
+  },
+  "reader.close": {
+    "message": "Close palette"
+  },
+  "reader.custom": {
+    "message": "Choose multiple lessons or categories"
+  },
+  "custom.title": {
+    "message": "Export lessons"
+  },
+  "custom.search": {
+    "message": "Search by title or category"
+  },
+  "custom.help": {
+    "message": "Combine entire categories with individual lessons. The file follows the course order without duplicates."
+  },
+  "custom.all": {
+    "message": "Select all"
+  },
+  "custom.clear": {
+    "message": "Clear selection"
+  },
+  "custom.empty": {
+    "message": "No matches."
+  },
+  "custom.count": {
+    "message": "Selected"
+  },
   "lessonExport.title": {
     "message": "Export lesson"
   },

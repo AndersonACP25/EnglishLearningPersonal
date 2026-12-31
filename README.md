@@ -247,7 +247,7 @@ Español es el idioma predeterminado (`/`) e inglés está disponible bajo `/en/
 
 ## Resaltados de lectura
 
-Abre Resaltados en una lección, selecciona texto de un párrafo o elemento de lista y elige un color. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización entre dispositivos. Pendiente smoke móvil y modo oscuro.
+Selecciona texto en un párrafo o una lista y elige un color en la paleta flotante. En móvil aparece abajo. Pulsa Escape o × para cerrarla. En **Más herramientas** puedes gestionar los resaltados, editar tus notas y exportar. Los cuatro colores se guardan en localStorage por ruta e idioma. Se puede eliminar un fragmento o toda la lista. Se usa CSS Custom Highlight API sin modificar el DOM de React ni el Markdown. No se admiten tablas, código, respuestas plegadas, controles ni selecciones entre bloques. Si el contenido cambia, solo se recupera una coincidencia textual inequívoca; las selecciones no localizadas se pueden eliminar. Navegadores sin soporte visual conservan acceso a la lista. No hay sincronización entre dispositivos. Pendiente smoke móvil y modo oscuro.
 
 ## Vista previa bilingüe local
 
@@ -308,7 +308,9 @@ La meta se guarda en `elp-weekly-goal-v1`. Las entradas de actividad conservan l
 
 ### Exportar una lección, su categoría o el manual
 
-En modo lectura, abre **Exportar lección** y selecciona la lección actual, su categoría o el manual completo. Elige TXT, Markdown o Imprimir / PDF. Para guardar un PDF selecciona esa opción en el diálogo del navegador. Las respuestas desplegables se omiten salvo que marques **Incluir respuestas**. La exportación se genera en el dispositivo y excluye las notas personales.
+En **Herramientas → Exportar lecciones** combina categorías completas y lecciones individuales. Buscar filtra la vista y conserva la selección. Marcar una categoría incluye todas sus lecciones aunque haya un filtro. El archivo sigue el orden del curso sin duplicados.
+
+En modo lectura, abre **Más herramientas → Exportar lección** y selecciona la lección actual, su categoría o el manual completo. Elige TXT, Markdown o Imprimir / PDF. Para guardar un PDF selecciona esa opción en el diálogo del navegador. Las respuestas desplegables se omiten salvo que marques **Incluir respuestas**. La exportación se genera en el dispositivo y excluye las notas personales.
 
 El manual sigue el orden de las lecciones en el idioma activo. Puedes cancelar la preparación. Si una página no está disponible, comprueba la conexión y vuelve a intentarlo. No se descarga un archivo parcial.
 

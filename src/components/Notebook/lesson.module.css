@@ -6,7 +6,7 @@
 }
 .panel summary {cursor: pointer; font-weight: 600;}
 .panel p {margin: .6rem 0;}
-.panel > div {display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem;}
+.buttons {display: flex; flex-wrap: wrap; gap: .6rem; margin-top: .8rem;}
 .print {display: none;}
 @media print {
   .panel, .printing > :not(.print) {display: none !important;}
@@ -36,3 +36,5 @@
 @media print {
   .print > :global(.theme-doc-markdown) + :global(.theme-doc-markdown) {break-before: page;}
 }
+
+.actions {padding:0;border:0;margin:0;min-width:0}
