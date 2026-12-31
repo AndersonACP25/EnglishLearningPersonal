@@ -30,9 +30,8 @@ jobs:
       - run: npm ci
       - name: Auditoría informativa de dependencias
         run: npm audit --json || true
-      - run: npm test
-      - run: npm run typecheck
-      - run: npm run build
+      - name: Validar pruebas CORE, TypeScript y build
+        run: npm run validate
       - name: Guardar compilación validada
         uses: actions/upload-artifact@v4
         with:
@@ -59,8 +58,7 @@ jobs:
           cache-dependency-path: |
             package-lock.json
             e2e/package-lock.json
-      - run: npm ci
-      - run: npm ci --prefix e2e
+      - run: npm run install:all
       - name: Recuperar compilación validada
         uses: actions/download-artifact@v4
         with:
