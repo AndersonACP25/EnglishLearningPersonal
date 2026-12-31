@@ -65,7 +65,7 @@ Ejecutar los 14 puntos de [OFFLINE-QA-CHECKLIST.md](OFFLINE-QA-CHECKLIST.md): in
 
 ## Seguimiento de rendimiento y seguridad
 
-R-01 reabierto: CI 53038586353, mediana inicio EN 68, tres LCP de 5,07 s, TBT 33–34,5 ms y benchmark CPU 3321–3455; no corresponde al patrón de CPU lenta de la portada ES. Ver PERFORMANCE-AUDIT.md. Investigar trazas y elemento LCP antes de GO; revalidar en dispositivo. No hay cambio productivo en este lote.
+R-01: investigación de laboratorio concluida en CI 53041109083 (77 CORE, 103 E2E, 14 Lighthouse). Medianas móvil ES/EN/lección 99/100/98; los picos de 5 s no se reprodujeron. LCP identificado como párrafos; no se confirma causa histórica. Ver PERFORMANCE-AUDIT.md. Aceptación móvil física y revalidación del candidato pendientes; si se reproduce lentitud, reabrir análisis de trazas. No hay cambio productivo.
 
 R-02: 15 avisos en tres raíces, 36 entradas. Ver SECURITY-AUDIT.md. Reauditar candidato y obtener decisión explícita del propietario si no hay mitigación compatible. Aprobar CI no constituye aceptación de riesgo.
 
@@ -81,4 +81,4 @@ Duplicar filas por caso y entorno. NA requiere justificación; BLOCKED no equiva
 
 ## Decisión de publicación
 
-Estado actual: NO-GO para producción; QA puede continuar. Antes de promover: CI completo del SHA candidato, resolver investigación R-01, aceptación explícita R-02, aceptación manual R-03/R-04/R-05/R-06, documentar R-07/R-08 y preparar release notes. El propietario autoriza PR qa-env → main y fusión; verificar CI de promoción y Vercel tras merge, luego smoke del despliegue. No crear tag ni release todavía.
+Estado actual: NO-GO para producción; QA puede continuar. Antes de promover: CI completo del SHA candidato, validar R-01 en candidato y dispositivo, aceptación explícita R-02, aceptación manual R-03/R-04/R-05/R-06, documentar R-07/R-08 y preparar release notes. El propietario autoriza PR qa-env → main y fusión; verificar CI de promoción y Vercel tras merge, luego smoke del despliegue. No crear tag ni release todavía.

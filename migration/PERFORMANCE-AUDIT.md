@@ -130,3 +130,17 @@ CI 53038586353, SHA 06fabc4: 76 CORE, 103 Cypress, 14 Lighthouse. Móvil ES home
 CI 53039437472 (ca422c3) aprobado: 76 CORE, 103 Cypress y 14 Lighthouse. Inicio ES 94/70/70, mediana 70, LCP 4,93 s en dos muestras y TBT 40,50–42,50 ms en dichas muestras. EN 99/99/68, mediana 99; lección 67/98/97, mediana 97. Los hashes main.e8b2ba7b.js y main.f4e2a304.js se mantienen respecto del CI previo, pero el patrón de LCP alto cambia de ruta. Se revisaron portadas ES/EN, library.css, DailyWord, DocItem/Content y registro PWA. No se identifica causa confirmada; DailyWord se monta tras hidratación y es hipótesis, no diagnóstico.
 
 Se activa --save-assets en las 14 auditorías existentes para conservar trazas y devtools logs junto a los JSON. Se amplía el extractor de nodos anidados de insights LCP, métricas observadas frente a estimadas, método de throttling, solicitudes lentas y recursos bloqueantes cuando existan los campos. Los valores ausentes siguen indicados con —. El nuevo caso CORE cubre estructura anidada y ausencia de datos. No se alteran rutas, throttling, configuración del sitio ni scores; previsto 77 CORE y 103 Cypress. Próximo CI debe confirmar la captura y los datos; R-01 continúa abierto hasta revisar evidencias y decidir. No se han inspeccionado las trazas todavía.
+
+## Resultado de instrumentación y criterio de cierre
+
+CI [53041109083](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53041109083), SHA 5085606: 77 CORE, 103 Cypress, 14 Lighthouse, cero violaciones axe en seis escenarios. Artefacto elp-lighthouse 17.413.035 bytes, ID 18361945403, retención 14 días. Análisis de resumen de logs, no inspección directa de trazas completas.
+
+| Ruta móvil | Scores | Mediana | LCP observado (ms) | LCP estimado (ms) |
+| --- | --- | ---: | --- | --- |
+| Inicio ES | 88/100/99 | 99 | 390/69/95 | 1501,3/1501,7/1501,4 |
+| Inicio EN | 100/100/100 | 100 | 53/62/54 | 1501,4/1502,4/1501,0 |
+| Present Simple | 98/98/98 | 98 | 70/69/74 | 1801,2/1801,4/1801,6 |
+
+En las nueve muestras FCP y LCP coinciden, modo simulate. El extractor identifica párrafo dentro del hero ES/EN y párrafo Markdown en lección; no logo ni DailyWord como elemento LCP de estas muestras. La hoja de estilos principal aparece como bloqueante en cada ruta; las solicitudes más lentas observadas en loopback duran 5–8,4 ms aproximadamente. No atribuir causalidad al CSS por su sola presencia. No se reprodujo el pico de 5 s: la diferencia entre observado y estimado es esperable con throttling simulado y no prueba por sí misma un defecto de Lighthouse. El mismo código productivo ha alternado scores y LCP entre ejecuciones.
+
+Decisión: concluir investigación de laboratorio sin refactorizar componentes ni cambiar configuración de simulación, conservar captura y evidencias. R-01 pasa a aceptación de candidato y móvil físico, no a causa raíz resuelta. Si se reproduce lentitud en dispositivo o vuelven medianas de LCP altas, inspeccionar trazas del caso afectado y comparar con throttling devtools como experimento separado, sin sustituir la serie histórica. No abrir nuevas rondas de diagnóstico sin una hipótesis accionable. No promover antes de aceptación manual y seguridad residual.

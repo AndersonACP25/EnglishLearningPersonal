@@ -21,11 +21,11 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 
 | ID | Prioridad | Tarea | Evidencia de aceptación |
 | --- | --- | --- | --- |
-| R-01 | Alta | Rendimiento móvil: investigación de LCP intermitente | CI 53039437472: ES mediana 70, EN 99; captura de trazas y comparación observado/estimado pendiente CI; revalidar dispositivo antes de GO |
+| R-01 | Alta | Rendimiento móvil: diagnóstico de laboratorio concluido, aceptación pendiente | CI 53041109083: medianas 99/100/98, picos no reproducidos, LCP identificado; comprobar candidato y móvil físico antes de GO |
 | R-02 | Alta | Revisar 36 entradas npm audit app (25 altas, 11 moderadas) | CI 53037594421: dry-run sin reducción (36 entradas); aceptación explícita del propietario pendiente antes de producción |
 | R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
 | R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |
-| R-05 | Alta | Regresión funcional ES/EN | CI 53038586353 aprobado (76 CORE/103 E2E); [matriz final](migration/FINAL-REGRESSION.md), smoke candidato pendiente |
+| R-05 | Alta | Regresión funcional ES/EN | CI 53041109083 aprobado (77 CORE/103 E2E); [matriz final](migration/FINAL-REGRESSION.md), smoke candidato pendiente |
 | R-06 | Alta | Cinco documentos auxiliares EN localizados | CI 53034726241 aprobado; smoke final pendiente; no certifica cotejo lingüístico |
 | R-07 | Media | Cotejo pedagógico contra manual original | Revisar material disponible; mantener pendiente explícito si no se cuenta con fuente |
 | R-08 | Media | Exportaciones dinámicas/CSS y crecimiento caché runtime | Diagnóstico antes de eliminar código; no confundir ausencia de referencias con ausencia de uso |
@@ -35,7 +35,7 @@ Documentos auxiliares EN incorporados en lote 6.1: practice/index.md, practice/p
 
 ## Riesgos y decisiones
 
-El cierre de fase 4 (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente. CI 53034726241: móvil ES 74 (TBT 1389,99 ms), EN 100, lección 67 (LCP 5,23 s), búsqueda 98. CI 53035540160: tres muestras por ruta móvil prioritaria, medianas ES 99, EN 99 y lección 95. Primera muestra ES benchmark CPU 507 frente a 2664/2733; coste main.js 3833 frente a 683/689 ms. Se justifica no modificar componentes sin evidencia de regresión persistente. R-01 análisis realizado, revalidación de candidato y smoke móvil pendientes. CI 53038586353 reabre R-01: inicio EN 68/68/68, LCP 5,07 s en las tres muestras, CPU normal y TBT bajo. Investigar trazas y elemento LCP; no atribuir a CPU ni descartar muestras.
+El cierre de fase 4 (CI 53031461491) registró escritorio 100 en cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s), lección 94 y búsqueda 97. No es prueba de causa ni de experiencia de usuarios reales. El job verde no implica rendimiento suficiente. CI 53034726241: móvil ES 74 (TBT 1389,99 ms), EN 100, lección 67 (LCP 5,23 s), búsqueda 98. CI 53035540160: tres muestras por ruta móvil prioritaria, medianas ES 99, EN 99 y lección 95. Primera muestra ES benchmark CPU 507 frente a 2664/2733; coste main.js 3833 frente a 683/689 ms. Se justifica no modificar componentes sin evidencia de regresión persistente. R-01 análisis realizado, revalidación de candidato y smoke móvil pendientes. CI 53038586353 reabre R-01: inicio EN 68/68/68, LCP 5,07 s en las tres muestras, CPU normal y TBT bajo. CI 53041109083 identifica párrafos como LCP y no reproduce picos, con medianas 99/100/98. Se documenta decisión de no refactorizar sin evidencia; causa de picos históricos no confirmada. Aceptación móvil y candidato pendientes.
 
 Auditoría aplicación: 36 entradas reportadas, no 36 explotaciones confirmadas ni necesariamente 36 advisories únicos. El dry-run no encontró corrección automática compatible; no se modifican dependencias. R-02 requiere aceptación explícita del riesgo residual antes de producción; reauditar candidato y reevaluar actualizaciones upstream. Ver [auditoría de seguridad](migration/SECURITY-AUDIT.md). E2E: 0 reportadas. La accesibilidad automatizada no certifica WCAG. Los informes expiran; regenerarlos cuando corresponda.
 
