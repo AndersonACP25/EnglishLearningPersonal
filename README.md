@@ -4,7 +4,7 @@ Biblioteca personal de inglés y plataforma web de práctica activa. Nació de u
 
 [Visitar sitio publicado](https://english-learning-personal.vercel.app/) · [Arquitectura](ARCHITECTURE.md) · [Roadmap](ROADMAP.md) · [Guía de contribución](CONTRIBUTING.md)
 
-> Estado de referencia: fase 4 fusionada en qa-env, 31/12/2026. Las capacidades de esa rama no implican que estén desplegadas en producción.
+> Estado de referencia: fase 5 fusionada en qa-env; fase 6 en validación, 31/12/2026. Las capacidades de esa rama no implican que estén desplegadas en producción.
 
 ## Contenido y alcance
 
@@ -19,7 +19,7 @@ Biblioteca personal de inglés y plataforma web de práctica activa. Nació de u
 | Inglés profesional | 3 | 3 |
 | **Total** | **49** | **70** |
 
-El catálogo incluye 82 documentos indexados, de los cuales 70 son lecciones numeradas. Español es la fuente canónica; inglés se sirve bajo /en/. Hay 77 archivos localizados de los 82 documentos fuente, incluidas las 70 lecciones numeradas; los cinco documentos auxiliares pendientes usan fallback. La presencia de un archivo localizado no certifica su calidad lingüística. Consultar [inventario](migration/INVENTORY.md), [auditoría editorial](migration/AUDIT.md) y [seguimiento de traducción](migration/FULL-I18N-ES-EN.md). El cotejo integral con el manual privado sigue pendiente.
+El catálogo incluye 82 documentos indexados, de los cuales 70 son lecciones numeradas. Español es la fuente canónica; inglés se sirve bajo /en/. Esta revisión incorpora los cinco documentos auxiliares restantes: 82 archivos localizados de los 82 documentos fuente, incluidas las 70 lecciones numeradas. CI 53034726241 aprobó el lote. La presencia de un archivo localizado no certifica su calidad lingüística. Consultar [inventario](migration/INVENTORY.md), [auditoría editorial](migration/AUDIT.md) y [seguimiento de traducción](migration/FULL-I18N-ES-EN.md). El cotejo integral con el manual privado sigue pendiente.
 
 ## Herramientas de aprendizaje
 
@@ -99,19 +99,19 @@ No introducir información privada en el traductor. Los respaldos son texto sin 
 
 ## Calidad y estado de estabilización
 
-Referencia verificable: [CI 53031461491](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53031461491), SHA afafdbf, cierre de PR #49.
+Referencia verificable: [CI 53042121974](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53042121974), SHA 5a3be7d, fase 6.4. Auditorías de dependencias de referencia: CI 53037594421 (dry-run sin reducción); ver [seguridad](migration/SECURITY-AUDIT.md).
 
 | Control | Resultado observado |
 | --- | --- |
-| CORE | 74/74 |
-| Cypress | 102/102, 23 specs |
+| CORE | 77/77 |
+| Cypress | 103/103, 23 specs |
 | TypeScript y build ES/EN | Correctos |
-| Lighthouse | 8/8 auditorías completadas; scores diagnósticos |
+| Lighthouse | 14/14 auditorías completadas; medianas móvil ES/EN/lección 89/100/98 |
 | Axe-core | 0 infracciones en seis escenarios; revisión manual incomplete pendiente |
-| npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas) |
+| npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas); 15 avisos únicos; aceptación residual pendiente |
 | npm audit E2E | 0 reportadas |
 
-El aumento de 81 a 102 casos Cypress es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. La medición de laboratorio del mismo CI muestra rendimiento móvil de 49/68 en portada ES/EN: investigar antes de producción, aunque el job sea verde. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
+El aumento de 81 a 102 casos Cypress en fase 4 es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. CI 53041109083 identifica elementos LCP y no reproduce los picos de 5 s; investigación de laboratorio concluida sin causa histórica confirmada. R-01 pendiente de aceptación del candidato y móvil real. No equivalen a métricas de campo. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
 
 ## Flujo de entrega
 
@@ -121,6 +121,8 @@ CI realiza un build validado por ejecución y comparte el artefacto con Cypress 
 
 ## Documentación
 
+- [CHANGELOG](CHANGELOG.md) y [plan de publicación v2.1.0](migration/RELEASE-PLAN-v2.1.0.md): borrador, no publicada.
+- [Regresión final y aceptación](migration/FINAL-REGRESSION.md): matriz automatizada y casos manuales pendientes.
 - [Guía de uso detallada](migration/USER-GUIDE.md): progreso, notas, exportaciones y respaldos.
 - [Roadmap vigente](ROADMAP.md): estado de estabilización, riesgos y condiciones de promoción.
 - [Arquitectura](ARCHITECTURE.md): mapa técnico y contratos.

@@ -100,3 +100,51 @@ CI [53013808447](https://github.com/AndersonACP25/EnglishLearningPersonal/action
 ## Seguimiento al cierre fase 4
 
 CI 53031461491, SHA afafdbf: escritorio 100 las cuatro rutas; móvil inicio ES 49 (LCP 4,92 s, TBT 915,60 ms), EN 68 (LCP 5,08 s, TBT 43,50 ms), lección 94 (LCP 1,80 s, TBT 245,50 ms), búsqueda 97 (LCP 1,50 s, TBT 194,50 ms). Accesibilidad, buenas prácticas y SEO 100 en ocho auditorías. Investigar portadas mediante repeticiones comparables antes de producción (R-01). No atribuir causalidad sin trazas ni presentar laboratorio como campo.
+
+## Fase 6 · lote 6.2: medición repetida y diagnóstico
+
+CI 53034726241 (c023e04) aprobado: 74 CORE, 103 Cypress, 8 Lighthouse, cero violaciones axe. Móvil ES home 74 (LCP 1,50s, TBT 1389,99ms), EN home 100 (LCP 1,50s, TBT 50ms), lesson 67 (LCP 5,23s, TBT 42,50ms), search 98 (LCP 1,50s, TBT 167ms). Desktop 100; accesibilidad, buenas prácticas y SEO 100 en ocho informes. Los resultados fluctúan respecto de fase 2 y 4; no hay causa demostrada.
+
+Se amplía el job Lighthouse de ocho a catorce auditorías: dos muestras adicionales de inicio ES, inicio EN y Present Simple móvil, intercaladas en el mismo runner y sobre el mismo build. Se conserva tabla original (primera muestra) y se añade mediana, rango, benchmark CPU, elementos LCP cuando existan y principales costes JS/hilo principal. JSON originales retenidos. No se cambia la app, el throttling, las rutas, las reglas de accesibilidad, ni se selecciona solo el mejor score. Un caso CORE comprueba mediana, datos ausentes y muestras completas. Previsto 75 CORE y 103 E2E. El CI de este lote generará evidencia; R-01 permanece abierto hasta analizarla y decidir si hay corrección de código necesaria. No se han inspeccionado trazas anteriores ni se garantiza mejora de rendimiento.
+
+## Resultado y decisión del lote 6.2
+
+[CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178: 75/75 CORE, 103/103 Cypress, 14 auditorías Lighthouse, cero violaciones axe en seis escenarios. Chrome 159.0.8154.112. Resultados de laboratorio sobre el mismo build:
+
+| Ruta móvil | Scores | Mediana | LCP mediana (rango) | TBT mediana (rango) |
+| --- | --- | ---: | --- | --- |
+| Inicio ES | 70/99/99 | 99 | 1,50 s (1,50–1,50) | 124,50 ms (114–4385,50) |
+| Inicio EN | 68/99/99 | 99 | 1,50 s (1,50–5,11) | 120,50 ms (69,50–123) |
+| Present Simple | 96/95/95 | 95 | 1,80 s (1,80–1,80) | 191,50 ms (181,50–214,50) |
+
+Búsqueda móvil 90 en una sola muestra (LCP 1,50s, TBT 405,42ms); escritorio 100 en cuatro rutas. Benchmark CPU inicio ES 507/2664/2733, evaluación de scripts 3928/650/651ms, main.js 3833/683/689ms. La primera muestra ES coincide con entorno anormalmente lento y costes de ejecución superiores del mismo JS; su TBT de 4385,50ms no se elimina. EN primera muestra LCP 5,11s con CPU 2695,5 y TBT 69,50ms: no se puede atribuir esa caída a CPU. El extractor no obtuvo elemento LCP; no se inspeccionaron trazas completas. Main.js concentra el mayor coste reconocido, pero las otras muestras muestran ejecución estable; no hay evidencia para justificar una refactorización específica. Comparar con fase 2 (94/100/98) es orientativo, no benchmark controlado entre versiones de Chrome y runners.
+
+Decisión: cerrar la investigación R-01 sin cambios productivos por ausencia de regresión persistente en estas muestras; conservar 14 auditorías, medianas, rangos y JSON. No establecer umbrales rígidos de score ni descartar resultados atípicos. Revalidar en el SHA candidato de fase 6 y en móvil real. Si las medianas empeoran consistentemente o el smoke reproduce lentitud, abrir investigación de trazas, LCP y chunks antes de promover. No se certifica rendimiento de campo. Próximo lote: seguridad y dependencias.
+
+## Regresión fase 6.4 — reapertura R-01
+
+CI 53038586353, SHA 06fabc4: 76 CORE, 103 Cypress, 14 Lighthouse. Móvil ES home 89/99/100 (mediana 99), lesson 65/98/98 (98), EN home 68/68/68 (68), search 97, desktop 100. Inicio EN LCP 5,07 s en tres muestras, TBT 33–34,5 ms, benchmark CPU 3420/3455/3321, coste main.js 485/492/491 ms. No coincide con el patrón CPU lenta anterior; el resumen no identifica elemento LCP. Reabrir investigación R-01; obtener trazas y diagnóstico de elemento antes de decidir optimización o justificación. No confundir CI verde con aceptación. No se ha modificado aplicación.
+
+## Investigación de LCP — diagnóstico con trazas
+
+CI 53039437472 (ca422c3) aprobado: 76 CORE, 103 Cypress y 14 Lighthouse. Inicio ES 94/70/70, mediana 70, LCP 4,93 s en dos muestras y TBT 40,50–42,50 ms en dichas muestras. EN 99/99/68, mediana 99; lección 67/98/97, mediana 97. Los hashes main.e8b2ba7b.js y main.f4e2a304.js se mantienen respecto del CI previo, pero el patrón de LCP alto cambia de ruta. Se revisaron portadas ES/EN, library.css, DailyWord, DocItem/Content y registro PWA. No se identifica causa confirmada; DailyWord se monta tras hidratación y es hipótesis, no diagnóstico.
+
+Se activa --save-assets en las 14 auditorías existentes para conservar trazas y devtools logs junto a los JSON. Se amplía el extractor de nodos anidados de insights LCP, métricas observadas frente a estimadas, método de throttling, solicitudes lentas y recursos bloqueantes cuando existan los campos. Los valores ausentes siguen indicados con —. El nuevo caso CORE cubre estructura anidada y ausencia de datos. No se alteran rutas, throttling, configuración del sitio ni scores; previsto 77 CORE y 103 Cypress. Próximo CI debe confirmar la captura y los datos; R-01 continúa abierto hasta revisar evidencias y decidir. No se han inspeccionado las trazas todavía.
+
+## Resultado de instrumentación y criterio de cierre
+
+CI [53041109083](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53041109083), SHA 5085606: 77 CORE, 103 Cypress, 14 Lighthouse, cero violaciones axe en seis escenarios. Artefacto elp-lighthouse 17.413.035 bytes, ID 18361945403, retención 14 días. Análisis de resumen de logs, no inspección directa de trazas completas.
+
+| Ruta móvil | Scores | Mediana | LCP observado (ms) | LCP estimado (ms) |
+| --- | --- | ---: | --- | --- |
+| Inicio ES | 88/100/99 | 99 | 390/69/95 | 1501,3/1501,7/1501,4 |
+| Inicio EN | 100/100/100 | 100 | 53/62/54 | 1501,4/1502,4/1501,0 |
+| Present Simple | 98/98/98 | 98 | 70/69/74 | 1801,2/1801,4/1801,6 |
+
+En las nueve muestras FCP y LCP coinciden, modo simulate. El extractor identifica párrafo dentro del hero ES/EN y párrafo Markdown en lección; no logo ni DailyWord como elemento LCP de estas muestras. La hoja de estilos principal aparece como bloqueante en cada ruta; las solicitudes más lentas observadas en loopback duran 5–8,4 ms aproximadamente. No atribuir causalidad al CSS por su sola presencia. No se reprodujo el pico de 5 s: la diferencia entre observado y estimado es esperable con throttling simulado y no prueba por sí misma un defecto de Lighthouse. El mismo código productivo ha alternado scores y LCP entre ejecuciones.
+
+Decisión: concluir investigación de laboratorio sin refactorizar componentes ni cambiar configuración de simulación, conservar captura y evidencias. R-01 pasa a aceptación de candidato y móvil físico, no a causa raíz resuelta. Si se reproduce lentitud en dispositivo o vuelven medianas de LCP altas, inspeccionar trazas del caso afectado y comparar con throttling devtools como experimento separado, sin sustituir la serie histórica. No abrir nuevas rondas de diagnóstico sin una hipótesis accionable. No promover antes de aceptación manual y seguridad residual.
+
+## Seguimiento lote 6.5
+
+CI 53042121974 (5a3be7d): 77 CORE, 103 Cypress, 14 Lighthouse; medianas móvil ES/EN/lección 89/100/98, LCP mediano 1,50/1,50/1,80 s. Picos individuales 4,91/5,07/5,24 s conservados. No se modificó aplicación; aceptación del candidato y móvil físico sigue pendiente. No declarar causa histórica resuelta.

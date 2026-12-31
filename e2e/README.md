@@ -50,3 +50,7 @@ Desde el sexto lote todas las reglas WCAG seleccionadas son criterios obligatori
 - Materializar Set/Map mediante Array.from en código cliente. El test CORE de patrones sintácticos revisa src/ y evita reintroducir spread directo de new Set/Map o iteradores reconocidos. No es análisis de tipos exhaustivo; también revisar variables iterables, MDX y código compilado cuando corresponda.
 - Las pruebas de API del traductor interceptan MyMemory y Dictionary; timeout con reloj controlado, sin llamadas reales. El origen offline aislado admite offline:fault (503 o retención) y se restablece tras el caso. La integración usa worker real y comprueba paquete anterior y limpieza de staging; no sustituye aceptación móvil. Exportaciones TXT/MD inspeccionan Blob, sin certificar descarga del SO ni impresión PDF.
 - Mantener suite CORE por riesgo: no duplicar pruebas unitarias en E2E. No aumentar retries globales, force ni tiempos para encubrir defectos. Registrar evidencia, causas confirmadas vs hipótesis, y repetir CI tras cada lote.
+
+## Regresión final fase 6.4
+
+CI 53038586353: 76 CORE, 103 Cypress, 14 Lighthouse, seis axe sin violaciones. Consultar migration/FINAL-REGRESSION.md para trazabilidad, entorno y casos manuales pendientes. No sustituir teclado real, lector de pantalla, impresión PDF ni PWA física por automatización. R-01 reabierto por LCP EN; R-02 pendiente de decisión explícita. No promover hasta aceptación.

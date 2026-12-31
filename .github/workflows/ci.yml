@@ -29,7 +29,26 @@ jobs:
           cache: npm
       - run: npm ci
       - name: Auditoría informativa de dependencias
-        run: npm run audit:app || true
+        run: |
+          mkdir -p /tmp/elp-security
+          npm audit --json > /tmp/elp-security/app.json || true
+          cat /tmp/elp-security/app.json
+          node scripts/audit-summary.cjs /tmp/elp-security/app.json || echo "::warning::Application audit unavailable or invalid"
+      - name: Evaluar actualizaciones compatibles sin modificar lockfile
+        run: |
+          npm audit fix --dry-run --ignore-scripts --json > /tmp/elp-security/fix-plan.json || true
+          cat /tmp/elp-security/fix-plan.json
+          npm outdated --json > /tmp/elp-security/outdated.json || true
+          cat /tmp/elp-security/outdated.json
+          git diff --exit-code -- package.json package-lock.json
+      - name: Conservar evidencia de seguridad de aplicación
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-security-app
+          path: /tmp/elp-security/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Validar pruebas CORE, TypeScript y build
         run: npm run validate
       - name: Diagnóstico de compresión PNG sin pérdida
@@ -71,7 +90,19 @@ jobs:
             e2e/package-lock.json
       - run: npm run install:all
       - name: Auditoría informativa de Cypress
-        run: npm run audit:e2e || true
+        run: |
+          mkdir -p /tmp/elp-security
+          npm audit --prefix e2e --json > /tmp/elp-security/e2e.json || true
+          cat /tmp/elp-security/e2e.json
+          node scripts/audit-summary.cjs /tmp/elp-security/e2e.json || echo "::warning::E2E audit unavailable or invalid"
+      - name: Conservar evidencia de seguridad E2E
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: elp-security-e2e
+          path: /tmp/elp-security/
+          if-no-files-found: warn
+          retention-days: 14
       - name: Recuperar compilación validada
         uses: actions/download-artifact@v8
         with:
@@ -144,10 +175,22 @@ jobs:
               npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" "${flags[@]}" \
                 --only-categories=performance,accessibility,best-practices,seo \
                 --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
-                --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
+                --save-assets --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
             done
           done
-          node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse | tee -a "$GITHUB_STEP_SUMMARY"
+          # Repeat the mobile routes most affected by variance, on the same build.
+          # Interleave routes to avoid grouping every sample at one point in time.
+          for sample in 2 3; do
+            for target in home: lesson:verb-tenses/present-simple/ english:en/; do
+              name="${target%%:*}"
+              route="${target#*:}"
+              npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" \
+                --only-categories=performance,accessibility,best-practices,seo \
+                --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
+                --save-assets --output=json --output-path="/tmp/elp-lighthouse/mobile-$name-$sample.json" --quiet
+            done
+          done
+          node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse --repeated | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Conservar informes Lighthouse
         if: always()
         uses: actions/upload-artifact@v7

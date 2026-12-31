@@ -49,4 +49,4 @@ Descripción del PR: objetivo, archivos/módulos, decisiones, pruebas realizadas
 
 Mantener lockfiles reproducibles mediante npm. Revisar advisories transitivos, compatibilidad y regresión; no usar npm audit fix --force indiscriminadamente. La aceptación de riesgo residual requiere decisión explícita. No guardar credenciales, datos privados, respaldos de estudio ni el manual original.
 
-Usar [roadmap](ROADMAP.md) y [checklist offline](migration/OFFLINE-QA-CHECKLIST.md) para el pase. Verificar CI del SHA de promoción, aceptación manual, versión desplegada y smoke en producción. No exigir previews Vercel desactivados.
+Usar [roadmap](ROADMAP.md), [checklist offline](migration/OFFLINE-QA-CHECKLIST.md) y [plan de publicación y reversión](migration/RELEASE-PLAN-v2.1.0.md) para el pase. Mantener [CHANGELOG](CHANGELOG.md) en Unreleased hasta confirmar publicación; no alterar tags ni reescribir historia. Verificar CI del SHA de promoción, aceptación manual, versión desplegada y smoke en producción. No exigir previews Vercel desactivados.
