@@ -99,16 +99,16 @@ No introducir información privada en el traductor. Los respaldos son texto sin 
 
 ## Calidad y estado de estabilización
 
-Referencia verificable: [CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178, fase 6.2. Auditorías de dependencias de referencia: CI 53036578438; ver [seguridad](migration/SECURITY-AUDIT.md).
+Referencia verificable: [CI 53035540160](https://github.com/AndersonACP25/EnglishLearningPersonal/actions/runs/53035540160), SHA cfec178, fase 6.2. Auditorías de dependencias de referencia: CI 53037594421 (dry-run sin reducción); ver [seguridad](migration/SECURITY-AUDIT.md).
 
 | Control | Resultado observado |
 | --- | --- |
-| CORE | 75/75 |
+| CORE | 76/76 (CI 53037594421) |
 | Cypress | 103/103, 23 specs |
 | TypeScript y build ES/EN | Correctos |
 | Lighthouse | 14/14 auditorías completadas; medianas móvil ES/EN/lección 99/99/95 |
 | Axe-core | 0 infracciones en seis escenarios; revisión manual incomplete pendiente |
-| npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas) |
+| npm audit aplicación | 36 entradas (25 altas, 11 moderadas, 0 críticas); 15 avisos únicos; aceptación residual pendiente |
 | npm audit E2E | 0 reportadas |
 
 El aumento de 81 a 102 casos Cypress en fase 4 es +25,93% en cantidad, no cobertura de líneas. No se declara conformidad WCAG ni ausencia de vulnerabilidades. Las mediciones repetidas del CI 53035540160 no confirman regresión persistente en portadas; se conserva la variabilidad y se revalidará el candidato y móvil real. No equivalen a métricas de campo. Ver [rendimiento](migration/PERFORMANCE-AUDIT.md), [accesibilidad](migration/ACCESSIBILITY-AUDIT.md), [CORE](migration/CYPRESS-COVERAGE-AUDIT.md) y [riesgos de dependencias](migration/STABILIZATION-AUDIT.md).
