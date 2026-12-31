@@ -21,7 +21,7 @@ Referencia: qa-env 02389d8ef3cc8af1dde86ead5eb71b9d65eeb2ef, 31/12/2026. Los pla
 
 | ID | Prioridad | Tarea | Evidencia de aceptación |
 | --- | --- | --- | --- |
-| R-01 | Alta | Rendimiento móvil: investigación reabierta para inicio EN | CI 53038586353: mediana 68, LCP 5,07 s en tres muestras; investigar trazas y revalidar dispositivo antes de GO |
+| R-01 | Alta | Rendimiento móvil: investigación de LCP intermitente | CI 53039437472: ES mediana 70, EN 99; captura de trazas y comparación observado/estimado pendiente CI; revalidar dispositivo antes de GO |
 | R-02 | Alta | Revisar 36 entradas npm audit app (25 altas, 11 moderadas) | CI 53037594421: dry-run sin reducción (36 entradas); aceptación explícita del propietario pendiente antes de producción |
 | R-03 | Alta | A11Y-M01–M07 | Resultados manuales de teclado, zoom, lector de pantalla, contraste y móvil; revisar incomplete |
 | R-04 | Alta | PWA en dispositivo real | Checklist offline, reinicio, modo avión, actualización entre builds y persistencia |

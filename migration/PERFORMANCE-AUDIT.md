@@ -124,3 +124,9 @@ Decisión: cerrar la investigación R-01 sin cambios productivos por ausencia de
 ## Regresión fase 6.4 — reapertura R-01
 
 CI 53038586353, SHA 06fabc4: 76 CORE, 103 Cypress, 14 Lighthouse. Móvil ES home 89/99/100 (mediana 99), lesson 65/98/98 (98), EN home 68/68/68 (68), search 97, desktop 100. Inicio EN LCP 5,07 s en tres muestras, TBT 33–34,5 ms, benchmark CPU 3420/3455/3321, coste main.js 485/492/491 ms. No coincide con el patrón CPU lenta anterior; el resumen no identifica elemento LCP. Reabrir investigación R-01; obtener trazas y diagnóstico de elemento antes de decidir optimización o justificación. No confundir CI verde con aceptación. No se ha modificado aplicación.
+
+## Investigación de LCP — diagnóstico con trazas
+
+CI 53039437472 (ca422c3) aprobado: 76 CORE, 103 Cypress y 14 Lighthouse. Inicio ES 94/70/70, mediana 70, LCP 4,93 s en dos muestras y TBT 40,50–42,50 ms en dichas muestras. EN 99/99/68, mediana 99; lección 67/98/97, mediana 97. Los hashes main.e8b2ba7b.js y main.f4e2a304.js se mantienen respecto del CI previo, pero el patrón de LCP alto cambia de ruta. Se revisaron portadas ES/EN, library.css, DailyWord, DocItem/Content y registro PWA. No se identifica causa confirmada; DailyWord se monta tras hidratación y es hipótesis, no diagnóstico.
+
+Se activa --save-assets en las 14 auditorías existentes para conservar trazas y devtools logs junto a los JSON. Se amplía el extractor de nodos anidados de insights LCP, métricas observadas frente a estimadas, método de throttling, solicitudes lentas y recursos bloqueantes cuando existan los campos. Los valores ausentes siguen indicados con —. El nuevo caso CORE cubre estructura anidada y ausencia de datos. No se alteran rutas, throttling, configuración del sitio ni scores; previsto 77 CORE y 103 Cypress. Próximo CI debe confirmar la captura y los datos; R-01 continúa abierto hasta revisar evidencias y decidir. No se han inspeccionado las trazas todavía.

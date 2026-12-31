@@ -175,7 +175,7 @@ jobs:
               npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" "${flags[@]}" \
                 --only-categories=performance,accessibility,best-practices,seo \
                 --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
-                --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
+                --save-assets --output=json --output-path="/tmp/elp-lighthouse/$profile-$name.json" --quiet
             done
           done
           # Repeat the mobile routes most affected by variance, on the same build.
@@ -187,7 +187,7 @@ jobs:
               npx --yes lighthouse@13.9.1 "http://127.0.0.1:3001/$route" \
                 --only-categories=performance,accessibility,best-practices,seo \
                 --chrome-flags="--headless=new --disable-dev-shm-usage --no-sandbox" \
-                --output=json --output-path="/tmp/elp-lighthouse/mobile-$name-$sample.json" --quiet
+                --save-assets --output=json --output-path="/tmp/elp-lighthouse/mobile-$name-$sample.json" --quiet
             done
           done
           node scripts/lighthouse-summary.cjs /tmp/elp-lighthouse --repeated | tee -a "$GITHUB_STEP_SUMMARY"

@@ -26,3 +26,21 @@ test('Lighthouse repeated diagnostics compute median and reject missing samples'
     assert.throws(()=>repeatedSummary(dir),/ENOENT/);
   }finally{fs.rmSync(dir,{recursive:true,force:true});}
 });
+
+const {lcpDetails}=require('../scripts/lighthouse-summary.cjs');
+test('LCP diagnosis reads nested insight nodes and observed metrics without inventing missing values',()=>{
+  const detail=lcpDetails({configSettings:{throttlingMethod:'simulate'},audits:{
+    metrics:{details:{items:[{observedLargestContentfulPaint:482,observedFirstContentfulPaint:411}]}},
+    'lcp-breakdown-insight':{details:{items:[{type:'table',items:[{node:{type:'node',selector:'main h1',snippet:'<h1>Learn English</h1>'}}]}]}},
+    'network-requests':{details:{items:[{url:'slow.css',networkRequestTime:10,networkEndTime:160},{url:'fast.js',networkRequestTime:20,networkEndTime:40},{url:'unknown'}]}},
+    'render-blocking-insight':{details:{items:[{items:[{url:'slow.css'}]}]}}
+  }});
+  assert.deepEqual(detail.snippets,['main h1']);
+  assert.equal(detail.observedLcp,482);
+  assert.equal(detail.observedFcp,411);
+  assert.deepEqual(detail.requests.map(x=>x.duration),[150,20]);
+  assert.deepEqual(detail.blocking,['slow.css']);
+  assert.equal(detail.throttling,'simulate');
+  assert.equal(lcpDetails({}).observedLcp,null);
+  assert.deepEqual(lcpDetails({}).snippets,[]);
+});
