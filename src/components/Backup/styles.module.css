@@ -5,5 +5,9 @@
 .panel input[type="checkbox"] {width: 1.1rem; height: 1.1rem; display: inline-block; margin: 0; vertical-align: middle}
 .panel button {margin: .3rem .4rem .3rem 0; min-height: 44px; white-space: normal; max-width: 100%}
 .review {border-top: 1px solid var(--ifm-color-emphasis-300); padding-top: 1rem}
-.review ul {max-height: 15rem; overflow: auto; font-size: .92rem; padding-inline-start: 1.3rem}
+.review ul {max-height: 55vh; overflow: auto; font-size: .92rem; padding-inline-start: 1.3rem}
 .panel :focus-visible {outline: 3px solid var(--ifm-color-primary); outline-offset: 2px}
+.compare {display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr)); gap: .5rem; margin: .5rem 0 1rem}
+.compare label {margin: 0; padding: .7rem; cursor: pointer; border: 1px solid var(--ifm-color-emphasis-300); border-radius: .65rem}
+.compare label:has(input:checked) {border-color: var(--ifm-color-primary); background: var(--ifm-color-emphasis-100)}
+.compare span {display: block; margin-top: .4rem; white-space: pre-wrap; max-height: 10rem; overflow: auto}
