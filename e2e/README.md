@@ -40,3 +40,5 @@ Los casos de foco/ARIA verifican el efecto de la activación por clic normal, no
 ### Diagnóstico axe-core
 
 `axe-core@4.11.1` está limitado a devDependencies de e2e y fijado en su lockfile. Los seis casos de `axe-diagnostic.cy.js` auditan WCAG 2.0/2.1/2.2 A/AA disponibles en axe en estados ES/EN y claro/oscuro. Los informes JSON se generan en `e2e/accessibility-reports/` y se conservan en el artefacto `elp-accessibility` durante 14 días. Es línea base diagnóstica: las violaciones no bloquean todavía, pero el caso falla si la auditoría no se ejecuta. No equivale a conformidad; revisar incomplete, teclado y lector de pantalla. No se incorpora axe al bundle.
+
+A partir del quinto lote, `link-in-text-block` y `scrollable-region-focusable` son criterios de regresión obligatorios en los seis escenarios axe: el informe se guarda antes de exigir cero infracciones de estas reglas. Las otras reglas siguen en diagnóstico; incomplete requiere revisión manual.

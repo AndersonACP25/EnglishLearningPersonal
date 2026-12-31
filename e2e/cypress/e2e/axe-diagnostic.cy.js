@@ -20,6 +20,12 @@ describe('Accesibilidad · diagnóstico axe-core',()=>{
         cy.get('#mis-notas summary').click();
         cy.get('#mis-notas textarea').should('be.enabled');
         cy.get('[data-testid="lesson-export"] summary').click();
+        cy.get('.markdown p a:not(.button)').filter(':visible').first().should('have.css','text-decoration-line','underline');
+        cy.get('.markdown table').should(tables=>{
+          for(const table of tables){
+            if(table.scrollWidth>table.clientWidth+1 || table.scrollHeight>table.clientHeight+1)expect(table.tabIndex,'scrollable table tab stop').to.equal(0);
+          }
+        });
       }
       if(name.startsWith('search-'))cy.get('#elp-search').should('be.enabled').type('Present Simple');
       if(name.startsWith('flashcards-'))cy.get('[data-testid="flashcard-start"]').should('be.enabled');

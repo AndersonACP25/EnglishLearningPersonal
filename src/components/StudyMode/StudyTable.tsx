@@ -1,5 +1,5 @@
 import {translate} from '@docusaurus/Translate';
-import React, {Children, isValidElement, cloneElement, useState, useId, type ReactNode, type ComponentPropsWithoutRef, type ReactElement} from 'react';
+import React, {Children, isValidElement, cloneElement, useState, useId, useRef, useEffect, type ReactNode, type ComponentPropsWithoutRef, type ReactElement} from 'react';
 import {useStudy, type Kind} from './context';
 import styles from './styles.module.css';
 
@@ -29,16 +29,30 @@ function Reveal({children}: {children: ReactNode}) {
 }
 export default function StudyTable({children, ...props}: ComponentPropsWithoutRef<'table'>) {
   const {settings, revision} = useStudy();
-  if (!settings.enabled) return <table {...props}>{children}</table>;
+  const tableRef = useRef<HTMLTableElement>(null);
+  const [scrollable, setScrollable] = useState(false);
+  useEffect(() => {
+    const table = tableRef.current;
+    if (!table) return;
+    const measure = () => setScrollable(table.scrollWidth > table.clientWidth + 1 || table.scrollHeight > table.clientHeight + 1);
+    measure();
+    const observer = typeof ResizeObserver !== 'undefined' ? new ResizeObserver(measure) : null;
+    observer?.observe(table);
+    for (const section of Array.from(table.children)) observer?.observe(section);
+    window.addEventListener('resize', measure);
+    return () => {observer?.disconnect(); window.removeEventListener('resize', measure);};
+  }, [children, settings.enabled, revision]);
+  const tableProps = {...props, ref: tableRef, tabIndex: props.tabIndex ?? (scrollable ? 0 : undefined)};
+  if (!settings.enabled) return <table {...tableProps}>{children}</table>;
   const sections = elements(children);
   const head = sections.find(section => section.type === 'thead' || elements(section.props.children).some(row => elements(row.props.children).some(cell => cell.type === 'th')));
   const headerRows = head ? elements(head.props.children) : [];
-  if (headerRows.length !== 1) return <table {...props}>{children}</table>;
+  if (headerRows.length !== 1) return <table {...tableProps}>{children}</table>;
   const headers = elements(headerRows[0].props.children);
-  if (!headers.length || headers.some(cell => (cell.props.colSpan || 1) !== 1 || (cell.props.rowSpan || 1) !== 1)) return <table {...props}>{children}</table>;
+  if (!headers.length || headers.some(cell => (cell.props.colSpan || 1) !== 1 || (cell.props.rowSpan || 1) !== 1)) return <table {...tableProps}>{children}</table>;
   const columns = headers.map(cell => classifyHeader(textOf(cell.props.children)));
-  if (!columns.some(kinds => kinds.some(kind => settings[kind]))) return <table {...props}>{children}</table>;
-  return <table {...props}>{Children.map(children, section => {
+  if (!columns.some(kinds => kinds.some(kind => settings[kind]))) return <table {...tableProps}>{children}</table>;
+  return <table {...tableProps}>{Children.map(children, section => {
     if (!isValidElement<NodeProps>(section) || section === head || section.type === 'thead') return section;
     const rows = elements(section.props.children);
     if (!rows.length || rows.some(row => elements(row.props.children).length !== columns.length || elements(row.props.children).some(cell => (cell.props.colSpan || 1) !== 1 || (cell.props.rowSpan || 1) !== 1))) return section;
